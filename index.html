@@ -7,6 +7,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <title>GYMMY</title>
+<meta name="claude:search" content="GYMMY is a gym workout tracker. Build workout templates from a library of about 140 exercises by muscle group, start a workout, see the weights you lifted last time, tick sets off and get an automatic rest timer. A calendar shows how often you train. Dark mobile-first design.">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <style>
@@ -125,7 +126,7 @@ label.f{display:block;margin:10px 0 4px;color:var(--mut);font-size:13px}
 </head>
 <body>
 <div id="app">
-  <header><h1>GYM<span>MY</span></h1><button class="ico" data-a="settings" aria-label="Settings">⚙</button></header>
+  <header><h1>GYM<span>MY</span></h1><small id="sync" style="flex:1;text-align:right;padding-right:8px;font-size:12px"></small><button class="ico" data-a="settings" aria-label="Settings">⚙</button></header>
   <main id="main"></main>
   <div id="restbar"></div>
   <nav id="tabs">
@@ -296,7 +297,72 @@ function load(){
 }
 let S=load();
 let saveT;
-function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){persist=false}}
+function save(){
+  try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){persist=false}
+  if(cloud&&cloud.ready){setSync('Saving…');clearTimeout(syncT);syncT=setTimeout(flush,800)}
+}
+/* ---------- cloud sync (only when running as a Claude artifact with the db capability; otherwise data stays in this browser) ---------- */
+let cloud=null,syncT,flushing=false,again=false;
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+const clone=o=>JSON.parse(JSON.stringify(o));
+function setSync(t){const e=document.getElementById('sync');if(e)e.textContent=t}
+function toDocs(){
+  const d={settings:Object.assign(clone(S.settings),{seeded:true})};
+  if(S.active)d.active={w:clone(S.active)};
+  S.templates.forEach((t,i)=>d['t_'+t.id]=Object.assign(clone(t),{o:i}));
+  S.history.forEach(h=>d['h_'+h.id]=clone(h));
+  S.custom.forEach(c=>d['c_'+c.id]=clone(c));
+  return d;
+}
+function fromDocs(o){
+  const n=DEF();n.templates=[];
+  Object.entries(o).forEach(([k,v])=>{
+    v=clone(v);
+    if(k==='settings'){delete v.seeded;n.settings=Object.assign(n.settings,v)}
+    else if(k==='active')n.active=v.w||null;
+    else if(k[0]==='t'&&k[1]==='_')n.templates.push(v);
+    else if(k[0]==='h'&&k[1]==='_')n.history.push(v);
+    else if(k[0]==='c'&&k[1]==='_')n.custom.push(v);
+  });
+  n.templates.sort((a,b)=>(a.o||0)-(b.o||0));n.templates.forEach(t=>delete t.o);
+  n.history.sort((a,b)=>a.start-b.start);
+  S=n;rebuildLast();
+}
+async function flush(){
+  if(!cloud||!cloud.ready)return;
+  if(flushing){again=true;return}
+  flushing=true;
+  try{
+    do{
+      again=false;const want=toDocs();
+      for(const[k,v]of Object.entries(want)){const j=JSON.stringify(v);if(cloud.map[k]!==j){await cloud.db.doc(cloud.base+'/'+k).set(JSON.parse(j));cloud.map[k]=j}}
+      for(const k of Object.keys(cloud.map))if(!(k in want)){await cloud.db.doc(cloud.base+'/'+k).delete();delete cloud.map[k]}
+    }while(again);
+    setSync('☁ Saved');
+  }catch(e){setSync('⚠ Cloud save failed, retrying');setTimeout(flush,10000)}
+  flushing=false;
+}
+async function initCloud(){
+  if(!(window.claude&&claude.use)){setSync('This device only');return}
+  setSync('Connecting…');
+  try{
+    const[db,user]=await Promise.all([claude.use('db'),claude.use('user')]);
+    if(!db||!user||!user.id){setSync('This device only');return}
+    const base='data/users/'+await user.id(),col=db.collection(base);
+    let snap;
+    for(let n=0;n<4;n++){snap=await col.get();if(!(snap.metadata&&snap.metadata.fromCache&&!snap.docs.length))break;await sleep(2000)}
+    if(snap.metadata&&snap.metadata.fromCache&&!snap.docs.length){setSync('Offline: this device only');return}
+    cloud={db,base,map:{},ready:false};
+    if(snap.docs.length){
+      const o={};snap.docs.forEach(d=>{o[d.id]=d.data();cloud.map[d.id]=JSON.stringify(d.data())});
+      fromDocs(o);try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}
+      render();
+    }
+    cloud.ready=true;
+    await flush();   // first run: uploads this device's data (starter templates, or anything saved before)
+    setSync('☁ Synced');
+  }catch(e){cloud=null;setSync('This device only')}
+}
 
 /* ---------- helpers ---------- */
 const $=(s,r=document)=>r.querySelector(s);
@@ -555,12 +621,12 @@ function openSettings(){
   <label class="f">Default rest between sets</label><select id="sr">${REST_OPTS.map(r=>`<option value="${r}"${r===s.rest?' selected':''}>${fmtT(r)}</option>`).join('')}</select>
   <label class="tgl"><input type="checkbox" id="ss"${s.sound?' checked':''}> Beep and vibrate when rest ends</label>
   <div class="row2"><button class="btn" id="sx">Export backup</button><label class="btn" style="text-align:center">Import<input type="file" id="si" accept="application/json" hidden></label></div>
-  <small style="margin-top:10px">${persist?'Data is saved on this device (browser storage). Export a backup now and then.':'⚠ Browser storage is unavailable, so nothing will be kept after you close this page.'}</small>
+  <small style="margin-top:10px">${cloud&&cloud.ready?'Your data is saved to your Claude account and follows you across devices.':persist?'Data is saved on this device (browser storage). Export a backup now and then.':'⚠ Storage is unavailable, so nothing will be kept after you close this page.'}</small>
   <div class="row2"><button class="btn" id="sreset" style="color:var(--bad)">Erase all data</button><button class="btn primary" data-a="close">Done</button></div>`);
   $('#su').onchange=e=>{s.unit=e.target.value;save();render()};
   $('#sr').onchange=e=>{s.rest=+e.target.value;save()};
   $('#ss').onchange=e=>{s.sound=e.target.checked;save();if(s.sound){audio();alarm()}};
-  $('#sx').onclick=()=>{const b=new Blob([JSON.stringify(S,null,1)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=`gymmy-backup-${today()}.json`;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
+  $('#sx').onclick=()=>{if(window.claude){openModal(`<h3>Backup</h3><small>Copy this text and keep it somewhere safe. Import accepts it as a .json file.</small><textarea id="bk" readonly style="width:100%;height:40dvh;margin-top:8px;background:var(--card2);color:var(--tx);border:1px solid var(--line);border-radius:10px;padding:8px;font:12px monospace"></textarea><div class="row2"><button class="btn" id="bkc">Copy</button><button class="btn primary" data-a="close">Close</button></div>`);$('#bk').value=JSON.stringify(S);$('#bkc').onclick=()=>{$('#bk').select();try{navigator.clipboard.writeText($('#bk').value).then(()=>toast('Copied'),()=>toast('Select the text and copy it'))}catch(e){toast('Select the text and copy it')}};return}const b=new Blob([JSON.stringify(S,null,1)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=`gymmy-backup-${today()}.json`;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
   $('#si').onchange=e=>{const f=e.target.files[0];if(!f)return;f.text().then(t=>{try{const r=JSON.parse(t);if(!r||!Array.isArray(r.history)||!Array.isArray(r.templates))throw 0;ask('Replace everything on this device with this backup?','Import',()=>{const d=DEF();S=Object.assign(d,r,{settings:Object.assign(d.settings,r.settings||{})});save();tplEd=null;render();toast('Backup imported')})}catch(x){toast('That file is not a GYMMY backup')}})};
   $('#sreset').onclick=()=>ask('Erase all workouts, templates and settings?','Erase',()=>{S=DEF();S.templates=[];save();tplEd=null;render();toast('All data erased')});
 }
@@ -656,7 +722,8 @@ document.addEventListener('focusin',e=>{if(e.target.matches('.sr input'))setTime
 
 if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js').catch(()=>{});
 render();
-if(!persist)toast('Storage unavailable: data will not be saved');
+initCloud();
+if(!persist&&!window.claude)toast('Storage unavailable: data will not be saved');
 })();
 </script>
 </body>
