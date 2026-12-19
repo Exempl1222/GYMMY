@@ -88,10 +88,14 @@ nav#tabs button.on{color:var(--acc)}
 .cal .dw{font-size:11px;color:var(--mut);padding:4px 0}
 .cal .d{aspect-ratio:1;border-radius:10px;border:1px solid transparent;background:var(--card);display:flex;align-items:center;justify-content:center;font-size:14px;position:relative}
 .cal .d.o{background:none}
-.cal .d.w{background:var(--acc);color:#10140a;font-weight:800}
-.cal .d.t{border-color:var(--acc)}
+.cal .d{flex-direction:column;gap:1px;line-height:1}
+.cal .d .di{font-size:13px;letter-spacing:-1px;white-space:nowrap}
+.cal .d.w{font-weight:700}
+.cal .d.t .dn{color:var(--acc);font-weight:800}
+.cal .d.t:not(.w){border-color:var(--acc)}
+.ab{display:inline-block;font-size:12px;font-weight:600;border-radius:999px;padding:2px 9px;margin:3px 0}
+.leg{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
 .cal .d.s{outline:2px solid var(--tx);outline-offset:1px}
-.cal .d.w sup{position:absolute;top:3px;right:5px;font-size:9px}
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:12px}
 .stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 4px;text-align:center}
 .stat b{display:block;font-size:22px}
@@ -275,19 +279,35 @@ const GROUPS=['Chest','Back','Shoulders','Biceps','Triceps','Forearms','Quads','
 const slug=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 const LIBX=LIB.split('\n').map(l=>{const [group,name,type]=l.split('|');return{id:slug(name),name,group,type:type||'wr'}});
 const TYPE_LABEL={wr:'Weight × reps',reps:'Bodyweight reps',sec:'Timed hold (seconds)',min:'Cardio (minutes)'};
+const AREAS=[
+ {id:'chest',label:'Chest',icon:'🫁',color:'#ff6b6b'},
+ {id:'back',label:'Back',icon:'🧗',color:'#4dabf7'},
+ {id:'shoulders',label:'Shoulders',icon:'🤸',color:'#ffa94d'},
+ {id:'arms',label:'Arms',icon:'💪',color:'#b6ff5c'},
+ {id:'legs',label:'Legs',icon:'🦵',color:'#cc5de8'},
+ {id:'core',label:'Core',icon:'🎯',color:'#ffd43b'},
+ {id:'cardio',label:'Cardio',icon:'🏃',color:'#38d9a9'},
+ {id:'full',label:'Full body',icon:'🏋️',color:'#f783ac'}];
+const G2A={Chest:'chest',Back:'back',Shoulders:'shoulders',Biceps:'arms',Triceps:'arms',Forearms:'arms',Quads:'legs',Hamstrings:'legs',Glutes:'legs',Calves:'legs',Core:'core',Cardio:'cardio','Full Body':'full'};
+const areaOf=id=>AREAS.find(a=>a.id===id)||AREAS[7];
+function deriveArea(ids){const c={};ids.forEach(i=>{const a=G2A[ex(i).group];if(a)c[a]=(c[a]||0)+1});return Object.keys(c).sort((x,y)=>c[y]-c[x])[0]||'full'}
+const tplArea=t=>t.area||deriveArea(t.items.map(i=>i.ex));
+const histArea=w=>w.area||deriveArea(w.entries.map(e=>e.ex));
+const badge=id=>{const a=areaOf(id);return`<span class="ab" style="background:${a.color}22;color:${a.color};border:1px solid ${a.color}55">${a.icon} ${a.label}</span>`};
+const areaSel=(cur,id)=>`<select id="${id}">${AREAS.map(a=>`<option value="${a.id}"${a.id===cur?' selected':''}>${a.icon} ${a.label}</option>`).join('')}</select>`;
 const defReps=t=>({wr:10,reps:10,sec:30,min:20}[t]||10);
 
 /* ---------- state ---------- */
 const KEY='gymmy.v1';
 const id_=n=>slug(n);
 const SEED=[
- {name:'Push Day',ex:['Barbell Bench Press','Overhead Press','Incline Dumbbell Press','Lateral Raise','Triceps Pushdown (Rope)']},
- {name:'Pull Day',ex:['Deadlift','Lat Pulldown','Seated Cable Row','Face Pull','Barbell Curl','Hammer Curl']},
- {name:'Leg Day',ex:['Back Squat','Romanian Deadlift','Leg Press','Lying Leg Curl','Standing Calf Raise']},
- {name:'Arms',ex:['EZ-Bar Curl','Hammer Curl','Preacher Curl','Skull Crusher','Triceps Pushdown (Rope)','Wrist Curl']}
+ {name:'Push Day',area:'chest',ex:['Barbell Bench Press','Overhead Press','Incline Dumbbell Press','Lateral Raise','Triceps Pushdown (Rope)']},
+ {name:'Pull Day',area:'back',ex:['Deadlift','Lat Pulldown','Seated Cable Row','Face Pull','Barbell Curl','Hammer Curl']},
+ {name:'Leg Day',area:'legs',ex:['Back Squat','Romanian Deadlift','Leg Press','Lying Leg Curl','Standing Calf Raise']},
+ {name:'Arms',area:'arms',ex:['EZ-Bar Curl','Hammer Curl','Preacher Curl','Skull Crusher','Triceps Pushdown (Rope)','Wrist Curl']}
 ];
 const uid=()=>Math.random().toString(36).slice(2,9)+Date.now().toString(36).slice(-3);
-const seedTpls=()=>SEED.map(t=>({id:uid(),name:t.name,items:t.ex.map(n=>{const e=LIBX.find(x=>x.name===n);return{ex:e.id,sets:3,reps:defReps(e.type),rest:null}})}));
+const seedTpls=()=>SEED.map(t=>({id:uid(),name:t.name,area:t.area,items:t.ex.map(n=>{const e=LIBX.find(x=>x.name===n);return{ex:e.id,sets:3,reps:defReps(e.type),rest:null}})}));
 const DEF=()=>({settings:{unit:'kg',rest:90,sound:true},custom:[],templates:seedTpls(),history:[],last:{},active:null});
 let persist=true;
 function load(){
@@ -420,7 +440,7 @@ function makeEntry(exId,sets,reps,rest){
 }
 function startWorkout(tplId){
   const t=S.templates.find(x=>x.id===tplId);
-  S.active={id:uid(),name:t?t.name:'Workout',tpl:t?t.id:null,start:Date.now(),entries:t?t.items.map(it=>makeEntry(it.ex,it.sets,it.reps,it.rest)):[],rest:null};
+  S.active={id:uid(),name:t?t.name:'Workout',area:t?tplArea(t):null,tpl:t?t.id:null,start:Date.now(),entries:t?t.items.map(it=>makeEntry(it.ex,it.sets,it.reps,it.rest)):[],rest:null};
   save();go('workout');
 }
 function nextUp(){const a=S.active;for(let i=0;i<a.entries.length;i++)for(let j=0;j<a.entries[i].sets.length;j++)if(!a.entries[i].sets[j].done)return{i,j};return null}
@@ -430,13 +450,13 @@ function nextLabel(i){
   const a=S.active,e=a.entries[n.i],name=ex(e.ex).name;
   return n.i===i?`Next: ${name}, set ${n.j+1} of ${e.sets.length}`:`Next exercise: ${name}`;
 }
-function finishWorkout(saveTpl,tplName){
+function finishWorkout(saveTpl,tplName,area){
   const a=S.active,date=ymd(new Date(a.start));
   const entries=a.entries.map(e=>({ex:e.ex,rest:e.rest,sets:e.sets.filter(s=>s.done).map(s=>({w:s.w===''?'':num(s.w),r:num(s.r)}))})).filter(e=>e.sets.length);
   if(entries.length){
-    S.history.push({id:a.id,date,start:a.start,end:Date.now(),name:a.name||'Workout',tpl:a.tpl,entries});
+    S.history.push({id:a.id,area:area||a.area||deriveArea(entries.map(e=>e.ex)),date,start:a.start,end:Date.now(),name:a.name||'Workout',tpl:a.tpl,entries});
     entries.forEach(e=>{S.last[e.ex]={date,sets:e.sets.map(s=>({w:s.w,r:s.r}))}});
-    if(saveTpl&&tplName)S.templates.push({id:uid(),name:tplName,items:entries.map(e=>({ex:e.ex,sets:e.sets.length,reps:e.sets[0].r||defReps(ex(e.ex).type),rest:e.rest}))});
+    if(saveTpl&&tplName)S.templates.push({id:uid(),name:tplName,area:area||a.area||deriveArea(entries.map(e=>e.ex)),items:entries.map(e=>({ex:e.ex,sets:e.sets.length,reps:e.sets[0].r||defReps(ex(e.ex).type),rest:e.rest}))});
   }
   S.active=null;save();wake();
   cal.sel=date;cal.y=pdate(date).getFullYear();cal.m=pdate(date).getMonth();
@@ -465,7 +485,7 @@ function vHome(){
   return`<section>
   <div class="hero"><h1>Ready to train?</h1><p>${sub}</p><button class="btn primary big" data-a="startEmpty">Start empty workout</button></div>
   <h2>Start from a template</h2>
-  ${S.templates.length?S.templates.map(t=>`<div class="card row"><div class="grow"><b>${esc(t.name)}</b><small>${esc(tplSummary(t))}</small></div><button class="btn primary" data-a="startTpl" data-id="${t.id}">Start</button></div>`).join(''):`<div class="empty">No templates yet. <a data-a="tab" data-v="templates">Create your first one</a></div>`}
+  ${S.templates.length?S.templates.map(t=>`<div class="card row"><div class="grow"><b>${esc(t.name)}</b>${badge(tplArea(t))}<small>${esc(tplSummary(t))}</small></div><button class="btn primary" data-a="startTpl" data-id="${t.id}">Start</button></div>`).join(''):`<div class="empty">No templates yet. <a data-a="tab" data-v="templates">Create your first one</a></div>`}
   ${last?`<h2>Last workout</h2>${histCard(last,false)}`:''}
   </section>`;
 }
@@ -491,18 +511,20 @@ function vActive(){
 function setsText(e){const t=ex(e.ex).type;return e.sets.map(s=>fset(t,s)).join(', ')}
 function histCard(w,del){
   const dur=w.end?fmtDur(w.end-w.start):'';
-  return`<div class="card"><div class="row"><div class="grow"><b>${esc(w.name)}</b><small>${fdate(w.date)}${dur?' · '+dur:''} · ${w.entries.reduce((a,e)=>a+e.sets.length,0)} sets</small></div>${del?`<button class="ico" data-a="delW" data-id="${w.id}" aria-label="Delete workout">🗑</button>`:''}</div>
+  return`<div class="card"><div class="row"><div class="grow"><b>${esc(w.name)}</b>${badge(histArea(w))}<small>${fdate(w.date)}${dur?' · '+dur:''} · ${w.entries.reduce((a,e)=>a+e.sets.length,0)} sets</small></div>${del?`<button class="ico" data-a="delW" data-id="${w.id}" aria-label="Delete workout">🗑</button>`:''}</div>
   <div style="margin-top:6px">${w.entries.map(e=>`<div class="hx"><b>${esc(ex(e.ex).name)}</b><span>${esc(setsText(e))}</span></div>`).join('')}</div></div>`;
 }
 function vTpls(){
   return`<section><div class="row"><h2 class="grow" style="margin:0 2px">Your templates</h2><button class="btn primary sm" data-a="newTpl">+ New</button></div><div style="height:10px"></div>
-  ${S.templates.length?S.templates.map(t=>`<div class="card"><div class="row"><div class="grow"><b>${esc(t.name)}</b><small>${esc(tplSummary(t))}</small></div></div>
+  ${S.templates.length?S.templates.map(t=>`<div class="card"><div class="row"><div class="grow"><b>${esc(t.name)}</b>${badge(tplArea(t))}<small>${esc(tplSummary(t))}</small></div></div>
   <div class="ex-f"><button class="btn sm primary" data-a="startTpl" data-id="${t.id}">Start</button><button class="btn sm" data-a="editTpl" data-id="${t.id}">Edit</button><button class="btn sm" data-a="delTpl" data-id="${t.id}" style="color:var(--bad)">Delete</button></div></div>`).join(''):`<div class="empty">No templates yet. Tap "+ New" to build one.</div>`}</section>`;
 }
 function vTplEd(){
   const t=tplEd;
   return`<section><h2 style="margin-top:4px">${t.id?'Edit template':'New template'}</h2>
   <input data-f="tname" placeholder="Template name (e.g. Push Day)" value="${esc(t.name)}">
+  <label class="f">Main body area (shown on your calendar)</label>
+  <div class="chips" style="flex-wrap:wrap">${AREAS.map(a=>`<button class="chip${(t.area||(t.items.length?deriveArea(t.items.map(i=>i.ex)):''))===a.id?' on':''}" data-a="tplArea" data-v="${a.id}">${a.icon} ${a.label}</button>`).join('')}</div>
   <div style="height:12px"></div>
   ${t.items.map((it,i)=>{const x=ex(it.ex),rl={wr:'Reps',reps:'Reps',sec:'Seconds',min:'Minutes'}[x.type];
     return`<div class="card"><div class="ex-h"><div class="grow"><b>${esc(x.name)}</b><small>${esc(x.group)}</small></div><div class="mv"><button class="ico" data-a="tplUp" data-i="${i}" aria-label="Move up">▲</button><button class="ico" data-a="tplDn" data-i="${i}" aria-label="Move down">▼</button><button class="ico" data-a="tplRm" data-i="${i}" aria-label="Remove">✕</button></div></div>
@@ -514,15 +536,17 @@ function vTplEd(){
 }
 function vCal(){
   const st=stats(),{y,m,sel}=cal,first=new Date(y,m,1),off=(first.getDay()+6)%7,dim=new Date(y,m+1,0).getDate();
-  const by={};S.history.forEach(w=>by[w.date]=(by[w.date]||0)+1);
+  const by={};S.history.forEach(w=>(by[w.date]=by[w.date]||[]).push(histArea(w)));
+  const mp=`${y}-${pad(m+1)}-`,mc={};S.history.forEach(w=>{if(w.date.startsWith(mp)){const a=histArea(w);mc[a]=(mc[a]||0)+1}});
   let cells='';for(let i=0;i<off;i++)cells+='<div class="d o"></div>';
-  for(let d=1;d<=dim;d++){const ds=`${y}-${pad(m+1)}-${pad(d)}`,n=by[ds]||0;cells+=`<div class="d${n?' w':''}${ds===today()?' t':''}${ds===sel?' s':''}" data-a="calDay" data-d="${ds}">${d}${n>1?`<sup>${n}</sup>`:''}</div>`}
+  for(let d=1;d<=dim;d++){const ds=`${y}-${pad(m+1)}-${pad(d)}`,l=by[ds]||[],u=[...new Set(l)],c=l.length?areaOf(u[0]).color:'';cells+=`<div class="d${l.length?' w':''}${ds===today()?' t':''}${ds===sel?' s':''}" ${l.length?`style="background:${c}2e;border-color:${c}"`:''} data-a="calDay" data-d="${ds}"><span class="dn">${d}</span>${l.length?`<span class="di">${u.slice(0,2).map(a=>areaOf(a).icon).join('')}</span>`:''}</div>`}
   const mx=Math.max(3,...st.weeks.map(w=>w.n));
   const ws=S.history.filter(w=>w.date===sel);
   return`<section>
   <div class="stats"><div class="stat"><b>${st.week}</b><small>This week</small></div><div class="stat"><b>${st.month}</b><small>This month</small></div><div class="stat"><b>${st.streak}</b><small>Week streak</small></div><div class="stat"><b>${st.total}</b><small>All time</small></div></div>
   <div class="card"><div class="row"><button class="ico" data-a="calPrev" aria-label="Previous month">◀</button><b class="grow" style="text-align:center">${first.toLocaleDateString(undefined,{month:'long',year:'numeric'})}</b><button class="ico" data-a="calNext" aria-label="Next month">▶</button></div>
-  <div class="cal" style="margin-top:8px">${['M','T','W','T','F','S','S'].map(d=>`<div class="dw">${d}</div>`).join('')}${cells}</div></div>
+  <div class="cal" style="margin-top:8px">${['M','T','W','T','F','S','S'].map(d=>`<div class="dw">${d}</div>`).join('')}${cells}</div>
+  <div class="leg">${AREAS.filter(a=>mc[a.id]).map(a=>`<span class="ab" style="background:${a.color}22;color:${a.color};border:1px solid ${a.color}55">${a.icon} ${a.label} ×${mc[a.id]}</span>`).join('')||'<small>Workouts this month will show here by body area.</small>'}</div></div>
   <div class="card"><small>Workouts per week (last 8 weeks)</small><div class="bars">${st.weeks.map(w=>`<div><span>${w.n||''}</span><i style="height:${Math.round(w.n/mx*100)}%"></i></div>`).join('')}</div></div>
   <h2>${fdate(sel)}</h2>
   ${ws.length?ws.map(w=>histCard(w,true)).join(''):'<div class="empty">No workout logged this day.</div>'}</section>`;
@@ -657,9 +681,10 @@ const A={
     a.entries.forEach(e=>e.sets.forEach(s=>{tot++;if(s.done){done++;vol+=num(s.w)*num(s.r)}}));
     openModal(`<h3>Finish workout?</h3><div class="stats" style="grid-template-columns:repeat(3,1fr)"><div class="stat"><b>${done}/${tot}</b><small>Sets done</small></div><div class="stat"><b>${fmtDur(Date.now()-a.start)}</b><small>Time</small></div><div class="stat"><b>${Math.round(vol)}</b><small>Volume (${S.settings.unit})</small></div></div>
     ${tot-done?`<small>${tot-done} unticked set${tot-done>1?'s':''} will not be saved.</small>`:''}
+    ${done?`<label class="f">Main body area (shown on your calendar)</label>${areaSel(a.area||deriveArea(a.entries.filter(e=>e.sets.some(s=>s.done)).map(e=>e.ex)),'far')}`:''}
     ${!a.tpl&&done?`<label class="tgl"><input type="checkbox" id="fst"> Also save as a template</label><input id="ftn" value="${esc(a.name)}" placeholder="Template name">`:''}
     <div class="row2"><button class="btn" data-a="close">Keep going</button><button class="btn primary" id="fok">Save workout</button></div>`);
-    $('#fok').onclick=()=>{const c=$('#fst'),n=$('#ftn');closeModal();finishWorkout(c&&c.checked,n&&n.value.trim())};
+    $('#fok').onclick=()=>{const c=$('#fst'),n=$('#ftn'),fa=$('#far'),v=[c&&c.checked,n&&n.value.trim(),fa&&fa.value];closeModal();finishWorkout(...v)};
   },
   timerPick:()=>{
     audio();openModal(`<h3>Start a rest timer</h3><div class="chips" style="flex-wrap:wrap">${[30,45,60,90,120,180,300].map(s=>`<button class="chip" data-a="timerGo" data-s="${s}">${fmtT(s)}</button>`).join('')}</div><div class="row2"><button class="btn" data-a="close">Close</button></div>`);
@@ -667,7 +692,8 @@ const A={
   timerGo:t=>{closeModal();startRest(+t.dataset.s,'Custom timer');render()},
   restAdd:t=>{const r=S.active.rest;if(!r)return;const n=+t.dataset.n;r.end+=n*1000;r.total=Math.max(5,r.total+n);if(r.end<Date.now()+1000)r.end=Date.now()+1000;save();syncRest()},
   restSkip:()=>{S.active.rest=null;save();syncRest()},
-  newTpl:()=>{tplEd={id:null,name:'',items:[]};render()},
+  newTpl:()=>{tplEd={id:null,name:'',area:null,items:[]};render()},
+  tplArea:t=>{tplEd.area=t.dataset.v;render()},
   editTpl:t=>{const x=S.templates.find(q=>q.id===t.dataset.id);tplEd=JSON.parse(JSON.stringify(x));render()},
   delTpl:t=>{const x=S.templates.find(q=>q.id===t.dataset.id);ask(`Delete "${x.name}"?`,'Delete',()=>{S.templates=S.templates.filter(q=>q.id!==x.id);save();render()})},
   tplAddEx:()=>openPicker(ids=>{ids.forEach(id=>tplEd.items.push({ex:id,sets:3,reps:defReps(ex(id).type),rest:null}));render()}),
@@ -677,7 +703,7 @@ const A={
   tplCancel:()=>{tplEd=null;render()},
   tplSave:()=>{
     const n=tplEd.name.trim();if(!n){toast('Name your template');return}if(!tplEd.items.length){toast('Add at least one exercise');return}
-    const t={id:tplEd.id||uid(),name:n,items:tplEd.items.map(i=>({ex:i.ex,sets:Math.max(1,+i.sets||1),reps:Math.max(1,+i.reps||1),rest:i.rest||null}))};
+    const t={id:tplEd.id||uid(),name:n,area:tplEd.area||deriveArea(tplEd.items.map(i=>i.ex)),items:tplEd.items.map(i=>({ex:i.ex,sets:Math.max(1,+i.sets||1),reps:Math.max(1,+i.reps||1),rest:i.rest||null}))};
     const k=S.templates.findIndex(q=>q.id===t.id);k<0?S.templates.push(t):S.templates[k]=t;
     save();tplEd=null;render();toast('Template saved');
   },
