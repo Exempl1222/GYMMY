@@ -488,9 +488,10 @@ function makeEntry(exId,sets,reps,rest){
   }
   return{ex:exId,rest:rest||null,sets:rows};
 }
-function startWorkout(tplId){
+function startWorkout(tplId,date){   // date: log a workout for a past day (YYYY-MM-DD)
   const t=S.templates.find(x=>x.id===tplId);
-  S.active={id:uid(),name:t?t.name:'Workout',area:t?tplArea(t):null,tpl:t?t.id:null,start:Date.now(),entries:t?t.items.map(it=>makeEntry(it.ex,it.sets,it.reps,it.rest)):[],rest:null};
+  const start=date?pdate(date).getTime()+12*3600000+Date.now()%60000:Date.now();   // noon that day, so history keeps its order
+  S.active={id:uid(),name:t?t.name:'Workout',area:t?tplArea(t):null,tpl:t?t.id:null,start,date:date||null,entries:t?t.items.map(it=>makeEntry(it.ex,it.sets,it.reps,it.rest)):[],rest:null};
   save();go('workout');
 }
 function nextUp(){const a=S.active;for(let i=0;i<a.entries.length;i++)for(let j=0;j<a.entries[i].sets.length;j++)if(!a.entries[i].sets[j].done)return{i,j};return null}
@@ -501,11 +502,11 @@ function nextLabel(i){
   return n.i===i?`Next: ${name}, set ${n.j+1} of ${e.sets.length}`:`Next exercise: ${name}`;
 }
 function finishWorkout(saveTpl,tplName,area){
-  const a=S.active,date=ymd(new Date(a.start));
+  const a=S.active,date=a.date||ymd(new Date(a.start));
   const entries=a.entries.map(e=>({ex:e.ex,rest:e.rest,sets:e.sets.filter(s=>s.done).map(s=>({w:s.w===''?'':num(s.w),r:num(s.r)}))})).filter(e=>e.sets.length);
   if(entries.length){
-    S.history.push({id:a.id,area:area||a.area||deriveArea(entries.map(e=>e.ex)),date,start:a.start,end:Date.now(),name:a.name||'Workout',tpl:a.tpl,entries});
-    entries.forEach(e=>{S.last[e.ex]={date,sets:e.sets.map(s=>({w:s.w,r:s.r}))}});
+    S.history.push({id:a.id,area:area||a.area||deriveArea(entries.map(e=>e.ex)),date,start:a.start,end:a.date?undefined:Date.now(),name:a.name||'Workout',tpl:a.tpl,entries});
+    entries.forEach(e=>{if(!S.last[e.ex]||S.last[e.ex].date<=date)S.last[e.ex]={date,sets:e.sets.map(s=>({w:s.w,r:s.r}))}});   // an older day never overwrites your latest weights
     if(saveTpl&&tplName)S.templates.push({id:uid(),name:tplName,area:area||a.area||deriveArea(entries.map(e=>e.ex)),items:entries.map(e=>({ex:e.ex,sets:e.sets.length,reps:e.sets[0].r||defReps(ex(e.ex).type),rest:e.rest}))});
   }
   S.active=null;save();wake();
@@ -542,7 +543,7 @@ function vHome(){
 function vActive(){
   const a=S.active,n=nextUp();
   return`<section>
-  <div class="wtop"><div class="row"><div class="grow"><input class="wname" data-f="wname" value="${esc(a.name)}" aria-label="Workout name"><small>Elapsed <span class="elapsed" id="elapsed">${fmtDur(Date.now()-a.start)}</span></small></div>
+  <div class="wtop"><div class="row"><div class="grow"><input class="wname" data-f="wname" value="${esc(a.name)}" aria-label="Workout name"><small>${a.date?`Logging for <span class="elapsed">${fdate(a.date)}</span>`:`Elapsed <span class="elapsed" id="elapsed">${fmtDur(Date.now()-a.start)}</span>`}</small></div>
   <button class="btn sm" data-a="timerPick">⏱ Timer</button><button class="btn primary sm" data-a="finish">Finish</button></div></div>
   ${a.entries.map((e,i)=>{
     const x=ex(e.ex),t=x.type,g1=(t==='sec'||t==='min'),u=S.settings.unit,prev=S.last[e.ex];
@@ -598,7 +599,7 @@ function vCal(){
   <div class="cal" style="margin-top:8px">${['M','T','W','T','F','S','S'].map(d=>`<div class="dw">${d}</div>`).join('')}${cells}</div>
   <div class="leg">${AREAS.filter(a=>mc[a.id]).map(a=>`<span class="ab" style="background:${a.color}22;color:${a.color};border:1px solid ${a.color}55">${a.icon} ${a.label} ×${mc[a.id]}</span>`).join('')||'<small>Workouts this month will show here by body area.</small>'}</div></div>
   <div class="card"><small>Workouts per week (last 8 weeks)</small><div class="bars">${st.weeks.map(w=>`<div><span>${w.n||''}</span><i style="height:${Math.round(w.n/mx*100)}%"></i></div>`).join('')}</div></div>
-  <h2>${fdate(sel)}</h2>
+  <div class="row"><h2 class="grow" style="margin:22px 2px 8px">${fdate(sel)}</h2>${sel<=today()?`<button class="btn sm primary" data-a="logDay" data-d="${sel}" style="margin-top:14px">+ Log workout</button>`:''}</div>
   ${ws.length?ws.map(w=>histCard(w,true)).join(''):'<div class="empty">No workout logged this day.</div>'}</section>`;
 }
 function exListHtml(){
@@ -723,9 +724,20 @@ const A={
     const go1=()=>startWorkout(t.dataset.id);
     S.active?ask('You have a workout in progress. Replace it?','Replace',go1):go1();
   },
+  logDay:t=>{
+    const d=t.dataset.d;
+    openModal(`<h3>Log a workout for ${esc(fdate(d))}</h3><small>Pick a template, or start empty. Previous weights are prefilled, and the workout is saved to that day.</small>
+    <div style="margin-top:10px">${S.templates.map(x=>`<div class="pi" data-a="logGo" data-d="${d}" data-id="${x.id}" style="cursor:pointer"><div class="grow"><b>${esc(x.name)}</b><small>${esc(tplSummary(x))}</small></div>${badge(tplArea(x))}</div>`).join('')}
+    <div class="pi" data-a="logGo" data-d="${d}" data-id="" style="cursor:pointer"><div class="grow"><b>Empty workout</b><small>Add exercises as you go</small></div></div></div>
+    <div class="row2"><button class="btn" data-a="close">Cancel</button></div>`);
+  },
+  logGo:t=>{
+    const d=t.dataset.d,id=t.dataset.id||null,go1=()=>{closeModal();startWorkout(id,d)};
+    S.active?(closeModal(),ask('You have a workout in progress. Replace it?','Replace',()=>startWorkout(id,d))):go1();
+  },
   tick:t=>{
     audio();const a=S.active,i=+t.dataset.i,j=+t.dataset.j,s=a.entries[i].sets[j];s.done=!s.done;
-    if(s.done){const n=nextUp();if(!n){a.rest=null;toast('All sets done. Hit Finish!')}else startRest(a.entries[i].rest||S.settings.rest,nextLabel(i))}
+    if(s.done){const n=nextUp();if(!n){a.rest=null;toast('All sets done. Hit Finish!')}else if(!a.date)startRest(a.entries[i].rest||S.settings.rest,nextLabel(i))}
     save();render();
     const c=$('.sr.cur');if(c)c.scrollIntoView({block:'center',behavior:'smooth'});
   },
@@ -737,7 +749,7 @@ const A={
   finish:()=>{
     const a=S.active;let done=0,tot=0,vol=0;
     a.entries.forEach(e=>e.sets.forEach(s=>{tot++;if(s.done){done++;vol+=num(s.w)*num(s.r)}}));
-    openModal(`<h3>Finish workout?</h3><div class="stats" style="grid-template-columns:repeat(3,1fr)"><div class="stat"><b>${done}/${tot}</b><small>Sets done</small></div><div class="stat"><b>${fmtDur(Date.now()-a.start)}</b><small>Time</small></div><div class="stat"><b>${Math.round(vol)}</b><small>Volume (${S.settings.unit})</small></div></div>
+    openModal(`<h3>Finish workout?</h3><div class="stats" style="grid-template-columns:repeat(3,1fr)"><div class="stat"><b>${done}/${tot}</b><small>Sets done</small></div><div class="stat"><b>${a.date?fdate(a.date).replace(/^\w+, /,''):fmtDur(Date.now()-a.start)}</b><small>${a.date?'Day':'Time'}</small></div><div class="stat"><b>${Math.round(vol)}</b><small>Volume (${S.settings.unit})</small></div></div>
     ${tot-done?`<small>${tot-done} unticked set${tot-done>1?'s':''} will not be saved.</small>`:''}
     ${done?`<label class="f">Main body area (shown on your calendar)</label>${areaSel(a.area||deriveArea(a.entries.filter(e=>e.sets.some(s=>s.done)).map(e=>e.ex)),'far')}`:''}
     ${!a.tpl&&done?`<label class="tgl"><input type="checkbox" id="fst"> Also save as a template</label><input id="ftn" value="${esc(a.name)}" placeholder="Template name">`:''}
