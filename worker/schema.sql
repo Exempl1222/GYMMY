@@ -7,3 +7,10 @@ CREATE TABLE IF NOT EXISTS docs (
   updated INTEGER NOT NULL,   -- ms since 1970
   PRIMARY KEY (user, id)
 );
+
+-- Profiles created through self-signup. Only a hash of the key is kept, so a key cannot be read back.
+CREATE TABLE IF NOT EXISTS users (
+  name     TEXT    PRIMARY KEY,
+  key_hash TEXT    NOT NULL UNIQUE,
+  created  INTEGER NOT NULL
+);

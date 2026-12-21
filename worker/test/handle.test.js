@@ -3,15 +3,21 @@ import assert from 'node:assert/strict';
 import { handle } from '../src/handle.js';
 
 function fakeDB() {
-  const rows = new Map();
-  const stmt = (sql) => ({ bind: (...a) => ({
+  const rows = new Map(), users = new Map(); // users: name -> key_hash
+  const stmt = (sql) => { const bound = (...a) => ({
     async all() { return { results: [...rows.entries()].filter(([k]) => k.startsWith(a[0] + '|')).map(([k, v]) => ({ id: k.split('|')[1], data: v })) }; },
-    async run() {
-      if (sql.startsWith('INSERT')) rows.set(a[0] + '|' + a[1], a[2]);
-      else if (sql.startsWith('DELETE')) rows.delete(a[0] + '|' + a[1]);
+    async first() {
+      if (sql.includes('COUNT(*)')) return { n: users.size };
+      if (sql.includes('FROM users')) { const e = [...users.entries()].find(([, h]) => h === a[0]); return e ? { name: e[0] } : null; }
+      return null;
     },
-  }) });
-  return { prepare: stmt, async batch(list) { for (const s of list) await s.run(); }, rows };
+    async run() {
+      if (sql.startsWith('INSERT INTO docs')) rows.set(a[0] + '|' + a[1], a[2]);
+      else if (sql.startsWith('DELETE')) rows.delete(a[0] + '|' + a[1]);
+      else if (sql.startsWith('INSERT INTO users')) { if (users.has(a[0])) throw new Error('UNIQUE'); users.set(a[0], a[1]); }
+    },
+  }); return { bind: bound, first: () => bound().first(), all: () => bound().all(), run: () => bound().run() }; };
+  return { prepare: stmt, async batch(list) { for (const s of list) await s.run(); }, rows, users };
 }
 const KEYS = 'eric:aaaaaaaaaaaaaaaa1,sam:bbbbbbbbbbbbbbbb2';
 const env = () => ({ DB: fakeDB(), GYMMY_KEYS: KEYS });
@@ -60,4 +66,51 @@ test('preflight works', async () => {
   const r = await handle(new Request('https://x.test/sync', { method: 'OPTIONS' }), env());
   assert.equal(r.status, 204);
   assert.match(r.headers.get('Access-Control-Allow-Headers'), /Authorization/);
+});
+
+const reg = (e, body) => handle(new Request('https://x.test/register', { method: 'POST', body: JSON.stringify(body) }), e, 1000);
+const INVITE = 'open-sesame-123';
+const envI = () => ({ DB: fakeDB(), GYMMY_KEYS: KEYS, GYMMY_INVITE: INVITE });
+const NEWKEY = 'cccccccccccccccccccccccccccccccc';
+
+test('signup is closed without an invite code on the server', async () => {
+  assert.equal((await reg(env(), { name: 'jess', key: NEWKEY, invite: 'x' })).status, 403);
+  const e = { DB: fakeDB(), GYMMY_KEYS: KEYS, GYMMY_INVITE: 'short' }; // too short to count
+  assert.equal((await reg(e, { name: 'jess', key: NEWKEY, invite: 'short' })).status, 403);
+});
+test('wrong invite is refused', async () => {
+  const e = envI();
+  const r = await reg(e, { name: 'jess', key: NEWKEY, invite: 'nope' });
+  assert.equal(r.status, 403);
+  assert.equal((await r.json()).error, 'bad_invite');
+  assert.equal(e.DB.users.size, 0);
+});
+test('a new person can sign up, then save and read their own data', async () => {
+  const e = envI();
+  const r = await reg(e, { name: ' Jess ', key: NEWKEY, invite: INVITE });
+  assert.equal(r.status, 200);
+  assert.equal((await r.json()).name, 'jess');
+  assert.notEqual([...e.DB.users.values()][0], NEWKEY); // only a hash is stored
+  assert.equal((await (await call(e, 'GET', '/me', NEWKEY)).json()).name, 'jess');
+  await call(e, 'POST', '/sync', NEWKEY, { put: { t_1: { name: 'Mine' } } });
+  assert.deepEqual(Object.keys((await (await call(e, 'GET', '/sync', NEWKEY)).json()).docs), ['t_1']);
+  assert.deepEqual((await (await call(e, 'GET', '/sync', 'aaaaaaaaaaaaaaaa1')).json()).docs, {}); // eric sees none of it
+  assert.equal((await call(e, 'GET', '/sync', 'cccccccccccccccccccccccccccccccd')).status, 401);
+});
+test('names are unique, including the owner-set ones', async () => {
+  const e = envI();
+  assert.equal((await reg(e, { name: 'eric', key: NEWKEY, invite: INVITE })).status, 409);
+  assert.equal((await reg(e, { name: 'jess', key: NEWKEY, invite: INVITE })).status, 200);
+  assert.equal((await reg(e, { name: 'JESS', key: 'dddddddddddddddddddddddd', invite: INVITE })).status, 409);
+});
+test('bad names and weak keys are refused', async () => {
+  const e = envI();
+  assert.equal((await reg(e, { name: 'a', key: NEWKEY, invite: INVITE })).status, 400);
+  assert.equal((await reg(e, { name: 'bad name!', key: NEWKEY, invite: INVITE })).status, 400);
+  assert.equal((await reg(e, { name: 'jess', key: 'short', invite: INVITE })).status, 400);
+});
+test('signup stops at the user cap', async () => {
+  const e = envI();
+  for (let i = 0; i < 20; i++) e.DB.users.set('u' + i, 'h' + i);
+  assert.equal((await reg(e, { name: 'jess', key: NEWKEY, invite: INVITE })).status, 403);
 });

@@ -315,8 +315,8 @@ function load(){
   catch(e){persist=false}
   return DEF();
 }
-let pendingSetup=null;
-(()=>{const m=/^#setup=(.+)$/.exec(location.hash);if(!m)return;try{const c=JSON.parse(atob(m[1]));if(/^https?:\/\//.test(c.u)&&c.k)pendingSetup=c}catch(e){}history.replaceState(null,'',location.pathname+location.search)})();
+let pendingSetup=null,pendingJoin=null;
+(()=>{const m=/^#(setup|join)=(.+)$/.exec(location.hash);if(!m)return;try{const c=JSON.parse(atob(m[2]));if(/^https?:\/\//.test(c.u)){if(m[1]==='setup'&&c.k)pendingSetup=c;if(m[1]==='join')pendingJoin=c}}catch(e){}history.replaceState(null,'',location.pathname+location.search)})();
 let S=load();
 let saveT;
 function save(){
@@ -689,6 +689,33 @@ function exDetail(id){
   <div class="row2">${x.id.startsWith('c-')?`<button class="btn" id="exdel" style="color:var(--bad)">Delete</button>`:''}<button class="btn primary" data-a="close">Close</button></div>`);
   const d=$('#exdel');if(d)d.onclick=()=>ask(`Delete "${x.name}"? Past workouts keep their records.`,'Delete',()=>{S.custom=S.custom.filter(e=>e.id!==id);S.templates.forEach(t=>t.items=t.items.filter(i=>i.ex!==id));save();render()});
 }
+const genKey=()=>{const a=new Uint8Array(16);crypto.getRandomValues(a);return[...a].map(x=>x.toString(16).padStart(2,'0')).join('')};
+const JOIN_ERR={bad_invite:'That invite code is wrong.',signup_closed:'Signups are closed on this server.',name_taken:'That name is taken. Try another.',bad_name:'Use 2 to 32 letters, digits, - or _.',full:'This server has no room for more profiles.'};
+function openJoin(url){
+  openModal(`<h3>Create your profile</h3><small>Your workouts are saved under your own profile and key. Nobody else can see them.</small>
+  ${url?'':'<label class="f">Sync server URL</label><input id="jlu" placeholder="https://…workers.dev" autocomplete="off">'}
+  <label class="f">Your name (shown in the app)</label><input id="jn" placeholder="e.g. jess" autocapitalize="none" autocomplete="off">
+  <label class="f">Invite code</label><input id="ji" type="password" autocomplete="off">
+  <small id="jerr" style="color:var(--bad);margin-top:8px"></small>
+  <div class="row2"><button class="btn" data-a="close">Cancel</button><button class="btn primary" id="jgo">Create profile</button></div>`);
+  $('#jgo').onclick=async()=>{
+    const u=(url||$('#jlu').value.trim()).replace(/\/+$/,''),name=$('#jn').value.trim().toLowerCase(),invite=$('#ji').value,err=m=>{$('#jerr').textContent=m};
+    if(!/^https?:\/\/[^ ]+$/.test(u))return err('Enter the sync server URL.');
+    if(!name||!invite)return err('Enter a name and the invite code.');
+    const key=genKey();$('#jgo').disabled=true;err('');
+    try{
+      const r=await fetch(u+'/register',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name,key,invite})});
+      const j=await r.json().catch(()=>({}));
+      if(!r.ok){$('#jgo').disabled=false;return err(JOIN_ERR[j.error]||'Could not create the profile ('+(j.error||r.status)+').')}
+      setCfg({u,k:key,linked:false});
+      openModal(`<h3>Welcome, ${esc(j.name)}</h3><small>This is your personal key. Save it in a password manager now. It cannot be recovered, and you need it to sign in on another device.</small>
+      <input id="jk" readonly value="${key}" style="margin-top:10px;font-family:monospace">
+      <div class="row2"><button class="btn" id="jcopy">Copy key</button><button class="btn primary" id="jdone">I have saved it</button></div>`);
+      $('#jcopy').onclick=()=>{$('#jk').select();try{navigator.clipboard.writeText(key).then(()=>toast('Key copied'),()=>toast('Select the key and copy it'))}catch(e){toast('Select the key and copy it')}};
+      $('#jdone').onclick=()=>location.reload();
+    }catch(e){$('#jgo').disabled=false;err('Could not reach the server.')}
+  };
+}
 function openSettings(){
   const s=S.settings,cfg=getCfg();
   openModal(`<h3>Settings</h3>
@@ -696,12 +723,16 @@ function openSettings(){
   <label class="f">Default rest between sets</label><select id="sr">${REST_OPTS.map(r=>`<option value="${r}"${r===s.rest?' selected':''}>${fmtT(r)}</option>`).join('')}</select>
   <label class="tgl"><input type="checkbox" id="ss"${s.sound?' checked':''}> Beep and vibrate when rest ends</label>
   <div class="row2"><button class="btn" id="sx">Export backup</button><label class="btn" style="text-align:center">Import<input type="file" id="si" accept="application/json" hidden></label></div>
-  ${cloud&&cloud.p.claude?'':`<label class="f">Cloud sync (website version)</label><input id="syu" placeholder="Sync server URL (https://…workers.dev)" value="${esc(cfg?cfg.u:'')}"><input id="syk" type="password" autocomplete="off" placeholder="Your personal sync key" value="${esc(cfg?cfg.k:'')}" style="margin-top:6px"><div class="row2" style="margin-top:8px"><button class="btn" id="syc">${cfg?'Update':'Save & connect'}</button>${cfg?'<button class="btn" id="syl">Copy setup link</button><button class="btn" id="syd">Disconnect</button>':''}</div>`}
+  ${cloud&&cloud.p.claude?'':`<label class="f">Cloud sync (website version)</label><input id="syu" placeholder="Sync server URL (https://…workers.dev)" value="${esc(cfg?cfg.u:'')}"><input id="syk" type="password" autocomplete="off" placeholder="Your personal sync key" value="${esc(cfg?cfg.k:'')}" style="margin-top:6px"><div class="row2" style="margin-top:8px"><button class="btn" id="syc">${cfg?'Update':'Save & connect'}</button>${cfg?'<button class="btn" id="syl">Copy setup link</button><button class="btn" id="syd">Disconnect</button>':''}</div><label class="tgl"><input type="checkbox" id="sys"> Show key</label><div class="row2" style="margin-top:0">${cfg?'<button class="btn" id="syi">Copy invite link for a new person</button>':'<button class="btn" id="syn">Create a new profile</button>'}</div>`}
   <small style="margin-top:10px">${cloud&&cloud.ready?(cloud.p.claude?'Your data is saved to your Claude account and follows you across devices.':`Saving to the profile "${esc(cloud.who||'?')}" on your sync server. Only that profile's key can read it.`):persist?'Data is saved on this device (browser storage). Export a backup now and then.':'⚠ Storage is unavailable, so nothing will be kept after you close this page.'}</small>
   <div class="row2"><button class="btn" id="sreset" style="color:var(--bad)">Erase all data</button><button class="btn primary" data-a="close">Done</button></div>`);
   const syc=$('#syc');
   if(syc){
     syc.onclick=()=>{const u=$('#syu').value.trim().replace(/\/+$/,''),k=$('#syk').value.trim();if(!/^https?:\/\/[^ ]+$/.test(u)||k.length<16){toast('Enter the https URL and your key (16+ characters)');return}setCfg({u,k,linked:false});location.reload()};
+    $('#sys').onchange=e=>{$('#syk').type=e.target.checked?'text':'password'};
+    const n=$('#syn'),iv=$('#syi');
+    if(n)n.onclick=()=>{const u=$('#syu').value.trim().replace(/\/+$/,'');openJoin(/^https?:\/\/[^ ]+$/.test(u)?u:'')};
+    if(iv)iv.onclick=()=>{const link=location.origin+location.pathname+'#join='+btoa(JSON.stringify({u:cfg.u}));try{navigator.clipboard.writeText(link).then(()=>toast('Invite link copied. Send it with your invite code.'),()=>toast('Could not copy'))}catch(e){toast('Could not copy')}};
     const l=$('#syl'),d=$('#syd');
     if(l)l.onclick=()=>{const link=location.origin+location.pathname+'#setup='+btoa(JSON.stringify({u:cfg.u,k:cfg.k}));try{navigator.clipboard.writeText(link).then(()=>toast('Link copied. It contains your key: send it only to yourself.'),()=>toast('Could not copy'))}catch(e){toast('Could not copy')}};
     if(d)d.onclick=()=>ask('Stop syncing on this device? Your data stays here and in the cloud.','Disconnect',()=>{setCfg(null);location.reload()});
@@ -819,6 +850,7 @@ document.addEventListener('focusin',e=>{if(e.target.matches('.sr input'))setTime
 if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js').catch(()=>{});
 render();
 initCloud();
+if(pendingJoin)openJoin(pendingJoin.u);
 if(pendingSetup)ask(`Link this device to the sync server at ${(()=>{try{return new URL(pendingSetup.u).host}catch(e){return'?'}})()}? Only do this if you made the link yourself.`,'Link',()=>{setCfg({u:pendingSetup.u,k:pendingSetup.k,linked:false});location.reload()});
 if(!persist&&!window.claude)toast('Storage unavailable: data will not be saved');
 })();

@@ -18,6 +18,14 @@ Each person has a personal **sync key**. The server stores data under the name a
 
 Add or remove a person later: edit the `GYMMY_KEYS` secret and re-run the workflow. Removing a name locks them out but leaves their rows in the database.
 
+## Letting new people create their own profile (self-signup)
+
+1. Add one more GitHub secret, `GYMMY_INVITE`: a code you choose, **10+ characters** (shorter is ignored and signup stays closed). Re-run "Deploy sync Worker".
+2. In the app, gear icon > Cloud sync > **Copy invite link for a new person**. Send them that link (it contains no key) and tell them the invite code.
+3. They open the link, type a name and the code, and the app makes their key. They save it in a password manager.
+
+Up to 20 self-signup profiles. To stop new signups, delete the `GYMMY_INVITE` secret and re-run the deploy (people already signed up keep working). To remove someone: Actions > "Deploy sync Worker" > Run workflow, type their name in `remove_user`. That deletes the profile and all its data. Only a hash of each self-signup key is stored, so a lost key cannot be recovered.
+
 ## Notes
 - A lost key cannot be recovered, but you can issue a new key for the same name and the data stays.
 - Writes are last-write-wins per item. Two devices for one person can be used freely; the app refreshes when you switch back to it.

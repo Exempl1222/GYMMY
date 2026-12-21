@@ -1,9 +1,11 @@
 // GYMMY sync API. Pure request -> response, so it runs in node tests and in a Cloudflare Worker.
-// Who you are comes from your sync key. GYMMY_KEYS is "name:key,name2:key2"; each key must be 16+ characters.
-// Nobody not on that list can read or write anything. Each name only ever sees its own rows.
+// Who you are comes from your sync key. Two ways to get one:
+//   1) GYMMY_KEYS, "name:key,name2:key2" (each key 16+ characters), set by the owner
+//   2) self-signup: POST /register with the owner's GYMMY_INVITE code. The app makes the key; only its SHA-256 hash is stored.
+// Nobody without a valid key can read or write anything. Each name only ever sees its own rows.
 
 const ID = /^(settings|active|[thc]_[A-Za-z0-9_-]{1,64})$/;
-const MAX_BODY = 900_000, MAX_DOC = 60_000, MAX_OPS = 100;
+const MAX_BODY = 900_000, MAX_DOC = 60_000, MAX_OPS = 100, MAX_USERS = 20;
 
 const cors = (h = {}) => ({
   'Access-Control-Allow-Origin': '*', // safe: auth is a bearer key, never a cookie
@@ -34,20 +36,51 @@ function same(a, b) { // constant time, so response timing does not leak a key
   return d === 0;
 }
 
-function who(request, env) {
+async function sha256(s) {
+  const b = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(s));
+  return [...new Uint8Array(b)].map((x) => x.toString(16).padStart(2, '0')).join('');
+}
+
+async function who(request, env) {
   const m = /^Bearer (.+)$/.exec(request.headers.get('Authorization') || '');
   if (!m) return null;
   let found = null;
   for (const u of parseKeys(env.GYMMY_KEYS)) if (same(m[1], u.key)) found = u.name;
-  return found;
+  if (found) return found;
+  if (m[1].length >= 16 && m[1].length <= 128) {
+    const row = await env.DB.prepare('SELECT name FROM users WHERE key_hash = ?').bind(await sha256(m[1])).first();
+    if (row) return row.name;
+  }
+  return null;
+}
+
+async function register(request, env, now) {
+  const invite = String(env.GYMMY_INVITE || '');
+  if (invite.length < 10) return json({ error: 'signup_closed' }, 403);
+  const text = await request.text();
+  if (text.length > 2000) return json({ error: 'too_big' }, 413);
+  let b;
+  try { b = JSON.parse(text); } catch { return json({ error: 'bad_json' }, 400); }
+  if (!b || !same(String(b.invite || ''), invite)) return json({ error: 'bad_invite' }, 403);
+  const name = String(b.name || '').trim().toLowerCase(), key = String(b.key || '');
+  if (!/^[a-z0-9_-]{2,32}$/.test(name)) return json({ error: 'bad_name' }, 400);
+  if (!/^[A-Za-z0-9_-]{16,128}$/.test(key)) return json({ error: 'bad_key' }, 400);
+  if (parseKeys(env.GYMMY_KEYS).some((u) => u.name === name)) return json({ error: 'name_taken' }, 409);
+  const c = await env.DB.prepare('SELECT COUNT(*) AS n FROM users').first();
+  if (c && c.n >= MAX_USERS) return json({ error: 'full' }, 403);
+  try {
+    await env.DB.prepare('INSERT INTO users (name, key_hash, created) VALUES (?, ?, ?)').bind(name, await sha256(key), now).run();
+  } catch { return json({ error: 'name_taken' }, 409); }
+  return json({ ok: true, name });
 }
 
 export async function handle(request, env, now = Date.now()) {
   if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: cors() });
   const path = new URL(request.url).pathname.replace(/\/+$/, '') || '/';
   if (path === '/') return new Response('GYMMY sync', { headers: cors({ 'Content-Type': 'text/plain' }) });
-  if (!parseKeys(env.GYMMY_KEYS).length) return json({ error: 'not_configured' }, 503);
-  const user = who(request, env);
+  if (path === '/register' && request.method === 'POST') return register(request, env, now);
+  if (!parseKeys(env.GYMMY_KEYS).length && !env.GYMMY_INVITE) return json({ error: 'not_configured' }, 503);
+  const user = await who(request, env);
   if (!user) return json({ error: 'bad_key' }, 401);
 
   if (path === '/me' && request.method === 'GET') return json({ name: user });

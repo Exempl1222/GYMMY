@@ -7,6 +7,11 @@ on:
     branches: [main]
     paths: ['worker/**', '.github/workflows/deploy-worker.yml']
   workflow_dispatch:
+    inputs:
+      remove_user:
+        description: 'Optional: delete this self-signup profile and all its data (name only)'
+        required: false
+        default: ''
 
 jobs:
   deploy:
@@ -15,6 +20,8 @@ jobs:
       CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
       CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
       GYMMY_KEYS: ${{ secrets.GYMMY_KEYS }}
+      GYMMY_INVITE: ${{ secrets.GYMMY_INVITE }}
+      REMOVE_USER: ${{ inputs.remove_user }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -54,6 +61,13 @@ jobs:
         if: steps.chk.outputs.ok == 'true'
         working-directory: worker
         run: npx --yes wrangler@4.0.0 d1 execute gymmy --remote --file=schema.sql
+      - name: Remove a profile (only when asked)
+        if: steps.chk.outputs.ok == 'true' && inputs.remove_user != ''
+        working-directory: worker
+        run: |
+          echo "$REMOVE_USER" | grep -Eq '^[a-z0-9_-]{1,32}$' || { echo "Bad name"; exit 1; }
+          npx --yes wrangler@4.0.0 d1 execute gymmy --remote --command "DELETE FROM docs WHERE user = '$REMOVE_USER'"
+          npx --yes wrangler@4.0.0 d1 execute gymmy --remote --command "DELETE FROM users WHERE name = '$REMOVE_USER'"
       - name: Deploy the Worker
         if: steps.chk.outputs.ok == 'true'
         working-directory: worker
@@ -65,3 +79,13 @@ jobs:
         if: steps.chk.outputs.ok == 'true'
         working-directory: worker
         run: printf '%s' "$GYMMY_KEYS" | npx --yes wrangler@4.0.0 secret put GYMMY_KEYS
+      - name: Set or clear the invite code
+        if: steps.chk.outputs.ok == 'true'
+        working-directory: worker
+        run: |
+          if [ -n "$GYMMY_INVITE" ]; then
+            printf '%s' "$GYMMY_INVITE" | npx --yes wrangler@4.0.0 secret put GYMMY_INVITE
+          else
+            echo "No GYMMY_INVITE secret, so signup stays closed."
+            echo y | npx --yes wrangler@4.0.0 secret delete GYMMY_INVITE || true
+          fi
