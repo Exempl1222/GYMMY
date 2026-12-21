@@ -307,7 +307,7 @@ const SEED=[
  {name:'Arms',area:'arms',ex:['EZ-Bar Curl','Hammer Curl','Preacher Curl','Skull Crusher','Triceps Pushdown (Rope)','Wrist Curl']}
 ];
 const uid=()=>Math.random().toString(36).slice(2,9)+Date.now().toString(36).slice(-3);
-const seedTpls=()=>SEED.map(t=>({id:uid(),name:t.name,area:t.area,items:t.ex.map(n=>{const e=LIBX.find(x=>x.name===n);return{ex:e.id,sets:3,reps:defReps(e.type),rest:null}})}));
+const seedTpls=()=>SEED.map(t=>({id:uid(),name:t.name,area:t.area,seed:true,items:t.ex.map(n=>{const e=LIBX.find(x=>x.name===n);return{ex:e.id,sets:3,reps:defReps(e.type),rest:null}})}));
 const DEF=()=>({settings:{unit:'kg',rest:90,sound:true},custom:[],templates:seedTpls(),history:[],last:{},active:null});
 let persist=true;
 function load(){
@@ -315,17 +315,26 @@ function load(){
   catch(e){persist=false}
   return DEF();
 }
+let pendingSetup=null;
+(()=>{const m=/^#setup=(.+)$/.exec(location.hash);if(!m)return;try{const c=JSON.parse(atob(m[1]));if(/^https?:\/\//.test(c.u)&&c.k)pendingSetup=c}catch(e){}history.replaceState(null,'',location.pathname+location.search)})();
 let S=load();
 let saveT;
 function save(){
   try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){persist=false}
-  if(cloud&&cloud.ready){setSync('Saving…');clearTimeout(syncT);syncT=setTimeout(flush,800)}
+  if(cloud&&cloud.ready){cloud.unsaved=true;setSync('Saving…');clearTimeout(syncT);syncT=setTimeout(flush,800)}
 }
-/* ---------- cloud sync (only when running as a Claude artifact with the db capability; otherwise data stays in this browser) ---------- */
-let cloud=null,syncT,flushing=false,again=false;
+/* ---------- cloud sync ----------
+   Two ways to sync, same data model (one JSON doc per item):
+   1) inside a Claude artifact: the artifact's private database (no setup)
+   2) on the website: your own sync server (Cloudflare Worker), linked with a URL + personal key in Settings
+   With neither, data stays in this browser. */
+let cloud=null,syncT,flushing=false,dirty=false;
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 const clone=o=>JSON.parse(JSON.stringify(o));
 function setSync(t){const e=document.getElementById('sync');if(e)e.textContent=t}
+const SYNC_KEY='gymmy.sync';
+const getCfg=()=>{try{const c=JSON.parse(localStorage.getItem(SYNC_KEY));return c&&/^https?:\/\//.test(c.u)&&c.k?c:null}catch(e){return null}};
+const setCfg=c=>{try{c?localStorage.setItem(SYNC_KEY,JSON.stringify(c)):localStorage.removeItem(SYNC_KEY)}catch(e){}};
 function toDocs(){
   const d={settings:Object.assign(clone(S.settings),{seeded:true})};
   if(S.active)d.active={w:clone(S.active)};
@@ -348,41 +357,80 @@ function fromDocs(o){
   n.history.sort((a,b)=>a.start-b.start);
   S=n;rebuildLast();
 }
+function claudeProvider(db,base){
+  return{claude:true,
+    async read(){const snap=await db.collection(base).get(),docs={};snap.docs.forEach(d=>docs[d.id]=d.data());return{docs,stale:!!(snap.metadata&&snap.metadata.fromCache&&!snap.docs.length)}},
+    async push(puts,dels){for(const[k,v]of Object.entries(puts))await db.doc(base+'/'+k).set(v);for(const k of dels)await db.doc(base+'/'+k).delete()}};
+}
+function workerProvider(url,key){
+  const base=url.replace(/\/+$/,''),h={Authorization:'Bearer '+key,'Content-Type':'application/json'};
+  const check=r=>{if(r.status===401){const e=new Error('bad key');e.auth=true;throw e}if(!r.ok)throw new Error('HTTP '+r.status)};
+  return{poll:true,
+    async read(){const r=await fetch(base+'/sync',{headers:h,cache:'no-store'});check(r);return{docs:(await r.json()).docs||{}}},
+    async push(puts,dels){const r=await fetch(base+'/sync',{method:'POST',headers:h,body:JSON.stringify({put:puts,del:dels})});check(r)}};
+}
 async function flush(){
   if(!cloud||!cloud.ready)return;
-  if(flushing){again=true;return}
+  if(flushing){dirty=true;return}
   flushing=true;
   try{
     do{
-      again=false;const want=toDocs();
-      for(const[k,v]of Object.entries(want)){const j=JSON.stringify(v);if(cloud.map[k]!==j){await cloud.db.doc(cloud.base+'/'+k).set(JSON.parse(j));cloud.map[k]=j}}
-      for(const k of Object.keys(cloud.map))if(!(k in want)){await cloud.db.doc(cloud.base+'/'+k).delete();delete cloud.map[k]}
-    }while(again);
-    setSync('☁ Saved');
-  }catch(e){setSync('⚠ Cloud save failed, retrying');setTimeout(flush,10000)}
+      dirty=false;const want=toDocs(),puts={},dels=[];
+      for(const[k,v]of Object.entries(want)){const j=JSON.stringify(v);if(cloud.map[k]!==j)puts[k]=j}
+      for(const k of Object.keys(cloud.map))if(!(k in want))dels.push(k);
+      const pk=Object.keys(puts);
+      for(let i=0;i<pk.length;i+=40){const part={},ks=pk.slice(i,i+40);ks.forEach(k=>part[k]=JSON.parse(puts[k]));await cloud.p.push(part,[]);ks.forEach(k=>cloud.map[k]=puts[k])}
+      for(let i=0;i<dels.length;i+=40){const ks=dels.slice(i,i+40);await cloud.p.push({},ks);ks.forEach(k=>delete cloud.map[k])}
+    }while(dirty);
+    cloud.unsaved=false;setSync('☁ Saved');
+  }catch(e){e.auth?setSync('⚠ Wrong sync key (see Settings)'):(setSync('⚠ Not saved yet, retrying'),setTimeout(flush,10000))}
   flushing=false;
 }
+async function pull(){   // pick up changes made on another device
+  if(!cloud||!cloud.ready||!cloud.p.poll||cloud.unsaved||flushing||document.hidden)return;
+  if(document.activeElement&&document.activeElement.matches('input,select,textarea'))return;
+  try{
+    const r=await cloud.p.read();if(cloud.unsaved||flushing)return;
+    const ks=Object.keys(r.docs);
+    if(ks.length===Object.keys(cloud.map).length&&ks.every(k=>cloud.map[k]===JSON.stringify(r.docs[k])))return;
+    cloud.map={};ks.forEach(k=>cloud.map[k]=JSON.stringify(r.docs[k]));
+    fromDocs(r.docs);try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}
+    render();setSync('☁ Synced');
+  }catch(e){}
+}
 async function initCloud(){
-  if(!(window.claude&&claude.use)){setSync('This device only');return}
+  let p=null;
+  if(window.claude&&claude.use){
+    try{const[db,user]=await Promise.all([claude.use('db'),claude.use('user')]);if(db&&user&&user.id)p=claudeProvider(db,'data/users/'+await user.id())}catch(e){}
+  }
+  const cfg=getCfg();
+  if(!p&&cfg)p=workerProvider(cfg.u,cfg.k);
+  if(!p){setSync('This device only');return}
   setSync('Connecting…');
   try{
-    const[db,user]=await Promise.all([claude.use('db'),claude.use('user')]);
-    if(!db||!user||!user.id){setSync('This device only');return}
-    const base='data/users/'+await user.id(),col=db.collection(base);
-    let snap;
-    for(let n=0;n<4;n++){snap=await col.get();if(!(snap.metadata&&snap.metadata.fromCache&&!snap.docs.length))break;await sleep(2000)}
-    if(snap.metadata&&snap.metadata.fromCache&&!snap.docs.length){setSync('Offline: this device only');return}
-    cloud={db,base,map:{},ready:false};
-    if(snap.docs.length){
-      const o={};snap.docs.forEach(d=>{o[d.id]=d.data();cloud.map[d.id]=JSON.stringify(d.data())});
-      fromDocs(o);try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}
+    let r;for(let n=0;n<4;n++){r=await p.read();if(!r.stale)break;await sleep(2000)}
+    if(r.stale){setSync('Offline: this device only');return}
+    cloud={p,map:{},ready:false,unsaved:false};
+    const ids=Object.keys(r.docs);
+    ids.forEach(k=>cloud.map[k]=JSON.stringify(r.docs[k]));
+    if(ids.length){
+      let docs=r.docs;
+      if(cfg&&!cfg.linked){   // first link on this device: keep local data the cloud lacks, but not unedited starter templates
+        const local=toDocs(),hasT=ids.some(k=>k[0]==='t'&&k[1]==='_');
+        Object.keys(local).forEach(k=>{if(k[0]==='t'&&k[1]==='_'&&local[k].seed&&hasT)delete local[k]});
+        docs=Object.assign({},local,r.docs);
+      }
+      fromDocs(docs);try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}
       render();
     }
+    if(cfg&&!cfg.linked){cfg.linked=true;setCfg(cfg)}
     cloud.ready=true;
-    await flush();   // first run: uploads this device's data (starter templates, or anything saved before)
-    setSync('☁ Synced');
-  }catch(e){cloud=null;setSync('This device only')}
+    await flush();   // uploads anything this device has that the cloud does not
+    if(!cloud.unsaved)setSync('☁ Synced');
+  }catch(e){cloud=null;setSync(e.auth?'⚠ Wrong sync key (see Settings)':'Offline: this device only')}
 }
+setInterval(pull,60000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)pull()});
 
 /* ---------- helpers ---------- */
 const $=(s,r=document)=>r.querySelector(s);
@@ -639,14 +687,22 @@ function exDetail(id){
   const d=$('#exdel');if(d)d.onclick=()=>ask(`Delete "${x.name}"? Past workouts keep their records.`,'Delete',()=>{S.custom=S.custom.filter(e=>e.id!==id);S.templates.forEach(t=>t.items=t.items.filter(i=>i.ex!==id));save();render()});
 }
 function openSettings(){
-  const s=S.settings;
+  const s=S.settings,cfg=getCfg();
   openModal(`<h3>Settings</h3>
   <label class="f">Weight unit (existing numbers are not converted)</label><select id="su"><option${s.unit==='kg'?' selected':''}>kg</option><option${s.unit==='lb'?' selected':''}>lb</option></select>
   <label class="f">Default rest between sets</label><select id="sr">${REST_OPTS.map(r=>`<option value="${r}"${r===s.rest?' selected':''}>${fmtT(r)}</option>`).join('')}</select>
   <label class="tgl"><input type="checkbox" id="ss"${s.sound?' checked':''}> Beep and vibrate when rest ends</label>
   <div class="row2"><button class="btn" id="sx">Export backup</button><label class="btn" style="text-align:center">Import<input type="file" id="si" accept="application/json" hidden></label></div>
-  <small style="margin-top:10px">${cloud&&cloud.ready?'Your data is saved to your Claude account and follows you across devices.':persist?'Data is saved on this device (browser storage). Export a backup now and then.':'⚠ Storage is unavailable, so nothing will be kept after you close this page.'}</small>
+  ${cloud&&cloud.p.claude?'':`<label class="f">Cloud sync (website version)</label><input id="syu" placeholder="Sync server URL (https://…workers.dev)" value="${esc(cfg?cfg.u:'')}"><input id="syk" type="password" autocomplete="off" placeholder="Your personal sync key" value="${esc(cfg?cfg.k:'')}" style="margin-top:6px"><div class="row2" style="margin-top:8px"><button class="btn" id="syc">${cfg?'Update':'Save & connect'}</button>${cfg?'<button class="btn" id="syl">Copy setup link</button><button class="btn" id="syd">Disconnect</button>':''}</div>`}
+  <small style="margin-top:10px">${cloud&&cloud.ready?(cloud.p.claude?'Your data is saved to your Claude account and follows you across devices.':'Your data is synced to your sync server. Only your key can read it.'):persist?'Data is saved on this device (browser storage). Export a backup now and then.':'⚠ Storage is unavailable, so nothing will be kept after you close this page.'}</small>
   <div class="row2"><button class="btn" id="sreset" style="color:var(--bad)">Erase all data</button><button class="btn primary" data-a="close">Done</button></div>`);
+  const syc=$('#syc');
+  if(syc){
+    syc.onclick=()=>{const u=$('#syu').value.trim().replace(/\/+$/,''),k=$('#syk').value.trim();if(!/^https?:\/\/[^ ]+$/.test(u)||k.length<16){toast('Enter the https URL and your key (16+ characters)');return}setCfg({u,k,linked:false});location.reload()};
+    const l=$('#syl'),d=$('#syd');
+    if(l)l.onclick=()=>{const link=location.origin+location.pathname+'#setup='+btoa(JSON.stringify({u:cfg.u,k:cfg.k}));try{navigator.clipboard.writeText(link).then(()=>toast('Link copied. It contains your key: send it only to yourself.'),()=>toast('Could not copy'))}catch(e){toast('Could not copy')}};
+    if(d)d.onclick=()=>ask('Stop syncing on this device? Your data stays here and in the cloud.','Disconnect',()=>{setCfg(null);location.reload()});
+  }
   $('#su').onchange=e=>{s.unit=e.target.value;save();render()};
   $('#sr').onchange=e=>{s.rest=+e.target.value;save()};
   $('#ss').onchange=e=>{s.sound=e.target.checked;save();if(s.sound){audio();alarm()}};
@@ -749,6 +805,7 @@ document.addEventListener('focusin',e=>{if(e.target.matches('.sr input'))setTime
 if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js').catch(()=>{});
 render();
 initCloud();
+if(pendingSetup)ask(`Link this device to the sync server at ${(()=>{try{return new URL(pendingSetup.u).host}catch(e){return'?'}})()}? Only do this if you made the link yourself.`,'Link',()=>{setCfg({u:pendingSetup.u,k:pendingSetup.k,linked:false});location.reload()});
 if(!persist&&!window.claude)toast('Storage unavailable: data will not be saved');
 })();
 </script>

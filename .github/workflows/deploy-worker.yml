@@ -1,0 +1,67 @@
+name: Deploy sync Worker
+
+# Runs when the Worker changes on main, or by hand (Actions > Deploy sync Worker > Run workflow).
+# Does nothing until all three secrets exist (see worker/README.md).
+on:
+  push:
+    branches: [main]
+    paths: ['worker/**', '.github/workflows/deploy-worker.yml']
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      GYMMY_KEYS: ${{ secrets.GYMMY_KEYS }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Test the API
+        run: node --test worker/test/handle.test.js
+      - name: Check secrets
+        id: chk
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ] || [ -z "$GYMMY_KEYS" ]; then
+            echo "ok=false" >> "$GITHUB_OUTPUT"
+            echo "Skipped: add CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID and GYMMY_KEYS as repo secrets." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Find or create the database
+        if: steps.chk.outputs.ok == 'true'
+        working-directory: worker
+        run: |
+          find_id() {
+            npx --yes wrangler@4.0.0 d1 list --json | node -e "
+              let s='';process.stdin.on('data',d=>s+=d).on('end',()=>{
+                const l=JSON.parse(s.slice(s.indexOf('[')));
+                const x=l.find(d=>d.name==='gymmy');
+                console.log(x?(x.uuid||x.id):'');
+              })"
+          }
+          id=$(find_id)
+          if [ -z "$id" ]; then
+            npx --yes wrangler@4.0.0 d1 create gymmy
+            id=$(find_id)
+          fi
+          [ -n "$id" ] || { echo "Could not find or create the gymmy database"; exit 1; }
+          sed -i "s/REPLACE_DB_ID/$id/" wrangler.toml
+      - name: Create tables
+        if: steps.chk.outputs.ok == 'true'
+        working-directory: worker
+        run: npx --yes wrangler@4.0.0 d1 execute gymmy --remote --file=schema.sql
+      - name: Deploy the Worker
+        if: steps.chk.outputs.ok == 'true'
+        working-directory: worker
+        run: |
+          npx --yes wrangler@4.0.0 deploy 2>&1 | tee deploy.log
+          url=$(grep -o 'https://[^ ]*workers.dev' deploy.log | head -1)
+          echo "Sync server URL: $url" >> "$GITHUB_STEP_SUMMARY"
+      - name: Set the keys
+        if: steps.chk.outputs.ok == 'true'
+        working-directory: worker
+        run: printf '%s' "$GYMMY_KEYS" | npx --yes wrangler@4.0.0 secret put GYMMY_KEYS

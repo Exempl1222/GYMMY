@@ -9,3 +9,7 @@ Workout tracker in a single static page. No build, no server.
 - **Settings**: kg/lb, default rest, sound, JSON backup export/import.
 
 Data lives in the browser (`localStorage`). Open `index.html`, or host the folder (e.g. GitHub Pages) and "Add to Home Screen" on your phone.
+
+## Cloud sync and more than one person
+
+See [worker/README.md](worker/README.md). Without it, data stays in the browser. Inside the Claude artifact, data saves to the viewer's Claude account instead.

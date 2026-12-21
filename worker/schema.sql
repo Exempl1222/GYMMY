@@ -1,0 +1,9 @@
+-- GYMMY sync. Safe to run on every deploy.
+-- One row per saved item (settings, a template, a workout...) per person. `data` is the item as JSON.
+CREATE TABLE IF NOT EXISTS docs (
+  user    TEXT    NOT NULL,   -- the name from GYMMY_KEYS, e.g. "eric"
+  id      TEXT    NOT NULL,   -- settings, active, t_<id> (template), h_<id> (workout), c_<id> (custom exercise)
+  data    TEXT    NOT NULL,
+  updated INTEGER NOT NULL,   -- ms since 1970
+  PRIMARY KEY (user, id)
+);
