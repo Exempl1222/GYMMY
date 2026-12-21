@@ -331,7 +331,7 @@ function save(){
 let cloud=null,syncT,flushing=false,dirty=false;
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 const clone=o=>JSON.parse(JSON.stringify(o));
-function setSync(t){const e=document.getElementById('sync');if(e)e.textContent=t}
+function setSync(t){const e=document.getElementById('sync');if(e){e.textContent=t+(t[0]==='☁'&&cloud&&cloud.who?' · '+cloud.who:'');e.title=cloud&&cloud.who?'Saving to profile: '+cloud.who:''}}
 const SYNC_KEY='gymmy.sync';
 const getCfg=()=>{try{const c=JSON.parse(localStorage.getItem(SYNC_KEY));return c&&/^https?:\/\//.test(c.u)&&c.k?c:null}catch(e){return null}};
 const setCfg=c=>{try{c?localStorage.setItem(SYNC_KEY,JSON.stringify(c)):localStorage.removeItem(SYNC_KEY)}catch(e){}};
@@ -366,6 +366,7 @@ function workerProvider(url,key){
   const base=url.replace(/\/+$/,''),h={Authorization:'Bearer '+key,'Content-Type':'application/json'};
   const check=r=>{if(r.status===401){const e=new Error('bad key');e.auth=true;throw e}if(!r.ok)throw new Error('HTTP '+r.status)};
   return{poll:true,
+    async me(){const r=await fetch(base+'/me',{headers:h,cache:'no-store'});check(r);return(await r.json()).name},
     async read(){const r=await fetch(base+'/sync',{headers:h,cache:'no-store'});check(r);return{docs:(await r.json()).docs||{}}},
     async push(puts,dels){const r=await fetch(base+'/sync',{method:'POST',headers:h,body:JSON.stringify({put:puts,del:dels})});check(r)}};
 }
@@ -410,7 +411,8 @@ async function initCloud(){
   try{
     let r;for(let n=0;n<4;n++){r=await p.read();if(!r.stale)break;await sleep(2000)}
     if(r.stale){setSync('Offline: this device only');return}
-    cloud={p,map:{},ready:false,unsaved:false};
+    cloud={p,map:{},ready:false,unsaved:false,who:''};
+    if(p.me){try{cloud.who=await p.me()}catch(e){if(e.auth)throw e}}
     const ids=Object.keys(r.docs);
     ids.forEach(k=>cloud.map[k]=JSON.stringify(r.docs[k]));
     if(ids.length){
@@ -694,7 +696,7 @@ function openSettings(){
   <label class="tgl"><input type="checkbox" id="ss"${s.sound?' checked':''}> Beep and vibrate when rest ends</label>
   <div class="row2"><button class="btn" id="sx">Export backup</button><label class="btn" style="text-align:center">Import<input type="file" id="si" accept="application/json" hidden></label></div>
   ${cloud&&cloud.p.claude?'':`<label class="f">Cloud sync (website version)</label><input id="syu" placeholder="Sync server URL (https://…workers.dev)" value="${esc(cfg?cfg.u:'')}"><input id="syk" type="password" autocomplete="off" placeholder="Your personal sync key" value="${esc(cfg?cfg.k:'')}" style="margin-top:6px"><div class="row2" style="margin-top:8px"><button class="btn" id="syc">${cfg?'Update':'Save & connect'}</button>${cfg?'<button class="btn" id="syl">Copy setup link</button><button class="btn" id="syd">Disconnect</button>':''}</div>`}
-  <small style="margin-top:10px">${cloud&&cloud.ready?(cloud.p.claude?'Your data is saved to your Claude account and follows you across devices.':'Your data is synced to your sync server. Only your key can read it.'):persist?'Data is saved on this device (browser storage). Export a backup now and then.':'⚠ Storage is unavailable, so nothing will be kept after you close this page.'}</small>
+  <small style="margin-top:10px">${cloud&&cloud.ready?(cloud.p.claude?'Your data is saved to your Claude account and follows you across devices.':`Saving to the profile "${esc(cloud.who||'?')}" on your sync server. Only that profile's key can read it.`):persist?'Data is saved on this device (browser storage). Export a backup now and then.':'⚠ Storage is unavailable, so nothing will be kept after you close this page.'}</small>
   <div class="row2"><button class="btn" id="sreset" style="color:var(--bad)">Erase all data</button><button class="btn primary" data-a="close">Done</button></div>`);
   const syc=$('#syc');
   if(syc){
