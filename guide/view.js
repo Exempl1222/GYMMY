@@ -3,8 +3,8 @@
    EXGUIDE.has(name), .thumb(name, class), .mount(element, name, {history, best}): stops by itself when the element leaves the page. */
 (()=>{
 const M=MOVES,esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const rec=n=>GUIDE.find(x=>x.name===n),has=n=>!!(rec(n)&&REP[n]),ease=k=>k*k*(3-2*k);
-const pose=(c,seg,k)=>{const f=M.C[c].f,p=seg.slice(1);return p.length<2?f[p[0]]:M.along(M.C[c],p,ease(k))};
+const rec=n=>GUIDE.find(x=>x.name===n),has=n=>!!(rec(n)&&REP[n]);
+const pose=(c,r,i,k,alone)=>{const f=M.C[c].f,p=r.t[i].slice(1);return p.length<2?f[p[0]]:M.along(M.C[c],p,glide(r,i,k,alone))};
 const ACT={shortening:'Squeezing',lengthening:'Stretching',holding:'Holding'},BREATH={in:'In',out:'Out',hold:'Hold',steady:'Steady'};
 /* list picture: the same muscles the animation lights up */
 const thumb=(n,cls='mvt')=>{const e=rec(n),r=REP[n],v=r.v[0],lv={};litSet(e).forEach(m=>lv[m]=Math.max(...e.phases.map(p=>p.muscles[m]?p.muscles[m].level:0)));
@@ -20,7 +20,7 @@ function html(n,o,on){
   ${fold('Your history'+(o.best?` <small>Best ${esc(o.best)}</small>`:''),o.history||'<p class="sm">Not logged yet.</p>')}
   ${fold('Adjust for your build'+(e.build.some(x=>x.grip)?' and grip':''),list(e.build,x=>`<li${x.grip?' class="gi"':''}>${x.grip?GRIP.svg(x.grip):''}<span>${esc(x.text)}</span></li>`))}
   ${fold('Mistakes and safety',list(e.mistakes,m=>`<li><b>${esc(m.wrong)}.</b> ${esc(m.fix)}</li>`)+`<p class="sm">${esc(e.safety)}</p>`)}
-  ${fold('All muscles used',`<div class="map">${M.body(M.FM,{lv:best},'Front')}${M.body(M.BM,{lv:best},'Back')}</div><p class="sm">Red works hardest, then orange, then cream. Colours are our estimate of effort within this lift, not a measurement of you. A faded muscle is behind an arm or a weight. On a muscle map, a muscle swells as it squeezes.</p>`)}
+  ${fold('All muscles used',`<div class="map">${M.body(M.FM,{lv:best},'Front')}${M.body(M.BM,{lv:best},'Back')}</div><p class="sm">Red works hardest, then orange, then cream. The small bars beside each name show the same thing: three is hardest. Colours are our estimate of effort within this lift, not a measurement of you. A faded muscle is behind an arm or a weight. On a muscle map, a muscle swells as it squeezes.</p>`)}
   ${fold('Sources','<p class="sm">Each says how much we could read: full paper, summary (abstract) or search extract. This is general guidance, not medical advice.</p>'+list(e.sources,s=>`<li><a href="${esc(/^https:/.test(s.url)?s.url:'#')}" target="_blank" rel="noopener">${esc(s.title)}</a> <span class="sm">${esc([s.author,s.year,s.read&&'read: '+s.read].filter(Boolean).join(', '))}</span></li>`))}</div>`;
 }
 let live=0;
@@ -32,11 +32,11 @@ function mount(root,n,o={}){
   const at=()=>{if(lock>=0)return[lock,Math.min(1,(t%(T[lock][0]+500))/T[lock][0])];let x=t%tot,i=0;while(i<T.length-1&&x>=T[i][0])x-=T[i++][0];return[i,x/T[i][0]]};
   const paint=()=>{
     const[i,k]=at(),lv=hot(e,r,from(i)*(lock<0)+k*T[i][0],lock);
-    r.v.forEach((v,j)=>figs[j].innerHTML=v[0]==='map'?M.framed('stand',M.C.stand.f[0],{lv,pump:pump(e,i,k)},v[1],[0,88,124],''):M.framed(v[0],pose(v[0],T[i],k),{lv},v[1]||undefined,[v[3],94,r.h+8],''));
+    r.v.forEach((v,j)=>figs[j].innerHTML=v[0]==='map'?M.framed('stand',M.C.stand.f[0],{lv,pump:pump(e,i,k)},v[1],[0,88,124],''):M.framed(v[0],pose(v[0],r,i,k,lock>=0),{lv},v[1]||undefined,[v[3],94,r.h+8],''));
     ph.forEach((b,j)=>b.firstChild.style.width=j===i?k*100+'%':0);
     if(i!==last){last=i;ph.forEach((b,j)=>{b.classList.toggle('on',j===i);b.classList.toggle('lock',j===lock);b.setAttribute('aria-pressed',j===lock)});
-      now.innerHTML=litSet(e).map(m=>`<span data-m="${m}"><i></i>${M.NAMES[m]}<small>${ACT[(e.phases[i].muscles[m]||{}).action]||'Low'}</small></span>`).join('')}
-    now.childNodes.forEach(s=>{const v=lv[s.dataset.m];s.firstChild.style.cssText=`background:${M.heat(Math.max(1,v))};opacity:${Math.max(.25,Math.min(1,v))}`})};
+      now.innerHTML=litSet(e).map(m=>`<span data-m="${m}"><i></i>${M.NAMES[m]}<small>${ACT[(e.phases[i].muscles[m]||{}).action]||'Low'}</small><u class="sr-only">, ${['resting','light','medium','hard'][(e.phases[i].muscles[m]||{level:0}).level]} effort</u></span>`).join('')}
+    now.childNodes.forEach(s=>{const v=lv[s.dataset.m];const q=Math.round(v)*33.4;s.firstChild.style.background=`linear-gradient(to top,${M.heat(Math.max(1,v))} ${q}%,#39435a ${q}%)`})};
   el.onclick=ev=>{const b=ev.target.closest('[data-gd]');if(!b)return;const d=b.dataset.gd;
     if(d==='play'){on=!on;b.textContent=on?'❚❚':'▶';b.setAttribute('aria-label',on?'Pause':'Play')}
     else if(d==='speed'){slow=slow===1?.5:1;b.textContent=slow===1?'1×':'½×'}

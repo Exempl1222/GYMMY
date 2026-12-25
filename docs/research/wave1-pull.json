@@ -1072,7 +1072,7 @@
      },
      "evidence": "Reasoned from mechanics.",
      "sources": [
-      "exrxsa",
+      "muyor",
       "acesa"
      ]
     },
@@ -1107,9 +1107,10 @@
        "action": "holding"
       }
      },
-     "evidence": "EMG: lats and triceps worked harder here than in a barbell pullover. Levels are estimates.",
+     "evidence": "Measured in 20 adults at a light load (30% of body weight): lats and triceps were the busiest of the muscles tested. Levels are estimates.",
      "sources": [
-      "muyor"
+      "muyor",
+      "ldrev"
      ]
     },
     {
@@ -1167,9 +1168,10 @@
        "action": "holding"
       }
      },
-     "evidence": "Reasoned from mechanics.",
+     "evidence": "Measured in the same 20 adults: every muscle worked less on the way back than on the way down.",
      "sources": [
-      "exrxsa"
+      "muyor",
+      "acesa"
      ]
     }
    ],
@@ -1216,11 +1218,12 @@
     },
     {
      "topic": "End point",
-     "positions": "ACE: hands to front of waist. ExRx: upper arms to sides.",
+     "positions": "ACE: hands to front of waist. ExRx: upper arms to sides. The study stopped at navel height, starting from ear height, with the trunk upright.",
      "default": "Stop when upper arms reach your sides, about thigh level.",
      "sources": [
       "acesa",
-      "exrxsa"
+      "exrxsa",
+      "muyor"
      ]
     },
     {
@@ -1236,11 +1239,11 @@
     {
      "id": "muyor",
      "tier": 1,
-     "title": "Electromyographic activity during barbell pullover and straight arm pulldown",
+     "title": "Comparison of Electromyographic Activity during Barbell Pullover and Straight Arm Pulldown Exercises",
      "author": "Muyor JM et al.",
      "year": "2022",
-     "url": "https://www.researchgate.net/publication/365077201_Comparison_of_Electromyographic_Activity_during_Barbell_Pullover_and_Straight_Arm_Pulldown_Exercises",
-     "read": "extract",
+     "url": "https://www.mdpi.com/2076-3417/12/21/11138",
+     "read": "full",
      "sample": "20 active adults, sex not reported"
     },
     {
@@ -1260,8 +1263,17 @@
      "author": "ACE",
      "year": "n.d.",
      "url": "https://www.acefitness.org/resources/everyone/exercise-library/334/straight-arm-pressdown/",
-     "read": "extract",
+     "read": "full",
      "sample": "guidance, no sample"
+    },
+    {
+     "id": "ldrev",
+     "tier": 1,
+     "title": "Electromyographic Analysis of Latissimus Dorsi Activation During Common Resistance Training Exercises: A Narrative Review",
+     "author": "Di Fonza et al.",
+     "year": "2026",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13510307/",
+     "read": "full"
     }
    ],
    "build": [

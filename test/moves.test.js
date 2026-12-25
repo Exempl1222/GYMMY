@@ -130,3 +130,4 @@ test('muscle map pumps: a squeezed muscle swells, eases on the way back, and joi
     assert.ok(top>.99&&low<.01,`${e.name}: goes ${low} to ${top}`)}
   const b=G.find(e=>e.name==='Glute Bridge');assert.ok(/scale\(1\.1/.test(M.figure(M.C.stand,M.C.stand.f[0],{lv:{glutes:3},pump:pump(b,2,1)},'back')))});
 test('heads never sink into the floor',()=>{const bad=new Set();for(const b of['m','f']){M.setBody(b);for(const[id,c]of Object.entries(M.C)){if(c.v!=='side'||c.floor===0)continue;for(let i=0;i<=60;i++)if(M.solve(c,M.timeline(c,i/60)).hd[1]<6)bad.add(id)}}M.setBody('m');assert.deepEqual([...bad],[])});
+test('motion: smooth, no dead stops part way, joints never back up, lifts finish standing tall',async()=>{const{check}=await import('../tools/check_motion.mjs');assert.deepEqual(check(),[])});

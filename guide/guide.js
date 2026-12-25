@@ -10,8 +10,12 @@ const GUIDE=[
     "basis": "geometry; PubMed 28301442 (11 men: ankle movement mattered, proportions did not clearly)"
    },
    {
-    "text": "Knees drifting in: a slightly wider stance with toes turned out often helps.",
-    "basis": "coaching judgement"
+    "text": "Knees drifting in: bring your stance in a little, and point your toes the same way as your knees.",
+    "basis": "Stronger by Science guide; Straub and Powers 2024 (wide stance raised inward knee load)",
+    "sources": [
+     "s7",
+     "s3"
+    ]
    }
   ],
   "phases": [
@@ -47,7 +51,8 @@ const GUIDE=[
      }
     },
     "sources": [
-     "s7"
+     "s7",
+     "s11"
     ]
    },
    {
@@ -172,25 +177,27 @@ const GUIDE=[
     "sources": [
      "s1",
      "s5",
-     "s6"
+     "s10"
     ]
    }
   ],
   "mistakes": [
    {
     "wrong": "Knees cave inward",
-    "fix": "Push knees out, in line with toes.",
-    "why": "Coaches rate this a fault to avoid; narrowing stance can help.",
+    "fix": "Point toes and knees the same way. Try a slightly narrower stance.",
+    "why": "A stance wider than your hips allow is a common cause, and wide stances load the knees inward more.",
     "sources": [
-     "s7"
+     "s7",
+     "s3"
     ]
    },
    {
     "wrong": "Hips shoot up first on the way up",
     "fix": "Drive upper back into bar, hips under it.",
-    "why": "Bar stalls and the chest tips forward.",
+    "why": "The work shifts from your thighs to your hips and back.",
     "sources": [
-     "s6"
+     "s7",
+     "s4"
     ]
    },
    {
@@ -198,7 +205,8 @@ const GUIDE=[
     "fix": "Keep whole foot planted, shorten depth if needed.",
     "why": "A stable base keeps you balanced.",
     "sources": [
-     "s4"
+     "s4",
+     "s7"
     ]
    },
    {
@@ -216,44 +224,53 @@ const GUIDE=[
     "title": "Effects of squat training with different depths on lower limb muscle volumes",
     "author": "Kubo K et al.",
     "year": "2019",
-    "url": "https://link.springer.com/doi/10.1007/s00421-019-04181-y",
-    "read": "search extract"
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31230110/",
+    "read": "abstract"
    },
    {
     "id": "s3",
     "title": "A Biomechanical Review of the Squat Exercise: Implications for Clinical Practice",
     "author": "Straub RK, Powers CM",
     "year": "2024",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/38576836/",
-    "read": "search extract"
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10987311/",
+    "read": "full"
    },
    {
     "id": "s4",
     "title": "Bodyweight Squat (exercise library)",
     "author": "ACE",
     "url": "https://www.acefitness.org/resources/everyone/exercise-library/135/bodyweight-squat/",
-    "read": "search extract"
+    "read": "full"
    },
    {
     "id": "s5",
     "title": "Squats Are Secretly an Adductor Exercise",
     "author": "Stronger by Science",
     "url": "https://www.strongerbyscience.com/squats-adductors/",
-    "read": "search extract"
-   },
-   {
-    "id": "s6",
-    "title": "The Sticking Point in the Squat: What Causes It and What To Do About It",
-    "author": "Stronger by Science",
-    "url": "https://www.strongerbyscience.com/the-sticking-point-in-the-squat-what-causes-it-and-what-to-do-about-it/",
-    "read": "search extract"
+    "read": "full"
    },
    {
     "id": "s7",
     "title": "How to Squat: The Definitive Guide",
     "author": "Stronger by Science",
     "url": "https://www.strongerbyscience.com/how-to-squat/",
-    "read": "search extract"
+    "read": "full"
+   },
+   {
+    "id": "s10",
+    "title": "The Effects of Barbell Placement on Kinematics and Muscle Activation Around the Sticking Region in Squats",
+    "author": "Van den Tillaar R et al.",
+    "year": "2020",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7739732/",
+    "read": "full"
+   },
+   {
+    "id": "s11",
+    "title": "The Valsalva maneuver: its effect on intra-abdominal pressure and safety issues during resistance exercise",
+    "author": "Hackett DA, Chow CM",
+    "year": "2013",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23222073/",
+    "read": "abstract"
    }
   ]
  },
@@ -4437,7 +4454,7 @@ const GUIDE=[
      }
     },
     "sources": [
-     "exrxsa",
+     "muyor",
      "acesa"
     ]
    },
@@ -4473,7 +4490,8 @@ const GUIDE=[
      }
     },
     "sources": [
-     "muyor"
+     "muyor",
+     "ldrev"
     ]
    },
    {
@@ -4531,7 +4549,8 @@ const GUIDE=[
      }
     },
     "sources": [
-     "exrxsa"
+     "muyor",
+     "acesa"
     ]
    }
   ],
@@ -4567,11 +4586,11 @@ const GUIDE=[
   "sources": [
    {
     "id": "muyor",
-    "title": "Electromyographic activity during barbell pullover and straight arm pulldown",
+    "title": "Comparison of Electromyographic Activity during Barbell Pullover and Straight Arm Pulldown Exercises",
     "author": "Muyor JM et al.",
     "year": "2022",
-    "url": "https://www.researchgate.net/publication/365077201_Comparison_of_Electromyographic_Activity_during_Barbell_Pullover_and_Straight_Arm_Pulldown_Exercises",
-    "read": "extract"
+    "url": "https://www.mdpi.com/2076-3417/12/21/11138",
+    "read": "full"
    },
    {
     "id": "exrxsa",
@@ -4585,7 +4604,15 @@ const GUIDE=[
     "title": "Straight Arm Pressdown (exercise library)",
     "author": "ACE",
     "url": "https://www.acefitness.org/resources/everyone/exercise-library/334/straight-arm-pressdown/",
-    "read": "extract"
+    "read": "full"
+   },
+   {
+    "id": "ldrev",
+    "title": "Electromyographic Analysis of Latissimus Dorsi Activation During Common Resistance Training Exercises: A Narrative Review",
+    "author": "Di Fonza et al.",
+    "year": "2026",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13510307/",
+    "read": "full"
    }
   ]
  },

@@ -24,10 +24,10 @@ const REP={
  'Cable Kickback':{fam:'Hinge and glutes',h:108,t:[[900,0],[1100,0,1],[1000,1],[1800,1,0]],v:[['kickCable','','Side',2],['kickCable','back','Back',0]],thumb:[1,2,108,108]},
  'Hip Abduction Machine':{fam:'Hinge and glutes',h:88,t:[[900,0],[1100,0,1],[1000,1],[1800,1,0]],v:[['abduct','','Front',0],['map','back','Muscle map',0]],thumb:[1,0,84,84]},
  'Back Extension':{fam:'Hinge and glutes',h:92,t:[[900,1],[1900,1,0],[1300,0,1],[900,1]],v:[['backext','','Side',0],['map','back','Muscle map',0]],thumb:[1,0,92,84]},
- 'Lat Pulldown':{fam:'Vertical pull',h:114,t:[[900,0],[1300,0,1,2],[1000,2],[2000,2,1,0]],v:[['pulldown','','Back',0],['pulldownSide','','Side',4]],thumb:[2,0,100,94]},
- 'Pull-Up':{fam:'Vertical pull',h:127,t:[[900,0],[1500,0,1,2],[1000,2],[2000,2,1,0]],v:[['pullup','','Back',0],['pullupSide','','Side',-3]],thumb:[2,0,98,125]},
- 'Chin-Up':{fam:'Vertical pull',h:127,t:[[900,0],[1500,0,1,2],[1000,2],[2000,2,1,0]],v:[['chinup','','Side',-3],['chinupFront','','Front',0]],thumb:[2,-3,98,125]},
- 'Close-Grip Lat Pulldown':{fam:'Vertical pull',h:114,t:[[900,0],[1300,0,1,2],[1000,2],[2000,2,1,0]],v:[['pulldownClose','','Side',4],['pulldownCloseBack','','Back',0]],thumb:[2,4,104,108]},
+ 'Lat Pulldown':{fam:'Vertical pull',h:114,t:[[900,0],[1300,...D],[1000,4],[2000,...U]],v:[['pulldown','','Back',0],['pulldownSide','','Side',4]],thumb:[4,0,100,94]},
+ 'Pull-Up':{fam:'Vertical pull',h:127,t:[[900,0],[1500,...D],[1000,4],[2000,...U]],v:[['pullup','','Back',0],['pullupSide','','Side',-3]],thumb:[4,0,98,125]},
+ 'Chin-Up':{fam:'Vertical pull',h:127,t:[[900,0],[1500,...D],[1000,4],[2000,...U]],v:[['chinup','','Side',-3],['chinupFront','','Front',0]],thumb:[4,-3,98,125]},
+ 'Close-Grip Lat Pulldown':{fam:'Vertical pull',h:114,t:[[900,0],[1300,...D],[1000,4],[2000,...U]],v:[['pulldownClose','','Side',4],['pulldownCloseBack','','Back',0]],thumb:[4,4,104,108]},
  'Straight-Arm Pulldown':{fam:'Vertical pull',h:114,t:[[900,0],[1500,0,1],[1000,1],[2000,1,0]],v:[['pulldownStraight','','Side',12],['pulldownStraight','back','Back',0]],thumb:[1,12,104,112]},
  'Dead Hang':{fam:'Vertical pull',h:120,t:[[1500,0,1],[3500,1],[1500,1,0]],v:[['deadhang','','Front',0],['deadhangSide','','Side',2]],thumb:[1,0,92,114]},
 };
@@ -54,3 +54,7 @@ const pump=(e,i,k)=>{const o={},n=e.phases.length,q=k*k*(3-2*k);
     const go=(j,x)=>{const v=e.phases[j].muscles[m],a=v&&v.action;return a==='shortening'?s+(1-s)*x:a==='lengthening'||easing(j)?s*(1-x):s};
     for(let j=0;j<n+i;j++)s=go(j%n,1);o[m]=go(i,q)}
   return o};
+/* How far along its path a phase is, k (0..1) of the way through its time. It starts and stops gently, except where the next phase
+   carries on along the same path (off the floor, then past the knees): there the bar keeps moving. alone = this phase is looping by itself. */
+const glide=(r,i,k,alone)=>{const T=r.t,n=T.length,sp=j=>T[j].length>2?(T[j].at(-1)-T[j][1])/T[j][0]:0,on=(a,b)=>!alone&&a>=0&&b<n&&sp(a)*sp(b)>0&&T[a].at(-1)===T[b][1];
+  const v=(a,b)=>on(a,b)?Math.min(3,(sp(a)+sp(b))/2/sp(i)):0,a=v(i-1,i),b=v(i,i+1);return k*k*(3-2*k)+a*k*(1-k)*(1-k)-b*k*k*(1-k)};

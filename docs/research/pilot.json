@@ -43,7 +43,8 @@
      },
      "evidence": "Biomechanical reasoning and coaching opinion, not measured for this phase. Trunk muscles hold position while standing with the bar.",
      "sources": [
-      "s7"
+      "s7",
+      "s11"
      ]
     },
     {
@@ -167,29 +168,31 @@
        "action": "shortening"
       }
      },
-     "evidence": "Quads, glutes and adductors as main movers is supported by training and modelling data. Hamstrings low: they cross hip and knee and did not grow in a squat training study.",
+     "evidence": "Measured in 10 men: glute activity rose and thigh activity fell on the way up, and the bar slowed between about 12% and 40% of the lift. Hamstrings low: they did not grow in a 10-week squat study of 17 men.",
      "sources": [
       "s1",
       "s5",
-      "s6"
+      "s10"
      ]
     }
    ],
    "mistakes": [
     {
      "wrong": "Knees cave inward",
-     "fix": "Push knees out, in line with toes.",
-     "why": "Coaches rate this a fault to avoid; narrowing stance can help.",
+     "fix": "Point toes and knees the same way. Try a slightly narrower stance.",
+     "why": "A stance wider than your hips allow is a common cause, and wide stances load the knees inward more.",
      "sources": [
-      "s7"
+      "s7",
+      "s3"
      ]
     },
     {
      "wrong": "Hips shoot up first on the way up",
      "fix": "Drive upper back into bar, hips under it.",
-     "why": "Bar stalls and the chest tips forward.",
+     "why": "The work shifts from your thighs to your hips and back.",
      "sources": [
-      "s6"
+      "s7",
+      "s4"
      ]
     },
     {
@@ -197,7 +200,8 @@
      "fix": "Keep whole foot planted, shorten depth if needed.",
      "why": "A stable base keeps you balanced.",
      "sources": [
-      "s4"
+      "s4",
+      "s7"
      ]
     },
     {
@@ -256,17 +260,19 @@
      "title": "Effects of squat training with different depths on lower limb muscle volumes",
      "author": "Kubo K et al.",
      "year": "2019",
-     "url": "https://link.springer.com/doi/10.1007/s00421-019-04181-y",
-     "read": "search extract"
+     "url": "https://pubmed.ncbi.nlm.nih.gov/31230110/",
+     "read": "abstract",
+     "sample": "17 men, 10 weeks"
     },
     {
      "id": "s2",
      "tier": 1,
-     "title": "Scoping review on the deep squat and knee joint health (Frontiers in Sports and Active Living)",
+     "title": "Impact of the deep squat on articular knee joint structures, friend or enemy? A scoping review",
      "author": "Rojas-Jaramillo et al.",
      "year": "2024",
-     "url": "https://frontiersin.org/articles/10.3389/fspor.2024.1477796/full",
-     "read": "search extract"
+     "url": "https://www.frontiersin.org/articles/10.3389/fspor.2024.1477796/full",
+     "read": "full",
+     "sample": "15 studies"
     },
     {
      "id": "s3",
@@ -274,8 +280,8 @@
      "title": "A Biomechanical Review of the Squat Exercise: Implications for Clinical Practice",
      "author": "Straub RK, Powers CM",
      "year": "2024",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/38576836/",
-     "read": "search extract"
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10987311/",
+     "read": "full"
     },
     {
      "id": "s4",
@@ -284,7 +290,7 @@
      "author": "ACE",
      "year": "n.d.",
      "url": "https://www.acefitness.org/resources/everyone/exercise-library/135/bodyweight-squat/",
-     "read": "search extract"
+     "read": "full"
     },
     {
      "id": "s5",
@@ -293,7 +299,7 @@
      "author": "Stronger by Science",
      "year": "n.d.",
      "url": "https://www.strongerbyscience.com/squats-adductors/",
-     "read": "search extract"
+     "read": "full"
     },
     {
      "id": "s6",
@@ -302,7 +308,7 @@
      "author": "Stronger by Science",
      "year": "n.d.",
      "url": "https://www.strongerbyscience.com/the-sticking-point-in-the-squat-what-causes-it-and-what-to-do-about-it/",
-     "read": "search extract"
+     "read": "full"
     },
     {
      "id": "s7",
@@ -311,16 +317,35 @@
      "author": "Stronger by Science",
      "year": "n.d.",
      "url": "https://www.strongerbyscience.com/how-to-squat/",
-     "read": "search extract"
+     "read": "full"
     },
     {
      "id": "s9",
      "tier": 1,
-     "title": "Review in Journal of Clinical Medicine 12(8):2955 (title not shown in extract)",
-     "author": "not shown",
+     "title": "The Limitations of Anterior Knee Displacement during Different Barbell Squat Techniques: A Comprehensive Review",
+     "author": "Illmeier G, Rechberger JS",
      "year": "2023",
-     "url": "https://www.mdpi.com/2077-0383/12/8/2955/html",
-     "read": "search extract"
+     "url": "https://www.mdpi.com/2077-0383/12/8/2955",
+     "read": "full"
+    },
+    {
+     "id": "s10",
+     "tier": 1,
+     "title": "The Effects of Barbell Placement on Kinematics and Muscle Activation Around the Sticking Region in Squats",
+     "author": "Van den Tillaar R et al.",
+     "year": "2020",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7739732/",
+     "read": "full",
+     "sample": "10 male powerlifters"
+    },
+    {
+     "id": "s11",
+     "tier": 1,
+     "title": "The Valsalva maneuver: its effect on intra-abdominal pressure and safety issues during resistance exercise",
+     "author": "Hackett DA, Chow CM",
+     "year": "2013",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/23222073/",
+     "read": "abstract"
     }
    ],
    "build": [
@@ -329,8 +354,12 @@
      "basis": "geometry; PubMed 28301442 (11 men: ankle movement mattered, proportions did not clearly)"
     },
     {
-     "text": "Knees drifting in: a slightly wider stance with toes turned out often helps.",
-     "basis": "coaching judgement"
+     "text": "Knees drifting in: bring your stance in a little, and point your toes the same way as your knees.",
+     "basis": "Stronger by Science guide; Straub and Powers 2024 (wide stance raised inward knee load)",
+     "sources": [
+      "s7",
+      "s3"
+     ]
     }
    ]
   },
