@@ -25,8 +25,10 @@ for(const body of['m','f']){M.setBody(body);for(const[n,r]of Object.entries(REP)
   // planted feet and gripping hands must not creep
   for(const q of['ankle','hand']){const x=P.map(p=>p[q][0]),y=P.map(p=>p[q][1]),m=Math.hypot(Math.max(...x)-Math.min(...x),Math.max(...y)-Math.min(...y));if(m>.4&&(q==='ankle'?!FREE.includes(n):m<6))say(`${q} slides`)}
   if(sd){if(c.p.some(q=>q[0]==='bar'&&!q[2])&&!/^pulldown/.test(id)){const x=fr.map(o=>o.A.g[0]);if(Math.max(...x)-Math.min(...x)>4)say('bar drifts sideways')}
+   // near a straight arm the elbow snaps unless its bend is paced: no quicker than 230 degrees a second, or 3 times its own average
+   if(!fast)r.t.forEach((s,i)=>{if(s.length<3)return;const a=i?end[i-1]:0,z=fr.slice(a,end[i]).map(o=>o.A.bend);if(z[0]===undefined)return;const v=z.slice(1).map((x,j)=>Math.abs(x-z[j])*60),net=Math.abs(z.at(-1)-z[0]),pk=Math.max(...v),av=v.reduce((p,q)=>p+q,0)/v.length;if(pk>230||net>40&&pk>3*av)say(`the elbow snaps in "${e.phases[i].name}" (${pk.toFixed(0)} degrees a second)`)});
    // a joint that backs up part way through a phase
-   const A=fr.map(o=>({knee:w(an(o.P.k,o.P.a)-an(o.h,o.P.k)),torso:an(o.h,o.s),elbow:-w(an(o.A.e,o.A.w)-an(o.sj,o.A.e))}));
+   const A=fr.map(o=>({knee:w(an(o.P.k,o.P.a)-an(o.h,o.P.k)),torso:an(o.h,o.s),elbow:o.A.f3?o.A.bend:-w(an(o.A.e,o.A.w)-an(o.sj,o.A.e))}));
    r.t.forEach((s,i)=>{if(s.length<3)return;const z=A.slice(i?end[i-1]:0,end[i]);for(const q of['knee','torso','elbow']){const net=w(z.at(-1)[q]-z[0][q]);let back=0;for(let t=1;t<z.length;t++){const d=w(z[t][q]-z[t-1][q]);if(d*net<0)back+=Math.abs(d)}if(back>4)say(`${q} goes back on itself in "${e.phases[i].name}"`)}})}}
  // two separately drawn views must travel together
  if(V.length>1)for(const q of['hand','hip','shoulder']){const y=(x,t)=>({hand:(x.sd?x.fr[t].A.g:x.fr[t].A.H),hip:x.fr[t].h,shoulder:x.fr[t].s})[q][1];if(V[0].fr.some((_,t)=>Math.abs(y(V[0],t)-y(V[0],0)-y(V[1],t)+y(V[1],0))>4))out.add(`${n}: the two views disagree about the ${q}`)}

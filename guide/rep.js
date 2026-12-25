@@ -1,5 +1,6 @@
 /* How each rep plays: h = picture height, t = [ms, key poses travelled through] per phase (same order as the notes),
    v = the two angles [clip, derived view ('' = the clip's own), label, centre x]; clip 'map' = standing muscle view, front or back.
+   w = picture width, 94 unless given. Views 'chest' and 'spine' look square on to the body.
    fade = phases that end standing tall, where the load on the hips and knees drops away.
    thumb = [key pose, centre x, width, height] for the small picture. */
 const D=[0,1,2,3,4],U=[4,3,2,1,0];
