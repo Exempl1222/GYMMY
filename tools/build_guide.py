@@ -1,4 +1,4 @@
-"""docs/research/{pilot,wave*}.json -> prototype/guide.js. Run from the repo root: python3 tools/build_guide.py"""
+"""docs/research/{pilot,wave*}.json -> guide/guide.js. Run from the repo root: python3 tools/build_guide.py"""
 import glob, json
 KEEP = ('id', 'title', 'author', 'year', 'url', 'read')
 out = []
@@ -10,5 +10,5 @@ for f in ['docs/research/pilot.json'] + sorted(glob.glob('docs/research/wave*.js
         r['mistakes'] = e['mistakes']
         r['sources'] = [{k: s[k] for k in KEEP if s.get(k) not in (None, '', 'n.d.')} for s in e['sources'] if s['id'] in used]
         out.append(r)
-open('prototype/guide.js', 'w', encoding='utf-8').write('/* built by tools/build_guide.py from docs/research */\nconst GUIDE=' + json.dumps(out, indent=1, ensure_ascii=False) + ';\n')
+open('guide/guide.js', 'w', encoding='utf-8').write('/* built by tools/build_guide.py from docs/research */\nconst GUIDE=' + json.dumps(out, indent=1, ensure_ascii=False) + ';\n')
 print(len(out), 'exercises')

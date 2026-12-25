@@ -581,7 +581,9 @@ const wrap=(id,inner,cls)=>{const b=box(id);return`<svg class="${cls}" viewBox="
 const tileIdx=c=>c.tiles||c.f.map((_,i)=>i);
 const still=(id,i,info,cls='mvs')=>wrap(id,figure(C[id],C[id].f[i],info),cls);
 /* list thumbnail: the pose that shows the exercise best is the second key pose, or the only one */
-const thumb=x=>{const i=infoFor(x);if(!i||!i.clip)return'<span class="mvt"></span>';const t=tileIdx(C[i.clip]);return still(i.clip,t[Math.min(1,t.length-1)],i,'mvt')};
+/* drawings with a pose a body cannot do: not shown anywhere until fixed, only their muscles are */
+const HOLD=['burpee','row','bike','sled','lungeWalk','lungeRev','rowDb'];
+const thumb=x=>{const i=infoFor(x);if(i&&HOLD.includes(i.clip))return framed('stand',C.stand.f[0],i,'front',[0,120,104],'mvt');if(!i||!i.clip)return'<span class="mvt"></span>';const t=tileIdx(C[i.clip]);return still(i.clip,t[Math.min(1,t.length-1)],i,'mvt')};
 
 /* ---------- body map ---------- */
 const HALF='M0 28L5 28L6 34Q16 37 24 40Q31 43 31 52Q34 64 36 72Q41 86 42 100Q44 106 42 112Q38 114 37 108L35 101Q30 90 28 78Q25 68 23 60Q21 74 18 82Q17 90 20 98Q23 116 20 134Q19 142 19 148Q20 162 16 178L16 184Q20 190 18 192L9 192Q8 188 9 180Q7 164 8 150Q6 138 5 126Q3 114 0 108Z';
@@ -600,14 +602,14 @@ function body(tab,info,label){
 
 /* ---------- panel + animation ---------- */
 function panel(x){
-  const i=infoFor(x);if(!i)return'';const c=i.clip&&C[i.clip],nm=l=>l.map(m=>NAMES[m]).join(', ');let s='<div class="mvp">';
+  const i=infoFor(x);if(!i)return'';const c=i.clip&&!HOLD.includes(i.clip)&&C[i.clip],nm=l=>l.map(m=>NAMES[m]).join(', ');let s='<div class="mvp">';
   if(c){
     const t=tileIdx(c),lab=k=>t.length===1?'Hold':c.loop?`Pose ${k+1}`:k===0?'Start':k===t.length-1?'End':`Step ${k+1}`;
     s+=`<div class="mvfig" role="img" aria-label="${x.name.replace(/"/g,'')}: how the move looks">${wrap(i.clip,figure(c,c.f[0],i),'mvbig" data-mv="'+i.clip)}</div>`;
     if(t.length>1)s+=`<div class="mvtiles">${t.map((f,k)=>`<div>${still(i.clip,f,i)}<small>${lab(k)}</small></div>`).join('')}</div>`;
     if(c.note)s+=`<small>${c.note}.</small>`;
   }
-  s+=`<div class="mvmus"><div class="mvmaps" role="img" aria-label="Muscle map">${body(FM,i,'Front')}${body(BM,i,'Back')}</div><div class="grow"><div class="mvk"><i style="background:${COL.main}"></i><span><small>Main muscles</small>${nm(i.main)}</span></div>${i.also.length?`<div class="mvk"><i style="background:${COL.also}"></i><span><small>Also working</small>${nm(i.also)}</span></div>`:''}${c?'':'<small>Shown from the muscle group you picked. Your own exercises have no drawing.</small>'}</div></div></div>`;
+  s+=`<div class="mvmus"><div class="mvmaps" role="img" aria-label="Muscle map">${body(FM,i,'Front')}${body(BM,i,'Back')}</div><div class="grow"><div class="mvk"><i style="background:${COL.main}"></i><span><small>Main muscles</small>${nm(i.main)}</span></div>${i.also.length?`<div class="mvk"><i style="background:${COL.also}"></i><span><small>Also working</small>${nm(i.also)}</span></div>`:''}${c?'':i.clip?'<small>The drawing for this one is still being fixed.</small>':'<small>Shown from the muscle group you picked. Your own exercises have no drawing.</small>'}</div></div>${c?'<small>Simple drawing. Its form has not been reviewed yet, so use it as a reminder, not a lesson.</small>':''}</div>`;
   return s;
 }
 let raf=0;
@@ -622,5 +624,5 @@ function play(root,x){   // animates the big figure until the panel leaves the p
 /* a figure in a frame of our choosing: w and h in rig units, centred on cx, floor near the bottom */
 const framed=(id,pose,info,view,[cx,w,h],cls)=>`<svg class="${cls}" viewBox="${cx-w/2} ${7-h} ${w} ${h}" fill="none" stroke-linecap="round" aria-hidden="true"><path d="M${cx-w/2} .6h${w}" stroke="#39404f" stroke-width="1.2"/>${figure(C[id],pose,info,view)}</svg>`;
 const setBody=b=>{BODY=b==='f'?'f':'m'};
-globalThis.MOVES={setBody,mix,along,mate,heat,framed,body,C,EX,NAMES,FM,BM,infoFor,solve,timeline,panel,play,thumb,still,figure,wrap,tileIdx};
+globalThis.MOVES={HOLD,setBody,mix,along,mate,heat,framed,body,C,EX,NAMES,FM,BM,infoFor,solve,timeline,panel,play,thumb,still,figure,wrap,tileIdx};
 })();

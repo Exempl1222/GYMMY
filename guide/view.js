@@ -1,0 +1,48 @@
+/* The exercise guide screen: two moving views, hot spots, a grip picture and notes that light up with each phase.
+   Needs moves.js, guide.js (words), rep.js (timing, angles) and grip.js, loaded in that order. No dependencies.
+   EXGUIDE.has(name), .thumb(name, class), .mount(element, name, {history, best}): stops by itself when the element leaves the page. */
+(()=>{
+const M=MOVES,esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const rec=n=>GUIDE.find(x=>x.name===n),has=n=>!!(rec(n)&&REP[n]),ease=k=>k*k*(3-2*k);
+const pose=(c,seg,k)=>{const f=M.C[c].f,p=seg.slice(1);return p.length<2?f[p[0]]:M.along(M.C[c],p,ease(k))};
+const ACT={shortening:'Squeezing',lengthening:'Stretching',holding:'Holding'},BREATH={in:'In',out:'Out',hold:'Hold',steady:'Steady'};
+/* list picture: the same muscles the animation lights up */
+const thumb=(n,cls='mvt')=>{const e=rec(n),r=REP[n],v=r.v[0],lv={};litSet(e).forEach(m=>lv[m]=Math.max(...e.phases.map(p=>p.muscles[m]?p.muscles[m].level:0)));
+  const[q,...z]=r.thumb||[M.C[v[0]].f.length-1,-7,66,66];return M.framed(v[0],M.C[v[0]].f[q],{lv},undefined,z,cls)};
+const fold=(t,h)=>`<details><summary>${t}</summary>${h}</details>`,list=(a,f)=>`<ul>${a.map(f).join('')}</ul>`;
+function html(n,o,on){
+  const e=rec(n),best={},gr=GRIP.for(n);e.phases.forEach(p=>Object.entries(p.muscles).forEach(([m,v])=>best[m]=Math.max(best[m]||0,v.level)));
+  return`<div class="gd"><div class="hd"><div><b>${esc(n)}</b><span>${M.EX[n].main.map(m=>M.NAMES[m]).join(', ')}</span></div><button class="ctl" data-gd="speed" aria-label="Speed">1×</button><button class="ctl" data-gd="play" aria-label="${on?'Pause':'Play'}">${on?'❚❚':'▶'}</button><button class="ctl" data-a="close" aria-label="Close">✕</button></div>
+  <div class="figs">${REP[n].v.map(v=>`<div role="img" aria-label="${esc(n)}, ${esc(v[2])}"><span>${esc(v[2])}</span><p></p></div>`).join('')}</div><div class="now"></div>
+  <p class="su"><b>Set up</b> ${esc(e.setup)}</p>${gr?`<p class="su gr">${GRIP.svg(gr[0])}<span><b>Grip</b> ${esc(gr[1])}</span></p>`:''}
+  <div class="ph">${e.phases.map((p,i)=>`<button data-gd="${i}" aria-pressed="false"><u></u><b>${esc(p.name)}</b><span>${esc(p.do)}<em>${esc(p.feel)}</em></span><s>↺ Back to full rep</s><i>${BREATH[p.breath]}</i></button>`).join('')}</div>
+  <div style="height:10px"></div>
+  ${fold('Your history'+(o.best?` <small>Best ${esc(o.best)}</small>`:''),o.history||'<p class="sm">Not logged yet.</p>')}
+  ${fold('Adjust for your build'+(e.build.some(x=>x.grip)?' and grip':''),list(e.build,x=>`<li${x.grip?' class="gi"':''}>${x.grip?GRIP.svg(x.grip):''}<span>${esc(x.text)}</span></li>`))}
+  ${fold('Mistakes and safety',list(e.mistakes,m=>`<li><b>${esc(m.wrong)}.</b> ${esc(m.fix)}</li>`)+`<p class="sm">${esc(e.safety)}</p>`)}
+  ${fold('All muscles used',`<div class="map">${M.body(M.FM,{lv:best},'Front')}${M.body(M.BM,{lv:best},'Back')}</div><p class="sm">Red works hardest, then orange, then cream. Colours are our estimate of effort within this lift, not a measurement of you. A faded muscle is behind an arm or a weight. On a muscle map, a muscle swells as it squeezes.</p>`)}
+  ${fold('Sources','<p class="sm">Each says how much we could read: full paper, summary (abstract) or search extract. This is general guidance, not medical advice.</p>'+list(e.sources,s=>`<li><a href="${esc(/^https:/.test(s.url)?s.url:'#')}" target="_blank" rel="noopener">${esc(s.title)}</a> <span class="sm">${esc([s.author,s.year,s.read&&'read: '+s.read].filter(Boolean).join(', '))}</span></li>`))}</div>`;
+}
+let live=0;
+function mount(root,n,o={}){
+  const e=rec(n),r=REP[n],T=r.t,tot=T.reduce((s,q)=>s+q[0],0),from=i=>T.slice(0,i).reduce((s,q)=>s+q[0],0),me=++live;
+  let on=!matchMedia('(prefers-reduced-motion: reduce)').matches,slow=1,lock=-1,t=0,prev=0,last=-1;
+  root.innerHTML=html(n,o,on);
+  const el=root.firstElementChild,figs=[...el.querySelectorAll('.figs p')],ph=[...el.querySelectorAll('.ph button')],now=el.querySelector('.now');
+  const at=()=>{if(lock>=0)return[lock,Math.min(1,(t%(T[lock][0]+500))/T[lock][0])];let x=t%tot,i=0;while(i<T.length-1&&x>=T[i][0])x-=T[i++][0];return[i,x/T[i][0]]};
+  const paint=()=>{
+    const[i,k]=at(),lv=hot(e,r,from(i)*(lock<0)+k*T[i][0],lock);
+    r.v.forEach((v,j)=>figs[j].innerHTML=v[0]==='map'?M.framed('stand',M.C.stand.f[0],{lv,pump:pump(e,i,k)},v[1],[0,88,124],''):M.framed(v[0],pose(v[0],T[i],k),{lv},v[1]||undefined,[v[3],94,r.h+8],''));
+    ph.forEach((b,j)=>b.firstChild.style.width=j===i?k*100+'%':0);
+    if(i!==last){last=i;ph.forEach((b,j)=>{b.classList.toggle('on',j===i);b.classList.toggle('lock',j===lock);b.setAttribute('aria-pressed',j===lock)});
+      now.innerHTML=litSet(e).map(m=>`<span data-m="${m}"><i></i>${M.NAMES[m]}<small>${ACT[(e.phases[i].muscles[m]||{}).action]||'Low'}</small></span>`).join('')}
+    now.childNodes.forEach(s=>{const v=lv[s.dataset.m];s.firstChild.style.cssText=`background:${M.heat(Math.max(1,v))};opacity:${Math.max(.25,Math.min(1,v))}`})};
+  el.onclick=ev=>{const b=ev.target.closest('[data-gd]');if(!b)return;const d=b.dataset.gd;
+    if(d==='play'){on=!on;b.textContent=on?'❚❚':'▶';b.setAttribute('aria-label',on?'Pause':'Play')}
+    else if(d==='speed'){slow=slow===1?.5:1;b.textContent=slow===1?'1×':'½×'}
+    else{const i=+d;lock=lock===i?-1:i;t=lock<0?from(i):0;last=-1;paint()}};
+  const step=x=>{if(!el.isConnected||me!==live)return;if(on&&prev){t+=Math.min(60,x-prev)*slow;paint()}prev=x;requestAnimationFrame(step)};
+  paint();requestAnimationFrame(step);
+}
+globalThis.EXGUIDE={has,thumb,mount};
+})();

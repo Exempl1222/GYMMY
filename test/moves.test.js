@@ -78,7 +78,7 @@ test('glute bridge: shoulders, hips and knees make one line at the top',()=>{con
   assert.ok(Math.abs(a(o.s,o.h)-a(o.h,o.P.k))<6)});
 test('hangs start with straight arms',()=>{for(const id of['pullupSide','chinup','deadhangSide']){const c=M.C[id],o=M.solve(c,c.f[0]),d=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1]);assert.ok(d(o.sj,o.A.w)/29>.97,id)}});
 test('every exercise and every guide view actually draws, on both bodies',()=>{
-  const rep=readFileSync(new URL('../prototype/rep.js',import.meta.url),'utf8'),REP=new Function(rep+';return REP')(),guide=readFileSync(new URL('../prototype/guide.js',import.meta.url),'utf8'),G=new Function(guide+';return GUIDE')();
+  const rep=readFileSync(new URL('../guide/rep.js',import.meta.url),'utf8'),REP=new Function(rep+';return REP')(),guide=readFileSync(new URL('../guide/guide.js',import.meta.url),'utf8'),G=new Function(guide+';return GUIDE')();
   assert.deepEqual(G.map(e=>e.name).sort(),Object.keys(REP).sort());
   const ok=(s,n)=>assert.ok(s.length>500&&!/NaN|undefined|Infinity/.test(s),n);
   for(const b of['m','f']){M.setBody(b);
@@ -87,7 +87,7 @@ test('every exercise and every guide view actually draws, on both bodies',()=>{
       for(const[id,view]of r.v){if(id==='map')continue;for(const t of r.t)for(const i of t.slice(1)){assert.ok(M.C[id].f[i],`${e.name}: ${id} has no pose ${i}`);ok(M.figure(M.C[id],M.C[id].f[i],{lv:{quads:3}},view||undefined),`${e.name} ${id} ${view}`)}}}}
   M.setBody('m')});
 test('nothing vanishes between poses: every view draws whole all the way through the rep',()=>{
-  const get=(f,n)=>new Function(readFileSync(new URL('../prototype/'+f,import.meta.url),'utf8')+';return '+n)(),REP=get('rep.js','REP'),bad=new Set(),paths=s=>s.replace(/<g data-fold.*?<\/g>/g,'').split('<path').length;   // fold outlines come and go on purpose
+  const get=(f,n)=>new Function(readFileSync(new URL('../guide/'+f,import.meta.url),'utf8')+';return '+n)(),REP=get('rep.js','REP'),bad=new Set(),paths=s=>s.replace(/<g data-fold.*?<\/g>/g,'').split('<path').length;   // fold outlines come and go on purpose
   const look=(n,c,p,v,want)=>{const s=M.figure(c,p,undefined,v);if(/NaN|undefined|Infinity/.test(s)||want&&paths(s)<want)bad.add(n)};
   for(const b of['m','f']){M.setBody(b);
     for(const[n,r]of Object.entries(REP))for(const[id,v]of r.v){if(id==='map')continue;const c=M.C[id],want=paths(M.figure(c,c.f[0],undefined,v||undefined));
@@ -95,12 +95,12 @@ test('nothing vanishes between poses: every view draws whole all the way through
     for(const[id,c]of Object.entries(M.C))for(let i=0;i+1<c.f.length;i++)for(let k=1;k<10;k++)look(id,c,M.mix(c.f[i],c.f[i+1],k/10))}
   M.setBody('m');assert.deepEqual([...bad],[])});
 test('every muscle a phase names can be seen in one of its two views',()=>{
-  const get=(f,n)=>new Function(readFileSync(new URL('../prototype/'+f,import.meta.url),'utf8')+';return '+n)(),REP=get('rep.js','REP'),lit=get('rep.js','litSet'),miss=[];
+  const get=(f,n)=>new Function(readFileSync(new URL('../guide/'+f,import.meta.url),'utf8')+';return '+n)(),REP=get('rep.js','REP'),lit=get('rep.js','litSet'),miss=[];
   for(const e of get('guide.js','GUIDE'))e.phases.forEach((p,i)=>lit(e).forEach(m=>{
     const r=REP[e.name];if(!r.v.some(([id,v])=>{const f=lv=>id==='map'?M.figure(M.C.stand,M.C.stand.f[0],{lv},v):M.figure(M.C[id],M.C[id].f[r.t[i].at(-1)],{lv},v||undefined);return f({[m]:3})!==f({})}))miss.push(`${e.name}, ${p.name}: ${m}`)}));
   assert.deepEqual(miss,[])});
 test('hot spots rise and fall like effort: no flashing in short holds, and they still reach their level',()=>{
-  const get=(f,n)=>new Function(readFileSync(new URL('../prototype/'+f,import.meta.url),'utf8')+';return '+n)(),{REP,hot,litSet}=get('rep.js','{REP,hot,litSet}');
+  const get=(f,n)=>new Function(readFileSync(new URL('../guide/'+f,import.meta.url),'utf8')+';return '+n)(),{REP,hot,litSet}=get('rep.js','{REP,hot,litSet}');
   for(const e of get('guide.js','GUIDE')){const r=REP[e.name],tot=r.t.reduce((s,q)=>s+q[0],0),set=litSet(e),peak={};assert.ok(set.length&&set.length<6,e.name);
     for(let x=0;x<tot;x+=20){const a=hot(e,r,x),b=hot(e,r,x+100);assert.deepEqual(Object.keys(a),set);
       for(const m of set){peak[m]=Math.max(peak[m]||0,a[m]);assert.ok(Math.abs(a[m]-b[m])<.65,`${e.name} ${m} jumps ${Math.abs(a[m]-b[m]).toFixed(2)} in 0.1 s`)}}
@@ -108,12 +108,12 @@ test('hot spots rise and fall like effort: no flashing in short holds, and they 
 test('joints: every pose is one a body can do, and a held bar never passes through a leg',async()=>{
   const{check,OK,DRAFT}=await import('../tools/check_joints.mjs'),by=check(),bad=Object.keys(by).filter(id=>!OK[id]&&!DRAFT.includes(id));
   assert.deepEqual(bad.map(id=>id+' '+JSON.stringify(by[id])),[]);
-  const REP=new Function(readFileSync(new URL('../prototype/rep.js',import.meta.url),'utf8')+';return REP')(),used=new Set(Object.values(REP).flatMap(r=>r.v.map(v=>v[0])));DRAFT.forEach(id=>assert.ok(!used.has(id),id+' is in the guide, so it cannot stay a draft'))});
+  const REP=new Function(readFileSync(new URL('../guide/rep.js',import.meta.url),'utf8')+';return REP')(),used=new Set(Object.values(REP).flatMap(r=>r.v.map(v=>v[0])));DRAFT.forEach(id=>assert.ok(!used.has(id),id+' is in the guide, so it cannot stay a draft'))});
 test('through the legs: both hands stay together, inside the thighs',()=>{
   for(const id of['pullthrough','swing']){const c=M.C[id];assert.ok(c.thru,id);let low=0;
     each(id,(o,p)=>{const d=M.mate(p,'back');if(p.t>45){low++;assert.ok(d.A.H[0]<d.A.K[0]-3,`${id}: hand ${d.A.H[0].toFixed(1)}, knee ${d.A.K[0].toFixed(1)}`)}});assert.ok(low>5,id+' hinges')}});
 test('grips: every lift where the hands hold the load shows how, and each picture draws',()=>{
-  const src=f=>readFileSync(new URL('../prototype/'+f,import.meta.url),'utf8'),REP=new Function(src('rep.js')+';return REP')();new Function(src('grip.js'))();
+  const src=f=>readFileSync(new URL('../guide/'+f,import.meta.url),'utf8'),REP=new Function(src('rep.js')+';return REP')();new Function(src('grip.js'))();
   GRIP.names.forEach(n=>assert.ok(REP[n],n));
   const no=['Back Squat','Front Squat','Smith Machine Squat','Good Morning','Hip Thrust','Glute Bridge','Cable Kickback','Hip Abduction Machine','Back Extension','Leg Press','Hack Squat','Leg Extension'];   // hands only steady the bar or the body
   assert.deepEqual(Object.keys(REP).filter(n=>!GRIP.for(n)).sort(),no.sort());
@@ -124,7 +124,7 @@ test('folded joints: the forearm keeps its own outline over the upper arm, and a
   assert.ok(folds('squatBack',0,'front')>=2,'back squat, both arms from the front');assert.ok(folds('squatBack',0)>=2,'back squat, side');
   assert.equal(folds('stand',0),0);assert.equal(folds('deadlift',M.C.deadlift.f.length-1,'back'),0)});
 test('muscle map pumps: a squeezed muscle swells, eases on the way back, and joins up from one rep to the next',()=>{
-  const src=f=>readFileSync(new URL('../prototype/'+f,import.meta.url),'utf8'),{REP,pump}=new Function(src('rep.js')+';return{REP,pump}')(),G=new Function(src('guide.js')+';return GUIDE')();
+  const src=f=>readFileSync(new URL('../guide/'+f,import.meta.url),'utf8'),{REP,pump}=new Function(src('rep.js')+';return{REP,pump}')(),G=new Function(src('guide.js')+';return GUIDE')();
   for(const e of G){if(!REP[e.name].v.some(v=>v[0]==='map'))continue;const n=e.phases.length;let top=0,low=1;
     for(let i=0;i<n;i++){const a=pump(e,i,1),b=pump(e,(i+1)%n,0);for(const m in a)assert.ok(Math.abs(a[m]-b[m])<1e-9,`${e.name} ${m} jumps after phase ${i}`);for(const k of[0,.5,1]){const v=Object.values(pump(e,i,k));top=Math.max(top,...v);low=Math.min(low,Math.max(...v))}}
     assert.ok(top>.99&&low<.01,`${e.name}: goes ${low} to ${top}`)}

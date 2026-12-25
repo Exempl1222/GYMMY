@@ -1,1 +1,0 @@
-Working wireframe for the exercise guide (26 wave 1 lifts). To open it locally, copy `../moves.js` next to `index.html`. `guide.js` is built by `tools/build_guide.py` from `docs/research`; `rep.js` holds timing and angles. Not linked from the app.
