@@ -94,3 +94,8 @@ test('nothing vanishes between poses: every view draws whole all the way through
       for(const t of r.t)for(let k=0;k<=20;k++)look(`${n} ${v||'main view'}`,c,M.along(c,t.slice(1),k/20),v||undefined,want)}
     for(const[id,c]of Object.entries(M.C))for(let i=0;i+1<c.f.length;i++)for(let k=1;k<10;k++)look(id,c,M.mix(c.f[i],c.f[i+1],k/10))}
   M.setBody('m');assert.deepEqual([...bad],[])});
+test('every muscle a phase names can be seen in one of its two views',()=>{
+  const get=(f,n)=>new Function(readFileSync(new URL('../prototype/'+f,import.meta.url),'utf8')+';return '+n)(),REP=get('rep.js','REP'),miss=[];
+  for(const e of get('guide.js','GUIDE'))e.phases.forEach((p,i)=>Object.entries(p.muscles).sort((a,b)=>b[1].level-a[1].level).slice(0,3).forEach(([m])=>{
+    const r=REP[e.name];if(!r.v.some(([id,v])=>{const f=lv=>id==='map'?M.figure(M.C.stand,M.C.stand.f[0],{lv},v):M.figure(M.C[id],M.C[id].f[r.t[i].at(-1)],{lv},v||undefined);return f({[m]:3})!==f({})}))miss.push(`${e.name}, ${p.name}: ${m}`)}));
+  assert.deepEqual(miss,[])});

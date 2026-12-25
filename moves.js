@@ -428,7 +428,7 @@ const MUS={
   quads:['th',[.08,4.3,-.1],[.32,4.7,-.5],[.65,3.4,-1.5],[.9,2.3,-2]],adductors:['th',[.02,-.7,-3.9],[.25,-1.1,-4.4],[.56,-1.8,-3.9]],abductors:['tx',[-.1,8,6.6],[.04,8.2,6.8],[.14,7.2,6]],calves:['sh',[.08,3,1.7],[.24,3.8,2],[.48,2.8,1.8]],
   frontdelts:['ua',[-.1,.9,-2],[.08,1.3,-2.6],[.26,.4,-1.8]],sidedelts:['ua',[-.1,2.9,1.5],[.08,3.5,1.9],[.28,2.7,1.4]],biceps:['ua',[.3,2,-2.2],[.5,2.2,-2.5],[.8,1.5,-1.7]],forearms:['fa',[.05,2,-1.9],[.2,2.6,-2.2],[.45,2,-1.7],[.66,1.3,-1.2]]},
  back:{traps:['tx',[.9,2.2,.5],[.98,6.6,.5],[1.06,3.2,.5],[1.14,2.1,.5]],upperback:['tx',[.62,1.1,.5],[.74,3,.5],[.86,6,.5],[.92,5,1.6]],lats:['tx',[.3,5.2,4.1],[.42,6.4,3.8],[.58,7.7,3],[.72,8.6,4],[.8,8.2,6.6]],lowback:['tx',[.15,3.3,.6],[.27,3.7,.6],[.42,3.1,.6],[.58,1.7,.6]],
-  glutes:['tx',[-.17,5.6,1],[-.08,7.6,.5],[.03,7.6,.5],[.13,5.4,.6]],abductors:['tx',[.1,7.4,6],[.18,6.7,4],[.24,5.8,4.4]],hamstrings:['th',[.2,4.4,-3.6],[.45,4.1,-3.7],[.7,2.9,-2.8],[.9,2.1,-2.1]],calves:['sh',[.06,2.6,-2.4],[.2,3.6,-3.2],[.34,3.6,-3.4],[.52,2.3,-2.3]],
+  glutes:['tx',[-.17,5.6,1],[-.08,7.6,.5],[.03,7.6,.5],[.13,5.4,.6]],abductors:['tx',[.1,7.4,6],[.18,6.7,4],[.24,5.8,4.4]],hamstrings:['th',[.2,4.4,-1.5],[.45,4.1,-2.3],[.7,2.9,-2.8],[.9,2.1,-2.1]],adductors:['th',[.05,-1.4,-4],[.22,-2,-4.6],[.42,-2.8,-4.5],[.62,-3.3,-4.1]],calves:['sh',[.06,2.6,-2.4],[.2,3.6,-3.2],[.34,3.6,-3.4],[.52,2.3,-2.3]],
   reardelts:['ua',[-.1,.9,-2],[.08,1.3,-2.6],[.26,.4,-1.8]],sidedelts:['ua',[-.1,2.9,1.5],[.08,3.5,1.9],[.28,2.7,1.4]],triceps:['ua',[.3,2.2,-2.3],[.52,2.3,-2.4],[.82,1.5,-1.6]],forearms:['fa',[.05,2,-1.9],[.2,2.6,-2.2],[.45,2,-1.7],[.66,1.3,-1.2]]}};
 const STD={th:TH,sh:SH,ua:UA,fa:FA,to:TO,tx:TO};
 const curve=p=>{const n=p.length,g=i=>p[(i+n)%n];let d=`M${n1(p[0][0])} ${n1(-p[0][1])}`;for(let i=0;i<n;i++){const[a,b,c,e]=[g(i-1),g(i),g(i+1),g(i+2)];d+=`C${n1(b[0]+(c[0]-a[0])/6)} ${n1(-b[1]-(c[1]-a[1])/6)} ${n1(c[0]-(e[0]-b[0])/6)} ${n1(-c[1]+(e[1]-b[1])/6)} ${n1(c[0])} ${n1(-c[1])}`}return d+'Z'};
@@ -484,6 +484,7 @@ function props(c,o,z){   // z: 0 behind the figure, 1 in front of the body and b
       else if(k==='brope')s+=[g2,g].map((q,i)=>{const h=(q[1]-48)*.9;return`<path d="M${n1(q[0])} ${n1(-q[1])}C${q[0]+16} ${n1(-q[1]-h)} ${q[0]+22} ${n1(-24+h)} ${q[0]+36} -14S${a-10} -3 ${a} -3" fill="none" stroke="${i?'#c9a46a':'#8a6f45'}" stroke-width="3"/>`}).join('')+ball([a,3],3,COL.steelD);
       else if(k==='sled')s+=st([a,2],[a,62],3)+padL([a-8,3],[a+30,3],4)+plate([a+16,14],9);
       else if(k==='fbar'&&d==='front')s+=fbar(a,b,g[1]);   // the bar is on the far side of the body
+      else if(k==='fbar'&&d==='back'&&c.v==='front')s+=fbar(a,b,o.s[1]+1);   // bar on the back, seen from the front
       else if(k==='fbar'&&b==='fix'){const y=e||106.5;s+=L([-a,y],[a,y],3,COL.steel)+st([-a,0],[-a,y],3)+st([a,0],[a,y],3)};
     }else{
       if(k==='bar'){const r=a||9,q=b==='back'?add(add(o.s,o.f,-5),o.u,2):b==='hip'?add(o.h,o.f,9):b==='low'?add(add(o.h,o.f,-9),o.u,5):g;s+=plate(q,r)}
@@ -492,7 +493,7 @@ function props(c,o,z){   // z: 0 behind the figure, 1 in front of the body and b
       else if(k==='dbv')s+=[1,0].map(e=>L([0,g[1]-5],[0,g[1]+5],2+e*2.4,e?COL.ink:COL.steel)+[-6,6].map(y=>L([-3.5,g[1]+y],[3.5,g[1]+y],4+e*2.4,e?COL.ink:COL.steelD)).join('')).join('');
       else if(k==='dbn')s+=dumb(g,(()=>{const v=[A.w[0]-A.e[0],A.w[1]-A.e[1]];return a?0:Math.atan2(v[0],-v[1])/R+90})(),1.1);
       else if(k==='kb')s+=(()=>{const v=a?[0,-1]:[g[0]-o.s[0],g[1]-o.s[1]],l=Math.hypot(...v),q=add(g,[v[0]/l,v[1]/l],7);return O(add(g,[v[0]/l,v[1]/l],2),3.4,'none',` stroke="${COL.steel}" stroke-width="1.8"`)+ball(q,5,COL.steelD)})();
-      else if(k==='fbar'&&b!=='fix'&&d!=='front')s+=fbar(a,b,d==='back'?o.s[1]+1:g[1]);
+      else if(k==='fbar'&&b!=='fix'&&d!=='front'&&!(d==='back'&&c.v==='front'))s+=fbar(a,b,d==='back'?o.s[1]+1:g[1]);
       else if(k==='handle')s+=two(q=>ball(q,2.6,COL.steel)).join('');
       else if(k==='handle1')s+=ball(g,2.6,COL.steel);
       else if(k==='rope')s+=L(g,add(g,[1,-6]),2.4,'#c9a46a')+ball(add(g,[1,-6]),1.8,'#c9a46a');

@@ -4,7 +4,7 @@
    thumb = [key pose, centre x, width, height] for the small picture. */
 const D=[0,1,2,3,4],U=[4,3,2,1,0];
 const REP={
- 'Back Squat':{fade:3,fam:'Squat and leg press',h:108,t:[[900,0],[2000,...D],[700,4],[1300,...U]],v:[['squatBack','','Side',-4],['squatBack','back','Back',0]],thumb:[4,-3,80,78]},
+ 'Back Squat':{fade:3,fam:'Squat and leg press',h:108,t:[[900,0],[2000,...D],[700,4],[1300,...U]],v:[['squatBack','','Side',-4],['squatBack','front','Front',0]],thumb:[4,-3,80,78]},
  'Front Squat':{fade:3,fam:'Squat and leg press',h:108,t:[[900,0],[2000,...D],[700,4],[1300,...U]],v:[['squatFront','','Side',-4],['squatFront','front','Front',0]],thumb:[4,-3,80,78]},
  'Goblet Squat':{fade:3,fam:'Squat and leg press',h:108,t:[[900,0],[2000,...D],[700,4],[1300,...U]],v:[['squatGoblet','','Side',-4],['squatGoblet','front','Front',0]],thumb:[4,-3,80,78]},
  'Leg Press':{fam:'Squat and leg press',h:86,t:[[900,0],[1800,0,1],[700,1],[1300,1,0]],v:[['legpress','','Side',5],['map','front','Muscles',0]],thumb:[1,4,94,78]},

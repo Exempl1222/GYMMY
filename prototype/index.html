@@ -89,7 +89,7 @@ function sheet(){
   <details><summary>Your history</summary><p class="sm">Personal best and recent sets, as the app shows today.</p></details>`;
   last=-1;paint();
 }
-const th=n=>{const e=G.find(x=>x.name===n);if(!e){const x={id:'x',name:n};return M.thumb(x)}const v=REP[n].v[0],b={};e.phases.forEach(p=>Object.entries(p.muscles).forEach(([m,q])=>b[m]=Math.max(b[m]||0,q.level)));const[q,...z]=REP[n].thumb||[M.C[v[0]].f.length-1,-7,66,66];return M.framed(v[0],M.C[v[0]].f[q],{lv:b},undefined,z,'')};
+const th=n=>{const e=G.find(x=>x.name===n);if(!e){const x={id:'x',name:n};return M.thumb(x)}const v=REP[n].v[0],b={};e.phases.forEach(p=>top(p).forEach(([m,q])=>{if(q.level>1)b[m]=Math.max(b[m]||0,q.level)}));/* same muscles the animation lights up */const[q,...z]=REP[n].thumb||[M.C[v[0]].f.length-1,-7,66,66];return M.framed(v[0],M.C[v[0]].f[q],{lv:b},undefined,z,'')};
 const row=(n,x='',c='')=>`<button class="row ${c}" data-o="${n}">${x}${th(n)}<div><b>${n}</b><span class="sm">${mus(n)}</span></div></button>`;
 const shots=()=>$('#shots').innerHTML=[
  ['Exercises list',`${row('Back Squat')}${row('Deadlift')}${row('Lat Pulldown')}`,'The picture replaces the plain row. The line under the name shows the main muscles instead of repeating the group you already filtered by.'],
