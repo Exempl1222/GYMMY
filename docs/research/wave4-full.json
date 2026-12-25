@@ -112,11 +112,7 @@
      "feel": "Explosive jump through the whole foot.",
      "breath": "hold",
      "muscles": {
-      "quads": {
-       "level": 3,
-       "action": "shortening"
-      },
-      "glutes": {
+      "traps": {
        "level": 3,
        "action": "shortening"
       },
@@ -124,7 +120,11 @@
        "level": 3,
        "action": "shortening"
       },
-      "traps": {
+      "quads": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "glutes": {
        "level": 3,
        "action": "shortening"
       },
@@ -844,7 +844,7 @@
     },
     {
      "wrong": "No knee re-bend past the knees",
-     "fix": "Let the knees travel back under the bar before driving.",
+     "fix": "Let the knees slide forward under the bar before driving.",
      "why": "All 12 elite lifters re-bent; top lifters re-bent more than sub-elite (12 v 8 deg).",
      "sources": [
       "gou00",
@@ -907,6 +907,14 @@
      "default": "Draw the full squat catch.",
      "sources": [
       "acesn",
+      "liu"
+     ]
+    },
+    {
+     "topic": "Lower back",
+     "positions": "The lower back holds hard through the pull, as in the clean. Only five muscles fit, and the snatch also needs the shoulders overhead.",
+     "default": "Show front shoulders; the \"back held still\" cue covers the lower back.",
+     "sources": [
       "liu"
      ]
     }
@@ -1516,7 +1524,7 @@
    "phases": [
     {
      "name": "Press",
-     "do": "Arm straight up; bend right knee, left side out.",
+     "do": "Right arm straight up; right knee bent, left arm and leg out.",
      "feel": "Shoulder packed, wrist straight.",
      "breath": "steady",
      "muscles": {
@@ -1622,7 +1630,7 @@
      "breath": "steady",
      "muscles": {
       "frontdelts": {
-       "level": 2,
+       "level": 3,
        "action": "holding"
       },
       "abs": {
@@ -1892,7 +1900,7 @@
       },
       "glutes": {
        "level": 2,
-       "action": "holding"
+       "action": "shortening"
       },
       "calves": {
        "level": 3,
@@ -1921,15 +1929,15 @@
      "breath": "steady",
      "muscles": {
       "quads": {
-       "level": 1,
-       "action": "holding"
+       "level": 2,
+       "action": "shortening"
       },
       "glutes": {
-       "level": 1,
-       "action": "holding"
+       "level": 2,
+       "action": "shortening"
       },
       "calves": {
-       "level": 2,
+       "level": 3,
        "action": "shortening"
       },
       "hamstrings": {
@@ -2168,11 +2176,11 @@
        "level": 3,
        "action": "holding"
       },
-      "abs": {
+      "obliques": {
        "level": 2,
        "action": "holding"
       },
-      "obliques": {
+      "abs": {
        "level": 2,
        "action": "holding"
       },
@@ -2194,6 +2202,10 @@
      "feel": "Side of hip holds you level.",
      "breath": "steady",
      "muscles": {
+      "glutes": {
+       "level": 3,
+       "action": "holding"
+      },
       "forearms": {
        "level": 3,
        "action": "holding"
@@ -2208,10 +2220,6 @@
       },
       "obliques": {
        "level": 2,
-       "action": "holding"
-      },
-      "glutes": {
-       "level": 3,
        "action": "holding"
       }
      },
@@ -2514,7 +2522,7 @@
      "name": "Kick back",
      "do": "Jump feet back to a plank, then lower your chest.",
      "feel": "Chest and arms work, middle tight.",
-     "breath": "hold",
+     "breath": "in",
      "muscles": {
       "quads": {
        "level": 1,

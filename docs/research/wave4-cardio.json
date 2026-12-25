@@ -496,6 +496,14 @@
      "sources": [
       "ace_cardio"
      ]
+    },
+    {
+     "topic": "How hard the glutes work",
+     "positions": "One study found glute activity rose by 345 percent at 9 degrees. Another found the glutes quiet in level and uphill walking.",
+     "default": "Show them working hard, as an estimate.",
+     "sources": [
+      "franz"
+     ]
     }
    ],
    "sources": [
@@ -853,12 +861,12 @@
        "level": 1,
        "action": "holding"
       },
-      "biceps": {
+      "upperback": {
        "level": 1,
        "action": "holding"
       }
      },
-     "evidence": "Feet strapped and planted all stroke. Catch angles measured: knee 52, thigh to trunk 33, elbow 163 (180 straight).",
+     "evidence": "Feet strapped and planted all stroke. Catch angles measured: knee 52, thigh to trunk 33, elbow 163 (180 straight). Upper back level is reasoned from the shoulder blades drawing back.",
      "sources": [
       "buck",
       "ace_row",
@@ -887,12 +895,12 @@
        "level": 2,
        "action": "holding"
       },
-      "biceps": {
-       "level": 1,
-       "action": "holding"
+      "upperback": {
+       "level": 2,
+       "action": "shortening"
       }
      },
-     "evidence": "Knee extension leads early, trunk extensors with hip extensors through the first 60%, then arms.",
+     "evidence": "Knee extension leads early, trunk extensors with hip extensors through the first 60%, then arms. Upper back level is reasoned from the shoulder blades drawing back.",
      "sources": [
       "legge",
       "ace_row",
@@ -905,6 +913,14 @@
      "feel": "Upper back squeezes.",
      "breath": "out",
      "muscles": {
+      "lats": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "upperback": {
+       "level": 3,
+       "action": "shortening"
+      },
       "quads": {
        "level": 1,
        "action": "holding"
@@ -916,17 +932,9 @@
       "lowback": {
        "level": 2,
        "action": "holding"
-      },
-      "lats": {
-       "level": 3,
-       "action": "shortening"
-      },
-      "biceps": {
-       "level": 3,
-       "action": "shortening"
       }
      },
-     "evidence": "Finish angles measured: knee 164, thigh to trunk 118 upright or 145 with big lean, elbow 68. Trunk flexors brake.",
+     "evidence": "Finish angles measured: knee 164, thigh to trunk 118 upright or 145 with big lean, elbow 68. Trunk flexors brake. Upper back level is reasoned from the shoulder blades drawing back.",
      "sources": [
       "buck",
       "legge"
@@ -954,12 +962,12 @@
        "level": 1,
        "action": "lengthening"
       },
-      "biceps": {
+      "upperback": {
        "level": 1,
        "action": "lengthening"
       }
      },
-     "evidence": "Reverse order; about twice as long as the drive.",
+     "evidence": "Reverse order; about twice as long as the drive. Upper back level is reasoned from the shoulder blades drawing back.",
      "sources": [
       "ace_row",
       "legge"
@@ -970,7 +978,7 @@
     {
      "wrong": "Pulling or leaning before the legs push",
      "fix": "Legs first, then back, then arms.",
-     "why": "Pushing and leaning at once is inefficient and strains the lower back.",
+     "why": "Coaching judgement: the legs are strongest, so they go first.",
      "sources": [
       "ace_row",
       "legge"
@@ -1116,11 +1124,11 @@
   },
   {
    "name": "Elliptical",
-   "setup": "Step on with a pedal low. Stand tall, feet flat, hold handles lightly.",
+   "setup": "Step on with a pedal low. Stand tall, whole foot on each pedal, hold handles lightly.",
    "phases": [
     {
      "name": "Front",
-     "do": "Keep feet flat and chest up.",
+     "do": "Whole foot on the pedal, chest up.",
      "feel": "Seat and thigh take weight.",
      "breath": "steady",
      "muscles": {
@@ -1262,7 +1270,7 @@
     },
     {
      "wrong": "Knees rolling in",
-     "fix": "Keep knees over toes; keep feet flat.",
+     "fix": "Keep knees over toes.",
      "why": "Coaching judgement.",
      "sources": [],
      "basis": "coaching judgement"
@@ -1627,7 +1635,7 @@
        "action": "holding"
       }
      },
-     "evidence": "Both feet planted. Measured knee bend about 49 and ankle about 35 degrees dorsiflexion in landing.",
+     "evidence": "Both feet planted. Measured knee bend about 49 and ankle about 35 degrees dorsiflexion in landing. Balls of the feet is coaching judgement; ACE says land softly on your feet.",
      "sources": [
       "mul",
       "lin",
@@ -1727,9 +1735,8 @@
        "action": "holding"
       }
      },
-     "evidence": "Both feet still in the air, coming down as the rope goes up overhead. Wrist turning is coaching guidance.",
+     "evidence": "Both feet still in the air, coming down as the rope goes up overhead. Wrist turning is coaching guidance. Turning from the wrists is coaching judgement; ACE says arms close to the body, elbows slightly bent.",
      "sources": [
-      "ace_jr",
       "mul"
      ]
     }
@@ -1738,7 +1745,7 @@
     {
      "wrong": "Swinging the rope with whole arms",
      "fix": "Keep elbows near your sides and turn the wrists.",
-     "why": "Keeps the rope arc smooth.",
+     "why": "Coaching judgement. ACE keeps the arms close to the body.",
      "sources": [
       "ace_jr"
      ]
@@ -1962,7 +1969,7 @@
     },
     {
      "name": "Recovery",
-     "do": "Lift the elbow out and swing forward, breathe.",
+     "do": "Lift the elbow out first, swing the arm forward, breathe.",
      "feel": "Arm relaxed, body rolls.",
      "breath": "in",
      "muscles": {
@@ -2022,7 +2029,7 @@
      ]
     }
    ],
-   "safety": "Learn with a teacher; never swim alone or out of your depth. Stop for shoulder pain. Pregnant: swimming is often advised, but guidance also says avoid lying face down from mid pregnancy, so ask your doctor.",
+   "safety": "Learn with a teacher; never swim alone or out of your depth. Stop for shoulder pain. Pregnant: swimming is usually a good option if you are cleared to exercise. Check with your doctor first.",
    "build": [
     {
      "text": "Short arms or tight shoulders: roll more so the arm clears the water without strain.",
@@ -2058,8 +2065,8 @@
     },
     {
      "topic": "Swimming in pregnancy",
-     "positions": "One review calls swimming a helpful non-weight-bearing option, and in its lifting section says avoid prone exercise from the second trimester.",
-     "default": "Say both, ask a doctor.",
+     "positions": "The review says aerobic exercise can be safe for people cleared to exercise and that swimming may help keep them active. Its advice to avoid lying face down from the second trimester is in the section on resistance training.",
+     "default": "Usually a good option once cleared; ask a doctor.",
      "sources": [
       "preg"
      ]
@@ -2363,6 +2370,15 @@
      "sources": [
       "ace_wave",
       "mar"
+     ]
+    },
+    {
+     "topic": "Palms in or down",
+     "positions": "The study used a neutral grip, palms facing in. ACE teaches this wave with palms down.",
+     "default": "Palms facing in.",
+     "sources": [
+      "mar",
+      "ace_wave"
      ]
     }
    ],

@@ -222,3 +222,17 @@ test('rower: legs, then back, then arms, and the handle clears the knees',()=>al
 test('get-up: the loaded arm stays straight and upright all the way, and the hand on the floor does not move',()=>all('tgu',o=>{assert.ok(Math.abs(o.A.w[0]-o.sj[0])<3&&o.A.w[1]-o.sj[1]>28)}));
 test('jump rope: feet are off the ground as the rope passes under them',()=>{const c=M.C.rope;for(let i=0;i<=80;i++){const p=M.along(c,c.f.map((_,j)=>j),i/80),o=M.solve(c,p);if(Math.cos(p.r*Math.PI/180)>.97)assert.ok(o.P.t[1]>5,`rope under a foot at ${o.P.t[1].toFixed(1)}`)}});
 test('long lifts keep to seven steps',()=>{const{REP}=REP4();for(const n in REP)assert.ok(REP[n].t.length<=7,n)});
+/* wave 4: faults the first review found that no test caught */
+test('clean, thruster: elbows up in the front rack, arms locked at the top of the press',()=>both(()=>{for(const[id,i]of[['clean',20],['clean',23],['thruster',0],['thruster',6]]){const o=M.solve(M.C[id],M.C[id].f[i]);assert.ok(o.sj[1]-o.A.e[1]<7&&o.A.e[0]-o.sj[0]>11,`${id} ${i} elbow ${(o.A.e[0]-o.sj[0]).toFixed(1)} forward, ${(o.sj[1]-o.A.e[1]).toFixed(1)} below`)}
+  const t=M.solve(M.C.thruster,M.C.thruster.f[18]);assert.ok(t.A.bend<25,'top '+t.A.bend)}));
+test('snatch: the bar stays close and never swings out past where it started',()=>{const c=M.C.snatch,x=c.f.slice(0,26).map(p=>M.solve(c,p).A.g[0]);assert.ok(Math.max(...x)<x[0]+.7,`bar at ${Math.max(...x).toFixed(1)}, started ${x[0].toFixed(1)}`)});
+test('mountain climbers and burpees: the knees stay off the floor',()=>{for(const id of['climber','burpee'])all(id,o=>assert.ok(Math.min(o.P.k[1],o.Q.k[1])>6,`${id} knee ${Math.min(o.P.k[1],o.Q.k[1]).toFixed(1)}`))});
+test('from below or in front, a folded thigh is drawn on both sides alike',()=>{const c=M.C.climber,n=c.f.map((_,j)=>j),draw=k=>M.figure(c,M.along(c,n,k),undefined,'chest').split('<path').length;for(let i=0;i<12;i++)assert.equal(draw(i/24),draw(i/24+.5),`step ${i}`)});
+test('hangs clear the floor',()=>{for(const id of['legraise','kneeraise'])all(id,o=>assert.ok(o.P.t[1]>2.5,`${id} toes at ${o.P.t[1].toFixed(1)}`))});
+test('hanging leg raise: legs first, then the pelvis',()=>{const f=M.C.legraise.f;assert.ok(f[4].t>-6&&f[4].L[0]>45);assert.ok(f[8].t<-35)});
+test('push-off: the back leg nearly straightens and passes behind the hips',()=>{const at=(id,k)=>{const c=M.C[id],o=M.solve(c,M.along(c,c.f.map((_,j)=>j),k));return[kneeOf(o.h,o.P),o.P.k[0]-o.h[0]]};for(const[id,k]of[['run',.33],['incline',.45]]){const[b,x]=at(id,k);assert.ok(b<30&&b>3&&x<-1,`${id} knee ${b.toFixed(0)}, thigh ${x.toFixed(1)}`)}});
+test('swimming: elbow above the hand in the air, arm long past the hip, no crossing over, all of it inside the picture',()=>{const c=M.C.swim,n=c.f.map((_,j)=>j),at=k=>M.solve(c,M.along(c,n,k));
+  for(const k of[.74,.78,.82,.86,.9])assert.ok(at(k).A.e[1]>at(k).A.w[1]+5,`recovery ${k}`);const p=at(.655);assert.ok(p.A.bend<30&&p.A.w[0]<p.h[0]+1,`push ends at ${p.A.w[0].toFixed(1)}, bend ${p.A.bend.toFixed(0)}`);
+  for(let i=0;i<40;i++)assert.ok(at(i/40).A.wz>5,`hand crosses over at ${i/40}`);
+  const w=122,cx=-6;for(let i=0;i<40;i++){const d=M.mate(M.along(c,n,i/40),'spine',1);for(const q of[d.A.H,d.B.H,d.hd])assert.ok(Math.abs(q[1]-58)<w/2-4&&Math.abs(q[0])<40,`${q}`)}assert.equal(cx,-6)});
+test('what the hands hold is drawn from both sides',()=>{for(const id of['pallof','woodchop','sled','battle','elliptical','row','rope'])assert.ok((M.C[id].p||[]).length&&(M.C[id].p2||[]).length,id)});

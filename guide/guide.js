@@ -21107,7 +21107,7 @@ const GUIDE=[
       "level": 1,
       "action": "holding"
      },
-     "biceps": {
+     "upperback": {
       "level": 1,
       "action": "holding"
      }
@@ -21140,9 +21140,9 @@ const GUIDE=[
       "level": 2,
       "action": "holding"
      },
-     "biceps": {
-      "level": 1,
-      "action": "holding"
+     "upperback": {
+      "level": 2,
+      "action": "shortening"
      }
     },
     "sources": [
@@ -21157,6 +21157,14 @@ const GUIDE=[
     "feel": "Upper back squeezes.",
     "breath": "out",
     "muscles": {
+     "lats": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "upperback": {
+      "level": 3,
+      "action": "shortening"
+     },
      "quads": {
       "level": 1,
       "action": "holding"
@@ -21168,14 +21176,6 @@ const GUIDE=[
      "lowback": {
       "level": 2,
       "action": "holding"
-     },
-     "lats": {
-      "level": 3,
-      "action": "shortening"
-     },
-     "biceps": {
-      "level": 3,
-      "action": "shortening"
      }
     },
     "sources": [
@@ -21205,7 +21205,7 @@ const GUIDE=[
       "level": 1,
       "action": "lengthening"
      },
-     "biceps": {
+     "upperback": {
       "level": 1,
       "action": "lengthening"
      }
@@ -21220,7 +21220,7 @@ const GUIDE=[
    {
     "wrong": "Pulling or leaning before the legs push",
     "fix": "Legs first, then back, then arms.",
-    "why": "Pushing and leaning at once is inefficient and strains the lower back.",
+    "why": "Coaching judgement: the legs are strongest, so they go first.",
     "sources": [
      "ace_row",
      "legge"
@@ -21296,7 +21296,7 @@ const GUIDE=[
  },
  {
   "name": "Elliptical",
-  "setup": "Step on with a pedal low. Stand tall, feet flat, hold handles lightly.",
+  "setup": "Step on with a pedal low. Stand tall, whole foot on each pedal, hold handles lightly.",
   "safety": "Get on and off with the pedals stopped and hold the fixed handles. Do not step off while pedals move. Pregnant, recently gave birth or heart condition: check with your doctor first.",
   "build": [
    {
@@ -21311,7 +21311,7 @@ const GUIDE=[
   "phases": [
    {
     "name": "Front",
-    "do": "Keep feet flat and chest up.",
+    "do": "Whole foot on the pedal, chest up.",
     "feel": "Seat and thigh take weight.",
     "breath": "steady",
     "muscles": {
@@ -21449,7 +21449,7 @@ const GUIDE=[
    },
    {
     "wrong": "Knees rolling in",
-    "fix": "Keep knees over toes; keep feet flat.",
+    "fix": "Keep knees over toes.",
     "why": "Coaching judgement.",
     "sources": [],
     "basis": "coaching judgement"
@@ -21833,7 +21833,6 @@ const GUIDE=[
      }
     },
     "sources": [
-     "ace_jr",
      "mul"
     ]
    }
@@ -21842,7 +21841,7 @@ const GUIDE=[
    {
     "wrong": "Swinging the rope with whole arms",
     "fix": "Keep elbows near your sides and turn the wrists.",
-    "why": "Keeps the rope arc smooth.",
+    "why": "Coaching judgement. ACE keeps the arms close to the body.",
     "sources": [
      "ace_jr"
     ]
@@ -21902,7 +21901,7 @@ const GUIDE=[
  {
   "name": "Swimming",
   "setup": "Front crawl. Float flat, face down, eyes down. Swim where someone can see you.",
-  "safety": "Learn with a teacher; never swim alone or out of your depth. Stop for shoulder pain. Pregnant: swimming is often advised, but guidance also says avoid lying face down from mid pregnancy, so ask your doctor.",
+  "safety": "Learn with a teacher; never swim alone or out of your depth. Stop for shoulder pain. Pregnant: swimming is usually a good option if you are cleared to exercise. Check with your doctor first.",
   "build": [
    {
     "text": "Short arms or tight shoulders: roll more so the arm clears the water without strain.",
@@ -22008,7 +22007,7 @@ const GUIDE=[
    },
    {
     "name": "Recovery",
-    "do": "Lift the elbow out and swing forward, breathe.",
+    "do": "Lift the elbow out first, swing the arm forward, breathe.",
     "feel": "Arm relaxed, body rolls.",
     "breath": "in",
     "muscles": {
@@ -22321,7 +22320,7 @@ const GUIDE=[
  },
  {
   "name": "Plank",
-  "setup": "Lie face down, elbows under shoulders, forearms on the floor, feet about hip width.",
+  "setup": "Prop yourself on your forearms, elbows under shoulders, knees down, feet about hip width.",
   "safety": "Stop if your lower back hurts. Knees down makes it easier. If pregnant, check with your doctor; from the second trimester avoid face-down exercise.",
   "build": [
    {
@@ -22336,7 +22335,7 @@ const GUIDE=[
   "phases": [
    {
     "name": "Set up",
-    "do": "Set elbows under shoulders, straighten legs, tighten middle.",
+    "do": "Elbows under shoulders, knees down, tighten your middle.",
     "feel": "Forearms pressing the floor.",
     "breath": "in",
     "muscles": {
@@ -22367,7 +22366,7 @@ const GUIDE=[
    },
    {
     "name": "Lift",
-    "do": "Raise hips and chest together into one straight line.",
+    "do": "Lift knees and hips into one straight line.",
     "feel": "Stomach switches on to stop sagging.",
     "breath": "out",
     "muscles": {
@@ -22943,7 +22942,7 @@ const GUIDE=[
    },
    {
     "name": "Squeeze",
-    "do": "Pause curled, elbows pointing towards thighs.",
+    "do": "Pause curled, ribs close to your hips.",
     "feel": "Stomach tight and short.",
     "breath": "hold",
     "muscles": {
@@ -23453,7 +23452,7 @@ const GUIDE=[
  },
  {
   "name": "Ab Wheel Rollout",
-  "setup": "Kneel on a pad, wheel under shoulders, arms straight.",
+  "setup": "Kneel on a pad, wheel just in front of your shoulders, arms straight.",
   "safety": "Stop with back or shoulder pain. Roll towards a wall to limit distance. If pregnant, check with your doctor; from the second trimester avoid face-down exercise.",
   "build": [
    {
@@ -23564,7 +23563,7 @@ const GUIDE=[
    },
    {
     "name": "Pull back",
-    "do": "Pull the wheel back under your shoulders.",
+    "do": "Pull the wheel back to just in front of your shoulders.",
     "feel": "Abs and sides of back pulling.",
     "breath": "out",
     "muscles": {
@@ -23658,6 +23657,10 @@ const GUIDE=[
    {
     "text": "Long legs: heels down makes balance easier.",
     "basis": "reasoned"
+   },
+   {
+    "text": "New to this? Sit upright first. Leaning back makes it harder.",
+    "basis": "ACE teaches it upright first"
    }
   ],
   "phases": [
@@ -24579,7 +24582,7 @@ const GUIDE=[
    },
    {
     "wrong": "Too hard too soon",
-    "fix": "Kneel or move closer to the stack.",
+    "fix": "Kneel or use less weight.",
     "why": "Standing was harder than kneeling to control (12 people).",
     "sources": [
      "pallof"
@@ -24614,22 +24617,22 @@ const GUIDE=[
  },
  {
   "name": "Cable Woodchop",
-  "setup": "Stand side-on to a high cable, feet wide, both hands on handle.",
+  "setup": "Stand side-on to a high cable, feet wide, both hands on the handle. Train both sides.",
   "safety": "Learn it light. Stop with back pain; skip if told not to twist.",
   "build": [
    {
-    "text": "Tall or short: set the pulley just above your shoulder.",
+    "text": "Tall or short: set the pulley above your head.",
     "basis": "reasoned"
    },
    {
-    "text": "Stiff hips: let the back foot pivot.",
+    "text": "Stiff hips: let your hips and back foot turn a little with you.",
     "basis": "ACE guide"
    }
   ],
   "phases": [
    {
     "name": "Start",
-    "do": "Turn towards the cable, arms long, weight on near leg.",
+    "do": "Turn your chest towards the cable, arms long.",
     "feel": "Stretch across the waist.",
     "breath": "in",
     "muscles": {
@@ -24756,8 +24759,8 @@ const GUIDE=[
   "mistakes": [
    {
     "wrong": "Only arms move",
-    "fix": "Turn hips and ribs with the hands.",
-    "why": "The full chop includes hip and torso turning.",
+    "fix": "Turn your ribs with your hands.",
+    "why": "The waist does the turning, not the arms.",
     "sources": [
      "achop"
     ]
@@ -24774,7 +24777,7 @@ const GUIDE=[
    {
     "wrong": "Too heavy to control",
     "fix": "Use a load you can return slowly.",
-    "why": "Cable chop power dropped with fatigue at heavier loads (23 men).",
+    "why": "Power fell during a set of 20 reps at the load that gave the most power (23 men).",
     "sources": [
      "zem"
     ]
@@ -25113,11 +25116,7 @@ const GUIDE=[
     "feel": "Explosive jump through the whole foot.",
     "breath": "hold",
     "muscles": {
-     "quads": {
-      "level": 3,
-      "action": "shortening"
-     },
-     "glutes": {
+     "traps": {
       "level": 3,
       "action": "shortening"
      },
@@ -25125,7 +25124,11 @@ const GUIDE=[
       "level": 3,
       "action": "shortening"
      },
-     "traps": {
+     "quads": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "glutes": {
       "level": 3,
       "action": "shortening"
      },
@@ -25626,7 +25629,7 @@ const GUIDE=[
    },
    {
     "wrong": "No knee re-bend past the knees",
-    "fix": "Let the knees travel back under the bar before driving.",
+    "fix": "Let the knees slide forward under the bar before driving.",
     "why": "All 12 elite lifters re-bent; top lifters re-bent more than sub-elite (12 v 8 deg).",
     "sources": [
      "gou00",
@@ -26009,7 +26012,7 @@ const GUIDE=[
   "phases": [
    {
     "name": "Press",
-    "do": "Arm straight up; bend right knee, left side out.",
+    "do": "Right arm straight up; right knee bent, left arm and leg out.",
     "feel": "Shoulder packed, wrist straight.",
     "breath": "steady",
     "muscles": {
@@ -26112,7 +26115,7 @@ const GUIDE=[
     "breath": "steady",
     "muscles": {
      "frontdelts": {
-      "level": 2,
+      "level": 3,
       "action": "holding"
      },
      "abs": {
@@ -26324,7 +26327,7 @@ const GUIDE=[
      },
      "glutes": {
       "level": 2,
-      "action": "holding"
+      "action": "shortening"
      },
      "calves": {
       "level": 3,
@@ -26352,15 +26355,15 @@ const GUIDE=[
     "breath": "steady",
     "muscles": {
      "quads": {
-      "level": 1,
-      "action": "holding"
+      "level": 2,
+      "action": "shortening"
      },
      "glutes": {
-      "level": 1,
-      "action": "holding"
+      "level": 2,
+      "action": "shortening"
      },
      "calves": {
-      "level": 2,
+      "level": 3,
       "action": "shortening"
      },
      "hamstrings": {
@@ -26527,11 +26530,11 @@ const GUIDE=[
       "level": 3,
       "action": "holding"
      },
-     "abs": {
+     "obliques": {
       "level": 2,
       "action": "holding"
      },
-     "obliques": {
+     "abs": {
       "level": 2,
       "action": "holding"
      },
@@ -26552,6 +26555,10 @@ const GUIDE=[
     "feel": "Side of hip holds you level.",
     "breath": "steady",
     "muscles": {
+     "glutes": {
+      "level": 3,
+      "action": "holding"
+     },
      "forearms": {
       "level": 3,
       "action": "holding"
@@ -26566,10 +26573,6 @@ const GUIDE=[
      },
      "obliques": {
       "level": 2,
-      "action": "holding"
-     },
-     "glutes": {
-      "level": 3,
       "action": "holding"
      }
     },
@@ -26782,7 +26785,7 @@ const GUIDE=[
     "name": "Kick back",
     "do": "Jump feet back to a plank, then lower your chest.",
     "feel": "Chest and arms work, middle tight.",
-    "breath": "hold",
+    "breath": "in",
     "muscles": {
      "quads": {
       "level": 1,

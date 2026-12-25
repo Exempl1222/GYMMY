@@ -2,11 +2,11 @@
  "exercises": [
   {
    "name": "Plank",
-   "setup": "Lie face down, elbows under shoulders, forearms on the floor, feet about hip width.",
+   "setup": "Prop yourself on your forearms, elbows under shoulders, knees down, feet about hip width.",
    "phases": [
     {
      "name": "Set up",
-     "do": "Set elbows under shoulders, straighten legs, tighten middle.",
+     "do": "Elbows under shoulders, knees down, tighten your middle.",
      "feel": "Forearms pressing the floor.",
      "breath": "in",
      "muscles": {
@@ -38,7 +38,7 @@
     },
     {
      "name": "Lift",
-     "do": "Raise hips and chest together into one straight line.",
+     "do": "Lift knees and hips into one straight line.",
      "feel": "Stomach switches on to stop sagging.",
      "breath": "out",
      "muscles": {
@@ -202,6 +202,14 @@
      "default": "Keep shoulders over elbows and relaxed; teach the pelvic tuck, not a blade position.",
      "sources": [
       "cortell",
+      "aplank"
+     ]
+    },
+    {
+     "topic": "Lowering: knees first or all at once",
+     "positions": "ACE lowers the whole body at once with straight knees. Knees first is easier on the lower back and is coaching judgement.",
+     "default": "Knees first.",
+     "sources": [
       "aplank"
      ]
     }
@@ -752,7 +760,7 @@
     },
     {
      "name": "Squeeze",
-     "do": "Pause curled, elbows pointing towards thighs.",
+     "do": "Pause curled, ribs close to your hips.",
      "feel": "Stomach tight and short.",
      "breath": "hold",
      "muscles": {
@@ -1384,7 +1392,7 @@
   },
   {
    "name": "Ab Wheel Rollout",
-   "setup": "Kneel on a pad, wheel under shoulders, arms straight.",
+   "setup": "Kneel on a pad, wheel just in front of your shoulders, arms straight.",
    "phases": [
     {
      "name": "Start",
@@ -1487,7 +1495,7 @@
     },
     {
      "name": "Pull back",
-     "do": "Pull the wheel back under your shoulders.",
+     "do": "Pull the wheel back to just in front of your shoulders.",
      "feel": "Abs and sides of back pulling.",
      "breath": "out",
      "muscles": {
@@ -1786,6 +1794,10 @@
     {
      "text": "Long legs: heels down makes balance easier.",
      "basis": "reasoned"
+    },
+    {
+     "text": "New to this? Sit upright first. Leaning back makes it harder.",
+     "basis": "ACE teaches it upright first"
     }
    ],
    "motion": [
@@ -2071,6 +2083,14 @@
       "childs",
       "sbs"
      ]
+    },
+    {
+     "topic": "Feet held or free",
+     "positions": "One study found the highest abdominal activity with the feet held, but hip and thigh muscle work rose as well.",
+     "default": "Feet free.",
+     "sources": [
+      "burden"
+     ]
     }
    ],
    "sources": [
@@ -2347,11 +2367,11 @@
     }
    ],
    "motion": [
-    "Loop: Twist left, Switch, Twist right, Switch, back to Twist left. Lift is entry only.",
+    "Loop: Right knee, Switch, Left knee, Switch, back to Right knee. Lift is entry only.",
     "Lift: on back, hips 90, knees 90, spine bent (flexed) with shoulder blades just off.",
-    "Twist left: right hip flexes past 90, left leg nearly straight, low; spine flexed and twisted left (about 30 to 45 degrees, estimate).",
+    "Right knee: right hip flexes past 90, left leg nearly straight, low; spine flexed and twisted right, left elbow towards right knee (about 30 to 45 degrees, estimate).",
     "Switch: legs pass at 90, twist returns to zero, spine stays flexed.",
-    "Twist right: mirror of Twist left."
+    "Left knee: mirror of Right knee."
    ],
    "views": {
     "best": "side: shows leg extension height and lower back contact.",
@@ -2804,7 +2824,7 @@
     },
     {
      "wrong": "Too hard too soon",
-     "fix": "Kneel or move closer to the stack.",
+     "fix": "Kneel or use less weight.",
      "why": "Standing was harder than kneeling to control (12 people).",
      "sources": [
       "pallof"
@@ -2873,11 +2893,11 @@
   },
   {
    "name": "Cable Woodchop",
-   "setup": "Stand side-on to a high cable, feet wide, both hands on handle.",
+   "setup": "Stand side-on to a high cable, feet wide, both hands on the handle. Train both sides.",
    "phases": [
     {
      "name": "Start",
-     "do": "Turn towards the cable, arms long, weight on near leg.",
+     "do": "Turn your chest towards the cable, arms long.",
      "feel": "Stretch across the waist.",
      "breath": "in",
      "muscles": {
@@ -3008,8 +3028,8 @@
    "mistakes": [
     {
      "wrong": "Only arms move",
-     "fix": "Turn hips and ribs with the hands.",
-     "why": "The full chop includes hip and torso turning.",
+     "fix": "Turn your ribs with your hands.",
+     "why": "The waist does the turning, not the arms.",
      "sources": [
       "achop"
      ]
@@ -3026,7 +3046,7 @@
     {
      "wrong": "Too heavy to control",
      "fix": "Use a load you can return slowly.",
-     "why": "Cable chop power dropped with fatigue at heavier loads (23 men).",
+     "why": "Power fell during a set of 20 reps at the load that gave the most power (23 men).",
      "sources": [
       "zem"
      ]
@@ -3035,11 +3055,11 @@
    "safety": "Learn it light. Stop with back pain; skip if told not to twist.",
    "build": [
     {
-     "text": "Tall or short: set the pulley just above your shoulder.",
+     "text": "Tall or short: set the pulley above your head.",
      "basis": "reasoned"
     },
     {
-     "text": "Stiff hips: let the back foot pivot.",
+     "text": "Stiff hips: let your hips and back foot turn a little with you.",
      "basis": "ACE guide"
     }
    ],
@@ -3068,6 +3088,14 @@
       "brk",
       "marsh",
       "sbs"
+     ]
+    },
+    {
+     "topic": "Turn the hips or keep them still",
+     "positions": "ACE shifts weight, turns the hips and pivots the back foot. The version drawn keeps the feet planted so the waist does the turning.",
+     "default": "Feet planted, ribs turn. Letting the hips follow a little is fine.",
+     "sources": [
+      "achop"
      ]
     }
    ],

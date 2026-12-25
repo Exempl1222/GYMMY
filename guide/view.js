@@ -36,7 +36,7 @@ function mount(root,n,o={}){
     r.v.forEach((v,j)=>figs[j].innerHTML=v[0]==='map'?M.framed('stand',M.C.stand.f[0],{lv,pump:pump(e,i,k)},v[1],[0,88,124],''):M.framed(v[0],pose(v[0],r,i,k,lock>=0),{lv,lv2},v[1]||undefined,[v[3],(r.w||94)*(v[4]||1),(r.h+8)*(v[4]||1),v[5]],''));
     ph.forEach((b,j)=>b.firstChild.style.width=j===i?k*100+'%':0);
     if(i!==last){last=i;if(fl)fl.textContent=e.phases[i].feel;ph.forEach((b,j)=>{b.classList.toggle('on',j===i);b.classList.toggle('lock',j===lock);b.setAttribute('aria-pressed',j===lock);j===i?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
-      now.innerHTML=(r.alt?'<span class="sr-only">Right side: </span>':'')+litSet(e).map(m=>`<span data-m="${m}"><i></i>${M.NAMES[m]}<small>${ACT[(e.phases[i].muscles[m]||{}).action]||'Low'}</small><u class="sr-only">, ${['resting','light','medium','hard'][(e.phases[i].muscles[m]||{level:0}).level]} effort</u></span>`).join('')}
+      now.innerHTML=litSet(e).map(m=>`<span data-m="${m}"><i></i>${M.NAMES[m]}<small>${ACT[(e.phases[i].muscles[m]||{}).action]||'Low'}</small><u class="sr-only">, ${['resting','light','medium','hard'][(e.phases[i].muscles[m]||{level:0}).level]} effort${r.alt?', right side':''}</u></span>`).join('')}
     now.querySelectorAll('[data-m]').forEach(s=>{const v=lv[s.dataset.m];const q=Math.round(v)*33.4;s.firstChild.style.background=`linear-gradient(to top,${M.heat(Math.max(1,v))} ${q}%,#39435a ${q}%)`})};
   el.onclick=ev=>{const b=ev.target.closest('[data-gd]');if(!b)return;const d=b.dataset.gd;
     if(d==='play'){on=!on;b.textContent=on?'❚❚':'▶';b.setAttribute('aria-label',on?'Pause':'Play')}
