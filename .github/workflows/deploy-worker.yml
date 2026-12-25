@@ -28,7 +28,7 @@ jobs:
         with:
           node-version: 22
       - name: Test the API
-        run: node --test worker/test/handle.test.js
+        run: node --test worker/test/handle.test.js worker/test/push.test.js
       - name: Check secrets
         id: chk
         run: |

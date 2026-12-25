@@ -4,8 +4,10 @@
 //   2) self-signup: POST /register with the owner's GYMMY_INVITE code. The app makes the key; only its SHA-256 hash is stored.
 // Nobody without a valid key can read or write anything. Each name only ever sees its own rows.
 
+import { validSub, vapidKey } from './push.js';
+
 const ID = /^(settings|active|[thc]_[A-Za-z0-9_-]{1,64})$/;
-const MAX_BODY = 900_000, MAX_DOC = 60_000, MAX_OPS = 100, MAX_USERS = 20, MAX_SUGGESTIONS = 200;
+const MAX_BODY = 900_000, MAX_DOC = 60_000, MAX_OPS = 100, MAX_USERS = 20, MAX_SUGGESTIONS = 200, MAX_REST = 3_600_000;
 
 const cors = (h = {}) => ({
   'Access-Control-Allow-Origin': '*', // safe: auth is a bearer key, never a cookie
@@ -89,6 +91,22 @@ async function suggest(request, env, user, now) {
   return json({ ok: true });
 }
 
+// Lock-screen alert: "push this phone in `wait` ms", or 0 to cancel. The waiting happens in rest.js.
+async function rest(request, env, user) {
+  const text = await request.text();
+  if (text.length > 5000) return json({ error: 'too_big' }, 413);
+  let b;
+  try { b = JSON.parse(text); } catch { return json({ error: 'bad_json' }, 400); }
+  if (!b || !validSub(b.sub) || !Number.isFinite(b.wait) || b.wait < 0 || b.wait > MAX_REST || !Number.isSafeInteger(b.seq)) return json({ error: 'bad_rest' }, 400);
+  const { endpoint, keys } = b.sub;
+  const clock = env.REST.get(env.REST.idFromName(user + '|' + endpoint));
+  const r = await clock.fetch('https://rest/', {
+    method: 'POST',
+    body: JSON.stringify({ seq: b.seq, wait: b.wait, label: String(b.label || '').slice(0, 200), sub: { endpoint, keys: { p256dh: keys.p256dh, auth: keys.auth } }, contact: new URL(request.url).origin }),
+  });
+  return json(await r.json(), r.status);
+}
+
 export async function handle(request, env, now = Date.now()) {
   if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: cors() });
   const path = new URL(request.url).pathname.replace(/\/+$/, '') || '/';
@@ -99,6 +117,9 @@ export async function handle(request, env, now = Date.now()) {
   if (!user) return json({ error: 'bad_key' }, 401);
 
   if (path === '/me' && request.method === 'GET') return json({ name: user });
+
+  if (path === '/pushkey' && request.method === 'GET') return json({ key: (await vapidKey(env.DB)).pub });
+  if (path === '/rest' && request.method === 'POST') return rest(request, env, user);
 
   if (path === '/suggest' && request.method === 'POST') return suggest(request, env, user, now);
 

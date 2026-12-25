@@ -24,3 +24,9 @@ CREATE TABLE IF NOT EXISTS suggestions (
   created INTEGER NOT NULL,   -- ms since 1970
   PRIMARY KEY (user, id)
 );
+
+-- The server's own settings. Holds the push signing key, which the server makes on first use.
+CREATE TABLE IF NOT EXISTS config (
+  key   TEXT PRIMARY KEY,
+  value TEXT NOT NULL
+);

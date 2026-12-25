@@ -8,3 +8,12 @@ workers_dev = true
 binding = "DB"
 database_name = "gymmy"
 database_id = "REPLACE_DB_ID"
+
+# One alarm clock per phone, for lock-screen rest alerts (src/rest.js). Works on the free plan.
+[[durable_objects.bindings]]
+name = "REST"
+class_name = "RestTimer"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["RestTimer"]

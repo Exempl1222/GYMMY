@@ -560,6 +560,50 @@ let wl=null,wlAsk=false;
 async function wake(){try{if(S.active&&!wl&&!wlAsk&&navigator.wakeLock){wlAsk=true;try{wl=await navigator.wakeLock.request('screen');wl.addEventListener('release',()=>{wl=null})}finally{wlAsk=false}if(!S.active)wake()}else if(!S.active&&wl){wl.release();wl=null}}catch(e){}}
 document.addEventListener('visibilitychange',()=>{if(!document.hidden){wake();if(AC)audio()}});
 
+/* ---------- lock-screen alerts ----------
+   A locked phone freezes this page, so the sync server keeps the time too and sends a notification when rest ends.
+   With the app open, the page beeps itself and calls the server off just before the end. */
+const PUSH_KEY='gymmy.push';
+const getPush=()=>{try{const p=JSON.parse(localStorage.getItem(PUSH_KEY));return p&&getCfg()?p:null}catch(e){return null}};
+const setPush=p=>{try{p?localStorage.setItem(PUSH_KEY,JSON.stringify(p)):localStorage.removeItem(PUSH_KEY)}catch(e){}};
+const canPush=()=>'PushManager'in window&&'serviceWorker'in navigator&&'Notification'in window;
+let pushSent='',pushSeq=0,pushRetry=0,pushErr=false;
+async function api(path,body){
+  const c=getCfg(),r=await fetch(c.u.replace(/\/+$/,'')+path,{method:body?'POST':'GET',headers:{Authorization:'Bearer '+c.k,'Content-Type':'application/json'},body:body&&JSON.stringify(body),keepalive:!!body,cache:'no-store'});
+  if(!r.ok)throw new Error('HTTP '+r.status);return r.json();
+}
+const pushRest=(p,wait,label)=>api('/rest',{seq:pushSeq=Math.max(Date.now(),pushSeq+1),wait,label,sub:p.sub});
+function syncPush(){   // runs with the clock: tells the server only when something changed
+  const r=S.active&&S.active.rest;if(r&&r.fired){pushSent='';return}   // went off: leave the server's alert alone
+  const p=getPush();if(!p)return;
+  const left=r?r.end-Date.now():0,want=r&&r.by===p.dev&&left>0&&(document.hidden||left>2500)?r.id+r.end:'';
+  if(want===pushSent||Date.now()<pushRetry)return;
+  const before=pushSent;pushSent=want;
+  pushRest(p,want?left:0,r?r.label:'').then(d=>{pushErr=false;if([403,404,410].includes(d.last)&&getPush()){setPush(null);toast('Lock-screen alerts stopped. Turn them on again in Settings.')}})
+    .catch(()=>{pushErr=true;if(pushSent===want){pushSent=before;pushRetry=Date.now()+3000}});
+}
+async function pushOn(){
+  if(await Notification.requestPermission()!=='granted')throw new Error('Notifications are blocked. Allow them for GYMMY in your phone settings.');
+  let key;try{key=(await api('/pushkey')).key}catch(e){throw new Error('Could not reach the sync server, or it needs updating.')}
+  const reg=await navigator.serviceWorker.ready,old=await reg.pushManager.getSubscription();if(old)await old.unsubscribe();
+  const sub=await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:Uint8Array.from(atob(key.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0))});
+  setPush({dev:uid(),sub:sub.toJSON()});
+}
+async function pushOff(){
+  const p=getPush();if(p)pushRest(p,0,'').catch(()=>{});setPush(null);pushSent='';
+  try{const s=await(await navigator.serviceWorker.ready).pushManager.getSubscription();if(s)await s.unsubscribe()}catch(e){}
+}
+document.addEventListener('visibilitychange',()=>{syncPush();if(!document.hidden&&getPush())navigator.serviceWorker.ready.then(r=>r.getNotifications({tag:'rest'})).then(l=>l.forEach(n=>n.close())).catch(()=>{})});
+function drawPush(){
+  const el=$('#push');if(!el)return;const on=getPush();
+  const why=!getCfg()?'Connect cloud sync below first: the server sends the alert.':!canPush()?'On iPhone: open GYMMY in Safari, Share > Add to Home Screen, then open it from there.':'';
+  el.innerHTML=`<label class="f">Alerts when your phone is locked</label>${why?`<small>${why}</small>`:on?`<div class="row2" style="margin-top:0"><button class="btn" id="ptest">Test with phone locked</button><button class="btn" id="poff">Turn off</button></div><small>Needs signal. Check that Focus or Do Not Disturb is not hiding GYMMY.</small>`:'<button class="btn" id="pon">Turn on lock-screen alerts</button>'}`;
+  const b=$('#pon'),t=$('#ptest'),o=$('#poff');
+  if(b)b.onclick=()=>{b.disabled=true;pushOn().then(()=>toast('Lock-screen alerts are on'),e=>toast(e.message||'Could not turn on alerts')).then(drawPush)};
+  if(o)o.onclick=()=>pushOff().then(drawPush);
+  if(t)t.onclick=()=>{if(S.active&&S.active.rest&&!S.active.rest.fired){toast('Wait for your rest timer to finish first');return}pushRest(on,10000,'This is a test').then(()=>toast('Lock your phone now. Alert in 10 seconds.'),()=>toast('Could not reach the sync server'))};
+}
+
 /* ---------- workout logic ---------- */
 function makeEntry(exId,sets,reps,rest){
   const prev=S.last[exId],t=ex(exId).type,rows=[];
@@ -576,7 +620,7 @@ function startWorkout(tplId,date){   // date: log a workout for a past day (YYYY
   save();go('workout');
 }
 function nextUp(){const a=S.active;for(let i=0;i<a.entries.length;i++)for(let j=0;j<a.entries[i].sets.length;j++)if(!a.entries[i].sets[j].done)return{i,j};return null}
-function startRest(sec,label){S.active.rest={id:uid(),end:Date.now()+sec*1000,total:sec,label,fired:false};save()}
+function startRest(sec,label){const p=getPush();S.active.rest={id:uid(),by:p&&p.dev,end:Date.now()+sec*1000,total:sec,label,fired:false};save()}
 function nextLabel(i){
   const n=nextUp();if(!n)return'All sets done. Hit Finish to save your workout.';
   const a=S.active,e=a.entries[n.i],name=ex(e.ex).name;
@@ -733,21 +777,22 @@ function go(v){view=v;$('#main').scrollTop=0;render()}
 /* ---------- rest bar + clock ---------- */
 let barKey='';
 function syncRest(){
+  syncPush();
   const bar=$('#restbar'),a=S.active;
   if(!a||!a.rest){if(barKey){bar.className='';bar.innerHTML='';barKey='';$('#app').classList.remove('resting')}return}
-  const r=a.rest,left=Math.max(0,Math.ceil((r.end-Date.now())/1000)),over=left<=0,key=r.id+(over?'o':'r');
+  const r=a.rest,left=Math.max(0,Math.ceil((r.end-Date.now())/1000)),over=left<=0,warn=!over&&pushErr&&r.by&&getPush()?'No signal: keep the screen on for the alarm':'',key=r.id+(over?'o':'r')+warn;
   if(key!==barKey){
     barKey=key;bar.className='on'+(over?' over':'');$('#app').classList.add('resting');
     bar.innerHTML=over
      ?`<div class="row"><div class="grow"><div class="rt">Rest over. Go!</div><div class="rlab">${esc(r.label||'')}</div></div><button class="btn primary" data-a="restSkip">Got it</button></div>`
-     :`<div class="row"><div class="grow"><div class="rlab">Rest</div><div class="rt" id="rt"></div></div><button class="btn sm" data-a="restAdd" data-n="-15">−15s</button><button class="btn sm" data-a="restAdd" data-n="15">+15s</button><button class="btn primary sm" data-a="restSkip">Skip</button></div><div class="bar"><i id="rp"></i></div><div class="rlab">${esc(r.label||'')}</div>`;
+     :`<div class="row"><div class="grow"><div class="rlab">Rest</div><div class="rt" id="rt"></div></div><button class="btn sm" data-a="restAdd" data-n="-15">−15s</button><button class="btn sm" data-a="restAdd" data-n="15">+15s</button><button class="btn primary sm" data-a="restSkip">Skip</button></div><div class="bar"><i id="rp"></i></div><div class="rlab">${esc(warn||r.label||'')}</div>`;
   }
   const t=$('#rt');if(t)t.textContent=fmtT(left);
   const p=$('#rp');if(p)p.style.width=Math.min(100,100*(1-left/r.total))+'%';
 }
 function checkRest(){
   const r=S.active&&S.active.rest;if(!r||r.fired||Date.now()<r.end)return;
-  const late=Date.now()-r.end;r.fired=true;save();if(late<10000)alarm();   // back from a locked phone: the bar says it, no stale beep
+  const late=Date.now()-r.end;r.fired=true;save();if(late<(getPush()?1500:10000))alarm();   // back from a locked phone: the bar or the notification already says it
 }
 setInterval(()=>{
   const a=S.active;if(!a){syncRest();return}
@@ -844,7 +889,8 @@ function openSettings(){
   <label class="tgl"><input type="checkbox" id="ss"${s.sound?' checked':''}> ${navigator.vibrate?'Beep and vibrate':'Beep'} when rest ends</label>
   ${navigator.audioSession?`<label class="tgl"><input type="checkbox" id="sl"${s.loud!==false?' checked':''}> Beep even in silent mode (may pause your music)</label>`:''}
   <button class="btn sm" id="st">Test the alarm</button>
-  <small>${navigator.vibrate?'':'Vibration is not available: iPhone browsers do not allow it. '}Keep the screen on and GYMMY open, or the alarm may not go off.</small>
+  <small>${navigator.vibrate?'':'Vibration is not available: iPhone browsers do not allow it. '}The beep needs GYMMY open with the screen on.</small>
+  <div id="push"></div>
   <div class="row2"><button class="btn" id="sx">Export backup</button><label class="btn" style="text-align:center">Import<input type="file" id="si" accept="application/json" hidden></label></div>
   ${cloud&&cloud.p.claude?'':`<label class="f">Cloud sync (website version)</label><input id="syu" placeholder="Sync server URL (https://…workers.dev)" value="${esc(cfg?cfg.u:'')}"><input id="syk" type="password" autocomplete="off" placeholder="Your personal sync key" value="${esc(cfg?cfg.k:'')}" style="margin-top:6px"><div class="row2" style="margin-top:8px"><button class="btn" id="syc">${cfg?'Update':'Save & connect'}</button>${cfg?'<button class="btn" id="syl">Copy setup link</button><button class="btn" id="syd">Disconnect</button>':''}</div><label class="tgl"><input type="checkbox" id="sys"> Show key</label><div class="row2" style="margin-top:0">${cfg?'<button class="btn" id="syi">Copy invite link for a new person</button>':'<button class="btn" id="syn">Create a new profile</button>'}</div>`}
   <small style="margin-top:10px">${cloud&&cloud.ready?(cloud.p.claude?'Your data is saved to your Claude account and follows you across devices.':`Saving to the profile "${esc(cloud.who||'?')}" on your sync server. Only that profile's key can read it.`):persist?'Data is saved on this device (browser storage). Export a backup now and then.':'⚠ Storage is unavailable, so nothing will be kept after you close this page.'}</small>
@@ -863,6 +909,7 @@ function openSettings(){
   $('#su').onchange=e=>{s.unit=e.target.value;save();render()};
   $('#sr').onchange=e=>{s.rest=+e.target.value;save()};
   $('#sg').onchange=e=>{s.figure=e.target.value;save();render()};
+  drawPush();
   $('#st').onclick=()=>{if(!s.sound){toast('Turn the beep on first');return}audio();alarm()};
   if($('#sl'))$('#sl').onchange=e=>{s.loud=e.target.checked;save()};
   $('#ss').onchange=e=>{s.sound=e.target.checked;save();if(s.sound){audio();alarm()}};

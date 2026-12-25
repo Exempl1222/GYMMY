@@ -3,6 +3,7 @@
 Workout tracker in a single static page. No build, no server.
 
 - **Workout**: start from a template or empty. Previous weights are prefilled, tick sets off, rest timer starts automatically (beep, plus vibrate on Android; iPhone browsers cannot vibrate), +/-15s, skip, or start a manual timer.
+- **Lock-screen alerts** (Settings): the sync server sends a notification when rest ends, so it works with the phone locked. Needs cloud sync, signal and, on iPhone, GYMMY on the Home Screen.
 - **Templates**: build, reorder and edit (sets, reps, rest per exercise). Four starters included.
 - **Cardio and assisted moves**: cardio sets log time plus what fits the machine (speed, incline, level, distance or effort), and start as one set with no rest timer. Assisted Pull-Up logs the assistance weight, and less is a better record.
 - **Suggestions**: a bar on the Workout home and Exercises sends ideas to the sync database ([how to review them](worker/README.md)).
