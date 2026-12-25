@@ -1,0 +1,2743 @@
+{
+ "exercises": [
+  {
+   "name": "Power Clean",
+   "setup": "Bar over mid-foot, feet hip width, hook grip just outside legs, chest up, back flat.",
+   "phases": [
+    {
+     "name": "Start",
+     "do": "Grip, pull slack out, chest up, shoulders over bar.",
+     "feel": "Tight back, feet pressing down.",
+     "breath": "in",
+     "muscles": {
+      "quads": {
+       "level": 2,
+       "action": "holding"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "holding"
+      },
+      "hamstrings": {
+       "level": 1,
+       "action": "holding"
+      },
+      "traps": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 3,
+       "action": "holding"
+      }
+     },
+     "evidence": "Phase order from measured pulls; muscle levels are estimates from mechanics and lifter EMG.",
+     "sources": [
+      "liu",
+      "nsca"
+     ]
+    },
+    {
+     "name": "First pull",
+     "do": "Push the floor away; hips and shoulders rise together.",
+     "feel": "Thighs driving, back held.",
+     "breath": "hold",
+     "muscles": {
+      "quads": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "holding"
+      },
+      "hamstrings": {
+       "level": 1,
+       "action": "holding"
+      },
+      "traps": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 3,
+       "action": "holding"
+      }
+     },
+     "evidence": "Phase order from measured pulls; muscle levels are estimates from mechanics and lifter EMG.",
+     "sources": [
+      "liu",
+      "enoka",
+      "kipp",
+      "nag"
+     ]
+    },
+    {
+     "name": "Scoop",
+     "do": "Past knees, let knees slide under; bar brushes thighs.",
+     "feel": "Tall chest, weight over feet.",
+     "breath": "hold",
+     "muscles": {
+      "quads": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "hamstrings": {
+       "level": 2,
+       "action": "holding"
+      },
+      "traps": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 3,
+       "action": "holding"
+      }
+     },
+     "evidence": "Phase order from measured pulls; muscle levels are estimates from mechanics and lifter EMG.",
+     "sources": [
+      "enoka",
+      "liu",
+      "nsca"
+     ]
+    },
+    {
+     "name": "Jump pull",
+     "do": "Drive hips and knees hard, shrug, arms still long.",
+     "feel": "Explosive jump through the whole foot.",
+     "breath": "hold",
+     "muscles": {
+      "traps": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "hamstrings": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "quads": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "glutes": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "lowback": {
+       "level": 2,
+       "action": "shortening"
+      }
+     },
+     "evidence": "Phase order from measured pulls; muscle levels are estimates from mechanics and lifter EMG.",
+     "sources": [
+      "kipp",
+      "arauz",
+      "sant",
+      "nsca"
+     ]
+    },
+    {
+     "name": "Catch",
+     "do": "Drop under, whip elbows forward, catch on shoulders.",
+     "feel": "Soft quarter squat, trunk braced.",
+     "breath": "hold",
+     "muscles": {
+      "quads": {
+       "level": 3,
+       "action": "lengthening"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "hamstrings": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "traps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Catch depth from coaching and one study of 10 women; levels estimated.",
+     "sources": [
+      "mool",
+      "nsca",
+      "arauz"
+     ]
+    },
+    {
+     "name": "Stand",
+     "do": "Stand fully tall, elbows high.",
+     "feel": "Legs driving up, trunk firm.",
+     "breath": "out",
+     "muscles": {
+      "quads": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "glutes": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "hamstrings": {
+       "level": 1,
+       "action": "holding"
+      },
+      "traps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Phase order from measured pulls; muscle levels are estimates from mechanics and lifter EMG.",
+     "sources": [
+      "nsca",
+      "mool"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Ease the bar to your thighs, then hinge it down.",
+     "feel": "Back tight, bar close.",
+     "breath": "in",
+     "evidence": "From the snatch, a neighbour: ACE has you stand, pause, then lower the weight to the floor. How to lower it is coaching judgement; many lifters drop it on bumper plates.",
+     "sources": [
+      "acesn"
+     ],
+     "muscles": {
+      "quads": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "hamstrings": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "traps": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 3,
+       "action": "holding"
+      }
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Bending the arms early",
+     "fix": "Keep arms long until hips and knees have finished.",
+     "why": "A small study of power clean muscle timing advises learners to delay the arm pull and hip drive.",
+     "sources": [
+      "sant"
+     ]
+    },
+    {
+     "wrong": "Bar drifting away",
+     "fix": "Keep the bar close; brush the thighs, do not bang it forward.",
+     "why": "NSCA coaching keeps the bar close; in 9 of 12 elite snatches it did not cross its start line.",
+     "sources": [
+      "nsca",
+      "gou00"
+     ]
+    },
+    {
+     "wrong": "Starting the jump too early",
+     "fix": "Wait until the bar reaches your upper thighs, then drive.",
+     "why": "Successful maximal power cleans had a higher bar at the power position.",
+     "sources": [
+      "bar"
+     ]
+    },
+    {
+     "wrong": "Yanking off the floor",
+     "fix": "Start smooth; speed up past the knees.",
+     "why": "Better performers showed a more controlled, longer first pull.",
+     "sources": [
+      "nag"
+     ]
+    }
+   ],
+   "safety": "Learn this with a coach. Use bumper plates and clear space; drop or push away a missed bar, never save it. Hold your breath only briefly, and breathe again each rep. If you are pregnant, have recently given birth, or have high blood pressure or a heart condition, check with your doctor first. If you leak urine or feel heaviness low in your pelvis, lighten the load, end your sets earlier, and see a pelvic floor physio. If you wear a belt, try lighter sets without it.",
+   "build": [
+    {
+     "text": "Long thighs or short arms: your hips and torso may start differently. Keep the bar over mid-foot; start positions vary between lifters.",
+     "basis": "30 athletes: starting position differences did not relate to performance; geometry",
+     "sources": [
+      "nag"
+     ]
+    },
+    {
+     "text": "Stiff wrists or shoulders: build the front rack with an empty bar and a coach before adding weight.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    "Start: hips below shoulders, knees bent deeply (snatch neighbour knee 65, hip 46; a clean grip is narrower, so hips sit a bit more open, hip about 60); torso about 45 to 55 deg from vertical (reasoned); spine neutral, not bending; shoulder blades set, slightly ahead of bar; arms straight; bar over mid-foot.",
+    "First pull: knees extend to about 125 to 135, hip to about 90; torso angle stays roughly the same (reasoned); spine still; arms straight; bar rises to just above knees and moves slightly back toward the lifter.",
+    "Scoop: knees re-bend about 10 to 15 deg (to about 115 to 140); hips open to about 118; torso rises to about 20 to 30 from vertical (reasoned); spine still; bar to mid or upper thigh; feet flat.",
+    "Jump pull: hips and knees to about straight (170 to 180 reasoned end; 147 and 155 at peak bar speed in snatch); ankles rise onto balls of feet; torso vertical or slightly back; spine still; shrug after legs; elbows start bending only now; bar stays close.",
+    "Catch: feet hop to about shoulder width; knees about 110 to 125, hips about 110 to 130 (reasoned, near 125 and 158 reported); torso near upright; elbows rotate under and point forward, upper arms near level; bar on front of shoulders; spine still.",
+    "Stand: knees and hips to straight; torso 0 deg; spine still; elbows stay forward; bar on shoulders."
+   ],
+   "views": {
+    "best": "side",
+    "second": "front: shows grip, feet moving from hip to shoulder width, and elbows in the catch."
+   },
+   "bestSecondView": "front: shows grip, feet moving from hip to shoulder width, and elbows in the catch.",
+   "checks": {
+    "men": "Measured: elite and athlete pulls (mostly men). Clean joint angle numbers in open papers are few; no separate technique for men found.",
+    "women": "In 10 men and 10 women, mid-thigh clean pull loads and bar speeds differed, not a taught technique; 10 women caught power cleans with knee bend like a jump landing. Same cues.",
+    "height": "Weightlifters, 19 people: limb lengths related to some bar speeds and results, not to a different technique rule. Set up to your own build with a coach."
+   },
+   "disagreements": [
+    {
+     "topic": "Where the knee re-bend belongs",
+     "positions": "Studies treat it as a separate transition (knees re-bend between two extensions); some coaching text folds it into the second pull.",
+     "default": "Draw it as its own short Scoop phase.",
+     "sources": [
+      "enoka",
+      "liu",
+      "nsca"
+     ]
+    },
+    {
+     "topic": "Start position",
+     "positions": "30 athletes: individual start positions did not relate to performance.",
+     "default": "Draw one standard start; do not claim it is the only one.",
+     "sources": [
+      "nag"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "liu",
+     "tier": 1,
+     "title": "Comparative 3-dimensional kinematic analysis of snatch technique between top-elite and sub-elite male weightlifters in 69-kg category",
+     "author": "Liu G et al.",
+     "year": "2018",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6076374/",
+     "read": "full",
+     "sample": "6 top and 6 sub-elite men, competition lifts"
+    },
+    {
+     "id": "nsca",
+     "tier": 1,
+     "title": "Power Clean, Kinetic Select (text seen only as a search extract)",
+     "author": "NSCA",
+     "year": "n.d.",
+     "url": "https://www.nsca.com/education/articles/kinetic-select/power-clean/",
+     "read": "extract",
+     "sample": "coaching, no sample"
+    },
+    {
+     "id": "enoka",
+     "tier": 1,
+     "title": "The pull in olympic weightlifting",
+     "author": "Enoka RM",
+     "year": "1979",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/491869/",
+     "read": "abstract",
+     "sample": "5 experienced lifters"
+    },
+    {
+     "id": "kipp",
+     "tier": 1,
+     "title": "Lower extremity biomechanics during weightlifting exercise vary across joint and load",
+     "author": "Kipp K et al.",
+     "year": "2011",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/21240030/",
+     "read": "abstract",
+     "sample": "weightlifters, clean at 65 to 85% 1RM"
+    },
+    {
+     "id": "nag",
+     "tier": 1,
+     "title": "Functional data analysis of joint coordination during the pull of the power clean",
+     "author": "Nagatani T et al.",
+     "year": "2026",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41562453/",
+     "read": "abstract",
+     "sample": "30 strength-power athletes"
+    },
+    {
+     "id": "arauz",
+     "tier": 1,
+     "title": "Biomechanical and neuromuscular differences between the snatch and clean in elite weightlifters",
+     "author": "Arauz PG et al.",
+     "year": "2026",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41352184/",
+     "read": "abstract",
+     "sample": "10 elite lifters"
+    },
+    {
+     "id": "sant",
+     "tier": 1,
+     "title": "Intermuscular Coordination in the Power Clean Exercise: Comparison between Olympic Weightlifters and Untrained Individuals-A Preliminary Study",
+     "author": "Santos PDG et al.",
+     "year": "2021",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7963197/",
+     "read": "full",
+     "sample": "weightlifters and untrained adults, preliminary"
+    },
+    {
+     "id": "mool",
+     "tier": 1,
+     "title": "Characteristics of lower extremity work during the impact phase of jumping and weightlifting",
+     "author": "Moolyk AN et al.",
+     "year": "2013",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/23442272/",
+     "read": "abstract",
+     "sample": "10 women"
+    },
+    {
+     "id": "gou00",
+     "tier": 1,
+     "title": "Three-dimensional kinematic analysis of the snatch of elite Greek weightlifters",
+     "author": "Gourgoulis V et al.",
+     "year": "2000",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/10972413/",
+     "read": "abstract",
+     "sample": "12 elite men"
+    },
+    {
+     "id": "bar",
+     "tier": 1,
+     "title": "Barbell Trajectory Patterns and Successful Power Clean Execution: Insights From a Bivariate Functional Principal Component Analysis",
+     "author": "Nagatani T et al.",
+     "year": "2025",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40493623/",
+     "read": "abstract",
+     "sample": "25 strength-power athletes"
+    },
+    {
+     "id": "comfort",
+     "tier": 1,
+     "title": "The effect of load and sex on kinematic and kinetic variables during the mid-thigh clean pull",
+     "author": "Comfort P et al.",
+     "year": "2015",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/25896197/",
+     "read": "abstract",
+     "sample": "10 men, 10 women"
+    },
+    {
+     "id": "vidal",
+     "tier": 1,
+     "title": "Relationship of Limb Lengths and Body Composition to Lifting in Weightlifting",
+     "author": "Vidal Perez D et al.",
+     "year": "2021",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33477330/",
+     "read": "abstract",
+     "sample": "12 men, 7 women"
+    },
+    {
+     "id": "hook",
+     "tier": 1,
+     "title": "Improvement of Kinetic, Kinematic, and Qualitative Performance Variables of the Power Clean With the Hook Grip",
+     "author": "Oranchuk DJ et al.",
+     "year": "2019",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30204518/",
+     "read": "abstract",
+     "sample": "11 trained men"
+    },
+    {
+     "id": "acesn",
+     "tier": 1,
+     "title": "Snatch (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/314/snatch/",
+     "read": "full",
+     "sample": "coaching, no sample"
+    },
+    {
+     "id": "inj",
+     "tier": 1,
+     "title": "Injuries in weightlifting and powerlifting: an updated systematic review",
+     "author": "Tung MJ et al.",
+     "year": "2024",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11624822/",
+     "read": "full",
+     "sample": "17 reports, 3062 lifters"
+    },
+    {
+     "id": "vals",
+     "tier": 1,
+     "title": "The Valsalva maneuver: its effect on intra-abdominal pressure and safety issues during resistance exercise",
+     "author": "Hackett DA, Chow CM",
+     "year": "2013",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/23222073/",
+     "read": "abstract",
+     "sample": "review"
+    },
+    {
+     "id": "preg",
+     "tier": 1,
+     "title": "Rethinking Prenatal and Postpartum Exercise",
+     "author": "Olsen J",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12798931/",
+     "read": "full",
+     "sample": "review"
+    },
+    {
+     "id": "pf",
+     "tier": 1,
+     "title": "The effect of powerlifting on urinary incontinence in women",
+     "author": "Heidorn TM, Pilsetniece Z",
+     "year": "2026",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12976749/",
+     "read": "full",
+     "sample": "1,072 women powerlifters"
+    },
+    {
+     "id": "pfw",
+     "tier": 1,
+     "title": "Prevalence of Pelvic Floor Dysfunction, Bother, and Risk Factors and Knowledge of the Pelvic Floor Muscles in Norwegian Male and Female Powerlifters and Olympic Weightlifters",
+     "author": "Skaug KL et al.",
+     "year": "2022",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33278274/",
+     "read": "abstract",
+     "sample": "180 women, 204 men"
+    }
+   ],
+   "measured": [
+    {
+     "phase": "start (bar leaves floor)",
+     "hip": "60 (SD 6)",
+     "knee": "not given",
+     "ankle": "not given",
+     "trunk": "not given",
+     "bar": "on floor",
+     "convention": "Barbell clean at 70% 1RM, strongman athletes; review table \"hip angle at lift off\". Review does not define it; reads as included angle (smaller = more bent).",
+     "source": "hind"
+    },
+    {
+     "phase": "start of second pull (power position)",
+     "hip": "not given",
+     "knee": "140 (SD 11)",
+     "ankle": "not given",
+     "trunk": "not given",
+     "bar": "about thigh height (not given)",
+     "convention": "Same study; included angle assumed.",
+     "source": "hind"
+    },
+    {
+     "phase": "first pull end (NEIGHBOUR: snatch)",
+     "hip": "89.6",
+     "knee": "127.2",
+     "ankle": "not given",
+     "trunk": "not given",
+     "bar": "52 cm, lifters 170 cm",
+     "convention": "Snatch, not clean. Included angle, inferred from values.",
+     "source": "liu"
+    },
+    {
+     "phase": "transition end (NEIGHBOUR: snatch)",
+     "hip": "117.9",
+     "knee": "115.1",
+     "ankle": "not given",
+     "trunk": "not given",
+     "bar": "66 cm",
+     "convention": "Snatch. Knees re-bend about 12 deg.",
+     "source": "liu"
+    },
+    {
+     "phase": "second pull, peak bar speed (NEIGHBOUR: snatch)",
+     "hip": "147.1",
+     "knee": "154.8",
+     "ankle": "not given",
+     "trunk": "not given",
+     "bar": "90 cm",
+     "convention": "Snatch. Full extension comes slightly after this instant.",
+     "source": "liu"
+    },
+    {
+     "phase": "\"top retrieve\" (catch or stand, unclear)",
+     "hip": "158 (SD 15)",
+     "knee": "125 (SD 13)",
+     "ankle": "not given",
+     "trunk": "91 (SD 6)",
+     "bar": "not given; clean full-lift bar rise 1.08 m in 10 elite (arauz)",
+     "convention": "Barbell clean, hind table. Trunk 90 = upright (the same review gives 90 for unloaded walking). The review text calls top retrieve \"full standing\", which knee 125 contradicts.",
+     "source": "hind"
+    }
+   ],
+   "measuredNotes": "Bar path: successful power cleans had a higher bar at the power position and higher peak velocity (bar, abstract, no numbers). Clean full-lift vertical bar rise 1.08 m (arauz, height not given). Bar height at power clean catch as share of body height: not measured in any opened source; estimate 0.70 to 0.75 (quarter squat with bar on shoulders, geometry). Phase times: not found for the clean; the pull lasted almost 1 s in 6 lifters (Enoka 1988, abstract, not listed)."
+  },
+  {
+   "name": "Snatch",
+   "setup": "Bar over mid-foot, feet hip width, very wide hook grip, chest up, back flat.",
+   "phases": [
+    {
+     "name": "Start",
+     "do": "Wide grip, hips down, chest up, arms straight.",
+     "feel": "Back tight, feet pressing.",
+     "breath": "in",
+     "muscles": {
+      "quads": {
+       "level": 2,
+       "action": "holding"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "holding"
+      },
+      "hamstrings": {
+       "level": 1,
+       "action": "holding"
+      },
+      "traps": {
+       "level": 2,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Angles measured in elite men; muscle levels are estimates.",
+     "sources": [
+      "liu",
+      "acesn"
+     ]
+    },
+    {
+     "name": "First pull",
+     "do": "Push the floor away; keep the bar close.",
+     "feel": "Thighs working, back held still.",
+     "breath": "hold",
+     "muscles": {
+      "quads": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "holding"
+      },
+      "hamstrings": {
+       "level": 1,
+       "action": "holding"
+      },
+      "traps": {
+       "level": 2,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Angles measured in elite men; muscle levels are estimates.",
+     "sources": [
+      "liu",
+      "wang",
+      "gou00"
+     ]
+    },
+    {
+     "name": "Scoop",
+     "do": "Knees slide forward under bar as hips come through.",
+     "feel": "Chest rises, weight over feet.",
+     "breath": "hold",
+     "muscles": {
+      "quads": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "hamstrings": {
+       "level": 2,
+       "action": "holding"
+      },
+      "traps": {
+       "level": 2,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Angles measured in elite men; muscle levels are estimates.",
+     "sources": [
+      "liu",
+      "gou00",
+      "enoka"
+     ]
+    },
+    {
+     "name": "Jump pull",
+     "do": "Jump hard, shrug, keep arms long and bar close.",
+     "feel": "Explosive hips and legs.",
+     "breath": "hold",
+     "muscles": {
+      "quads": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "glutes": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "hamstrings": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "traps": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "shortening"
+      }
+     },
+     "evidence": "Angles measured in elite men; muscle levels are estimates.",
+     "sources": [
+      "liu",
+      "gou00",
+      "harb"
+     ]
+    },
+    {
+     "name": "Catch",
+     "do": "Pull under into a deep squat, arms locked overhead.",
+     "feel": "Shoulders pushing up, trunk braced.",
+     "breath": "hold",
+     "muscles": {
+      "quads": {
+       "level": 3,
+       "action": "lengthening"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "hamstrings": {
+       "level": 1,
+       "action": "shortening"
+      },
+      "traps": {
+       "level": 2,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 3,
+       "action": "holding"
+      }
+     },
+     "evidence": "Deep squat catch is how elite lifts and ACE describe the snatch; levels estimated.",
+     "sources": [
+      "liu",
+      "gou02",
+      "acesn",
+      "white"
+     ]
+    },
+    {
+     "name": "Stand",
+     "do": "Stand up with the bar locked overhead.",
+     "feel": "Legs drive up, shoulders active.",
+     "breath": "out",
+     "muscles": {
+      "quads": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "glutes": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "hamstrings": {
+       "level": 1,
+       "action": "holding"
+      },
+      "traps": {
+       "level": 3,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 3,
+       "action": "holding"
+      }
+     },
+     "evidence": "Angles measured in elite men; muscle levels are estimates.",
+     "sources": [
+      "acesn",
+      "liu"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Bend elbows, bring it to your thighs, then hinge down.",
+     "feel": "Bar close, back held firm.",
+     "breath": "in",
+     "evidence": "ACE: pause standing, then lower the weight to the floor. How to lower it (thighs, then hinge) is coaching judgement; many lifters drop it on bumper plates.",
+     "sources": [
+      "acesn"
+     ],
+     "muscles": {
+      "quads": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "hamstrings": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "traps": {
+       "level": 2,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "lengthening"
+      }
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Pulling with the arms early",
+     "fix": "Keep arms long until the jump has finished.",
+     "why": "Advice from power clean muscle timing, a neighbour lift: delay the arm pull.",
+     "sources": [
+      "sant"
+     ]
+    },
+    {
+     "wrong": "Bar swinging out in front",
+     "fix": "Keep the bar close and direct the force up.",
+     "why": "Missed snatches differed in the direction of force on the bar and moved back less.",
+     "sources": [
+      "gou09",
+      "wang"
+     ]
+    },
+    {
+     "wrong": "No knee re-bend past the knees",
+     "fix": "Let the knees slide forward under the bar before driving.",
+     "why": "All 12 elite lifters re-bent; top lifters re-bent more than sub-elite (12 v 8 deg).",
+     "sources": [
+      "gou00",
+      "liu"
+     ]
+    },
+    {
+     "wrong": "Catching high with soft elbows",
+     "fix": "Lock elbows and sink under; press up into the bar.",
+     "why": "The snatch is received in a deep squat with arms straight overhead.",
+     "sources": [
+      "acesn",
+      "liu"
+     ]
+    }
+   ],
+   "safety": "Learn this with a coach. Master an overhead squat with a bare bar first; use bumpers and clear space, and drop a missed lift away from you. Hold your breath only briefly, and breathe again each rep. If you are pregnant, have recently given birth, or have high blood pressure or a heart condition, check with your doctor first. If you leak urine or feel heaviness low in your pelvis, lighten the load, end your sets earlier, and see a pelvic floor physio. If you wear a belt, try lighter sets without it.",
+   "build": [
+    {
+     "text": "Long arms: you may need your widest collar-to-collar grip so the bar meets your hips. Find width with a coach.",
+     "basis": "coaching judgement; geometry"
+    },
+    {
+     "text": "Stiff ankles or shoulders: practise overhead squats and use lifting shoes before loading the full catch.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    "Start: knees 65, hip 46 (measured, included angle); torso about 55 to 65 deg from vertical (reasoned); spine neutral and still; shoulder blades set; arms straight, grip very wide; bar over mid-foot, shins to bar.",
+    "First pull (0.5 s): knees to 125, hip 90; torso angle about unchanged (reasoned); spine still; bar just past knees at 52 cm for 170 cm lifter, moving slightly back.",
+    "Scoop (0.1 s): knees re-bend to 115, hip opens to 118; torso about 25 to 35 from vertical (reasoned); spine still; bar to mid-thigh (66 cm); feet flat.",
+    "Jump pull (0.2 s): knees 155, hip 147 at peak bar speed, then finishing to near straight with torso slightly back (reasoned) and heels up; shrug, then elbows begin to bend as the body goes under.",
+    "Catch (0.4 s): bar tops out at 118 cm (70% height) with knees 71, hip 105, then lifter drops to knees 38 to 45, hip 48 to 54; arms locked straight overhead, bar over mid-foot and behind the head line; torso about 20 to 35 from vertical (reasoned); spine still, shoulder blades up.",
+    "Stand: knees and hips to straight, torso 0; arms locked; spine still."
+   ],
+   "views": {
+    "best": "side",
+    "second": "front: shows wide grip, feet moving out, and even arms overhead."
+   },
+   "bestSecondView": "front: shows wide grip, feet moving out, and even arms overhead.",
+   "checks": {
+    "men": "Angles come from elite men (6 and 10 lifters). No separate technique for men is implied.",
+    "women": "Women (6 to 9 elite) bent their knees less in the transition and dropped under less and slower in one study; in another, several knee and ankle angles differed. Skill level may explain part. Same cues.",
+    "height": "69 kg elite: top lifters were taller and raised the bar to a higher share of height. 19 weightlifters: some limb lengths related to bar speed or results. No height-based technique rule found in 1 search."
+   },
+   "disagreements": [
+    {
+     "topic": "Does the bar swing behind the start line?",
+     "positions": "Gourgoulis: in 9 of 12 elite men it did not cross the vertical line through the start; US nationals: many lifters jumped backward to catch and it was not harmful.",
+     "default": "Draw a gentle S path ending slightly behind the start.",
+     "sources": [
+      "gou00",
+      "white",
+      "liu"
+     ]
+    },
+    {
+     "topic": "What counts as a Snatch",
+     "positions": "ACE and competition studies show a deep squat catch; a power snatch is caught high and is a different lift.",
+     "default": "Draw the full squat catch.",
+     "sources": [
+      "acesn",
+      "liu"
+     ]
+    },
+    {
+     "topic": "Lower back",
+     "positions": "The lower back holds hard through the pull, as in the clean. Only five muscles fit, and the snatch also needs the shoulders overhead.",
+     "default": "Show front shoulders; the \"back held still\" cue covers the lower back.",
+     "sources": [
+      "liu"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "liu",
+     "tier": 1,
+     "title": "Comparative 3-dimensional kinematic analysis of snatch technique between top-elite and sub-elite male weightlifters in 69-kg category",
+     "author": "Liu G et al.",
+     "year": "2018",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6076374/",
+     "read": "full",
+     "sample": "6 top and 6 sub-elite men, competition lifts"
+    },
+    {
+     "id": "acesn",
+     "tier": 1,
+     "title": "Snatch (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/314/snatch/",
+     "read": "full",
+     "sample": "coaching, no sample"
+    },
+    {
+     "id": "wang",
+     "tier": 1,
+     "title": "A biomechanical study on failed snatch based on the human and bar combination barycenter",
+     "author": "Liu G et al.",
+     "year": "2022",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9113912/",
+     "read": "full",
+     "sample": "10 elite men, 73 kg class"
+    },
+    {
+     "id": "gou00",
+     "tier": 1,
+     "title": "Three-dimensional kinematic analysis of the snatch of elite Greek weightlifters",
+     "author": "Gourgoulis V et al.",
+     "year": "2000",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/10972413/",
+     "read": "abstract",
+     "sample": "12 elite men"
+    },
+    {
+     "id": "enoka",
+     "tier": 1,
+     "title": "The pull in olympic weightlifting",
+     "author": "Enoka RM",
+     "year": "1979",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/491869/",
+     "read": "abstract",
+     "sample": "5 experienced lifters"
+    },
+    {
+     "id": "harb",
+     "tier": 1,
+     "title": "A Gender-Based Kinematic and Kinetic Analysis of the Snatch Lift In Elite Weightlifters in 69-Kg Category",
+     "author": "Harbili E",
+     "year": "2012",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24149133/",
+     "read": "abstract",
+     "sample": "9 men, 9 women, world championship"
+    },
+    {
+     "id": "gou02",
+     "tier": 1,
+     "title": "Comparative 3-dimensional kinematic analysis of the snatch technique in elite male and female greek weightlifters",
+     "author": "Gourgoulis V et al.",
+     "year": "2002",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/12173949/",
+     "read": "abstract",
+     "sample": "6 men, 6 women"
+    },
+    {
+     "id": "white",
+     "tier": 1,
+     "title": "Snatch technique of United States national level weightlifters",
+     "author": "Whitehead PN et al.",
+     "year": "2014",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/23942165/",
+     "read": "abstract",
+     "sample": "national meet lifters, video"
+    },
+    {
+     "id": "sant",
+     "tier": 1,
+     "title": "Intermuscular Coordination in the Power Clean Exercise: Comparison between Olympic Weightlifters and Untrained Individuals-A Preliminary Study",
+     "author": "Santos PDG et al.",
+     "year": "2021",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7963197/",
+     "read": "full",
+     "sample": "weightlifters and untrained adults, preliminary"
+    },
+    {
+     "id": "gou09",
+     "tier": 1,
+     "title": "Unsuccessful vs. successful performance in snatch lifts: a kinematic approach",
+     "author": "Gourgoulis V et al.",
+     "year": "2009",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/19197201/",
+     "read": "abstract",
+     "sample": "7 international men"
+    },
+    {
+     "id": "arauz",
+     "tier": 1,
+     "title": "Biomechanical and neuromuscular differences between the snatch and clean in elite weightlifters",
+     "author": "Arauz PG et al.",
+     "year": "2026",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41352184/",
+     "read": "abstract",
+     "sample": "10 elite lifters"
+    },
+    {
+     "id": "vidal",
+     "tier": 1,
+     "title": "Relationship of Limb Lengths and Body Composition to Lifting in Weightlifting",
+     "author": "Vidal Perez D et al.",
+     "year": "2021",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33477330/",
+     "read": "abstract",
+     "sample": "12 men, 7 women"
+    },
+    {
+     "id": "inj",
+     "tier": 1,
+     "title": "Injuries in weightlifting and powerlifting: an updated systematic review",
+     "author": "Tung MJ et al.",
+     "year": "2024",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11624822/",
+     "read": "full",
+     "sample": "17 reports, 3062 lifters"
+    },
+    {
+     "id": "vals",
+     "tier": 1,
+     "title": "The Valsalva maneuver: its effect on intra-abdominal pressure and safety issues during resistance exercise",
+     "author": "Hackett DA, Chow CM",
+     "year": "2013",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/23222073/",
+     "read": "abstract",
+     "sample": "review"
+    },
+    {
+     "id": "preg",
+     "tier": 1,
+     "title": "Rethinking Prenatal and Postpartum Exercise",
+     "author": "Olsen J",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12798931/",
+     "read": "full",
+     "sample": "review"
+    },
+    {
+     "id": "pf",
+     "tier": 1,
+     "title": "The effect of powerlifting on urinary incontinence in women",
+     "author": "Heidorn TM, Pilsetniece Z",
+     "year": "2026",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12976749/",
+     "read": "full",
+     "sample": "1,072 women powerlifters"
+    },
+    {
+     "id": "pfw",
+     "tier": 1,
+     "title": "Prevalence of Pelvic Floor Dysfunction, Bother, and Risk Factors and Knowledge of the Pelvic Floor Muscles in Norwegian Male and Female Powerlifters and Olympic Weightlifters",
+     "author": "Skaug KL et al.",
+     "year": "2022",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33278274/",
+     "read": "abstract",
+     "sample": "180 women, 204 men"
+    }
+   ],
+   "measured": [
+    {
+     "phase": "start",
+     "hip": "45.8",
+     "knee": "64.9",
+     "ankle": "not given",
+     "trunk": "not given",
+     "bar": "floor",
+     "convention": "Included angle (180 = straight), inferred from the values; the paper says \"flexion\" and \"extension\" without defining it. Top-elite mean.",
+     "source": "liu"
+    },
+    {
+     "phase": "first pull end (first knee peak)",
+     "hip": "89.6 / 85.0",
+     "knee": "127.2 / 121.9",
+     "ankle": "not given",
+     "trunk": "not given",
+     "bar": "52 cm (31% of height), t 0.48 s",
+     "convention": "Top-elite (liu) / 10 elite 73 kg successful (wang). Included angle (180 = straight), inferred from the values; the paper says \"flexion\" and \"extension\" without defining it.",
+     "source": "liu, wang"
+    },
+    {
+     "phase": "transition end (knee re-bend)",
+     "hip": "117.9 / 111.2",
+     "knee": "115.1 / 111.9",
+     "ankle": "not given",
+     "trunk": "not given",
+     "bar": "66 cm (39%), t 0.10 s",
+     "convention": "Included angle (180 = straight), inferred from the values; the paper says \"flexion\" and \"extension\" without defining it.",
+     "source": "liu, wang"
+    },
+    {
+     "phase": "second pull end (peak bar speed)",
+     "hip": "147.1 / 144.7",
+     "knee": "154.8 / 153.1",
+     "ankle": "not given",
+     "trunk": "not given",
+     "bar": "90 cm (53%), t 0.21 s",
+     "convention": "Included angle (180 = straight), inferred from the values; the paper says \"flexion\" and \"extension\" without defining it.",
+     "source": "liu, wang"
+    },
+    {
+     "phase": "turnover end (bar highest) then fastest drop",
+     "hip": "105.5 then 54.4 / 99.1 then 52.4",
+     "knee": "70.7 then 42.8 / 68.5 then 44.7",
+     "ankle": "not given",
+     "trunk": "not given",
+     "bar": "118 cm (69.6%) then 111 cm (65%); t 0.25 then 0.15 s",
+     "convention": "Included angle (180 = straight), inferred from the values; the paper says \"flexion\" and \"extension\" without defining it.",
+     "source": "liu, wang"
+    },
+    {
+     "phase": "deep squat (receive)",
+     "hip": "48.3",
+     "knee": "37.7",
+     "ankle": "not given",
+     "trunk": "not given",
+     "bar": "101 cm (59%), t 0.34 s",
+     "convention": "Included angle (180 = straight), inferred from the values; the paper says \"flexion\" and \"extension\" without defining it. Shares except 69.6% are my division by 170 cm mean height; heights appear to be from the floor.",
+     "source": "liu"
+    }
+   ],
+   "measuredNotes": "Bar path: horizontal range about 17 cm in 6 top-elite men (liu); trajectory stayed behind the start vertical for all six (liu). Max height 1.18 m = 69.6% of height (top-elite), 64% sub-elite. Full-lift rise 1.29 m in 10 elite (arauz). Ankle and trunk angles: not reported in any opened study with numbers. Full squat catch is standard: acesn and the competition studies agree."
+  },
+  {
+   "name": "Thruster",
+   "setup": "Bar on front shoulders, hands just outside, elbows up, feet shoulder width.",
+   "phases": [
+    {
+     "name": "Rack",
+     "do": "Stand tall, elbows up, brace.",
+     "feel": "Bar resting on shoulders, trunk tight.",
+     "breath": "in",
+     "muscles": {
+      "quads": {
+       "level": 1,
+       "action": "holding"
+      },
+      "glutes": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "holding"
+      },
+      "triceps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Front squat and push press coaching and studies; levels are estimates.",
+     "sources": [
+      "acefs",
+      "fft"
+     ]
+    },
+    {
+     "name": "Squat",
+     "do": "Sit down below parallel, chest and elbows high.",
+     "feel": "Thighs and glutes loading.",
+     "breath": "hold",
+     "muscles": {
+      "quads": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "holding"
+      },
+      "triceps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Front squat and push press coaching and studies; levels are estimates.",
+     "sources": [
+      "acefs",
+      "fran",
+      "yav"
+     ]
+    },
+    {
+     "name": "Drive",
+     "do": "Push up hard; let speed carry the bar.",
+     "feel": "Thighs and glutes drive the bar.",
+     "breath": "hold",
+     "muscles": {
+      "quads": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "glutes": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "holding"
+      },
+      "triceps": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Front squat and push press coaching and studies; levels are estimates.",
+     "sources": [
+      "fft",
+      "fran",
+      "acepp",
+      "gull"
+     ]
+    },
+    {
+     "name": "Press out",
+     "do": "Finish standing, arms locked, bar over mid-foot.",
+     "feel": "Shoulders and arms finish the lift.",
+     "breath": "out",
+     "muscles": {
+      "quads": {
+       "level": 1,
+       "action": "holding"
+      },
+      "glutes": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "triceps": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Front squat and push press coaching and studies; levels are estimates.",
+     "sources": [
+      "acefs",
+      "acepp",
+      "fran"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Bring bar back to your shoulders.",
+     "feel": "Shoulders and arms brake it.",
+     "breath": "in",
+     "evidence": "Coaching judgement: shown as a step of its own so each part can be read. In a set it runs straight into the next squat.",
+     "sources": [
+      "acefs"
+     ],
+     "muscles": {
+      "quads": {
+       "level": 1,
+       "action": "holding"
+      },
+      "glutes": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "triceps": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      }
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Pausing and pressing separately",
+     "fix": "Flow from the squat into the press as one motion.",
+     "why": "A thruster is one fluid squat-to-press.",
+     "sources": [
+      "fft"
+     ]
+    },
+    {
+     "wrong": "Cutting the squat short",
+     "fix": "Go until hips are below knees, if your heels stay down.",
+     "why": "The standard rep reaches below parallel and ends fully extended.",
+     "sources": [
+      "fran",
+      "fft"
+     ]
+    },
+    {
+     "wrong": "Elbows dropping, back rounding",
+     "fix": "Keep elbows up and chest tall in the squat.",
+     "why": "A front rack keeps the trunk more upright than a back squat.",
+     "sources": [
+      "acefs",
+      "yav"
+     ]
+    },
+    {
+     "wrong": "Pressing around your head",
+     "fix": "Move your head back, then through, so the bar goes straight up.",
+     "why": "The bar should travel directly overhead.",
+     "sources": [
+      "acepp"
+     ]
+    }
+   ],
+   "safety": "Use a weight you can press while breathing hard; lower with control to the shoulders. Hold your breath only briefly, and breathe again each rep. If you are pregnant, have recently given birth, or have high blood pressure or a heart condition, check with your doctor first. If you leak urine or feel heaviness low in your pelvis, lighten the load, end your sets earlier, and see a pelvic floor physio. If you wear a belt, try lighter sets without it.",
+   "build": [
+    {
+     "text": "Long thighs or stiff ankles: you may lean more; keep elbows high and heels down, or use dumbbells.",
+     "basis": "geometry; front squat leans less than back squat",
+     "sources": [
+      "yav"
+     ]
+    },
+    {
+     "text": "Tight wrists: use a slightly wider grip with fingertips under the bar.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    "Rack: knees and hips straight; torso 0; spine neutral; shoulder blades neutral; upper arms forward about 70 to 80 deg, elbows bent hard; bar on front of shoulders.",
+    "Squat: knees to about 60 to 70 included, hips to about 70 (reasoned, below parallel); torso 20 to 30 deg from vertical; spine still; elbows stay up; bar over mid-foot.",
+    "Drive: knees and hips extend together; torso back toward 0; spine still; bar leaves shoulders as hips near straight; elbows start to open.",
+    "Press out: knees and hips straight; elbows straight; shoulder blades rotate up; arms by ears; bar over mid-foot; spine still, ribs down. Return: lower to shoulders while bending into the next squat."
+   ],
+   "views": {
+    "best": "side",
+    "second": "front: shows grip and stance width, knees over toes, even press."
+   },
+   "bestSecondView": "front: shows grip and stance width, knees over toes, even press.",
+   "checks": {
+    "men": "Studied in trained men mostly; one study of 40 men and 33 women related thruster to clean and jerk strength. No technique difference found.",
+    "women": "None found comparing technique in 1 search. Same cues.",
+    "height": "None found in 1 search. Grip and stance by comfort."
+   },
+   "disagreements": [
+    {
+     "topic": "Depth",
+     "positions": "CrossFit-based studies require hips below parallel; ACE says to squat without giving a depth.",
+     "default": "Draw just below parallel.",
+     "sources": [
+      "fran",
+      "acefs"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "acefs",
+     "tier": 1,
+     "title": "Front Squat to Overhead Press (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/315/front-squat-to-overhead-press/",
+     "read": "full",
+     "sample": "coaching, no sample"
+    },
+    {
+     "id": "fft",
+     "tier": 1,
+     "title": "Physiological Responses at 15 Minutes of Recovery after a Session of Functional Fitness Training in Well-Trained Athletes",
+     "author": "Maté-Muñoz JL et al.",
+     "year": "2022",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9323592/",
+     "read": "full",
+     "sample": "18 trained men"
+    },
+    {
+     "id": "fran",
+     "tier": 1,
+     "title": "Physical and Physiological Predictors of FRAN CrossFit WOD Athlete's Performance",
+     "author": "Leitão L et al.",
+     "year": "2021",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8069540/",
+     "read": "full",
+     "sample": "15 CrossFit athletes"
+    },
+    {
+     "id": "yav",
+     "tier": 1,
+     "title": "Kinematic and EMG activities during front and back squat variations in maximum loads",
+     "author": "Yavuz HU et al.",
+     "year": "2015",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/25630691/",
+     "read": "abstract",
+     "sample": "12 adults"
+    },
+    {
+     "id": "acepp",
+     "tier": 1,
+     "title": "Push Press (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/24/push-press/",
+     "read": "full",
+     "sample": "coaching, no sample"
+    },
+    {
+     "id": "gull",
+     "tier": 1,
+     "title": "A biomechanical comparison of back and front squats in healthy trained individuals",
+     "author": "Gullett JC et al.",
+     "year": "2009",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/19002072/",
+     "read": "abstract",
+     "sample": "15 trained adults"
+    },
+    {
+     "id": "oli",
+     "tier": 1,
+     "title": "Prediction of thruster maximum load using clean and jerk one-repetition maximum: influence of gender and experience in CrossFit athletes",
+     "author": "Oliver-López A et al.",
+     "year": "2025",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40131349/",
+     "read": "abstract",
+     "sample": "40 men, 33 women"
+    },
+    {
+     "id": "vals",
+     "tier": 1,
+     "title": "The Valsalva maneuver: its effect on intra-abdominal pressure and safety issues during resistance exercise",
+     "author": "Hackett DA, Chow CM",
+     "year": "2013",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/23222073/",
+     "read": "abstract",
+     "sample": "review"
+    },
+    {
+     "id": "preg",
+     "tier": 1,
+     "title": "Rethinking Prenatal and Postpartum Exercise",
+     "author": "Olsen J",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12798931/",
+     "read": "full",
+     "sample": "review"
+    },
+    {
+     "id": "pf",
+     "tier": 1,
+     "title": "The effect of powerlifting on urinary incontinence in women",
+     "author": "Heidorn TM, Pilsetniece Z",
+     "year": "2026",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12976749/",
+     "read": "full",
+     "sample": "1,072 women powerlifters"
+    },
+    {
+     "id": "pfw",
+     "tier": 1,
+     "title": "Prevalence of Pelvic Floor Dysfunction, Bother, and Risk Factors and Knowledge of the Pelvic Floor Muscles in Norwegian Male and Female Powerlifters and Olympic Weightlifters",
+     "author": "Skaug KL et al.",
+     "year": "2022",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33278274/",
+     "read": "abstract",
+     "sample": "180 women, 204 men"
+    }
+   ]
+  },
+  {
+   "name": "Turkish Get-Up",
+   "setup": "Lie on your side, hug the bell with both hands, roll onto your back. Learn it without weight.",
+   "phases": [
+    {
+     "name": "Press",
+     "do": "Right arm straight up; right knee bent, left arm and leg out.",
+     "feel": "Shoulder packed, wrist straight.",
+     "breath": "steady",
+     "muscles": {
+      "frontdelts": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      },
+      "obliques": {
+       "level": 2,
+       "action": "holding"
+      },
+      "glutes": {
+       "level": 1,
+       "action": "holding"
+      },
+      "quads": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Sequence from ACE; shoulder activity measured, other levels are estimates.",
+     "sources": [
+      "acet",
+      "acetg",
+      "ston"
+     ]
+    },
+    {
+     "name": "Roll up",
+     "do": "Roll onto your left elbow, then up onto your left hand.",
+     "feel": "Side of your trunk curls you up.",
+     "breath": "out",
+     "muscles": {
+      "frontdelts": {
+       "level": 3,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "obliques": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "glutes": {
+       "level": 1,
+       "action": "holding"
+      },
+      "quads": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Sequence from ACE; shoulder activity measured, other levels are estimates. Two ACE steps, elbow then hand, shown as one so all steps fit a phone screen.",
+     "sources": [
+      "acet",
+      "acetg",
+      "ston"
+     ]
+    },
+    {
+     "name": "Bridge",
+     "do": "Press right foot down, lift hips high.",
+     "feel": "Glutes squeeze.",
+     "breath": "out",
+     "muscles": {
+      "frontdelts": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      },
+      "obliques": {
+       "level": 2,
+       "action": "holding"
+      },
+      "glutes": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "quads": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Sequence from ACE; shoulder activity measured, other levels are estimates.",
+     "sources": [
+      "acetg",
+      "acet"
+     ]
+    },
+    {
+     "name": "Sweep",
+     "do": "Sweep left leg back, knee under hips.",
+     "feel": "Balance on knee, foot, hand.",
+     "breath": "steady",
+     "muscles": {
+      "frontdelts": {
+       "level": 3,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      },
+      "obliques": {
+       "level": 3,
+       "action": "lengthening"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "holding"
+      },
+      "quads": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Sequence from ACE; shoulder activity measured, other levels are estimates.",
+     "sources": [
+      "acetg",
+      "acet",
+      "ston"
+     ]
+    },
+    {
+     "name": "Kneel",
+     "do": "Lift hand off; straighten into half kneel.",
+     "feel": "Trunk upright under the bell.",
+     "breath": "in",
+     "muscles": {
+      "frontdelts": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      },
+      "obliques": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "holding"
+      },
+      "quads": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Sequence from ACE; shoulder activity measured, other levels are estimates.",
+     "sources": [
+      "acetg",
+      "acet"
+     ]
+    },
+    {
+     "name": "Stand",
+     "do": "Drive right foot, step through, stand tall.",
+     "feel": "Front leg and glutes push.",
+     "breath": "out",
+     "muscles": {
+      "frontdelts": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "obliques": {
+       "level": 1,
+       "action": "holding"
+      },
+      "glutes": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "quads": {
+       "level": 3,
+       "action": "shortening"
+      }
+     },
+     "evidence": "Sequence from ACE; shoulder activity measured, other levels are estimates.",
+     "sources": [
+      "acetg",
+      "acet"
+     ]
+    },
+    {
+     "name": "Reverse",
+     "do": "Go back down through the same steps, slowly.",
+     "feel": "Every step under control.",
+     "breath": "steady",
+     "evidence": "ACE teaches the way down as the same steps in reverse. Levels reasoned.",
+     "sources": [
+      "acetg",
+      "acet"
+     ],
+     "muscles": {
+      "frontdelts": {
+       "level": 3,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "obliques": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "quads": {
+       "level": 2,
+       "action": "lengthening"
+      }
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Rushing the steps",
+     "fix": "Pause and own each position; learn it unweighted first.",
+     "why": "ACE teaches it stage by stage with no load first.",
+     "sources": [
+      "acetg"
+     ]
+    },
+    {
+     "wrong": "Arm bending or wrist folding back",
+     "fix": "Keep elbow locked and wrist straight, shoulder pulled down.",
+     "why": "The weight pulling the wrist back makes it hard to keep the arm straight.",
+     "sources": [
+      "acetg"
+     ]
+    },
+    {
+     "wrong": "Looking away from the bell",
+     "fix": "Watch the weight until you stand.",
+     "why": "ACE cues eyes on the bell to keep the spine long.",
+     "sources": [
+      "acetg",
+      "acet"
+     ]
+    },
+    {
+     "wrong": "Jumping from bridge to standing",
+     "fix": "Sweep to the half kneel first.",
+     "why": "The leg sweep and kneel are their own stages.",
+     "sources": [
+      "acetg",
+      "ston"
+     ]
+    }
+   ],
+   "safety": "Start with no weight or a shoe balanced on your fist. Use a mat and clear space; if you lose control, move away and let it fall. Breathe steadily. If pregnant, keep time on your back short from the second trimester, and ask your doctor.",
+   "build": [
+    {
+     "text": "Long legs or stiff hips: you may need more room between foot, knee and hand. Adjust spacing, not the arm.",
+     "basis": "coaching judgement"
+    },
+    {
+     "text": "Stiff shoulder overhead: use a lighter bell, or practise the half get-up to the hand.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    "Press: lying face up; right arm vertical, elbow straight; right knee bent with right foot FLOOR; left leg straight, 45 deg out, FLOOR; left arm 45 deg out, FLOOR; head, back, hips FLOOR. Spine still. Shoulder blade down and back.",
+    "Elbow: spine bends and rotates (curl and turn toward left); right foot FLOOR, left leg and left heel FLOOR, left elbow and forearm FLOOR; hips on floor; trunk about 45 to 60 from vertical (reasoned); right arm stays vertical. Then: Hand: spine long, rotates little; left hand FLOOR (arm straight), right foot FLOOR, left leg FLOOR, hips FLOOR; trunk about 30 from vertical; right arm vertical.",
+    "Bridge: spine still; hips rise until trunk and left leg near a line; right foot FLOOR, left hand FLOOR, left heel FLOOR; hips off.",
+    "Sweep: spine side-bends slightly; left leg goes back; left knee FLOOR under hips, right foot FLOOR, left hand FLOOR; arms make one vertical line from floor hand to bell.",
+    "Kneel: spine comes upright, no twist at end; left hand off; left knee FLOOR, right foot FLOOR (half kneel, knees about 90); eyes move forward; arm vertical.",
+    "Stand: spine still and upright; push off right foot, left leg swings forward; right foot FLOOR, left foot FLOOR at end; both knees and hips straight; arm vertical. Way down: reverse in order: step left back, kneel, hand down, sweep leg forward, sit, elbow, lie back."
+   ],
+   "views": {
+    "best": "side",
+    "second": "front: shows the vertical arm, hand and knee placement and the turn to the side."
+   },
+   "bestSecondView": "front: shows the vertical arm, hand and knee placement and the turn to the side.",
+   "checks": {
+    "men": "Shoulder activity measured in 12 experienced people; sex split not given in the abstract.",
+    "women": "None found comparing technique in 1 search. Same cues.",
+    "height": "None found in 1 search."
+   },
+   "disagreements": [
+    {
+     "topic": "Number of stages",
+     "positions": "St-Onge splits the way up into 7 stages; ACE teaches five named steps plus the return.",
+     "default": "Draw 7 positions and reverse them on the way down.",
+     "sources": [
+      "ston",
+      "acetg"
+     ]
+    },
+    {
+     "topic": "Breathing",
+     "positions": "ACE says breathe naturally; heavy bracing is coached elsewhere.",
+     "default": "Keep breathing; do not hold.",
+     "sources": [
+      "acetg"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "acet",
+     "tier": 1,
+     "title": "Turkish Get-up (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/388/turkish-get-up/",
+     "read": "full",
+     "sample": "coaching, no sample"
+    },
+    {
+     "id": "acetg",
+     "tier": 1,
+     "title": "ACE Technique Series: Turkish Get-up",
+     "author": "McCall P, ACE",
+     "year": "2015",
+     "url": "https://www.acefitness.org/continuing-education/prosource/november-2015/5686/ace-technique-series-turkish-get-up/",
+     "read": "full",
+     "sample": "coaching, no sample"
+    },
+    {
+     "id": "ston",
+     "tier": 1,
+     "title": "A descriptive analysis of shoulder muscle activities during individual stages of the Turkish Get-Up exercise",
+     "author": "St-Onge E et al.",
+     "year": "2019",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30691756/",
+     "read": "abstract",
+     "sample": "12 people with 1 year or more of practice"
+    },
+    {
+     "id": "preg",
+     "tier": 1,
+     "title": "Rethinking Prenatal and Postpartum Exercise",
+     "author": "Olsen J",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12798931/",
+     "read": "full",
+     "sample": "review"
+    }
+   ]
+  },
+  {
+   "name": "Sled Push",
+   "setup": "Hands on the handles, arms straight, lean in, back flat, one foot back.",
+   "phases": [
+    {
+     "name": "Right drive",
+     "do": "Drive through right foot; bring left knee forward.",
+     "feel": "Back leg pushing the floor away.",
+     "breath": "steady",
+     "muscles": {
+      "quads": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "calves": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "hamstrings": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Treadmill and overground sled EMG and angles; levels are estimates. Leg levels are for the right leg; the left leg does the same half a turn later.",
+     "sources": [
+      "madd",
+      "mart",
+      "acesl"
+     ]
+    },
+    {
+     "name": "Left lands",
+     "do": "Land left foot under hips; keep the lean.",
+     "feel": "Arms firm, trunk solid.",
+     "breath": "steady",
+     "muscles": {
+      "quads": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "calves": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "hamstrings": {
+       "level": 1,
+       "action": "shortening"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Treadmill and overground sled EMG and angles; levels are estimates. Leg levels are for the right leg; the left leg does the same half a turn later.",
+     "sources": [
+      "mart",
+      "acesl"
+     ]
+    },
+    {
+     "name": "Left drive",
+     "do": "Drive through left foot; bring right knee forward.",
+     "feel": "Other leg pushing hard.",
+     "breath": "steady",
+     "muscles": {
+      "quads": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "glutes": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "calves": {
+       "level": 1,
+       "action": "holding"
+      },
+      "hamstrings": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Treadmill and overground sled EMG and angles; levels are estimates. Leg levels are for the right leg; the left leg does the same half a turn later.",
+     "sources": [
+      "madd",
+      "mart",
+      "acesl"
+     ]
+    },
+    {
+     "name": "Right lands",
+     "do": "Land right foot; repeat without standing up.",
+     "feel": "Steady push, short steps.",
+     "breath": "steady",
+     "muscles": {
+      "quads": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "holding"
+      },
+      "calves": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "hamstrings": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Treadmill and overground sled EMG and angles; levels are estimates. Leg levels are for the right leg; the left leg does the same half a turn later.",
+     "sources": [
+      "mart",
+      "acesl"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Rounding or dropping the hips",
+     "fix": "Keep a flat back and push from the legs.",
+     "why": "ACE coaches a straight back while hips and knees extend.",
+     "sources": [
+      "acesl"
+     ]
+    },
+    {
+     "wrong": "Loading so heavy your steps stall",
+     "fix": "Lighten until you keep moving with even steps.",
+     "why": "Heavier treadmill loads shortened steps, lengthened ground contact and bent joints more.",
+     "sources": [
+      "mart"
+     ]
+    },
+    {
+     "wrong": "Standing tall and pushing with arms",
+     "fix": "Lean in with arms long; let the legs drive.",
+     "why": "The push is a sprint-like, one-leg hip extension.",
+     "sources": [
+      "acesl"
+     ]
+    }
+   ],
+   "safety": "Use a clear, non-slip lane. Keep breathing as you push. If pregnant, or you have high blood pressure or heart trouble, check with your doctor first. If you leak urine or feel pelvic heaviness, lighten the load.",
+   "build": [
+    {
+     "text": "Long limbs: a lower or farther handle grip may let you lean more; keep the back flat.",
+     "basis": "coaching judgement"
+    },
+    {
+     "text": "Choose handle height you can hold with a flat back; high handles suit stiffer hips.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    "Right drive: right leg extends from about 128 to 143 knee (measured range across loads is a stance value) toward near straight behind; right forefoot FLOOR; left knee swings forward; hips about 135 to 145 (treadmill); torso about 45 deg from vertical (reasoned); spine still; arms straight; shoulder blades braced.",
+    "Left lands: left forefoot FLOOR under or just behind hips with knee bent; right foot leaving; torso and arms unchanged; spine still; sled keeps moving.",
+    "Left drive: mirror of right drive; left forefoot FLOOR.",
+    "Right lands: mirror of left lands; right forefoot FLOOR. Loop joins the start. Measured treadmill push at 20/55/90% body mass: step 63/56/46 cm (paper calls it stride length), stride rate 2.1/1.9/1.5 Hz, ground contact 0.19/0.24/0.37 s, knee 142/136/128, hip 143/141/135, ankle 107/103/99 deg. Overground heavy push likely keeps a foot on the floor (reasoned)."
+   ],
+   "views": {
+    "best": "side",
+    "second": "front: shows hands on the handles and feet tracking under hips."
+   },
+   "bestSecondView": "front: shows hands on the handles and feet tracking under hips.",
+   "checks": {
+    "men": "Measured in 9 rugby men (treadmill) and 10 trained men (EMG).",
+    "women": "None found in 1 search. Same cues.",
+    "height": "None found in 1 search. Pick a handle height you can hold flat."
+   },
+   "disagreements": [
+    {
+     "topic": "Trunk angle",
+     "positions": "No opened study measured trunk angle in a sled push; ACE says lean forward with arms extended. Strongman data found is for sled PULLING and was not used.",
+     "default": "Draw about 45 deg from vertical, reasoned.",
+     "sources": [
+      "acesl",
+      "mart"
+     ]
+    },
+    {
+     "topic": "Arms",
+     "positions": "ACE shows straight arms; some push on low posts with bent arms.",
+     "default": "Straight arms.",
+     "sources": [
+      "acesl"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "madd",
+     "tier": 1,
+     "title": "Lower-limb and trunk muscle activation with back squats and weighted sled apparatus",
+     "author": "Maddigan ME et al.",
+     "year": "2014",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/25226330/",
+     "read": "abstract",
+     "sample": "10 trained men"
+    },
+    {
+     "id": "mart",
+     "tier": 1,
+     "title": "Electromyography, Stiffness and Kinematics of Resisted Sprint Training in the Specialized SKILLRUN Treadmill Using Different Load Conditions in Rugby Players",
+     "author": "Martínez-Serrano A et al.",
+     "year": "2021",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8622140/",
+     "read": "full",
+     "sample": "9 amateur rugby men, treadmill sled push"
+    },
+    {
+     "id": "acesl",
+     "tier": 1,
+     "title": "6 Functional Strength and Conditioning Exercises You're Not Using With Your Clients (sled push, farmer's walk)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/pros/expert-articles/5616/6-functional-strength-and-conditioning-exercises-you-re-not-using-with-your-clients/",
+     "read": "full",
+     "sample": "coaching, no sample"
+    },
+    {
+     "id": "vals",
+     "tier": 1,
+     "title": "The Valsalva maneuver: its effect on intra-abdominal pressure and safety issues during resistance exercise",
+     "author": "Hackett DA, Chow CM",
+     "year": "2013",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/23222073/",
+     "read": "abstract",
+     "sample": "review"
+    },
+    {
+     "id": "preg",
+     "tier": 1,
+     "title": "Rethinking Prenatal and Postpartum Exercise",
+     "author": "Olsen J",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12798931/",
+     "read": "full",
+     "sample": "review"
+    },
+    {
+     "id": "pf",
+     "tier": 1,
+     "title": "The effect of powerlifting on urinary incontinence in women",
+     "author": "Heidorn TM, Pilsetniece Z",
+     "year": "2026",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12976749/",
+     "read": "full",
+     "sample": "1,072 women powerlifters"
+    }
+   ]
+  },
+  {
+   "name": "Farmer's Carry",
+   "setup": "Weights beside feet; squat or hinge, grip hard, stand tall, shoulders back.",
+   "phases": [
+    {
+     "name": "Right heel",
+     "do": "Step right; stay tall, weights at sides.",
+     "feel": "Grip hard, trunk braced.",
+     "breath": "steady",
+     "muscles": {
+      "forearms": {
+       "level": 3,
+       "action": "holding"
+      },
+      "traps": {
+       "level": 3,
+       "action": "holding"
+      },
+      "obliques": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Carry EMG and strongman gait studies; levels are estimates. Leg levels are for the right leg; the left leg does the same half a turn later.",
+     "sources": [
+      "acef",
+      "acest",
+      "ell"
+     ]
+    },
+    {
+     "name": "Left swings",
+     "do": "Stand on right leg; pass left foot through.",
+     "feel": "Side of hip holds you level.",
+     "breath": "steady",
+     "muscles": {
+      "glutes": {
+       "level": 3,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 3,
+       "action": "holding"
+      },
+      "traps": {
+       "level": 3,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      },
+      "obliques": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Carry EMG and strongman gait studies; levels are estimates. Leg levels are for the right leg; the left leg does the same half a turn later.",
+     "sources": [
+      "stas",
+      "mcg",
+      "hind"
+     ]
+    },
+    {
+     "name": "Left heel",
+     "do": "Step left, short and quick.",
+     "feel": "Grip hard, ribs down.",
+     "breath": "steady",
+     "muscles": {
+      "forearms": {
+       "level": 3,
+       "action": "holding"
+      },
+      "traps": {
+       "level": 3,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      },
+      "obliques": {
+       "level": 2,
+       "action": "holding"
+      },
+      "glutes": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Carry EMG and strongman gait studies; levels are estimates. Leg levels are for the right leg; the left leg does the same half a turn later.",
+     "sources": [
+      "acef",
+      "acesl",
+      "hind"
+     ]
+    },
+    {
+     "name": "Right swings",
+     "do": "Stand on left leg; bring right foot through.",
+     "feel": "Hips level, weights quiet.",
+     "breath": "steady",
+     "muscles": {
+      "forearms": {
+       "level": 3,
+       "action": "holding"
+      },
+      "traps": {
+       "level": 3,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      },
+      "obliques": {
+       "level": 2,
+       "action": "holding"
+      },
+      "glutes": {
+       "level": 1,
+       "action": "lengthening"
+      }
+     },
+     "evidence": "Carry EMG and strongman gait studies; levels are estimates. Leg levels are for the right leg; the left leg does the same half a turn later.",
+     "sources": [
+      "stas",
+      "mcg",
+      "hind"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Leaning forward or back",
+     "fix": "Keep ears over hips, ribs down.",
+     "why": "ACE cues a straight back and good posture; heavy loads tip the trunk forward.",
+     "sources": [
+      "acef",
+      "acest",
+      "hind"
+     ]
+    },
+    {
+     "wrong": "Long, slow strides",
+     "fix": "Take short quick steps.",
+     "why": "Heavy carries naturally shorten steps and speed cadence.",
+     "sources": [
+      "hind",
+      "acesl"
+     ]
+    },
+    {
+     "wrong": "Holding your breath for the whole walk",
+     "fix": "Brace, but keep breathing.",
+     "why": "ACE cues bracing while continuing to breathe.",
+     "sources": [
+      "acest"
+     ]
+    }
+   ],
+   "safety": "Lift and set down the weights with your legs, not a rounded back. Choose a clear path. Keep breathing while braced; pause and put them down if grip or posture fails. If you are pregnant, have recently given birth, or have high blood pressure or a heart condition, check with your doctor first. If you leak urine or feel heaviness low in your pelvis, lighten the load, end your sets earlier, and see a pelvic floor physio. If you wear a belt, try lighter sets without it.",
+   "build": [
+    {
+     "text": "Wide hips or thighs: hold the weights slightly out so they clear your legs.",
+     "basis": "coaching judgement"
+    },
+    {
+     "text": "Small hands: use thinner handles or chalk; grip often limits the carry.",
+     "basis": "review: grip may limit performance",
+     "sources": [
+      "hind"
+     ]
+    }
+   ],
+   "motion": [
+    "Right heel: right heel FLOOR, left forefoot FLOOR; knees near straight (about 155 to 170); torso 0 to 12 deg forward; spine still; shoulder blades level and slightly back; arms straight at sides; weights level.",
+    "Left swings: right foot FLOOR (flat), left leg swinging; torso same; spine still, no side tilt; pelvis level; arms still.",
+    "Left heel: left heel FLOOR, right forefoot FLOOR; mirror of the first.",
+    "Right swings: left foot FLOOR, right leg swinging; loop joins start. Measured strongman heavy walk versus unloaded: step length 1.04 v 1.43 m, rate 1.42 v 0.88 Hz, contact 0.46 v 0.67 s, knee at strike 154 v 178, trunk angle 78 v 90 (12 deg forward lean). A gym carry is slower and more upright."
+   ],
+   "views": {
+    "best": "side",
+    "second": "front: shows level shoulders, hips and weights clear of thighs."
+   },
+   "bestSecondView": "front: shows level shoulders, hips and weights clear of thighs.",
+   "checks": {
+    "men": "Studied in trained and strongman men.",
+    "women": "None found comparing technique in 1 search. Same cues.",
+    "height": "None found in 1 search. Shorter people may need shorter handles off the floor."
+   },
+   "disagreements": [
+    {
+     "topic": "How upright",
+     "positions": "Coaches say stand tall; measured heavy strongman walks lean about 12 deg forward.",
+     "default": "Draw nearly upright with a slight lean.",
+     "sources": [
+      "acest",
+      "hind"
+     ]
+    },
+    {
+     "topic": "Trunk work",
+     "positions": "One study found more core activity in carry than hold; McGill found high spine load with bilateral carries.",
+     "default": "Show abs and obliques as steady bracing.",
+     "sources": [
+      "ell",
+      "mcg"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "acef",
+     "tier": 1,
+     "title": "Farmer's Carry (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/359/farmer-s-carry/",
+     "read": "full",
+     "sample": "coaching, no sample"
+    },
+    {
+     "id": "acest",
+     "tier": 1,
+     "title": "Strongman Exercises That Work Great for Fitness Clients",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/pros/expert-articles/7099/strongman-exercises-that-work-great-for-fitness-clients/",
+     "read": "full",
+     "sample": "coaching, no sample"
+    },
+    {
+     "id": "ell",
+     "tier": 1,
+     "title": "The Quantification of Muscle Activation During the Loaded Carry Movement Pattern",
+     "author": "Ellestad SH et al.",
+     "year": "2024",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11042841/",
+     "read": "full",
+     "sample": "college-age adults"
+    },
+    {
+     "id": "stas",
+     "tier": 1,
+     "title": "The Gluteus Medius Vs. Thigh Muscles Strength Ratio and Their Relation to Electromyography Amplitude During a Farmer's Walk Exercise",
+     "author": "Stastny P et al.",
+     "year": "2015",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/25964819/",
+     "read": "abstract",
+     "sample": "16 trained men"
+    },
+    {
+     "id": "mcg",
+     "tier": 1,
+     "title": "Comparison of different strongman events: trunk muscle activation and lumbar spine motion, load, and stiffness",
+     "author": "McGill SM et al.",
+     "year": "2009",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/19528856/",
+     "read": "abstract",
+     "sample": "strongman athletes, modelling"
+    },
+    {
+     "id": "hind",
+     "tier": 1,
+     "title": "The Biomechanics and Applications of Strongman Exercises: a Systematic Review",
+     "author": "Hindle BR et al.",
+     "year": "2019",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6901656/",
+     "read": "full",
+     "sample": "11 studies of strongman athletes"
+    },
+    {
+     "id": "acesl",
+     "tier": 1,
+     "title": "6 Functional Strength and Conditioning Exercises You're Not Using With Your Clients (sled push, farmer's walk)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/pros/expert-articles/5616/6-functional-strength-and-conditioning-exercises-you-re-not-using-with-your-clients/",
+     "read": "full",
+     "sample": "coaching, no sample"
+    },
+    {
+     "id": "vals",
+     "tier": 1,
+     "title": "The Valsalva maneuver: its effect on intra-abdominal pressure and safety issues during resistance exercise",
+     "author": "Hackett DA, Chow CM",
+     "year": "2013",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/23222073/",
+     "read": "abstract",
+     "sample": "review"
+    },
+    {
+     "id": "preg",
+     "tier": 1,
+     "title": "Rethinking Prenatal and Postpartum Exercise",
+     "author": "Olsen J",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12798931/",
+     "read": "full",
+     "sample": "review"
+    },
+    {
+     "id": "pf",
+     "tier": 1,
+     "title": "The effect of powerlifting on urinary incontinence in women",
+     "author": "Heidorn TM, Pilsetniece Z",
+     "year": "2026",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12976749/",
+     "read": "full",
+     "sample": "1,072 women powerlifters"
+    }
+   ]
+  },
+  {
+   "name": "Burpees",
+   "setup": "Stand tall, feet hip width, on a clear non-slip floor.",
+   "phases": [
+    {
+     "name": "Squat down",
+     "do": "Squat and place hands shoulder width on floor.",
+     "feel": "Thighs bend, trunk firm.",
+     "breath": "in",
+     "muscles": {
+      "quads": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "chest": {
+       "level": 1,
+       "action": "holding"
+      },
+      "triceps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Sequence from burpee test papers; push-up and jump cues from ACE; levels estimated.",
+     "sources": [
+      "pod",
+      "sis"
+     ]
+    },
+    {
+     "name": "Kick back",
+     "do": "Jump feet back to a plank, then lower your chest.",
+     "feel": "Chest and arms work, middle tight.",
+     "breath": "in",
+     "muscles": {
+      "quads": {
+       "level": 1,
+       "action": "holding"
+      },
+      "glutes": {
+       "level": 1,
+       "action": "holding"
+      },
+      "chest": {
+       "level": 3,
+       "action": "lengthening"
+      },
+      "triceps": {
+       "level": 3,
+       "action": "lengthening"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Sequence from burpee test papers; push-up and jump cues from ACE; levels estimated.",
+     "sources": [
+      "pod",
+      "acepu",
+      "sis"
+     ]
+    },
+    {
+     "name": "Feet in",
+     "do": "Push up, then jump your feet toward your hands.",
+     "feel": "Middle pulls your knees in.",
+     "breath": "out",
+     "muscles": {
+      "quads": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "holding"
+      },
+      "chest": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "triceps": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 3,
+       "action": "shortening"
+      }
+     },
+     "evidence": "Sequence from burpee test papers; push-up and jump cues from ACE; levels estimated.",
+     "sources": [
+      "pod",
+      "acepu",
+      "sis"
+     ]
+    },
+    {
+     "name": "Jump",
+     "do": "Drive up and jump; land softly, sit back.",
+     "feel": "Legs explode, then absorb.",
+     "breath": "out",
+     "muscles": {
+      "quads": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "glutes": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "chest": {
+       "level": 1,
+       "action": "holding"
+      },
+      "triceps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Sequence from burpee test papers; push-up and jump cues from ACE; levels estimated.",
+     "sources": [
+      "acesj",
+      "pod",
+      "sis"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Hips sagging in the plank",
+     "fix": "Squeeze abs and glutes into a straight line.",
+     "why": "A push-up is done with a rigid torso, no sag or pike.",
+     "sources": [
+      "acepu"
+     ]
+    },
+    {
+     "wrong": "Landing stiff and loud",
+     "fix": "Land on mid-foot, push hips back, keep knees soft.",
+     "why": "Locked knees add stress on landing.",
+     "sources": [
+      "acesj"
+     ]
+    },
+    {
+     "wrong": "Rushing until form goes",
+     "fix": "Slow down or step back instead of jumping.",
+     "why": "Good positions matter more than speed.",
+     "sources": [
+      "acesj",
+      "acepu"
+     ]
+    }
+   ],
+   "safety": "Step instead of jump if joints or pelvic floor complain. Stop if dizzy or in pain. If pregnant, do not lie face down from the second trimester; check with your doctor first. Those with high blood pressure or heart trouble should check too.",
+   "build": [
+    {
+     "text": "Long arms and short thighs make reaching the floor easy; otherwise bend the knees more, not the back.",
+     "basis": "coaching judgement; geometry"
+    },
+    {
+     "text": "Too hard today: skip the push-up and step the feet back and in.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    "Squat down: knees and hips bend; spine long, slight bend allowed (reasoned); torso about 45 to 70 from vertical; feet FLOOR, then hands FLOOR shoulder width.",
+    "Kick back: hands FLOOR, both balls of feet FLOOR; feet jump back to plank; spine still, straight line; elbows bend so chest nears floor (chest may touch), then straighten; shoulder blades move freely; knees off floor.",
+    "Feet in: hands FLOOR; feet leave together and land FLOOR near hands; hips and knees bend hard; spine rounds a little; knees off floor.",
+    "Jump: hands off; feet FLOOR then off; hips, knees, ankles straighten, arms reach overhead; spine upright and still; land both feet FLOOR, mid-foot first, hips back, back to standing."
+   ],
+   "views": {
+    "best": "side",
+    "second": "front: shows hands shoulder width, feet width and knees over toes on landing."
+   },
+   "bestSecondView": "front: shows hands shoulder width, feet width and knees over toes on landing.",
+   "checks": {
+    "men": "Norms from 5971 young men; technique not compared by sex.",
+    "women": "Norms from 3862 young women; technique not compared by sex. Same cues.",
+    "height": "None found in 1 search."
+   },
+   "disagreements": [
+    {
+     "topic": "Push-up or not",
+     "positions": "The burpee test is a squat-thrust to plank and back with a clap overhead; another study has the player go down to lying. Gym burpees often add a push-up and a jump.",
+     "default": "Draw the push-up and jump version; say it can be skipped.",
+     "sources": [
+      "pod",
+      "sis"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "pod",
+     "tier": 1,
+     "title": "International Standards for the 3-Minute Burpee Test: High-Intensity Motor Performance",
+     "author": "Podstawski R et al.",
+     "year": "2019",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6815084/",
+     "read": "full",
+     "sample": "3862 women, 5971 men"
+    },
+    {
+     "id": "sis",
+     "tier": 1,
+     "title": "The Relationship Between the Burpee Movement Program and Strength and Endurance Performance Measures in Active Young Adults",
+     "author": "Šiska Ľ et al.",
+     "year": "2024",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11503278/",
+     "read": "full",
+     "sample": "15 students"
+    },
+    {
+     "id": "acepu",
+     "tier": 1,
+     "title": "Push-up (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/41/push-up/",
+     "read": "full",
+     "sample": "coaching, no sample"
+    },
+    {
+     "id": "acesj",
+     "tier": 1,
+     "title": "Squat Jump (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/116/squat-jump/",
+     "read": "full",
+     "sample": "coaching, no sample"
+    },
+    {
+     "id": "preg",
+     "tier": 1,
+     "title": "Rethinking Prenatal and Postpartum Exercise",
+     "author": "Olsen J",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12798931/",
+     "read": "full",
+     "sample": "review"
+    }
+   ]
+  }
+ ]
+}

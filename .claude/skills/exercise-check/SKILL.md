@@ -76,6 +76,12 @@ Look at frames **between** the key poses, on **both** bodies. Limbs once vanishe
 - Grip picture and label for every lift where the hands hold the load (`guide/grip.js`). Do not repeat the grip in the set-up line.
 - Never tell people to seek a feeling the safety line says to stop for. If the main source advises against a lift, say so where the user sees it, not only under `disagreements`.
 - Arm length and machine tips: work out which way the pad or bench moves things. Two were backwards.
+- Knees that travel under the body clear the floor. A hop once looked like crawling with every check green.
+- Look at the app's own frame, not only `frames.mjs`, which is taller: a swimmer's hand was cut off on the phone.
+- A cable to a pulley on the far side runs behind the body, never across the face.
+- In a walking or pedalling loop, check the push-off as well as the landing, and that colours follow the working leg on both sides.
+- A muscle a cue names ("shrug") must light at that step. Only five can: ties go to the ones listed first.
+- Type no study link from memory. One review note had a wrong number until it was checked against the record.
 - Mistakes, safety, and "adjust for your build" are filled in. Fit notes go by build (long thighs, short arms, machine settings), never by sex or by "tall" and "short" form.
 - Heavy barbell lifts carry the breath-hold, pregnancy and pelvic floor wording. Lying face up or face down needs the pregnancy note.
 - Machines: take the weight before releasing the safeties. Free bars: safeties set.

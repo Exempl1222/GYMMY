@@ -115,7 +115,7 @@ test('through the legs: both hands stay together, inside the thighs',()=>{
 test('grips: every lift where the hands hold the load shows how, and each picture draws',()=>{
   const src=f=>readFileSync(new URL('../guide/'+f,import.meta.url),'utf8'),REP=new Function(src('rep.js')+';return REP')();new Function(src('grip.js'))();
   GRIP.names.forEach(n=>assert.ok(REP[n],n));
-  const no=['Back Squat','Front Squat','Smith Machine Squat','Good Morning','Hip Thrust','Glute Bridge','Cable Kickback','Hip Abduction Machine','Back Extension','Leg Press','Hack Squat','Leg Extension','Pec Deck Machine','Lying Leg Curl','Seated Leg Curl','Nordic Curl','Glute-Ham Raise','Standing Calf Raise','Seated Calf Raise','Leg Press Calf Raise','Donkey Calf Raise'];   // hands only steady the bar or the body
+  const no=['Back Squat','Front Squat','Smith Machine Squat','Good Morning','Hip Thrust','Glute Bridge','Cable Kickback','Hip Abduction Machine','Back Extension','Leg Press','Hack Squat','Leg Extension','Pec Deck Machine','Lying Leg Curl','Seated Leg Curl','Nordic Curl','Glute-Ham Raise','Standing Calf Raise','Seated Calf Raise','Leg Press Calf Raise','Donkey Calf Raise','Treadmill Run','Incline Walk','Swimming','Plank','Side Plank','Crunch','Sit-Up','Bicycle Crunch','Dead Bug','Russian Twist'];   // hands only steady the bar or the body
   assert.deepEqual(Object.keys(REP).filter(n=>!GRIP.for(n)).sort(),no.sort());
   const G=new Function(src('guide.js')+';return GUIDE')();for(const n of['Deadlift','Sumo Deadlift','Rack Pull','Romanian Deadlift','Stiff-Leg Deadlift']){const e=G.find(x=>x.name===n),b=e.build.filter(x=>x.grip);assert.ok(b.some(x=>x.grip==='straps'),n);b.forEach(x=>{assert.ok(GRIP.kinds.includes(x.grip));x.sources.forEach(id=>assert.ok(e.sources.some(s=>s.id===id),n+' '+id))})}
   GRIP.kinds.forEach(k=>assert.ok(!/NaN|undefined/.test(GRIP.svg(k)),k))});
@@ -124,8 +124,9 @@ test('folded joints: the forearm keeps its own outline over the upper arm, and a
   assert.ok(folds('squatBack',0,'front')>=2,'back squat, both arms from the front');assert.ok(folds('squatBack',0)>=2,'back squat, side');
   assert.equal(folds('stand',0),0);assert.equal(folds('deadlift',M.C.deadlift.f.length-1,'back'),0)});
 test('muscle map pumps: a squeezed muscle swells, eases on the way back, and joins up from one rep to the next',()=>{
-  const src=f=>readFileSync(new URL('../guide/'+f,import.meta.url),'utf8'),{REP,pump}=new Function(src('rep.js')+';return{REP,pump}')(),G=new Function(src('guide.js')+';return GUIDE')();
-  for(const e of G){if(!REP[e.name].v.some(v=>v[0]==='map'))continue;const n=e.phases.length;let top=0,low=1;
+  const src=f=>readFileSync(new URL('../guide/'+f,import.meta.url),'utf8'),{REP,pump,litSet}=new Function(src('rep.js')+';return{REP,pump,litSet}')(),G=new Function(src('guide.js')+';return GUIDE')();
+  for(const e of G){if(!REP[e.name].v.some(v=>v[0]==='map'))continue;const n=e.phases.length;let top=0,low=1;if(!e.phases.some(p=>litSet(e).some(m=>p.muscles[m]&&p.muscles[m].action==='shortening')))continue;   // holds, such as the plank, never swell
+    
     for(let i=0;i<n;i++){const a=pump(e,i,1),b=pump(e,(i+1)%n,0);for(const m in a)assert.ok(Math.abs(a[m]-b[m])<1e-9,`${e.name} ${m} jumps after phase ${i}`);for(const k of[0,.5,1]){const v=Object.values(pump(e,i,k));top=Math.max(top,...v);low=Math.min(low,Math.max(...v))}}
     assert.ok(top>.99&&low<.01,`${e.name}: goes ${low} to ${top}`)}
   const b=G.find(e=>e.name==='Glute Bridge');assert.ok(/scale\(1\.1/.test(M.figure(M.C.stand,M.C.stand.f[0],{lv:{glutes:3},pump:pump(b,2,1)},'back')))});
@@ -202,3 +203,44 @@ test('split squat: the back instep rests on the bench, well past its edge, all t
   const a=o.Q.a,t=o.Q.t,d=[(t[0]-a[0])/8,(t[1]-a[1])/8],at=(x,y)=>[a[0]+d[0]*x-d[1]*y+2.4,a[1]+d[1]*x+d[0]*y-1],toe=at(7.4,-.2),mid=at(4,1.1);
   assert.ok(Math.abs(toe[1]-top)<.7&&Math.abs(mid[1]-top)<.7,`step ${i}: instep ${toe[1].toFixed(1)} to ${mid[1].toFixed(1)}, bench top ${top}`);assert.ok(toe[0]<p[3]-1.5,`step ${i}: only on the edge`)})});
 test('Bayesian curl: from the side, the cable runs in front of the hip all the way to the hand',()=>{const c=M.C.bayesian;for(const b of['m','f']){M.setBody(b);for(let i=0;i<=20;i++){const s=M.figure(c,M.along(c,[0,1],i/20),{lv:{glutes:3}});assert.ok(s.indexOf('#c3cadb')>s.indexOf('rgb(255 45 45)'),`step ${i}`)}}M.setBody('m')});
+/* wave 4 */
+const REP4=()=>new Function(readFileSync(new URL('../guide/rep.js',import.meta.url),'utf8')+';return{REP,glide}')(),deg=(a,b)=>Math.atan2(b[0]-a[0],b[1]-a[1])*180/Math.PI,wr=a=>((a+540)%360)-180,kneeOf=(h,q)=>wr(deg(q.a,q.k)-deg(q.k,h)),all=(id,fn)=>both(()=>{const c=M.C[id];for(let i=0;i<=80;i++)fn(M.solve(c,M.along(c,c.f.map((_,j)=>j),i/80)),i/80)});
+test('spines: the lifts that should stay long do, and the ones that curl do',()=>{
+  const bend=id=>Math.max(...M.C[id].f.map(p=>p.b||0))-Math.min(...M.C[id].f.map(p=>p.b||0)),turn=id=>Math.max(...M.C[id].f.map(p=>Math.abs(p.tw||0)));
+  for(const id of['plank','deadbug','pallof','climber','carry','sled','clean','snatch','thruster','battle'])assert.ok(bend(id)<1,`${id} bends ${bend(id)}`);
+  for(const id of['plank','deadbug','pallof','climber','carry','sled'])assert.ok(turn(id)<1,`${id} turns ${turn(id)}`);
+  assert.ok(bend('abwheel')<=8);for(const id of['crunch','situp','crunchCable','legraise','kneeraise'])assert.ok(bend(id)>=28,`${id} curls ${bend(id)}`);
+  for(const id of['russian','bicycle','woodchop'])assert.ok(turn(id)>=30,`${id} turns ${turn(id)}`)});
+test('crunch: the lower back stays down. Sit-up: the ribs curl before the hips move',()=>{
+  assert.ok(M.C.crunch.f.every(p=>p.t===-90));const f=M.C.situp.f;assert.ok(f[3].b>28&&f[3].t<-80)});
+test('hanging raises: the pelvis tips up at the top, arms stay long',()=>{for(const id of['legraise','kneeraise']){assert.ok(M.C[id].f.at(-1).t<=-35);all(id,o=>assert.ok(Math.hypot(o.A.w[0]-o.sj[0],o.A.w[1]-o.sj[1])>27.5,id))}});
+test('left and right do the same thing half a turn apart',()=>both(()=>{for(const id of['run','incline','carry','sled','stairs','bike','elliptical','climber','swim','battle'])for(let i=0;i<20;i++){const c=M.C[id],n=c.f.map((_,j)=>j),a=M.solve(c,M.along(c,n,i/40)),b=M.solve(c,M.along(c,n,i/40+.5));for(const[p,q]of[[a.P.a,b.Q.a],[a.Q.k,b.P.k],[a.A.w,b.B.w]])assert.ok(Math.hypot(p[0]-q[0],p[1]-q[1])<.6,`${id} ${i}`)}}));
+test('running: both feet leave the ground, walking: one always stays down',()=>{const air=id=>{let n=0;all(id,o=>{const c=M.C[id],up=q=>Math.min(q.a[1],q.t[1])-c.ground(q.t[0])>.4;if(up(o.P)&&up(o.Q))n++});return n};assert.ok(air('run')>10);for(const id of['incline','carry','sled'])assert.equal(air(id),0,id)});
+test('knee bend against measured people',()=>{const at=(id,k)=>{const c=M.C[id],o=M.solve(c,M.along(c,c.f.map((_,j)=>j),k));return kneeOf(o.h,o.P)},near=(t,v,w,s)=>assert.ok(Math.abs(v-w)<=s,`${t}: ${v.toFixed(0)}, measured ${w}`);
+  near('bike, bottom',at('bike',.625),27,8);near('bike, top',at('bike',.125),97,14);near('run, landing',at('run',0),17,8);near('run, mid-stance',at('run',.15),45,8);near('row, finish',at('row',.45),16,8);near('row, catch',at('row',0),128,12);near('stairs, landing',at('stairs',0),65,10);
+  const c=M.C.snatch,k=i=>{const o=M.solve(c,c.f[i]);return kneeOf(o.h,o.P)};near('snatch, past the knees',k(4),53,10);near('snatch, scoop',k(6),65,12);near('snatch, bottom',k(20),142,16);assert.ok(k(6)>k(4)+3,'the knees bend again under the bar')});
+test('clean and snatch: straight arms until the body is tall, bar close, heels down until the jump',()=>both(()=>{for(const id of['clean','snatch']){const c=M.C[id];for(let i=0;i<=10;i++){const o=M.solve(c,c.f[i]);assert.ok(o.A.bend<12,`${id} ${i} arms ${o.A.bend.toFixed(0)}`);assert.ok(o.A.g[0]>3&&o.A.g[0]<9.5,`${id} ${i} bar at ${o.A.g[0].toFixed(1)}`)}
+  const t=M.solve(c,c.f[10]);assert.ok(kneeOf(t.h,t.P)<22&&deg(t.h,t.s)<2,id+' stands tall before the pull under');for(let i=0;i<8;i++)assert.ok(Math.abs(c.f[i].ft)<1,id+' heels')}
+  const o=M.solve(M.C.snatch,M.C.snatch.f[20]);assert.ok(o.A.bend<20&&o.A.g[1]>o.hd[1]+4&&o.A.g[0]>2.5&&o.A.g[0]<7,'locked overhead, over the foot')}));
+test('rower: legs, then back, then arms, and the handle clears the knees',()=>all('row',(o,k)=>{const c=M.C.row;if(Math.abs(o.A.g[0]-o.P.k[0])<5)assert.ok(o.A.g[1]>o.P.k[1]+3.5,`at ${k}: handle ${o.A.g[1].toFixed(1)}, knee ${o.P.k[1].toFixed(1)}`);if(k===0){const at=q=>M.solve(c,M.along(c,c.f.map((_,j)=>j),q));assert.ok(at(.22).A.bend<30&&kneeOf(at(.22).h,at(.22).P)<90,'arms long while the legs push')}}));
+test('get-up: the loaded arm stays straight and upright all the way, and the hand on the floor does not move',()=>all('tgu',o=>{assert.ok(Math.abs(o.A.w[0]-o.sj[0])<3&&o.A.w[1]-o.sj[1]>28)}));
+test('jump rope: feet are off the ground as the rope passes under them',()=>{const c=M.C.rope;for(let i=0;i<=80;i++){const p=M.along(c,c.f.map((_,j)=>j),i/80),o=M.solve(c,p);if(Math.cos(p.r*Math.PI/180)>.97)assert.ok(o.P.t[1]>5,`rope under a foot at ${o.P.t[1].toFixed(1)}`)}});
+test('long lifts keep to seven steps',()=>{const{REP}=REP4();for(const n in REP)assert.ok(REP[n].t.length<=7,n)});
+/* wave 4: faults the first review found that no test caught */
+test('clean, thruster: elbows up in the front rack, arms locked at the top of the press',()=>both(()=>{for(const[id,i]of[['clean',20],['clean',23],['thruster',0],['thruster',6]]){const o=M.solve(M.C[id],M.C[id].f[i]);assert.ok(o.sj[1]-o.A.e[1]<7&&o.A.e[0]-o.sj[0]>11,`${id} ${i} elbow ${(o.A.e[0]-o.sj[0]).toFixed(1)} forward, ${(o.sj[1]-o.A.e[1]).toFixed(1)} below`)}
+  const t=M.solve(M.C.thruster,M.C.thruster.f[18]);assert.ok(t.A.bend<25,'top '+t.A.bend)}));
+test('snatch: the bar stays close and never swings out past where it started',()=>{const c=M.C.snatch,x=c.f.slice(0,26).map(p=>M.solve(c,p).A.g[0]);assert.ok(Math.max(...x)<x[0]+.7,`bar at ${Math.max(...x).toFixed(1)}, started ${x[0].toFixed(1)}`)});
+test('mountain climbers and burpees: the knees stay off the floor',()=>{for(const id of['climber','burpee'])all(id,o=>assert.ok(Math.min(o.P.k[1],o.Q.k[1])>6,`${id} knee ${Math.min(o.P.k[1],o.Q.k[1]).toFixed(1)}`))});
+test('from below or in front, a folded thigh is drawn on both sides alike',()=>{const c=M.C.climber,n=c.f.map((_,j)=>j),draw=k=>M.figure(c,M.along(c,n,k),undefined,'chest').split('<path').length;for(let i=0;i<12;i++)assert.equal(draw(i/24),draw(i/24+.5),`step ${i}`)});
+test('hangs clear the floor',()=>{for(const id of['legraise','kneeraise'])all(id,o=>assert.ok(o.P.t[1]>2.5,`${id} toes at ${o.P.t[1].toFixed(1)}`))});
+test('hanging leg raise: legs first, then the pelvis',()=>{const f=M.C.legraise.f;assert.ok(f[4].t>-6&&f[4].L[0]>45);assert.ok(f[8].t<-35)});
+test('push-off: the back leg nearly straightens and passes behind the hips',()=>{const at=(id,k)=>{const c=M.C[id],o=M.solve(c,M.along(c,c.f.map((_,j)=>j),k));return[kneeOf(o.h,o.P),o.P.k[0]-o.h[0]]};for(const[id,k]of[['run',.33],['incline',.45]]){const[b,x]=at(id,k);assert.ok(b<30&&b>3&&x<-1,`${id} knee ${b.toFixed(0)}, thigh ${x.toFixed(1)}`)}});
+test('swimming: elbow above the hand in the air, arm long past the hip, no crossing over, all of it inside the picture',()=>{const c=M.C.swim,n=c.f.map((_,j)=>j),at=k=>M.solve(c,M.along(c,n,k));
+  for(const k of[.74,.78,.82,.86,.9])assert.ok(at(k).A.e[1]>at(k).A.w[1]+5,`recovery ${k}`);const p=at(.655);assert.ok(p.A.bend<30&&p.A.w[0]<p.h[0]+1,`push ends at ${p.A.w[0].toFixed(1)}, bend ${p.A.bend.toFixed(0)}`);
+  for(let i=0;i<40;i++)assert.ok(at(i/40).A.wz>5,`hand crosses over at ${i/40}`);
+  const w=122,cx=-6;for(let i=0;i<40;i++){const d=M.mate(M.along(c,n,i/40),'spine',1);for(const q of[d.A.H,d.B.H,d.hd])assert.ok(Math.abs(q[1]-55)<w/2-4&&Math.abs(q[0])<40,`${q}`)}assert.equal(cx,-6)});
+test('what the hands hold is drawn from both sides',()=>{for(const id of['pallof','woodchop','sled','battle','elliptical','row','rope'])assert.ok((M.C[id].p||[]).length&&(M.C[id].p2||[]).length,id)});
+test('incline walk: the front knee bends as measured at 10 percent, 34 give or take 8',()=>{const c=M.C.incline,b=c.f.slice(0,8).map(p=>{const o=M.solve(c,p);return kneeOf(o.h,o.P)});assert.ok(Math.max(...b)<40&&b[0]>26,b.map(Math.round).join())});
+test('carry: tall on the standing leg as the other foot passes',()=>{const c=M.C.carry,n=c.f.map((_,j)=>j);assert.ok([0,1,2,3,4].map(i=>{const o=M.solve(c,M.along(c,n,.28+i*.03));return kneeOf(o.h,o.P)}).some(b=>b<17))});
+test('burpee: the hips stay high and the knees above the ankles while the feet travel',()=>{const c=M.C.burpee;for(const i of[8,9,20,21]){const o=M.solve(c,c.f[i]);assert.ok(o.P.k[1]>o.P.a[1]+1,`${i}: knee ${o.P.k[1].toFixed(1)}, ankle ${o.P.a[1].toFixed(1)}`)}});
+test('get-up: the hand on the floor stays put and its arm is long',()=>both(()=>{for(let i=2;i<6;i++){const o=M.solve(M.C.tgu,M.C.tgu.f[i]);assert.ok(o.B.bend<30,`pose ${i} arm bent ${o.B.bend.toFixed(0)}`);assert.ok(o.m<.8,`pose ${i} out of reach by ${o.m.toFixed(1)}`)}}));

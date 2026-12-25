@@ -51,6 +51,9 @@ How to test the words and the movement against what is known. Do this for every 
 | Dips depth | Stop about level. Lifters measured at 37 degrees of lean, 115 of elbow bend, 68 of shoulder extension (15 men). Bench dips push the shoulder furthest and one study advises against them | [PMC9659300](https://pmc.ncbi.nlm.nih.gov/articles/PMC9659300/), [PMC9603242](https://pmc.ncbi.nlm.nih.gov/articles/PMC9603242/) |
 | Raise and upright row height | Stop at shoulder height, upright row just below. Above it went with pinching signs in 77 men, a link and not a cause. The tendon is closest at 40 to 75 degrees, so height alone is not proven | [24077379](https://pubmed.ncbi.nlm.nih.gov/24077379/), [PMC7253874](https://pmc.ncbi.nlm.nih.gov/articles/PMC7253874/) |
 | Rows | No study with joint angles found. Torso angles are coaching judgement | `docs/research/wave2-row.json` |
+| Snatch and clean | Knees bend again under the bar after passing the knees: 12 degrees in top lifters, 8 in sub-elite. Bar peaks at about 70 percent of height | [PMC6076374](https://pmc.ncbi.nlm.nih.gov/articles/PMC6076374/) |
+| Walking uphill at 10 percent | Front knee peaks at 34 ± 8 degrees of bend. Whether the glutes work hard is disputed | [PMC4504736](https://pmc.ncbi.nlm.nih.gov/articles/PMC4504736/), [16709916](https://pubmed.ncbi.nlm.nih.gov/16709916/) |
+| Swimming in pregnancy | Usually fine once cleared. The "not face down" advice is about resistance training | [PMC12798931](https://pmc.ncbi.nlm.nih.gov/articles/PMC12798931/) |
 
 ## Known gap in realism
 

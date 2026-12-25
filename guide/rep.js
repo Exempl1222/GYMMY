@@ -108,6 +108,40 @@ const REP={
  'Reverse Wrist Curl':{fam:'Curls and forearms',h:80,t:[[900,0],[1100,0,1],[1000,1],[1700,1,0]],v:[['wristRev','','Side',8],['wristRev','','Close up',22,.46,14]],thumb:[0,20,64,48,0,3]},
 };
 
+/* wave 4. loop:1 = a stride, stroke or turn that joins up with itself, at one steady speed. alt:1 = left and right take turns: notes and levels are for the right side,
+   nearest you in the side view, and the left side shows the same thing half a turn later. stops:1 = hold every position instead of flowing through */
+const Q4=(n=24,ms=900)=>[0,1,2,3].map(i=>[ms,n*i/4,n*(i+1)/4]),LP=(ms,...to)=>to.map((b,i)=>[ms*(b-(to[i-1]||0)),to[i-1]||0,b]),SL='Side, slowed down',TW=[[1000,0],[1500,0,6],[1500,6,12],[3000,12,24]],W4={
+ 'Plank':{fam:'Core',h:62,w:108,t:[[1200,0],[1500,0,8],[3500,8],[1500,8,0]],v:[['plank','','Side',-6],['map','front','Muscle map',0]],thumb:[8,-6,106,46]},
+ 'Side Plank':{fam:'Core',h:62,w:108,t:[[1200,0],[1500,0,1],[3500,1],[1500,1,0]],v:[['sideplank','','Front',2],['map','front','Muscle map',0]],thumb:[1,2,104,56]},
+ 'Crunch':{fam:'Core',h:62,t:U4,v:[['crunch','','Side',-2],['map','front','Muscle map',0]],thumb:[8,-2,92,50]},
+ 'Cable Crunch':{fam:'Core',h:110,t:U4,v:[['crunchCable','','Side',4],['map','front','Muscle map',0]],thumb:[8,6,84,76]},
+ 'Hanging Leg Raise':{fam:'Core',h:128,w:104,t:[[900,0],[2600,0,8],[1000,8],[3000,8,0]],v:[['legraise','','Side',16],['legraise','front','Front',0]],thumb:[8,18,100,124]},
+ 'Hanging Knee Raise':{fam:'Core',h:128,t:[[900,0],[1500,0,8],[1000,8],[2000,8,0]],v:[['kneeraise','','Side',6],['kneeraise','front','Front',0]],thumb:[8,6,92,124]},
+ 'Ab Wheel Rollout':{fam:'Core',h:66,w:112,t:[[900,0],[2100,0,8],[900,8],[1700,8,0]],v:[['abwheel','','Side',24],['map','front','Muscle map',0]],thumb:[8,24,108,54]},
+ 'Russian Twist':{fam:'Core',h:66,t:TW,v:[['russian','front','Front',0],['russian','','Side',2]],thumb:[6,2,84,64,1]},
+ 'Sit-Up':{fam:'Core',h:66,t:[[900,0],[1300,0,3],[1400,3,8],[2600,8,0]],v:[['situp','','Side',-2],['map','front','Muscle map',0]],thumb:[6,-2,92,60]},
+ 'Bicycle Crunch':{fam:'Core',h:112,w:100,t:TW,v:[['bicycle','','Side',2],['bicycle','chest','From above',0]],thumb:[6,2,96,58]},
+ 'Dead Bug':{fam:'Core',h:116,w:108,t:TW,v:[['deadbug','','Side',-4],['deadbug','chest','From above',0]],thumb:[6,-6,112,58]},
+ 'Pallof Press':{fam:'Core',h:104,w:104,t:[[900,0],[1400,0,8],[2000,8],[1600,8,0]],v:[['pallof','front','Front',14],['pallof','','Side',8]],thumb:[8,14,96,106]},
+ 'Cable Woodchop':{fam:'Core',h:112,w:106,t:[[900,0],[2000,0,8],[1000,8],[2700,8,0]],v:[['woodchop','front','Front',14],['woodchop','','Side',6]],thumb:[4,14,100,112]},
+ 'Mountain Climbers':{fam:'Core',h:96,w:110,loop:1,alt:1,t:Q4(24,900),v:[['climber','',SL,-10],['climber','chest','From below',0]],thumb:[2,-10,108,54]},
+ 'Power Clean':{fam:'Olympic, carries and full body',h:116,t:[[1000,0],[1100,0,4],[900,4,8],[1000,8,10],[1800,10,20],[1500,20,23],[4200,23,41]],v:[['clean','',SL,2],['clean','front','Front',0]],thumb:[20,2,86,96]},
+ 'Snatch':{fam:'Olympic, carries and full body',h:120,t:[[1000,0],[1100,0,4],[900,4,8],[1000,8,10],[2200,10,20],[2100,20,25],[5600,25,43]],v:[['snatch','',SL,2],['snatch','front','Front',0]],thumb:[20,0,90,100]},
+ 'Thruster':{fam:'Olympic, carries and full body',h:120,t:[[900,0],[1900,0,6],[1200,6,12],[1300,12,18],[1700,18,24]],v:[['thruster','','Side',0],['thruster','front','Front',0]],thumb:[6,0,80,78]},
+ 'Turkish Get-Up':{fam:'Olympic, carries and full body',h:120,w:118,stops:1,t:[[1200,0],[3000,0,2],[1400,2,3],[1900,3,5],[1700,5,7],[1700,7,9],[7000,9,0]],v:[['tgu','','Side',4],['map','front','Muscle map',0]],thumb:[7,-2,80,104]},
+ 'Sled Push':{fam:'Olympic, carries and full body',h:92,w:112,loop:1,alt:1,t:Q4(),v:[['sled','','Side',8],['sled','back','Back',0]],thumb:[2,6,112,92]},
+ "Farmer's Carry":{fam:'Olympic, carries and full body',h:104,loop:1,alt:1,t:Q4(),v:[['carry','front','Front',0],['carry','','Side',0]],thumb:[3,0,80,108]},
+ 'Burpees':{fam:'Olympic, carries and full body',h:122,w:118,t:[[1700,0,6],[2100,6,14],[2100,14,22],[4000,22,38]],v:[['burpee','','Side',-14],['burpee','front','Front',0]],thumb:[11,-14,104,60]},
+ 'Treadmill Run':{fam:'Cardio',h:106,loop:1,alt:1,t:LP(180,4,9,17,24),v:[['run','',SL,2],['run','back','Back',0]],thumb:[0,4,92,106]},
+ 'Incline Walk':{fam:'Cardio',h:106,loop:1,alt:1,t:LP(200,3,12,15,24),v:[['incline','',SL,2],['incline','back','Back',0]],thumb:[0,4,92,106]},
+ 'Stationary Bike':{fam:'Cardio',h:116,w:98,loop:1,alt:1,t:Q4(24,800),v:[['bike','',SL,8],['bike','front','Front',0]],thumb:[6,8,92,108]},
+ 'Rowing Machine':{fam:'Cardio',h:84,w:118,loop:1,t:LP(165,4,13,17,32),v:[['row','',SL,16],['row','back','Back',0]],thumb:[1,20,106,78]},
+ 'Elliptical':{fam:'Cardio',h:116,w:98,loop:1,alt:1,t:Q4(24,850),v:[['elliptical','',SL,6],['elliptical','back','Back',0]],thumb:[2,8,92,108]},
+ 'Stair Climber':{fam:'Cardio',h:118,w:98,loop:1,alt:1,t:LP(200,3,11,15,24),v:[['stairs','',SL,6],['stairs','back','Back',0]],thumb:[1,8,92,108]},
+ 'Jump Rope':{fam:'Cardio',h:118,w:106,loop:1,t:Q4(24,800),v:[['rope','',SL,0],['rope','front','Front',0]],thumb:[18,0,92,118,1]},
+ 'Swimming':{fam:'Cardio',h:76,w:122,loop:1,alt:1,t:LP(150,8,16,21,32),v:[['swim','',SL,-6],['swim','top','From above',0]],thumb:[13,-6,116,62]},
+ 'Battle Ropes':{fam:'Cardio',h:96,w:112,loop:1,alt:1,t:Q4(24,800),v:[['battle','front','Front',0],['battle','',SL,32]],thumb:[6,26,112,96,1]},
+};Object.assign(REP,W4);
 /* Hot spots. One fixed set of muscles per lift (the five that matter most), each at its own level in every phase,
    so nothing switches on or off because another muscle overtook it. */
 function litSet(e){
@@ -132,5 +166,5 @@ const pump=(e,i,k)=>{const o={},n=e.phases.length,q=k*k*(3-2*k);
   return o};
 /* How far along its path a phase is, k (0..1) of the way through its time. It starts and stops gently, except where the next phase
    carries on along the same path (off the floor, then past the knees): there the bar keeps moving. alone = this phase is looping by itself. */
-const glide=(r,i,k,alone)=>{const T=r.t,n=T.length,sp=j=>T[j].length>2?(T[j].at(-1)-T[j][1])/T[j][0]:0,on=(a,b)=>!alone&&a>=0&&b<n&&sp(a)*sp(b)>0&&T[a].at(-1)===T[b][1];
+const glide=(r,i,k,alone)=>{if(r.loop&&!alone)return k;const T=r.t,n=T.length,sp=j=>T[j].length>2?(T[j].at(-1)-T[j][1])/T[j][0]:0,on=(a,b)=>!alone&&!r.stops&&a>=0&&b<n&&sp(a)*sp(b)>0&&T[a].at(-1)===T[b][1];
   const v=(a,b)=>on(a,b)?Math.min(3,(sp(a)+sp(b))/2/sp(i)):0,a=v(i-1,i),b=v(i,i+1);return k*k*(3-2*k)+a*k*(1-k)*(1-k)-b*k*k*(1-k)};

@@ -1,6 +1,6 @@
 # Exercise guide: plan and working rules
 
-Status: waves 1 and 2 (61 squat, hinge, vertical pull, bench, overhead press and row lifts) are live in the app. Wave 3 (36 single leg, leg curl, calf, fly, triceps and curl lifts) is live too. Spider Curl is drawn but held back: open a page that describes its form, then remove `hold` from its record, its line in `guide/rep.js` from the comment, and add its name back in `guide/grip.js`. Wave 4 is in progress on its own branch. The other lifts show a simple drawing marked as not reviewed, and those in `HOLD` in `moves.js` show only their muscles.
+Status: waves 1 and 2 (61 squat, hinge, vertical pull, bench, overhead press and row lifts) are live in the app. Wave 3 (36 single leg, leg curl, calf, fly, triceps and curl lifts) is live too. Spider Curl is drawn but held back: open a page that describes its form, then remove `hold` from its record, its line in `guide/rep.js` from the comment, and add its name back in `guide/grip.js`. Wave 4 (30 core, Olympic, full body and cardio lifts) is live too. Lifts without a guide show a simple drawing marked as not reviewed (now only Spider Curl), and any in `HOLD` in `moves.js` show only their muscles (now none).
 
 Briefs: `docs/WAVE-2.md`, `docs/WAVE-3.md`, `docs/WAVE-4.md`.
 
@@ -86,6 +86,15 @@ Order for each family: researcher, animator, automatic tests, reviewer, then at 
 - `hugB` sweeps the arms at one fixed elbow bend (`bend`, exact on both bodies). Curls and extensions use plain `U` angles, so the upper arm cannot drift.
 - A view can be a close-up: `[clip, view, label, centre, zoom, up]` in `guide/rep.js`. Use it for calves and wrists. List pictures can be cropped the same way.
 - `grip:1` (palm up) or `-1` (palm down) shows the light finger side of the fist, as in the grip pictures. It is what tells a curl from a reverse curl.
+
+## Curls, twists and loops (wave 4)
+
+- `b` curls the spine between hips and shoulders, `tw` turns the shoulders on the hips. `holds` places hands from the turned chest, so arms follow a twist.
+- `lr:1` marks a clip whose two sides differ: both arms light up and front views put left and right where they belong. `alt:1` in `guide/rep.js` lights the left side half a turn later. Notes then describe the right side.
+- `cycle` and `gait` make loops: a planted foot moves exactly with the ground, and a test holds it there. `loop:1` plays a loop at one steady speed, `stops:1` holds every position.
+- `tugs` draws Olympic pulls from the bar path, shin and arm angle: the hips go wherever that puts them, so the arms stay straight.
+- More than five steps switches the notes to one short row each. Seven is the most that fits a phone.
+- `top` shows a swimmer from above, head to the right.
 
 ## Order of work
 
