@@ -21,3 +21,7 @@ Sources: no reversed findings. Not checked: ExRx pages, papers held as abstracts
 ## Round 2
 
 Round 2: all 13 pass. Three small points raised (close-grip elbows, push-up depth, bench dip depth) were then adjusted; the reviewer has not seen those last tweaks.
+
+## Owner decision
+
+Bench dips stay in the guide, drawn shallow, with the warning first in the safety note.
