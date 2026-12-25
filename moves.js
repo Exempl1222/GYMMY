@@ -233,7 +233,7 @@ const armEW=(p,u,f)=>{const q=side({...p,U:[0,0]}),S=[...q.sj,9],n=v=>V(v,x=>x/l
 const CURLZ=[7,8,10,11],EZP=[['ez',26]],SPL={h:[-3,48],t:12,F:[8,3],F2:[-12,5],ft2:-15,z:[7,7]};
 Object.assign(C,{
 /* single leg: lead = the near leg does the work, so only that leg lights up from the front */
-bulgarian:clip(steps3(4,k=>({h:legB([12,3],lerp(-13,9,k),lerp(-15,-84,k)),t:lerp(6,14,k),F:[12,3],F2:[-33,25.4],ft2:205,lace2:1,U:[0,3],z:[7,7,12,13]})),[['pad',-53,18.6,-38.5,18.6],['post',-46,18],['dbn']],{seq:1,lead:1,tiles:[0,4],p2:[['dbe']]}),
+bulgarian:clip(steps3(4,k=>({h:legB([12,3],lerp(-13,9,k),lerp(-15,-84,k)),t:lerp(8,14,k),F:[12,3],F2:[-34.2,25.3],ft2:205,lace2:1,U:[0,3],z:[7,7,12,13]})),[['pad',-52,18.6,-36.7,18.6],['post',-45,18],['dbn']],{seq:1,lead:1,tiles:[0,4],p2:[['dbe']]}),
 lungeRev:clip(steps3(8,k=>{const s=part3(k,0,.5),x=-37*s;return{h:legB([0,3],lerp(0,4,k),lerp(0,-88,part3(k,.05,1)*.6+k*.4)),t:lerp(2,12,k),F:[0,3],F2:[x,3+7.4*s+5*Math.sin(Math.PI*s)],ft2:-68*s,U:[0,3],z:[7,7,12,13]}}),[['dbn'],['go',-14,-34]],{seq:1,lead:1,tiles:[0,4,8],p2:[['dbe']]}),
 /* the hips keep travelling forward the whole time. One full step in world places, seen by a camera that moves along: k 0 to .5 step out and lower, .5 to 1 drive up and bring the back foot through.
    go = where the ground is, so a planted foot moves exactly with the ground marks */
@@ -276,7 +276,7 @@ curlIncl:clip([{h:[4,20],t:-43,F:[26,3],U:[0,6],z:[9,10,12,13]},{U:[0,138]}],[pa
 preacher:clip([{h:[-4,25],t:16,F:[14,3],U:[45,52],gp:2.5,z:[9,9,9,9]},{U:[45,165]}],[...seat(-13,4,18),['pad',6,39.2,17,28.2],['post',15,35],['bar',6]],{grip:1,p2:[...CHAIR,['padN',-11,35,11,35],['padN',-11,30,11,30],['fbar',26,'plates']]}),
 concentration:clip([{h:[0,24],t:44,F:[18,3],U:[-6,4],H2:[17,33],Hz2:15,pole2:[-.6,.3,1],z:[16,15,10,8]},{U:[-6,132]}],[...seat(-12,8,17),['dbe']],{grip:1,thru:1,p2:[...CHAIR,['db','one']]}),
 spider:clip([{h:[-10,42],t:45,F:[-17,7.5],ft:-38,U:[0,8],z:[8,9,10,11],hd:-10},{U:[0,136]}],[pad([-10,42],45,-4,28,9.5),['post',9,40],['dbe']],{grip:1,p2:[['db']]}),
-bayesian:clip([{h:[0,48.3],t:10,F:[-8,4],ft:-10,F2:[8,3],ft2:0,U:[-38,-28],H2:[2,47],Hz2:12.5,pole2:[-1,0,.6],z:[7,7,10,11]},{U:[-38,92]}],[['cable1',-46,6],['handle1']],{grip:1,behind:1,p2:[['cable1',11,5],['handle1']]}),
+bayesian:clip([{h:[0,48.3],t:10,F:[-8,4],ft:-10,F2:[8,3],ft2:0,U:[-38,-28],H2:[2,47],Hz2:12.5,pole2:[-1,0,.6],z:[7,7,10,11]},{U:[-38,92]}],[['cable1',-46,6,1],['handle1']],{grip:1,behind:1,p2:[['cable1',11,5],['handle1']]}),
 wrist:clip([{h:[0,24],t:36,F:[21,3],U:[-17,90],w:45,z:[9,9,9,9]},{w:135}],[...seat(-12,8,17),['bar',6]],{grip:1,note:'Palms up, only the wrists move',p2:[...CHAIR,['fbar',24,'plates']]}),
 wristRev:clip([{h:[0,24],t:36,F:[21,3],U:[-17,90],w:45,z:[9,9,9,9]},{w:130}],[...seat(-12,8,17),['bar',6]],{grip:-1,note:'Palms down, only the wrists move',p2:[...CHAIR,['fbar',24,'plates']]}),
 });

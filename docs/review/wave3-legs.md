@@ -11,7 +11,7 @@ Independent review, round 1 (fresh context): 7 of 12 lifts passed, 5 needed a fi
 | Donkey calf raise: support-height tip did not work, forearms lifted off | Corrected, tested |
 | Nordic toes, glute-ham footplate, swapping legs, two loose citations | Done |
 
-Round 2: 9 of 12 passed, two of them (Nordic curl and glute-ham raise) with small points. Three still had a drawing fault: the split squat back foot hovered, the step-up floor toe touched the box, and the leg curl handle could not be seen. All three, and the small points, were fixed after that round and pass the tests, **but no reviewer has seen those last fixes**, because two rounds is our limit.
+Round 2: 9 of 12 passed, two of them (Nordic curl and glute-ham raise) with small points. Three still had a drawing fault: the split squat back foot hovered, the step-up floor toe touched the box, and the leg curl handle could not be seen. All three, and the small points, were fixed after that round and pass the tests, **but no formal reviewer has seen those last fixes**, because two rounds is our limit. The wave 1 session looked at them afterwards (male figure) and found the split squat foot still only at the bench edge. It now rests on the pad, with a test.
 
 `lungeWalk` and `lungeRev` are off the held list.
 

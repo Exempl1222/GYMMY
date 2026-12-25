@@ -193,8 +193,12 @@ test('Nordic curl and glute-ham raise: straight from knee to shoulder, bending o
 test('leg curls: the knee stays on the machine pivot',()=>{for(const id of['curlLying','curlSeated']){const k=[];steps(id,o=>k.push(o.P.k));assert.ok(k.every(p=>Math.hypot(p[0]-k[0][0],p[1]-k[0][1])<.1),id)}});
 test('nothing passes through the box or the bench: step-up toe, split squat shin',()=>{
   steps('stepup',(o,_,i)=>{const p=o.Q.a,tip=p[0]+9.6+2.4;assert.ok(tip<7.2||Math.min(p[1],o.Q.t[1])>18.8,`step ${i}: toe tip at ${tip.toFixed(1)}, foot ${o.Q.t[1].toFixed(1)} up, is inside the box`)});
-  steps('bulgarian',(o,_,i)=>{for(let k=0;k<=1;k+=.1){const x=o.Q.a[0]+(o.Q.k[0]-o.Q.a[0])*k,y=o.Q.a[1]+(o.Q.k[1]-o.Q.a[1])*k;assert.ok(x>-33.5||y>22,`step ${i}: shin at ${x.toFixed(0)},${y.toFixed(0)}`)}})});
+  steps('bulgarian',(o,_,i)=>{for(let k=0;k<=1;k+=.1){const x=o.Q.a[0]+(o.Q.k[0]-o.Q.a[0])*k,y=o.Q.a[1]+(o.Q.k[1]-o.Q.a[1])*k;assert.ok(x>M.C.bulgarian.p[0][3]+5||y>22,`step ${i}: shin at ${x.toFixed(0)},${y.toFixed(0)}`)}})});
 test('step-up starts tall: floor leg nearly straight, so the top leg does the work',()=>steps('stepup',(o,_,i)=>{if(i<1)assert.ok(kneeB('Q')(o)<20,`floor knee ${kneeB('Q')(o)}`)}));
 test('lying leg curl: hips a little bent over the angled pad; donkey raise: forearms never leave the support',()=>{
   const o=M.solve(M.C.curlLying,M.C.curlLying.f[0]),f=way(o.h,o.s)-way(o.h,o.P.k)+180;assert.ok(turn(f)>15&&turn(f)<35,'hip '+turn(f));
   const e=[];steps('calfDonkey',o=>e.push(o.A.e,o.A.w));for(let i=0;i<e.length;i+=2)assert.ok(Math.abs(e[i][1]-43)<1.6&&Math.abs(e[i][0]-e[0][0])<1.6,`elbow ${e[i]}`)});
+test('split squat: the back instep rests on the bench, well past its edge, all the way through',()=>{const p=M.C.bulgarian.p.find(q=>q[0]==='pad'),top=p[4]+3;steps('bulgarian',(o,_,i)=>{   // the far leg is drawn 2.4 forward and 1 lower
+  const a=o.Q.a,t=o.Q.t,d=[(t[0]-a[0])/8,(t[1]-a[1])/8],at=(x,y)=>[a[0]+d[0]*x-d[1]*y+2.4,a[1]+d[1]*x+d[0]*y-1],toe=at(7.4,-.2),mid=at(4,1.1);
+  assert.ok(Math.abs(toe[1]-top)<.7&&Math.abs(mid[1]-top)<.7,`step ${i}: instep ${toe[1].toFixed(1)} to ${mid[1].toFixed(1)}, bench top ${top}`);assert.ok(toe[0]<p[3]-1.5,`step ${i}: only on the edge`)})});
+test('Bayesian curl: from the side, the cable runs in front of the hip all the way to the hand',()=>{const c=M.C.bayesian;for(const b of['m','f']){M.setBody(b);for(let i=0;i<=20;i++){const s=M.figure(c,M.along(c,[0,1],i/20),{lv:{glutes:3}});assert.ok(s.indexOf('#c3cadb')>s.indexOf('rgb(255 45 45)'),`step ${i}`)}}M.setBody('m')});
