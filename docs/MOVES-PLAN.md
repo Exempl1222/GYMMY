@@ -1,6 +1,6 @@
 # Exercise guide: plan and working rules
 
-Status: wave 1 (26 squat, hinge and vertical pull lifts) is live in the app. Wave 2 (35 bench, overhead press and row lifts) is drawn and reviewed on `claude/wave-2-push-row`, waiting for the owner. Waves 3 and 4 are in progress, each on its own branch. The other lifts show a simple drawing marked as not reviewed, and those in `HOLD` in `moves.js` show only their muscles.
+Status: wave 1 (26 squat, hinge and vertical pull lifts) is live in the app. Wave 2 (35 bench, overhead press and row lifts) is live too. Waves 3 and 4 are in progress, each on its own branch. The other lifts show a simple drawing marked as not reviewed, and those in `HOLD` in `moves.js` show only their muscles.
 
 Briefs: `docs/WAVE-2.md`, `docs/WAVE-3.md`, `docs/WAVE-4.md`.
 
