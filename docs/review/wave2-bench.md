@@ -17,3 +17,7 @@ Independent review, round 1 (fresh context). 8 of 13 lifts passed, 5 needed a fi
 | 11 to 15 | Decline touch point, Smith wording, six loose citations, grip wording, one sample size | Fixed or labelled coaching judgement |
 
 Sources: no reversed findings. Not checked: ExRx pages, papers held as abstracts, a trainer's eye.
+
+## Round 2
+
+Round 2: all 13 pass. Three small points raised (close-grip elbows, push-up depth, bench dip depth) were then adjusted; the reviewer has not seen those last tweaks.

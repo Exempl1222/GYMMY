@@ -278,14 +278,14 @@ Machine Row|rowMach|upperback lats|reardelts biceps
 Straight-Arm Pulldown|pulldownStraight|lats|triceps
 Back Extension|backext|lowback|glutes hamstrings
 Inverted Row|rowInv|upperback lats|reardelts biceps
-Overhead Press|ohp|frontdelts|sidedelts triceps traps
+Overhead Press|ohp|frontdelts|sidedelts triceps
 Dumbbell Shoulder Press|dbPress|frontdelts|sidedelts triceps
 Arnold Press|arnold|frontdelts|sidedelts triceps
 Machine Shoulder Press|machPress|frontdelts|sidedelts triceps
 Push Press|pushpress|frontdelts|sidedelts triceps quads glutes
 Lateral Raise|latRaise|sidedelts|frontdelts traps
 Cable Lateral Raise|latRaiseCable|sidedelts|frontdelts traps
-Front Raise|frontRaise|frontdelts|sidedelts chest
+Front Raise|frontRaise|frontdelts|sidedelts chest traps
 Rear Delt Fly|rearFly|reardelts|upperback
 Reverse Pec Deck|rearDeck|reardelts|upperback
 Face Pull|facepull|reardelts|upperback traps

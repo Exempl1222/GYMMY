@@ -1751,7 +1751,7 @@
     },
     {
      "phase": "Finish",
-     "line": "Legs straight, elbows locked, bar over midfoot, head through, shoulder blades turned up. Lower to the shoulders with a small knee give. Differs from Overhead Press: visible knee dip and a fast, uneven tempo."
+     "line": "Legs straight, elbows locked, bar over midfoot, head through, shoulder blades turned up. Lower to the shoulders under control (drawn with straight legs; a small knee give is fine). Differs from Overhead Press: visible knee dip and a fast, uneven tempo."
     }
    ],
    "views": {
@@ -1981,6 +1981,7 @@
      "positions": "ACE tested 16 men and ranked a bent-arm lateral raise among its best for the side shoulder. Coratella measured less side shoulder activity with bent elbows (10 men).",
      "default": "A soft bend, held still.",
      "sources": [
+      "acedelt",
       "corraise"
      ]
     }
@@ -2075,6 +2076,16 @@
      "url": "https://pubmed.ncbi.nlm.nih.gov/22067242/",
      "read": "abstract",
      "sample": "12 women"
+    },
+    {
+     "id": "acedelt",
+     "tier": 1,
+     "title": "Dynamite Delts: ACE Research Identifies Top Shoulder Exercises (ACE commissioned, not peer reviewed)",
+     "author": "ACE",
+     "year": "2014",
+     "url": "https://www.acefitness.org/continuing-education/prosource/september-2014/4972/dynamite-delts-ace-research-identifies-top-shoulder-exercises/",
+     "read": "full",
+     "sample": "16 men"
     }
    ],
    "build": [

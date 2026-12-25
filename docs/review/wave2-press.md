@@ -15,3 +15,7 @@ Independent review, round 1 (fresh context). 6 of 11 lifts passed, 5 needed a fi
 The review of the space under the shoulder roof says the tendon is closest between 40 and 75 degrees. Our note had said "below 70".
 
 Not checked: McKean 2015 (blocked), ExRx, papers held as abstracts, a trainer's eye.
+
+## Round 2
+
+Round 2: all 11 pass. Four small wording and muscle list points were then fixed.

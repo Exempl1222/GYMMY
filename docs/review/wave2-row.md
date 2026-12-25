@@ -14,3 +14,7 @@ Independent review, round 1 (fresh context). The dumbbell row drawing passed and
 | 11 to 18 | Elbow finish, knee bend, muscle order, machine arms, two wording points | Done |
 
 Not checked: ExRx, NSCA and BarBend pages (search extracts only). The Pendlay definition, T-bar technique and face pull sequence rest mainly on those. A trainer's eye.
+
+## Round 2
+
+Round 2: all 11 pass. Four small points raised (T-bar cues, machine row lever, one tip) were then adjusted; the reviewer has not seen those last tweaks.
