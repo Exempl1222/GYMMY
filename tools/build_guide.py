@@ -4,6 +4,7 @@ KEEP = ('id', 'title', 'author', 'year', 'url', 'read')
 out = []
 for f in ['docs/research/pilot.json'] + sorted(glob.glob('docs/research/wave*.json')):
     for e in json.load(open(f, encoding='utf-8'))['exercises']:
+        if e.get('hold'): continue   # held back by the owner until its reason is dealt with
         used = {i for p in e['phases'] for i in p['sources']} | {i for m in e['mistakes'] for i in m['sources']} | {i for b in e['build'] for i in b.get('sources', [])}
         r = {k: e[k] for k in ('name', 'setup', 'safety', 'build')}
         r['phases'] = [{k: v for k, v in p.items() if k != 'evidence'} for p in e['phases']]
