@@ -55,3 +55,17 @@ test('both bodies follow the same bar path, and grips stay outside the shoulders
   assert.notEqual(m.dl[0].A.S[0],f.dl[0].A.S[0]);
   for(const x of[m,f]){x.dl.forEach(o=>assert.ok(o.A.H[0]>o.A.K[0]+2,'deadlift hands clear the knees'));x.sq.forEach(o=>assert.ok(o.A.K[0]>=o.A.F[0]-1.2,'squat knees do not cave in'));x.pd.forEach(o=>assert.ok(o.A.H[0]>o.A.S[0]+5,'pulldown grip is wider than the shoulders'))}
 });
+
+const over=(c,x)=>steps(c,(o,_,i)=>{const b=x(o);assert.ok(b>2&&b<7.2,`${c} step ${i}: weight at ${b.toFixed(1)}, mid-foot is about 4`)});
+test('front squat, good morning, Romanian and stiff-leg: the bar stays over the foot',()=>{
+  over('squatFront',o=>o.A.w[0]);over('goodmorning',o=>o.s[0]-5*o.f[0]+2*o.u[0]);over('rdl',o=>o.A.w[0]);over('stiff',o=>o.A.w[0])});
+test('Smith squat: the bar only moves straight up and down',()=>steps('squatSmith',(o,_,i)=>{
+  const b=o.s[0]-5*o.f[0]+2*o.u[0];assert.ok(Math.abs(b-4)<1.2,`step ${i}: ${b.toFixed(1)}`)}));
+test('squats: knees never slide back by more than a hair on the way down',()=>{
+  for(const id of['squatBack','squatFront','squatGoblet','squatSmith']){let m=-9;for(let i=0;i<=30;i++){const k=M.solve(M.C[id],M.timeline(M.C[id],i/60)).P.k[0];assert.ok(k>m-.8,`${id} ${i}: ${k.toFixed(1)} after ${m.toFixed(1)}`);m=Math.max(m,k)}}});
+test('hinges: a stiff-leg deadlift bends the knees less and keeps the hips higher than a Romanian',()=>{
+  const e=id=>{const c=M.C[id],o=M.solve(c,c.f.at(-1)),a=(p,q)=>Math.atan2(q[0]-p[0],q[1]-p[1]);return[o.h[1],Math.abs(a(o.P.a,o.P.k)-a(o.P.k,o.h))]},[rh,rk]=e('rdl'),[sh,sk]=e('stiff');assert.ok(sh>rh&&sk<rk)});
+test('rack pull and sumo: the bar stays close and never passes through the knees',()=>{for(const id of['rackpull','sumoSide'])steps(id,(o,_,i)=>{
+  const b=o.A.g,k=o.P.k;assert.ok(b[0]>1&&b[0]<7.2,`${id} ${i}: bar at ${b[0].toFixed(1)}`);if(id==='rackpull'&&Math.abs(b[1]-k[1])<4)assert.ok(k[0]<b[0]+.5,`${id} ${i}: knee ${k[0].toFixed(1)} past bar ${b[0].toFixed(1)}`)})});
+test('moves where the torso should hold still do',()=>{for(const id of['kickCable','pulldownStraight','pulldownClose','legext','hack','legpress'])for(const p of M.C[id].f)assert.equal(p.t,M.C[id].f[0].t,id)});
+test('swing: the hips lead and the arms follow',()=>{const[a,b,c]=M.C.swing.f;assert.ok(b.t<10&&b.H[1]<c.H[1]-15)});

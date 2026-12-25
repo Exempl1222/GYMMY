@@ -1,0 +1,3358 @@
+{
+ "exercises": [
+  {
+   "name": "Romanian Deadlift",
+   "setup": "Stand tall holding the bar, hands just outside legs, feet hip width. Soften your knees and keep that bend.",
+   "phases": [
+    {
+     "name": "Brace",
+     "do": "Stand tall, ribs down, shoulders set, bar on thighs.",
+     "feel": "Feet rooted, trunk tight.",
+     "breath": "in",
+     "muscles": {
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "traps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "upperback": {
+       "level": 1,
+       "action": "holding"
+      },
+      "glutes": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Coaching descriptions; levels are estimates.",
+     "sources": [
+      "nsca",
+      "acerdl"
+     ]
+    },
+    {
+     "name": "Hinge back",
+     "do": "Push hips back; slide the bar down your thighs.",
+     "feel": "Growing stretch behind your thighs.",
+     "breath": "hold",
+     "muscles": {
+      "hamstrings": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "adductors": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "lowback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 2,
+       "action": "holding"
+      },
+      "upperback": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "EMG and mechanics studies; levels are estimates.",
+     "sources": [
+      "nsca",
+      "cor"
+     ]
+    },
+    {
+     "name": "Bottom",
+     "do": "Stop just below knees, or when your back would round.",
+     "feel": "Strong hamstring stretch, flat back.",
+     "breath": "hold",
+     "muscles": {
+      "hamstrings": {
+       "level": 3,
+       "action": "holding"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "holding"
+      },
+      "adductors": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Endpoint from NSCA and ACE coaching. Stretch level is reasoned.",
+     "sources": [
+      "nsca",
+      "acerdl"
+     ]
+    },
+    {
+     "name": "Drive up",
+     "do": "Push hips forward to stand tall. No lean back.",
+     "feel": "Glutes squeeze, hamstrings pull.",
+     "breath": "out",
+     "muscles": {
+      "glutes": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "hamstrings": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "adductors": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "lowback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 1,
+       "action": "holding"
+      },
+      "upperback": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Romanian deadlift works hamstrings and glutes strongly in EMG studies; levels are estimates.",
+     "sources": [
+      "del",
+      "mca",
+      "cor"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Turning it into a squat",
+     "fix": "Keep the knee bend fixed and send hips back.",
+     "why": "Knee travel turns a hinge into a different lift.",
+     "sources": [
+      "nsca",
+      "acerdl"
+     ]
+    },
+    {
+     "wrong": "Rounding to reach lower",
+     "fix": "Stop where your back can stay the same shape.",
+     "why": "Depth comes from your hips, not your spine.",
+     "sources": [
+      "nsca",
+      "acerdl"
+     ]
+    },
+    {
+     "wrong": "Letting the bar drift forward",
+     "fix": "Keep the bar touching or nearly touching your legs.",
+     "why": "A far bar is harder on the lower back.",
+     "sources": [
+      "nsca"
+     ]
+    },
+    {
+     "wrong": "Forcing it to the floor",
+     "fix": "End below the knees or around mid-shin.",
+     "why": "The useful depth depends on your hamstring length.",
+     "sources": [
+      "nsca",
+      "acerdl"
+     ]
+    }
+   ],
+   "safety": "Start light, keep your back position steady and the bar close, and end the set when form slips. Hold your breath only briefly, and breathe again each rep. If you are pregnant, have recently given birth, or have high blood pressure or a heart condition, check with your doctor first. If you leak urine or feel heaviness low in your pelvis, lighten the load, end your sets earlier, and see a pelvic floor physio. If you wear a belt, try lighter sets without it.",
+   "bestSecondView": "front: shows stance, grip width and even shoulders and hips.",
+   "disagreements": [
+    {
+     "topic": "How low",
+     "positions": "NSCA: just below the knee. ACE: about knee height, or mid-shin with more flexibility.",
+     "default": "Below the knee as far as the back stays set.",
+     "sources": [
+      "nsca",
+      "acerdl"
+     ]
+    },
+    {
+     "topic": "Which works more, Romanian or stiff-leg",
+     "positions": "In 10 male bodybuilders Romanian gave more semitendinosus, stiff-leg more glute EMG. EMG is not growth.",
+     "default": "Treat both as hamstring and glute lifts.",
+     "sources": [
+      "cor"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "nsca",
+     "tier": 1,
+     "title": "Romanian Deadlift (RDL), Kinetic Select",
+     "author": "NSCA",
+     "year": "2019",
+     "url": "https://www.nsca.com/education/articles/kinetic-select/romanian-deadlift-rdl/",
+     "read": "extract",
+     "sample": "coaching, no sample"
+    },
+    {
+     "id": "acerdl",
+     "tier": 1,
+     "title": "ACE Do it Better series: the Romanian deadlift",
+     "author": "ACE",
+     "year": "2025",
+     "url": "https://www.acefitness.org/continuing-education/certified/may-2025/8865/the-ace-do-it-better-series-the-romanian-deadlift/",
+     "read": "extract",
+     "sample": "coaching, no sample"
+    },
+    {
+     "id": "cor",
+     "tier": 1,
+     "title": "EMG analysis of Romanian, step-Romanian and stiff-leg deadlift",
+     "author": "Coratella G et al.",
+     "year": "2022",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8835508/",
+     "read": "full",
+     "sample": "10 male bodybuilders"
+    },
+    {
+     "id": "del",
+     "tier": 1,
+     "title": "Back squat, Romanian deadlift and barbell hip thrust muscle activity",
+     "author": "Delgado J et al.",
+     "year": "2019",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/31356511/",
+     "read": "abstract",
+     "sample": "8 men"
+    },
+    {
+     "id": "mca",
+     "tier": 1,
+     "title": "Muscle activation during various hamstring exercises",
+     "author": "McAllister MJ et al.",
+     "year": "2014",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24149748/",
+     "read": "abstract",
+     "sample": "12 men"
+    },
+    {
+     "id": "and",
+     "tier": 1,
+     "title": "Three single-joint hip extension exercises in trained women",
+     "author": "Andersen V et al.",
+     "year": "2021",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33948095/",
+     "read": "abstract",
+     "sample": "15 women"
+    },
+    {
+     "id": "sor",
+     "tier": 1,
+     "title": "Medio-lateral hamstring activity, unilateral vs bilateral exercises",
+     "author": "Sorensen B et al.",
+     "year": "2021",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8168984/",
+     "read": "full",
+     "sample": "23 female handball players"
+    }
+   ],
+   "build": [
+    {
+     "text": "Flexible hamstrings reach mid-shin; stiffer ones stop near the knees. Depth is set by back position, not the floor.",
+     "basis": "coaching judgement"
+    },
+    {
+     "text": "Long arms bring the bar lower for the same hip bend. Do not chase a shin target.",
+     "basis": "geometry"
+    }
+   ],
+   "motion": [
+    "Brace: hips and knees straight but soft (about 10 deg knee); torso 0 deg from vertical; spine neutral; shoulders back and down; arms straight; bar on upper thighs.",
+    "Hinge back: hips travel back about a foot; knees settle at 15 to 25 deg and stop moving; shins stay near vertical; spine unchanged; straight arms hang; bar slides down thighs (estimates).",
+    "Bottom: hips at furthest back; knees 15 to 25 deg; torso 60 to 80 deg from vertical (estimate); shoulders just ahead of bar; bar just below kneecap, at most mid-shin, never on floor.",
+    "Drive up: hips come forward, knees return to soft; torso back to 0 deg; spine and shoulder blades unchanged; bar rises straight up against legs; finish upright, no lean back."
+   ],
+   "views": {
+    "best": "side",
+    "second": "front: shows stance, grip width and even shoulders and hips."
+   },
+   "checks": {
+    "men": "Studies of men (8 to 12 lifters) show high hamstring and glute activity. No different technique for men was found in 4 searches.",
+    "women": "Tested in 15 trained women and 23 female handball players. It activated the hamstrings and glutes; no technique difference was found, so use the same cues.",
+    "height": "No study of height or limb length on Romanian deadlift form; none found in 3 searches. Set depth by back position, not by a floor or shin target."
+   }
+  },
+  {
+   "name": "Stiff-Leg Deadlift",
+   "setup": "Bar over mid-foot, on low blocks if you cannot reach the floor with a flat back. Feet hip width, knees nearly straight.",
+   "phases": [
+    {
+     "name": "Set up",
+     "do": "Hinge to the bar, flat back, hips high.",
+     "feel": "Hamstrings already tight.",
+     "breath": "in",
+     "muscles": {
+      "hamstrings": {
+       "level": 2,
+       "action": "holding"
+      },
+      "glutes": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 2,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "upperback": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Coaching description; levels are estimates.",
+     "sources": [
+      "exsl",
+      "cor"
+     ]
+    },
+    {
+     "name": "Stand up",
+     "do": "Drive hips forward, knees staying almost straight.",
+     "feel": "Hamstrings and glutes pulling.",
+     "breath": "hold",
+     "muscles": {
+      "glutes": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "hamstrings": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "adductors": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "lowback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 1,
+       "action": "holding"
+      },
+      "upperback": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "EMG and mechanics studies; levels are estimates.",
+     "sources": [
+      "cor",
+      "kaw"
+     ]
+    },
+    {
+     "name": "Stand tall",
+     "do": "Finish upright, glutes tight, no lean back.",
+     "feel": "Glutes squeeze, weight settled.",
+     "breath": "out",
+     "muscles": {
+      "glutes": {
+       "level": 2,
+       "action": "holding"
+      },
+      "hamstrings": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "traps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned from mechanics.",
+     "sources": [
+      "exsl"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Push hips back; lower the bar close to legs.",
+     "feel": "Deep stretch behind the thighs.",
+     "breath": "in",
+     "muscles": {
+      "hamstrings": {
+       "level": 3,
+       "action": "lengthening"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "adductors": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "lowback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "The lowering phase was measured; differences between variations were smaller.",
+     "sources": [
+      "cor"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Bending the knees more each rep",
+     "fix": "Set a small bend and freeze it.",
+     "why": "It turns into a Romanian or regular deadlift.",
+     "sources": [
+      "cor",
+      "exsl"
+     ]
+    },
+    {
+     "wrong": "Rounding to touch the floor",
+     "fix": "Stop where your back would round, even above floor.",
+     "why": "Range comes from your hips, not your spine.",
+     "sources": [
+      "exsl",
+      "spine"
+     ]
+    },
+    {
+     "wrong": "Using your Romanian deadlift weight",
+     "fix": "Start lighter and build up.",
+     "why": "Straight knees are harder to control.",
+     "sources": [
+      "exsl"
+     ]
+    },
+    {
+     "wrong": "Bar swinging away from your legs",
+     "fix": "Keep arms straight and the bar close.",
+     "why": "A far bar is harder on the lower back.",
+     "sources": [
+      "exsl"
+     ]
+    }
+   ],
+   "safety": "Start light, stop the bar where your back would round, and end the set when form slips. Hold your breath only briefly, and breathe again each rep. If you are pregnant, have recently given birth, or have high blood pressure or a heart condition, check with your doctor first. If you leak urine or feel heaviness low in your pelvis, lighten the load, end your sets earlier, and see a pelvic floor physio. If you wear a belt, try lighter sets without it.",
+   "bestSecondView": "front: shows stance, grip and whether the knees stay equally straight.",
+   "disagreements": [
+    {
+     "topic": "Knee straightness",
+     "positions": "Coratella: knees extended. ExRx: knees slightly bent.",
+     "default": "Nearly straight, small fixed bend, no hard lock.",
+     "sources": [
+      "cor",
+      "exsl"
+     ]
+    },
+    {
+     "topic": "Does the bar touch down",
+     "positions": "Coratella's version starts and ends with plates on the floor. ExRx lowers to the top of the feet, stopping at a mild stretch.",
+     "default": "Go only as low as a flat back allows.",
+     "sources": [
+      "cor",
+      "exsl"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "exsl",
+     "tier": 2,
+     "title": "Barbell Straight-back Stiff-leg Deadlift",
+     "author": "ExRx.net",
+     "year": "n.d.",
+     "url": "https://exrx.net/WeightExercises/GluteusMaximus/BBStrBackStiffLegDeadlift",
+     "read": "extract",
+     "sample": "coaching, no sample"
+    },
+    {
+     "id": "cor",
+     "tier": 1,
+     "title": "EMG analysis of Romanian, step-Romanian and stiff-leg deadlift",
+     "author": "Coratella G et al.",
+     "year": "2022",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8835508/",
+     "read": "full",
+     "sample": "10 male bodybuilders"
+    },
+    {
+     "id": "kaw",
+     "tier": 1,
+     "title": "Hip joint position and hamstring EMG during stiff-leg deadlift",
+     "author": "Kawama R et al.",
+     "year": "2021",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32032234/",
+     "read": "abstract",
+     "sample": "14 male sprinters"
+    },
+    {
+     "id": "spine",
+     "tier": 1,
+     "title": "Spine alignment during the deadlift: men and women",
+     "author": "Gustafsson and colleagues",
+     "year": "2022",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9528690/",
+     "read": "full",
+     "sample": "14 men, 10 women"
+    }
+   ],
+   "build": [
+    {
+     "text": "Cannot reach the bar with a flat back: raise the bar on blocks or bend your knees a little more.",
+     "basis": "coaching judgement"
+    },
+    {
+     "text": "Very flexible, plates touching early: stand on a low step only if your back stays flat.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    "Set up: hips high; knees 0 to 15 deg; torso near horizontal, about 80 to 90 deg from vertical (estimate); spine neutral; arms hang straight; bar on floor or just above, over mid-foot.",
+    "Stand up: hips move forward; knees do not change; torso sweeps to vertical; shoulder blades stay set; bar travels floor to upper thigh, close to legs.",
+    "Stand tall: hips and knees extended (knees still soft); torso 0 deg; bar at upper thigh.",
+    "Lower: hips travel back less than in the Romanian and stay higher than a deadlift; knees fixed; torso tips to near horizontal; bar goes to top of feet or floor, farther than Romanian."
+   ],
+   "views": {
+    "best": "side",
+    "second": "front: shows stance, grip and whether the knees stay equally straight."
+   },
+   "checks": {
+    "men": "Studied mostly in men (10 bodybuilders, 14 sprinters). No separate technique for men was found in 4 searches.",
+    "women": "No technique study of this lift in women; none found in 4 searches. A conventional deadlift study of 10 women and 14 men found similar spine movement, with men losing more lower-back curve at the start.",
+    "height": "No study of height or limb length here; none found in 2 searches. Long legs or tight hamstrings: raise the bar or bend the knees slightly."
+   }
+  },
+  {
+   "name": "Good Morning",
+   "setup": "Bar across your upper back, not neck, in a rack. Feet about shoulder width, knees soft. Set safeties.",
+   "phases": [
+    {
+     "name": "Brace",
+     "do": "Squeeze bar into back, big breath, brace.",
+     "feel": "Tight from shoulders to feet.",
+     "breath": "in",
+     "muscles": {
+      "lowback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      },
+      "upperback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "obliques": {
+       "level": 1,
+       "action": "holding"
+      },
+      "glutes": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned from mechanics.",
+     "sources": [
+      "vig"
+     ]
+    },
+    {
+     "name": "Bow",
+     "do": "Push hips back; chest tips forward toward the floor.",
+     "feel": "Stretch behind thighs, back working.",
+     "breath": "hold",
+     "muscles": {
+      "hamstrings": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "adductors": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "lowback": {
+       "level": 3,
+       "action": "holding"
+      },
+      "upperback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Hamstring and back EMG rose with load in trained men.",
+     "sources": [
+      "vig",
+      "mca"
+     ]
+    },
+    {
+     "name": "Bottom",
+     "do": "Stop near flat torso, or when back would round.",
+     "feel": "Full hamstring stretch, spine steady.",
+     "breath": "hold",
+     "muscles": {
+      "hamstrings": {
+       "level": 3,
+       "action": "holding"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "holding"
+      },
+      "adductors": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 3,
+       "action": "holding"
+      },
+      "upperback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Depth from NSCA; muscle levels are estimates.",
+     "sources": [
+      "nscagm",
+      "vig"
+     ]
+    },
+    {
+     "name": "Stand",
+     "do": "Drive hips forward and lift your chest together.",
+     "feel": "Glutes and hamstrings pull you upright.",
+     "breath": "out",
+     "muscles": {
+      "glutes": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "hamstrings": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "adductors": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "lowback": {
+       "level": 3,
+       "action": "holding"
+      },
+      "upperback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Measured EMG in men; modelling in women showed large glute forces. Levels estimated.",
+     "sources": [
+      "vig",
+      "jae"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Rounding your back to get lower",
+     "fix": "Stop where your back can stay firm.",
+     "why": "The bar is far from your hips, loading the back.",
+     "sources": [
+      "nscagm",
+      "vig"
+     ]
+    },
+    {
+     "wrong": "Knees bending more as it gets heavy",
+     "fix": "Keep the knee bend the same; drop the weight.",
+     "why": "Knee bend grew with load and shortened the hamstrings.",
+     "sources": [
+      "vig"
+     ]
+    },
+    {
+     "wrong": "Squatting it",
+     "fix": "Send hips back, not down.",
+     "why": "It stops being a hinge.",
+     "sources": [
+      "nscagm",
+      "vig"
+     ]
+    },
+    {
+     "wrong": "Loading it like a squat",
+     "fix": "Start light and add slowly.",
+     "why": "It is a light, controlled assistance lift.",
+     "sources": [
+      "nscagm"
+     ]
+    }
+   ],
+   "safety": "Start light, set rack safeties, keep the bar on your upper back and stop before your back rounds. Hold your breath only briefly, and breathe again each rep. If you are pregnant, have recently given birth, or have high blood pressure or a heart condition, check with your doctor first. If you leak urine or feel heaviness low in your pelvis, lighten the load, end your sets earlier, and see a pelvic floor physio. If you wear a belt, try lighter sets without it.",
+   "bestSecondView": "front: shows stance, hand position and a level bar.",
+   "disagreements": [
+    {
+     "topic": "How deep",
+     "positions": "NSCA: torso almost parallel. Trained men in one study reached about 75 deg of hip flexion with some back bend.",
+     "default": "Near parallel only if your back holds; higher is fine.",
+     "sources": [
+      "nscagm",
+      "vig"
+     ]
+    },
+    {
+     "topic": "Flat back",
+     "positions": "The aim is a still spine, but measured lifters' lower backs did flex.",
+     "default": "Aim for still; reduce load if you see it round.",
+     "sources": [
+      "vig"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "vig",
+     "tier": 1,
+     "title": "Effects of load on good morning kinematics and EMG activity",
+     "author": "Vigotsky AD et al.",
+     "year": "2015",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4304869/",
+     "read": "full",
+     "sample": "15 trained men"
+    },
+    {
+     "id": "mca",
+     "tier": 1,
+     "title": "Muscle activation during various hamstring exercises",
+     "author": "McAllister MJ et al.",
+     "year": "2014",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24149748/",
+     "read": "abstract",
+     "sample": "12 men"
+    },
+    {
+     "id": "nscagm",
+     "tier": 1,
+     "title": "Exercise progressions following posterior chain muscle injury (good morning)",
+     "author": "NSCA",
+     "year": "n.d.",
+     "url": "https://www.nsca.com/education/articles/nsca-coach/exercise-progressions-for-resuming-strength-training-following-posterior-chain-muscle-injury/",
+     "read": "extract",
+     "sample": "coaching, no sample"
+    },
+    {
+     "id": "jae",
+     "tier": 1,
+     "title": "Female lower body muscle forces: squats, split squats and good mornings",
+     "author": "Jaeggi JS et al.",
+     "year": "2024",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11036218/",
+     "read": "extract",
+     "sample": "8 women"
+    }
+   ],
+   "build": [
+    {
+     "text": "Long torso puts the bar farther from your hips, so use less weight and judge depth by back shape.",
+     "basis": "geometry"
+    },
+    {
+     "text": "Tight hamstrings: stop earlier and bend your knees a little more, then keep that bend.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    "Brace: standing; knees soft; torso 0 deg; spine neutral; shoulder blades pinched to shelf the bar; hands on bar wide, elbows down; bar on upper traps.",
+    "Bow: hips back far to balance; knees slowly to about 15 to 25 deg; torso tips toward 75 to 90 deg from vertical; bar moves down and slightly forward but stays over mid-foot; arms locked to it.",
+    "Bottom: hip flexion about 75 deg and knees about 17 to 25 deg were measured in trained men, with about 25 deg lower-back bend; bar never passes forward of toes.",
+    "Stand: hips drive forward and torso rises together back to 0 deg; knees return to soft; bar follows the upper back; finish upright."
+   ],
+   "views": {
+    "best": "side",
+    "second": "front: shows stance, hand position and a level bar."
+   },
+   "checks": {
+    "men": "Tested in 15 trained men: lower back flexed about 25 degrees and knee bend grew with load. Aim to keep both steady.",
+    "women": "One modelling study of 8 women at light load showed large glute and hamstring forces. It did not compare technique with men; same cues.",
+    "height": "No study of height or limb length; none found in 3 searches. A longer torso lengthens the lever, so load by feel and position, not by numbers from others."
+   }
+  },
+  {
+   "name": "Rack Pull",
+   "setup": "Bar on rack pins or blocks around knee height. Feet hip width, hands just outside legs, shins near the bar.",
+   "phases": [
+    {
+     "name": "Set up",
+     "do": "Hinge to the bar, flat back, pull out slack.",
+     "feel": "Back and legs tense before moving.",
+     "breath": "in",
+     "muscles": {
+      "lowback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 2,
+       "action": "holding"
+      },
+      "upperback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "traps": {
+       "level": 2,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "glutes": {
+       "level": 1,
+       "action": "holding"
+      },
+      "hamstrings": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Coaching descriptions; levels are estimates.",
+     "sources": [
+      "exrp",
+      "sbs"
+     ]
+    },
+    {
+     "name": "Pull",
+     "do": "Drive hips forward and stand, bar against thighs.",
+     "feel": "Glutes and whole back working.",
+     "breath": "hold",
+     "muscles": {
+      "glutes": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "hamstrings": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "quads": {
+       "level": 1,
+       "action": "shortening"
+      },
+      "adductors": {
+       "level": 1,
+       "action": "shortening"
+      },
+      "lowback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "upperback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "traps": {
+       "level": 3,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 2,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 3,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned from deadlift mechanics. Rack pulls were not measured for EMG.",
+     "sources": [
+      "exrp",
+      "sbs"
+     ]
+    },
+    {
+     "name": "Lock out",
+     "do": "Stand tall, hips through, no lean back.",
+     "feel": "Glutes tight, shoulders held.",
+     "breath": "out",
+     "muscles": {
+      "glutes": {
+       "level": 3,
+       "action": "holding"
+      },
+      "traps": {
+       "level": 3,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 3,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "upperback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned from mechanics.",
+     "sources": [
+      "exrp"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Hips back, set the bar quietly on pins.",
+     "feel": "Controlled stretch in hamstrings.",
+     "breath": "hold",
+     "muscles": {
+      "hamstrings": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "lowback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "traps": {
+       "level": 2,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 2,
+       "action": "holding"
+      },
+      "upperback": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned from mechanics.",
+     "sources": [
+      "sbs",
+      "exrp"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Squatting under the bar",
+     "fix": "Set up like your deadlift at that height.",
+     "why": "It stops carrying over to your deadlift.",
+     "sources": [
+      "sbs"
+     ]
+    },
+    {
+     "wrong": "Leaning back at the top",
+     "fix": "Finish upright with glutes squeezed.",
+     "why": "Extra arching loads the lower back for nothing.",
+     "sources": [
+      "sbs"
+     ]
+    },
+    {
+     "wrong": "Heaving off the pins",
+     "fix": "Take up slack, then push smoothly.",
+     "why": "Yanking breaks your back position.",
+     "sources": [
+      "sbs",
+      "exrp"
+     ]
+    },
+    {
+     "wrong": "Piling on weight too fast",
+     "fix": "Add slowly, even though you can lift more.",
+     "why": "Partial pulls allow much heavier loads.",
+     "sources": [
+      "gil"
+     ]
+    }
+   ],
+   "safety": "Use solid pins or blocks, lower under control, and add weight slowly since this lift allows very heavy loads. Hold your breath only briefly, and breathe again each rep. If you are pregnant, have recently given birth, or have high blood pressure or a heart condition, check with your doctor first. If you leak urine or feel heaviness low in your pelvis, lighten the load, end your sets earlier, and see a pelvic floor physio. If you wear a belt, try lighter sets without it.",
+   "bestSecondView": "front: shows even grip, level bar and both ends leaving the pins together.",
+   "disagreements": [
+    {
+     "topic": "Bar height",
+     "positions": "A tested version used about 2.5 cm above the kneecap; SBS also uses just below the knee.",
+     "default": "Just below the knee unless training a specific sticking point.",
+     "sources": [
+      "gil",
+      "sbs"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "exrp",
+     "tier": 2,
+     "title": "Barbell Rack Pull",
+     "author": "ExRx.net",
+     "year": "n.d.",
+     "url": "https://exrx.net/WeightExercises/GluteusMaximus/BBRackPull",
+     "read": "extract",
+     "sample": "coaching, no sample"
+    },
+    {
+     "id": "sbs",
+     "tier": 2,
+     "title": "How to Deadlift: The Definitive Guide",
+     "author": "Stronger by Science",
+     "year": "n.d.",
+     "url": "https://www.strongerbyscience.com/how-to-deadlift/",
+     "read": "extract",
+     "sample": "coaching, no sample"
+    },
+    {
+     "id": "gil",
+     "tier": 1,
+     "title": "Partial and full range of motion deadlift 1RM",
+     "author": "Gillingham B et al.",
+     "year": "2023",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36730557/",
+     "read": "abstract",
+     "sample": "18 college wrestlers (sex not stated in abstract)"
+    }
+   ],
+   "build": [
+    {
+     "text": "Set pin height by where the bar meets your leg, not by a hole number. Start just below the knee.",
+     "basis": "geometry"
+    },
+    {
+     "text": "Long arms or short torso change your start angle at the same pin height; adjust pins, not your back.",
+     "basis": "geometry"
+    }
+   ],
+   "motion": [
+    "Set up: hips bent about 45 to 70 deg of torso lean (estimate); knees 20 to 40 deg; spine neutral; shoulders over or slightly ahead of bar; arms straight; bar at pins near knee.",
+    "Pull: hips and knees extend together; torso to vertical; lats hold bar against thighs; bar travels only about knee to upper thigh, much shorter than a deadlift.",
+    "Lock out: hips and knees straight; torso 0 deg; shoulders down and back, no shrug; bar at upper thigh.",
+    "Lower: hips back first, knees bend a little; bar straight down to pins and fully rests before next rep."
+   ],
+   "views": {
+    "best": "side",
+    "second": "front: shows even grip, level bar and both ends leaving the pins together."
+   },
+   "checks": {
+    "men": "In 18 wrestlers, partial pulls from just above the knee allowed about 18% more weight (226 vs 192 kg). Sex was not the question, and no technique difference for men was found in 3 searches.",
+    "women": "No rack pull study in women; none found in 3 searches. Use the same cues.",
+    "height": "In 18 wrestlers height and body mass did not help predict rack pull strength. Set the pins to your own knee, not a standard height."
+   }
+  },
+  {
+   "name": "Sumo Deadlift",
+   "setup": "Wide stance, toes turned out, shins vertical at the bar. Arms straight down inside your legs, bar over mid-foot.",
+   "phases": [
+    {
+     "name": "Set up",
+     "do": "Knees out over toes, chest up, pull out slack.",
+     "feel": "Inner thighs and glutes loaded.",
+     "breath": "in",
+     "muscles": {
+      "quads": {
+       "level": 2,
+       "action": "holding"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "holding"
+      },
+      "adductors": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 2,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "upperback": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Coaching and lab descriptions; levels are estimates.",
+     "sources": [
+      "sbs",
+      "esc"
+     ]
+    },
+    {
+     "name": "Off floor",
+     "do": "Push the floor apart and drive up.",
+     "feel": "Quads and hips pushing hard.",
+     "breath": "hold",
+     "muscles": {
+      "quads": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "glutes": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "adductors": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "hamstrings": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "lowback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 2,
+       "action": "holding"
+      },
+      "traps": {
+       "level": 2,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 3,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "EMG: more quad activity than conventional. Levels are estimates.",
+     "sources": [
+      "esc",
+      "han"
+     ]
+    },
+    {
+     "name": "Lock out",
+     "do": "Bring hips through and stand tall.",
+     "feel": "Glutes finish, no leaning back.",
+     "breath": "out",
+     "muscles": {
+      "glutes": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "hamstrings": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "adductors": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "quads": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "lowback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "traps": {
+       "level": 2,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 3,
+       "action": "holding"
+      }
+     },
+     "evidence": "Hip demand near lockout measured in trained women.",
+     "sources": [
+      "gun",
+      "sbs"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Hips back, then bend knees, bar close.",
+     "feel": "Controlled stretch, back steady.",
+     "breath": "in",
+     "muscles": {
+      "quads": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "hamstrings": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "adductors": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "lowback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "EMG was lower lowering than lifting; levels estimated.",
+     "sources": [
+      "esc"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Knees caving in",
+     "fix": "Push knees out in line with toes.",
+     "why": "Keeps the hips close to the bar and tracking steady.",
+     "sources": [
+      "sbs",
+      "han"
+     ]
+    },
+    {
+     "wrong": "Hips shooting up first",
+     "fix": "Push with legs; chest and hips rise together.",
+     "why": "Otherwise the back takes over.",
+     "sources": [
+      "sbs"
+     ]
+    },
+    {
+     "wrong": "Stance as wide as possible",
+     "fix": "Start where shins look vertical from front and side.",
+     "why": "Very wide can cost strength and comfort.",
+     "sources": [
+      "sbs"
+     ]
+    },
+    {
+     "wrong": "Jerking the bar off the floor",
+     "fix": "Tighten against the bar, then push.",
+     "why": "Sumo starts slowly; yanking loses position.",
+     "sources": [
+      "sbs"
+     ]
+    }
+   ],
+   "safety": "Start light, keep knees tracking your toes and the bar close, and stop if your hips or groin hurt. Hold your breath only briefly, and breathe again each rep. If you are pregnant, have recently given birth, or have high blood pressure or a heart condition, check with your doctor first. If you leak urine or feel heaviness low in your pelvis, lighten the load, end your sets earlier, and see a pelvic floor physio. If you wear a belt, try lighter sets without it.",
+   "bestSecondView": "side: shows bar path, torso angle and hips rising with the chest.",
+   "disagreements": [
+    {
+     "topic": "Is sumo easier on the hips or back",
+     "positions": "SBS calls hip demands nearly equal; Hanen found higher hip moments in conventional. Bar travel is shorter in sumo.",
+     "default": "Pick by comfort and strength, not by claims about muscles.",
+     "sources": [
+      "sbs",
+      "han",
+      "esc"
+     ]
+    },
+    {
+     "topic": "Body shape",
+     "positions": "Cholewa suggests sumo for longer torsos, but its abstract calls the same relationship inverse.",
+     "default": "Do not prescribe a style from height or torso.",
+     "sources": [
+      "cho"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "sbs",
+     "tier": 2,
+     "title": "How to Deadlift: The Definitive Guide",
+     "author": "Stronger by Science",
+     "year": "n.d.",
+     "url": "https://www.strongerbyscience.com/how-to-deadlift/",
+     "read": "extract",
+     "sample": "coaching, no sample"
+    },
+    {
+     "id": "esc",
+     "tier": 1,
+     "title": "3D biomechanical analysis of sumo and conventional deadlifts",
+     "author": "Escamilla RF et al.",
+     "year": "2000",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/10912892/",
+     "read": "abstract",
+     "sample": "24 competitive powerlifters"
+    },
+    {
+     "id": "han",
+     "tier": 1,
+     "title": "Biomechanical analysis of conventional and sumo deadlift",
+     "author": "Hanen NC et al.",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12148905/",
+     "read": "full",
+     "sample": "30 experienced men"
+    },
+    {
+     "id": "gun",
+     "tier": 1,
+     "title": "Conventional, sumo and hex-bar deadlifts in trained women",
+     "author": "Gundersen AH et al.",
+     "year": "2025",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39705135/",
+     "read": "abstract",
+     "sample": "11 women"
+    },
+    {
+     "id": "cho",
+     "tier": 1,
+     "title": "Anthropometrical determinants of deadlift variant performance",
+     "author": "Cholewa JM et al.",
+     "year": "2019",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6683626/",
+     "read": "abstract",
+     "sample": "28 men, 19 women, new to deadlifting"
+    },
+    {
+     "id": "ui",
+     "tier": 1,
+     "title": "Stress urinary incontinence survey of women powerlifters",
+     "author": "Survey authors",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12976749/",
+     "read": "full",
+     "sample": "1,072 women"
+    }
+   ],
+   "build": [
+    {
+     "text": "Choose stance and toe angle by hip comfort; hip shape differs and may suit conventional better.",
+     "basis": "coaching judgement"
+    },
+    {
+     "text": "Short arms or long torso often suit sumo, but test both styles; body shape predicts little.",
+     "basis": "study"
+    }
+   ],
+   "motion": [
+    "Set up: hips low, knees about 60 to 70 deg (estimate); thighs 11 to 16 deg nearer horizontal and torso 5 to 10 deg more upright than conventional; feet about 70 cm apart, toes out about 42 deg; grip about 47 cm; bar over mid-foot.",
+    "Off floor: knees and hips extend together; torso angle nearly holds until bar passes knees; shins stay near vertical; arms straight.",
+    "Lock out: hips drive forward; torso to 0 deg; knees straight; shoulders back; bar at upper thigh; total bar travel 25 to 40% shorter than conventional.",
+    "Lower: hips go back, then knees bend once bar passes them; bar straight down to floor."
+   ],
+   "views": {
+    "best": "front",
+    "second": "side: shows bar path, torso angle and hips rising with the chest."
+   },
+   "checks": {
+    "men": "30 experienced men: conventional gave higher hip extension moments; sumo more knee and side-to-side demand. Competitive lifters showed a more upright torso in sumo.",
+    "women": "11 trained women: sumo and conventional loaded hips similarly near lockout, more than hex bar. In a survey, leaking was more common in women who pulled sumo, which shows a link, not a cause.",
+    "height": "One study of 47 beginners linked torso length to sumo versus conventional strength weakly, and its wording is inconsistent. Try both and keep what feels strong and comfortable."
+   }
+  },
+  {
+   "name": "Cable Pull-Through",
+   "setup": "Low pulley behind you, rope between your legs. Step forward until tight, feet just wider than hips.",
+   "phases": [
+    {
+     "name": "Stand tall",
+     "do": "Arms long, rope by your groin, ribs down.",
+     "feel": "Glutes on, balanced.",
+     "breath": "in",
+     "muscles": {
+      "glutes": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned from hinge mechanics.",
+     "sources": [
+      "dic",
+      "acerdl"
+     ]
+    },
+    {
+     "name": "Hinge back",
+     "do": "Push hips back; let rope travel behind you.",
+     "feel": "Stretch in glutes and hamstrings.",
+     "breath": "in",
+     "muscles": {
+      "glutes": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "hamstrings": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "adductors": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned from hinge mechanics.",
+     "sources": [
+      "acerdl",
+      "acekb"
+     ]
+    },
+    {
+     "name": "Drive",
+     "do": "Snap hips forward, arms staying long.",
+     "feel": "Glutes squeeze to stand.",
+     "breath": "out",
+     "muscles": {
+      "glutes": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "hamstrings": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "adductors": {
+       "level": 1,
+       "action": "shortening"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "EMG: less hamstring and back activity than a Romanian deadlift.",
+     "sources": [
+      "dic"
+     ]
+    },
+    {
+     "name": "Squeeze",
+     "do": "Stand tall and squeeze. Do not lean back.",
+     "feel": "Hard glute squeeze, steady spine.",
+     "breath": "hold",
+     "muscles": {
+      "glutes": {
+       "level": 3,
+       "action": "holding"
+      },
+      "hamstrings": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned from mechanics.",
+     "sources": [
+      "sbs"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Squatting the weight",
+     "fix": "Send hips back, knees only slightly bent.",
+     "why": "The exercise is a hip hinge.",
+     "sources": [
+      "acekb",
+      "acerdl"
+     ]
+    },
+    {
+     "wrong": "Pulling with your arms",
+     "fix": "Treat arms as straps; move from hips.",
+     "why": "Hips should do the work.",
+     "sources": [
+      "acekb"
+     ]
+    },
+    {
+     "wrong": "Leaning back at the top",
+     "fix": "Finish upright with ribs down.",
+     "why": "Extra arch is not more glute work.",
+     "sources": [
+      "sbs"
+     ]
+    },
+    {
+     "wrong": "Rounding to reach far back",
+     "fix": "Stop the hinge when your back would bend.",
+     "why": "Range comes from hips.",
+     "sources": [
+      "acerdl"
+     ]
+    }
+   ],
+   "safety": "Step far enough to keep tension without being pulled off balance, keep your back steady and stop if it hurts.",
+   "bestSecondView": "front: shows stance width, knees and rope centred.",
+   "disagreements": [
+    {
+     "topic": "Is it as good as a Romanian deadlift",
+     "positions": "Lower hamstring and back EMG than Romanian at matched relative load; EMG is not growth.",
+     "default": "Use it as a light, easy-to-learn extra.",
+     "sources": [
+      "dic"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "dic",
+     "tier": 1,
+     "title": "Muscle recruitment across three straight-legged hinge exercises",
+     "author": "Dicus JR et al.",
+     "year": "2023",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37113509/",
+     "read": "abstract",
+     "sample": "sample not stated in abstract"
+    },
+    {
+     "id": "acerdl",
+     "tier": 1,
+     "title": "ACE Do it Better series: the Romanian deadlift",
+     "author": "ACE",
+     "year": "2025",
+     "url": "https://www.acefitness.org/continuing-education/certified/may-2025/8865/the-ace-do-it-better-series-the-romanian-deadlift/",
+     "read": "extract",
+     "sample": "coaching, no sample"
+    },
+    {
+     "id": "acekb",
+     "tier": 1,
+     "title": "ACE Do it Better series: the two-handed kettlebell swing",
+     "author": "ACE",
+     "year": "2025",
+     "url": "https://www.acefitness.org/continuing-education/certified/january-2025/8788/the-ace-do-it-better-series-the-two-handed-kettlebell-swing/",
+     "read": "extract",
+     "sample": "coaching, no sample"
+    },
+    {
+     "id": "sbs",
+     "tier": 2,
+     "title": "How to Deadlift: The Definitive Guide",
+     "author": "Stronger by Science",
+     "year": "n.d.",
+     "url": "https://www.strongerbyscience.com/how-to-deadlift/",
+     "read": "extract",
+     "sample": "coaching, no sample"
+    }
+   ],
+   "build": [
+    {
+     "text": "Long legs: stand a step farther from the stack so the rope and weight clear you.",
+     "basis": "geometry"
+    },
+    {
+     "text": "Balance feels hard: widen your stance or step closer and use less weight.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    "Stand tall: hips and knees near straight; torso 0 deg; spine neutral; arms straight down; rope ends just in front of thighs; cable runs back between legs.",
+    "Hinge back: hips travel back toward pulley; knees soften to about 20 to 30 deg; torso tips to 45 to 75 deg (estimate); arms follow, hands pass between thighs behind knees line.",
+    "Drive: hips move forward; knees straighten; torso rises; arms stay straight and passive.",
+    "Squeeze: full hip extension; torso 0 deg, not past; hands at front of hips."
+   ],
+   "views": {
+    "best": "side",
+    "second": "front: shows stance width, knees and rope centred."
+   },
+   "checks": {
+    "men": "No men-specific technique study; none found in 3 searches. One small study compared it with other hinges and did not split by sex in its abstract.",
+    "women": "No women-specific study; none found in 3 searches. Use the same hinge cues.",
+    "height": "No height or limb study; none found in 2 searches. Step distance and stance are your adjustments."
+   }
+  },
+  {
+   "name": "Kettlebell Swing",
+   "setup": "Bell a short step ahead, feet about shoulder width. Hinge, hold the handle, tip the bell toward you.",
+   "phases": [
+    {
+     "name": "Hike",
+     "do": "Pull bell back high between your thighs.",
+     "feel": "Hamstrings load, back flat.",
+     "breath": "in",
+     "muscles": {
+      "hamstrings": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "lats": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Coaching descriptions; levels are estimates.",
+     "sources": [
+      "acekb",
+      "mcg"
+     ]
+    },
+    {
+     "name": "Hip snap",
+     "do": "Stand up fast; let the hips throw the bell.",
+     "feel": "Sharp glute squeeze.",
+     "breath": "out",
+     "muscles": {
+      "glutes": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "hamstrings": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "quads": {
+       "level": 1,
+       "action": "shortening"
+      },
+      "lowback": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Measured: large glute and back muscle bursts in men.",
+     "sources": [
+      "mcg",
+      "delm"
+     ]
+    },
+    {
+     "name": "Float",
+     "do": "Stand tall as bell rises to chest height.",
+     "feel": "Body like a plank, arms loose.",
+     "breath": "hold",
+     "muscles": {
+      "glutes": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 3,
+       "action": "holding"
+      },
+      "obliques": {
+       "level": 1,
+       "action": "holding"
+      },
+      "quads": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Abdominal pulses measured; levels are estimates.",
+     "sources": [
+      "mcg",
+      "acekb"
+     ]
+    },
+    {
+     "name": "Fall",
+     "do": "Wait, then hinge as arms reach your ribs.",
+     "feel": "Catch the weight with your hips.",
+     "breath": "in",
+     "muscles": {
+      "hamstrings": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "lowback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 2,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned from mechanics.",
+     "sources": [
+      "acekb"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Squatting instead of hinging",
+     "fix": "Hips go back; shins stay nearly upright.",
+     "why": "The hinge swing showed more hamstring activity.",
+     "sources": [
+      "acekb",
+      "delm"
+     ]
+    },
+    {
+     "wrong": "Lifting with your arms",
+     "fix": "Let the hips drive; arms just guide.",
+     "why": "The power should come from your hips.",
+     "sources": [
+      "acekb"
+     ]
+    },
+    {
+     "wrong": "Leaning back at the top",
+     "fix": "Finish upright, abs tight.",
+     "why": "Leaning past vertical loads the lower back.",
+     "sources": [
+      "acekb"
+     ]
+    },
+    {
+     "wrong": "Rounding at the bottom",
+     "fix": "Keep a long flat back; use a lighter bell.",
+     "why": "Swings put real load through the lower back.",
+     "sources": [
+      "mcg",
+      "acekb"
+     ]
+    }
+   ],
+   "safety": "Learn the hip hinge first, clear the space around you, keep a firm grip and stop if your back hurts. Check with a doctor first if pregnant or recently postnatal.",
+   "bestSecondView": "front: shows stance, symmetry and bell path centred.",
+   "disagreements": [
+    {
+     "topic": "Swing height",
+     "positions": "Some swing overhead; ACE teaches chest height.",
+     "default": "Chest height.",
+     "sources": [
+      "acekb"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "acekb",
+     "tier": 1,
+     "title": "ACE Do it Better series: the two-handed kettlebell swing",
+     "author": "ACE",
+     "year": "2025",
+     "url": "https://www.acefitness.org/continuing-education/certified/january-2025/8788/the-ace-do-it-better-series-the-two-handed-kettlebell-swing/",
+     "read": "extract",
+     "sample": "coaching, no sample"
+    },
+    {
+     "id": "mcg",
+     "tier": 1,
+     "title": "Kettlebell swing, snatch and carry: muscle activation and low back loads",
+     "author": "McGill SM, Marshall LW",
+     "year": "2012",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/21997449/",
+     "read": "abstract",
+     "sample": "7 men plus 1 expert"
+    },
+    {
+     "id": "delm",
+     "tier": 1,
+     "title": "Hamstring activity during three kettlebell swing styles",
+     "author": "Del Monte MJ et al.",
+     "year": "2020",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/28930870/",
+     "read": "abstract",
+     "sample": "14 (sex not stated in abstract)"
+    },
+    {
+     "id": "sor",
+     "tier": 1,
+     "title": "Medio-lateral hamstring activity, unilateral vs bilateral exercises",
+     "author": "Sorensen B et al.",
+     "year": "2021",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8168984/",
+     "read": "full",
+     "sample": "23 female handball players"
+    },
+    {
+     "id": "san",
+     "tier": 1,
+     "title": "Sex differences after 12 weeks of kettlebell swing training",
+     "author": "Santos Junior ERT et al.",
+     "year": "2024",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11524543/",
+     "read": "abstract",
+     "sample": "28 men, 25 women"
+    }
+   ],
+   "build": [
+    {
+     "text": "Long arms or legs: let the bell pass above knee height, high between thighs.",
+     "basis": "geometry"
+    },
+    {
+     "text": "Short or light lifters: choose the bell by clean hinge form, not a standard weight.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    "Hike: hips far back; knees about 20 to 40 deg; torso 45 to 75 deg (estimate); spine neutral; lats on; forearms against inner thighs; bell behind, above knees.",
+    "Hip snap: hips and knees extend fast; torso to vertical; arms straight; bell swings forward off hips.",
+    "Float: hips and knees straight; torso 0 deg; shoulders down; arms about horizontal; bell at chest height, about 90 deg from hanging.",
+    "Fall: body stays tall until arms near the trunk, then hips go back; bell returns high between legs."
+   ],
+   "views": {
+    "best": "side",
+    "second": "front: shows stance, symmetry and bell path centred."
+   },
+   "checks": {
+    "men": "Trunk and hip activity measured mostly in men (7 to 15). No separate technique for men was found in 4 searches.",
+    "women": "23 female handball players showed high hamstring activity. 12 weeks of swings helped 25 women and 28 men, with smaller power gains in women; technique was not compared.",
+    "height": "No study of height or arm length on swing form; none found in 2 searches. Let your arm length set how far back the bell goes."
+   }
+  },
+  {
+   "name": "Hip Thrust",
+   "setup": "Upper back on a fixed bench edge, padded bar over your hips, feet shoulder width, knees bent.",
+   "phases": [
+    {
+     "name": "Bottom",
+     "do": "Hips low, chin slightly down, ribs down.",
+     "feel": "Glutes stretched, feet planted.",
+     "breath": "in",
+     "muscles": {
+      "glutes": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "hamstrings": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "quads": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Coaching description; levels are estimates.",
+     "sources": [
+      "exht",
+      "plo"
+     ]
+    },
+    {
+     "name": "Drive",
+     "do": "Push through your feet and raise your hips.",
+     "feel": "Glutes doing the lifting.",
+     "breath": "hold",
+     "muscles": {
+      "glutes": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "hamstrings": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "quads": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "adductors": {
+       "level": 1,
+       "action": "shortening"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Higher glute EMG than squat in 13 women.",
+     "sources": [
+      "con",
+      "del",
+      "plo"
+     ]
+    },
+    {
+     "name": "Lockout",
+     "do": "Level torso, shins upright, squeeze hard.",
+     "feel": "Strong squeeze, low back quiet.",
+     "breath": "out",
+     "muscles": {
+      "glutes": {
+       "level": 3,
+       "action": "holding"
+      },
+      "hamstrings": {
+       "level": 2,
+       "action": "holding"
+      },
+      "quads": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Endpoint used in a training study; levels estimated.",
+     "sources": [
+      "plo",
+      "exht"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Lower hips slowly, ribs still down.",
+     "feel": "Glutes lengthening under control.",
+     "breath": "in",
+     "muscles": {
+      "glutes": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "hamstrings": {
+       "level": 1,
+       "action": "holding"
+      },
+      "quads": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned from mechanics.",
+     "sources": [
+      "plo"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Arching your lower back at the top",
+     "fix": "Stop at level; keep ribs down.",
+     "why": "The height should come from your hips.",
+     "sources": [
+      "exht"
+     ]
+    },
+    {
+     "wrong": "Feet too far or too close",
+     "fix": "Set feet so shins are upright at the top.",
+     "why": "It is the position used in training research.",
+     "sources": [
+      "plo"
+     ]
+    },
+    {
+     "wrong": "Stopping short",
+     "fix": "Reach thighs and torso in one line.",
+     "why": "The top is where the lift is aimed.",
+     "sources": [
+      "plo",
+      "acebht"
+     ]
+    },
+    {
+     "wrong": "Sliding bench or rolling bar",
+     "fix": "Brace the bench; hold and pad the bar.",
+     "why": "A moving setup spoils control.",
+     "sources": [
+      "exht"
+     ]
+    }
+   ],
+   "safety": "Fix the bench so it cannot slide, pad the bar and roll it on carefully. From the second trimester keep lying-back work short. Hold your breath only briefly, and breathe again each rep. If you are pregnant, have recently given birth, or have high blood pressure or a heart condition, check with your doctor first. If you leak urine or feel heaviness low in your pelvis, lighten the load, end your sets earlier, and see a pelvic floor physio. If you wear a belt, try lighter sets without it.",
+   "bestSecondView": "front: shows foot width, knees in line and a level bar.",
+   "disagreements": [
+    {
+     "topic": "Hip thrust or glute bridge",
+     "positions": "Bridge gave higher glute EMG in 10 men; training studies are needed. Hip thrust has more range.",
+     "default": "Use either; choose by comfort.",
+     "sources": [
+      "ken"
+     ]
+    },
+    {
+     "topic": "Bench height",
+     "positions": "ExRx: 40 to 46 cm. Coaches also suggest 33 to 48 cm by body size.",
+     "default": "Pick what lets your back rest below the shoulder blades.",
+     "sources": [
+      "exht",
+      "bret"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "exht",
+     "tier": 2,
+     "title": "Barbell Hip Thrust",
+     "author": "ExRx.net",
+     "year": "n.d.",
+     "url": "https://exrx.net/WeightExercises/GluteusMaximus/BBHipThrust",
+     "read": "extract",
+     "sample": "coaching, no sample"
+    },
+    {
+     "id": "plo",
+     "tier": 1,
+     "title": "Hip thrust and back squat training elicit similar gluteus hypertrophy",
+     "author": "Plotkin DL et al.",
+     "year": "2023",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10349977/",
+     "read": "full",
+     "sample": "34 untrained college-aged adults"
+    },
+    {
+     "id": "con",
+     "tier": 1,
+     "title": "Gluteus maximus, biceps femoris and vastus lateralis EMG: squat vs hip thrust",
+     "author": "Contreras B et al.",
+     "year": "2015",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/26214739/",
+     "read": "abstract",
+     "sample": "13 trained women"
+    },
+    {
+     "id": "del",
+     "tier": 1,
+     "title": "Back squat, Romanian deadlift and barbell hip thrust muscle activity",
+     "author": "Delgado J et al.",
+     "year": "2019",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/31356511/",
+     "read": "abstract",
+     "sample": "8 men"
+    },
+    {
+     "id": "acebht",
+     "tier": 1,
+     "title": "8 Butt-toning Moves (bench hip thruster)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/pros/expert-articles/6355/8-butt-toning-moves/",
+     "read": "extract",
+     "sample": "coaching, no sample"
+    },
+    {
+     "id": "ken",
+     "tier": 1,
+     "title": "EMG differences between barbell hip thrust and glute bridge",
+     "author": "Kennedy D et al.",
+     "year": "2022",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35586943/",
+     "read": "abstract",
+     "sample": "10 men"
+    },
+    {
+     "id": "bret",
+     "tier": 2,
+     "title": "How to Hip Thrust",
+     "author": "Bret Contreras",
+     "year": "n.d.",
+     "url": "https://bretcontreras.com/how-to-hip-thrust/",
+     "read": "extract",
+     "sample": "coaching, no sample"
+    },
+    {
+     "id": "preg",
+     "tier": 1,
+     "title": "2025 review of exercise in pregnancy",
+     "author": "Review authors",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12798931/",
+     "read": "full",
+     "sample": "review"
+    }
+   ],
+   "build": [
+    {
+     "text": "Shorter lifters may need a lower bench; taller lifters a higher one. About 40 to 46 cm suits many.",
+     "basis": "coaching judgement"
+    },
+    {
+     "text": "Long thighs: move feet until shins are upright at the top, rather than copying someone.",
+     "basis": "geometry"
+    }
+   ],
+   "motion": [
+    "Bottom: hips flexed, plates near or touching floor; knees about 90 deg or more; torso about 45 deg from horizontal; spine neutral; bench edge just below shoulder blades; hands hold bar.",
+    "Drive: hips rise; knees open slightly as shins reach vertical; torso pivots on the bench to horizontal; bar moves up in a short arc with hips.",
+    "Lockout: torso and thighs level (parallel to floor); shins vertical; knees about 90 deg; ribs down, chin tucked, eyes forward; arms steady bar.",
+    "Lower: reverse; upper back stays on the bench edge; hips drop back toward floor."
+   ],
+   "views": {
+    "best": "side",
+    "second": "front: shows foot width, knees in line and a level bar."
+   },
+   "checks": {
+    "men": "8 men: hip thrust activated glutes similarly to the Romanian deadlift. 10 men: a floor bridge gave even more glute EMG. No different setup for men.",
+    "women": "13 trained women had much higher glute and hamstring EMG than in the squat. No sex-based setup difference was found in 3 searches.",
+    "height": "No study tested bench height or body size; none found in 3 searches. Adjust bench and feet until you can reach a level torso with upright shins."
+   }
+  },
+  {
+   "name": "Glute Bridge",
+   "setup": "Lie on your back, knees bent, feet flat and hip width. Optional bar or weight over hips.",
+   "phases": [
+    {
+     "name": "Start",
+     "do": "Brace gently, flatten ribs toward hips.",
+     "feel": "Feet heavy, abs on.",
+     "breath": "in",
+     "muscles": {
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "glutes": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE description.",
+     "sources": [
+      "aceb"
+     ]
+    },
+    {
+     "name": "Lift",
+     "do": "Press through feet and raise your hips.",
+     "feel": "Glutes squeezing, not lower back.",
+     "breath": "out",
+     "muscles": {
+      "glutes": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "hamstrings": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "adductors": {
+       "level": 1,
+       "action": "shortening"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "EMG: glute most active in this exercise in 12 women.",
+     "sources": [
+      "kha",
+      "ho"
+     ]
+    },
+    {
+     "name": "Top",
+     "do": "Body in one line, squeeze and hold.",
+     "feel": "Tight glutes.",
+     "breath": "steady",
+     "muscles": {
+      "glutes": {
+       "level": 3,
+       "action": "holding"
+      },
+      "hamstrings": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Knee angle changes hamstring share; levels estimated.",
+     "sources": [
+      "ho",
+      "aceb"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Lower slowly until hips nearly touch.",
+     "feel": "Glutes easing down under control.",
+     "breath": "in",
+     "muscles": {
+      "glutes": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "hamstrings": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned from mechanics.",
+     "sources": [
+      "aceb"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Pushing hips too high",
+     "fix": "Stop when knees, hips, shoulders line up.",
+     "why": "Going higher arches the lower back.",
+     "sources": [
+      "aceb"
+     ]
+    },
+    {
+     "wrong": "Feet far from your hips",
+     "fix": "Walk heels closer, knees bent 90 degrees or more.",
+     "why": "Far feet shift work to hamstrings and back.",
+     "sources": [
+      "ho"
+     ]
+    },
+    {
+     "wrong": "Ribs flaring",
+     "fix": "Keep ribs down and abs braced.",
+     "why": "Keeps the movement at your hips.",
+     "sources": [
+      "aceb"
+     ]
+    },
+    {
+     "wrong": "Rushing the reps",
+     "fix": "Pause briefly at the top.",
+     "why": "Control shows whether your glutes are lifting.",
+     "sources": [
+      "aceb"
+     ]
+    }
+   ],
+   "safety": "Stop if your back hurts. In pregnancy check with your doctor first; from the second trimester keep lying-on-back exercise short. Pad any weight on your hips.",
+   "bestSecondView": "front (from the feet): shows foot width and knees staying level.",
+   "disagreements": [
+    {
+     "topic": "Heel distance",
+     "positions": "One 16-man study found glute activity unchanged across knee angles; another of 25 men found it higher with more bend.",
+     "default": "Knees bent about 90 deg or a bit more.",
+     "sources": [
+      "hir",
+      "ho"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "aceb",
+     "tier": 1,
+     "title": "How To Do a Glute Bridge (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/49/glute-bridge/",
+     "read": "extract",
+     "sample": "coaching, no sample"
+    },
+    {
+     "id": "kha",
+     "tier": 1,
+     "title": "EMG of trunk and thigh muscles in ACL rehabilitation exercises",
+     "author": "Khaiyat OA, Norris J",
+     "year": "2018",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/29706723/",
+     "read": "abstract",
+     "sample": "12 active women"
+    },
+    {
+     "id": "ho",
+     "tier": 1,
+     "title": "Knee flexion angle in supine bridge and trunk/pelvic muscle activity",
+     "author": "Ho IMK et al.",
+     "year": "2020",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32567954/",
+     "read": "abstract",
+     "sample": "25 active men"
+    },
+    {
+     "id": "ken",
+     "tier": 1,
+     "title": "EMG differences between barbell hip thrust and glute bridge",
+     "author": "Kennedy D et al.",
+     "year": "2022",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35586943/",
+     "read": "abstract",
+     "sample": "10 men"
+    },
+    {
+     "id": "hir",
+     "tier": 1,
+     "title": "Hamstring, glute and back EMG across knee angles in bridge and leg curl",
+     "author": "Hirose N, Tsuruike M",
+     "year": "2018",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30102684/",
+     "read": "abstract",
+     "sample": "16 men"
+    },
+    {
+     "id": "preg",
+     "tier": 1,
+     "title": "2025 review of exercise in pregnancy",
+     "author": "Review authors",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12798931/",
+     "read": "full",
+     "sample": "review"
+    }
+   ],
+   "build": [
+    {
+     "text": "Long thighs or short shins: find the heel spot where your glutes, not hamstrings, work.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    "Start: hips on floor; knees about 90 to 120 deg of flexion; torso flat; spine neutral; shoulders relaxed; arms by sides or holding weight.",
+    "Lift: hips rise about 20 to 30 cm (estimate); knees open slightly; shins near vertical; upper back stays down.",
+    "Top: straight line shoulders to knees, torso tilted up from floor; no lower back arch.",
+    "Lower: hips return just above or lightly to floor; knees unchanged."
+   ],
+   "views": {
+    "best": "side",
+    "second": "front (from the feet): shows foot width and knees staying level."
+   },
+   "checks": {
+    "men": "25 men: deeper knee bend (90 to 120 deg) raised glute share and lowered hamstring and back activity. 10 men got more glute EMG than with a hip thrust.",
+    "women": "12 active women: the bridge mainly activated gluteus maximus. Same technique; no sex difference study found in 2 searches.",
+    "height": "No height or limb study; none found in 2 searches. Move heels to find the spot that works."
+   }
+  },
+  {
+   "name": "Cable Kickback",
+   "setup": "Ankle cuff on a low pulley, face the stack, hold the frame, lean forward slightly, weight on standing leg.",
+   "phases": [
+    {
+     "name": "Start",
+     "do": "Working knee slightly forward, hips square, abs braced.",
+     "feel": "Standing hip steady.",
+     "breath": "in",
+     "muscles": {
+      "glutes": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abductors": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ExRx description; levels are estimates.",
+     "sources": [
+      "exk"
+     ]
+    },
+    {
+     "name": "Kick back",
+     "do": "Push the leg back and slightly straighten knee.",
+     "feel": "Working glute squeezes.",
+     "breath": "out",
+     "muscles": {
+      "glutes": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "hamstrings": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      },
+      "obliques": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abductors": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Cable hip extension grew glutes; levels estimated.",
+     "sources": [
+      "att",
+      "exk"
+     ]
+    },
+    {
+     "name": "Squeeze",
+     "do": "Hold where hips stay square, back unarched.",
+     "feel": "Glute tight, back quiet.",
+     "breath": "hold",
+     "muscles": {
+      "glutes": {
+       "level": 3,
+       "action": "holding"
+      },
+      "hamstrings": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      },
+      "obliques": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abductors": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned; cueing changed glute activity in women lying prone.",
+     "sources": [
+      "lew"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": "Bring the leg forward slowly, body still.",
+     "feel": "Controlled stretch in the glute.",
+     "breath": "in",
+     "muscles": {
+      "glutes": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "hamstrings": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abductors": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned from mechanics.",
+     "sources": [
+      "exk"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Arching your back to kick higher",
+     "fix": "Stop the leg where your pelvis stays still.",
+     "why": "Extra height comes from your back, not glutes.",
+     "sources": [
+      "lew",
+      "exk"
+     ]
+    },
+    {
+     "wrong": "Turning hips open",
+     "fix": "Keep both hips facing the stack.",
+     "why": "Keeps the work at the hip, not the trunk.",
+     "sources": [
+      "lew"
+     ]
+    },
+    {
+     "wrong": "Swinging the weight",
+     "fix": "Use less weight and move smoothly.",
+     "why": "Momentum does the work for you.",
+     "sources": [
+      "exk"
+     ]
+    },
+    {
+     "wrong": "Leading with your foot and hamstrings",
+     "fix": "Think: squeeze the glute to move the thigh.",
+     "why": "Cues raised glute activity in prone extension.",
+     "sources": [
+      "lew"
+     ]
+    }
+   ],
+   "safety": "Hold the frame for balance, check the cuff is secure, keep your back still and stop if hips or back hurt.",
+   "bestSecondView": "back: shows hips staying level and square and the leg not swinging out.",
+   "disagreements": [
+    {
+     "topic": "Knee bent or straight",
+     "positions": "ExRx extends the knee while kicking. A prone study found a bent knee raised glute EMG.",
+     "default": "Start bent, straighten only a little.",
+     "sources": [
+      "exk",
+      "jeo"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "exk",
+     "tier": 2,
+     "title": "Cable Glute Kickback",
+     "author": "ExRx.net",
+     "year": "n.d.",
+     "url": "https://exrx.net/WeightExercises/GluteusMaximus/CBGluteKickback",
+     "read": "extract",
+     "sample": "coaching, no sample"
+    },
+    {
+     "id": "att",
+     "tier": 1,
+     "title": "Regional gluteal hypertrophy: hip extension vs hip abduction training",
+     "author": "Attarieh P et al.",
+     "year": "2026",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42842490/",
+     "read": "abstract",
+     "sample": "17 young adults"
+    },
+    {
+     "id": "lew",
+     "tier": 1,
+     "title": "Muscle activation and movement during prone hip extension in women",
+     "author": "Lewis CL, Sahrmann SA",
+     "year": "2009",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/19478835/",
+     "read": "abstract",
+     "sample": "11 women"
+    },
+    {
+     "id": "jeo",
+     "tier": 1,
+     "title": "Gluteus maximus and hamstring EMG in three prone hip extension exercises",
+     "author": "Jeon IC et al.",
+     "year": "2016",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/27583647/",
+     "read": "abstract",
+     "sample": "16 men"
+    }
+   ],
+   "build": [
+    {
+     "text": "Long legs: raise the start by standing farther back or use a box if the stack touches early.",
+     "basis": "coaching judgement"
+    },
+    {
+     "text": "Balance limits you: use two hands on the frame and less weight.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    "Start: standing hip and knee soft; torso tipped 20 to 45 deg forward (estimate); spine neutral; arms hold frame; working hip slightly flexed, knee bent about 30 to 60 deg.",
+    "Kick back: working hip extends to just behind the body, about 10 to 20 deg past neutral (estimate); knee extends somewhat; torso and pelvis do not move.",
+    "Squeeze: pause; lower back unchanged; foot about knee height or lower.",
+    "Return: leg comes forward under control; weight stack does not slam; torso still."
+   ],
+   "views": {
+    "best": "side",
+    "second": "back: shows hips staying level and square and the leg not swinging out."
+   },
+   "checks": {
+    "men": "Prone hip extension in 16 men gave more glute EMG with a bent knee. It was not a cable machine; no other male difference found in 2 searches.",
+    "women": "11 women: a cue to squeeze the glutes raised their activity in prone extension. No sex difference in technique found in 2 searches.",
+    "height": "No height or limb study; none found in 2 searches. Adjust where you stand so the cable stays tight."
+   }
+  },
+  {
+   "name": "Hip Abduction Machine",
+   "setup": "Sit back against the pad, pads outside your knees, feet on rests. Start with legs together.",
+   "phases": [
+    {
+     "name": "Start",
+     "do": "Sit tall or slightly forward, hold handles.",
+     "feel": "Settled, hips heavy.",
+     "breath": "in",
+     "muscles": {
+      "abductors": {
+       "level": 1,
+       "action": "holding"
+      },
+      "glutes": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ExRx description.",
+     "sources": [
+      "exab"
+     ]
+    },
+    {
+     "name": "Press out",
+     "do": "Push knees apart evenly and smoothly.",
+     "feel": "Side of the hips working.",
+     "breath": "out",
+     "muscles": {
+      "abductors": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "EMG: gluteus medius active with little tensor fascia latae in men.",
+     "sources": [
+      "paz"
+     ]
+    },
+    {
+     "name": "Hold",
+     "do": "Pause wide without rocking your pelvis.",
+     "feel": "Burn at upper, outer hips.",
+     "breath": "hold",
+     "muscles": {
+      "abductors": {
+       "level": 3,
+       "action": "holding"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Levels are estimates.",
+     "sources": [
+      "paz",
+      "bra"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": "Let knees come in slowly. Do not clank.",
+     "feel": "Hips resist on the way.",
+     "breath": "in",
+     "muscles": {
+      "abductors": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "glutes": {
+       "level": 1,
+       "action": "lengthening"
+      }
+     },
+     "evidence": "Lowering phase was also active in men.",
+     "sources": [
+      "paz"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Bouncing the plates",
+     "fix": "Slow down and stop just before they touch.",
+     "why": "Keeps tension and control.",
+     "sources": [
+      "exab"
+     ]
+    },
+    {
+     "wrong": "Using momentum or rocking",
+     "fix": "Keep your torso still; lower the weight.",
+     "why": "Rocking moves your body, not your hips.",
+     "sources": [
+      "exab"
+     ]
+    },
+    {
+     "wrong": "Forcing a very wide start",
+     "fix": "Set the start where hips feel comfortable.",
+     "why": "Range is personal; pinching is a warning.",
+     "sources": [
+      "exqa"
+     ]
+    },
+    {
+     "wrong": "Only tiny pulses",
+     "fix": "Use your full comfortable range.",
+     "why": "Full reps are what the studies tested.",
+     "sources": [
+      "paz"
+     ]
+    }
+   ],
+   "safety": "Adjust pads before loading, use a comfortable range and stop if you feel hip or groin pain.",
+   "bestSecondView": "side: shows seat position, back contact and any trunk lean.",
+   "disagreements": [
+    {
+     "topic": "Lean forward or sit back",
+     "positions": "ExRx says lean back on the pad. An isometric study in 27 men found more glute max with more hip flexion.",
+     "default": "Sit back by default; a slight lean is an option if hips feel fine.",
+     "sources": [
+      "exab",
+      "fuj"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "exab",
+     "tier": 2,
+     "title": "Lever Seated Hip Abduction",
+     "author": "ExRx.net",
+     "year": "n.d.",
+     "url": "https://exrx.net/WeightExercises/HipAbductor/LVSeatedHipAbduction",
+     "read": "extract",
+     "sample": "coaching, no sample"
+    },
+    {
+     "id": "paz",
+     "tier": 1,
+     "title": "Hip abduction machine vs free exercises for gluteus medius",
+     "author": "de Almeida Paz I et al.",
+     "year": "2022",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35500965/",
+     "read": "abstract",
+     "sample": "11 men"
+    },
+    {
+     "id": "bra",
+     "tier": 1,
+     "title": "Hip exercises: elastic resistance vs machines",
+     "author": "Brandt M et al.",
+     "year": "2013",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3867074/",
+     "read": "abstract",
+     "sample": "16 untrained women"
+    },
+    {
+     "id": "exqa",
+     "tier": 2,
+     "title": "Hip Abductor and Hip Adductor Exercises (Q&A)",
+     "author": "ExRx.net",
+     "year": "n.d.",
+     "url": "https://exrx.net/Questions/HipAbductorAdductor",
+     "read": "extract",
+     "sample": "coaching, no sample"
+    },
+    {
+     "id": "fuj",
+     "tier": 1,
+     "title": "Hip muscle activity during isometric abduction at different hip angles",
+     "author": "Fujisawa H et al.",
+     "year": "2014",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3944285/",
+     "read": "abstract",
+     "sample": "27 men"
+    },
+    {
+     "id": "rod",
+     "tier": 1,
+     "title": "Sex differences in neuromuscular control of hip abductors",
+     "author": "Rodrigues R et al.",
+     "year": "2025",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39566361/",
+     "read": "abstract",
+     "sample": "18 men, 18 women"
+    }
+   ],
+   "build": [
+    {
+     "text": "Short legs or small frame: seat and start pads as close in as comfort allows.",
+     "basis": "coaching judgement"
+    },
+    {
+     "text": "Larger body: get in with pads apart, then bring them in once seated.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    "Start: seated; hips flexed about 90 deg; knees 90 deg; torso vertical or against back pad; spine neutral; hands on handles; pads on outer thighs near knees, legs together.",
+    "Press out: hips abduct; knees travel apart, each about 30 to 45 deg (estimate); feet move with footrests; torso still.",
+    "Hold: widest comfortable point; pelvis flat on seat.",
+    "Return: knees close under control; stop before the stack touches."
+   ],
+   "views": {
+    "best": "front",
+    "second": "side: shows seat position, back contact and any trunk lean."
+   },
+   "checks": {
+    "men": "11 men: machine gave similar gluteus medius activity to other moves and less of the front-side hip muscle. No male-specific setup found in 2 searches.",
+    "women": "16 untrained women: bands gave more gluteus medius EMG than a machine. 18 women had higher medius EMG than 18 men in side-lying abduction, which does not change setup.",
+    "height": "No height study; none found in 2 searches. Use the pad and seat adjustments for your size."
+   }
+  },
+  {
+   "name": "Back Extension",
+   "setup": "On a 45 degree bench, pad just below hip bones, ankles locked, arms crossed on chest.",
+   "phases": [
+    {
+     "name": "Top",
+     "do": "Hold your body in one straight line.",
+     "feel": "Glutes, hamstrings, back gently on.",
+     "breath": "in",
+     "muscles": {
+      "glutes": {
+       "level": 2,
+       "action": "holding"
+      },
+      "hamstrings": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ExRx endpoint; levels estimated.",
+     "sources": [
+      "exbx"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Hinge at hips, back long, until stretched.",
+     "feel": "Hamstrings stretch.",
+     "breath": "in",
+     "muscles": {
+      "hamstrings": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "lowback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Coaching description; levels estimated.",
+     "sources": [
+      "acebx",
+      "exbx"
+     ]
+    },
+    {
+     "name": "Raise",
+     "do": "Drive hips into pad and lift your chest.",
+     "feel": "Back of hips pulling you up.",
+     "breath": "out",
+     "muscles": {
+      "hamstrings": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "glutes": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "lowback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "upperback": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "EMG: strong hamstring and glute activity in 15 trained women.",
+     "sources": [
+      "and"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": "Stop level with your legs. Squeeze glutes.",
+     "feel": "Tight glutes, no big arch.",
+     "breath": "hold",
+     "muscles": {
+      "glutes": {
+       "level": 3,
+       "action": "holding"
+      },
+      "hamstrings": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Upper range showed higher glute and hamstring EMG.",
+     "sources": [
+      "and",
+      "exbx"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Arching past a straight line",
+     "fix": "Stop when body and legs line up.",
+     "why": "The extra arch is unnecessary load on the back.",
+     "sources": [
+      "exbx",
+      "acebx"
+     ]
+    },
+    {
+     "wrong": "Pad too high on your belly",
+     "fix": "Set it just below the hips.",
+     "why": "The pad blocks the hips from moving.",
+     "sources": [
+      "acebx"
+     ]
+    },
+    {
+     "wrong": "Swinging or bouncing",
+     "fix": "Move slowly, pause, then reverse.",
+     "why": "Tired lifters shift how the spine moves.",
+     "sources": [
+      "exbx",
+      "lar"
+     ]
+    },
+    {
+     "wrong": "Adding weight too soon",
+     "fix": "Master bodyweight, then hold a plate to chest.",
+     "why": "A load increases back and hamstring demand.",
+     "sources": [
+      "exbx",
+      "pla"
+     ]
+    }
+   ],
+   "safety": "Use a locked, stable bench and start with bodyweight. Stop if your back hurts. Skip it in pregnancy from the second trimester (face down), and check with your doctor earlier.",
+   "bestSecondView": "back: shows an even rise without twisting.",
+   "disagreements": [
+    {
+     "topic": "Back still or rounding",
+     "positions": "Glute coaching keeps the back flat and moves at the hips; ExRx lowers until fully flexed at the waist, and roman chair study saw spine motion change with fatigue.",
+     "default": "Hips move, back stays long.",
+     "sources": [
+      "acebx",
+      "exbx",
+      "lar"
+     ]
+    },
+    {
+     "topic": "Sex differences",
+     "positions": "da Silva found a sex difference in biceps femoris activity; Plamondon found none.",
+     "default": "No separate cues.",
+     "sources": [
+      "ds",
+      "pla"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "exbx",
+     "tier": 2,
+     "title": "Weighted 45 degree Back Extension",
+     "author": "ExRx.net",
+     "year": "n.d.",
+     "url": "https://exrx.net/WeightExercises/ErectorSpinae/Wt45BackExtension",
+     "read": "extract",
+     "sample": "coaching, no sample"
+    },
+    {
+     "id": "acebx",
+     "tier": 1,
+     "title": "6 Creative Drills for Building Strong Glutes",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/pros/expert-articles/5419/6-creative-drills-for-building-strong-glutes/",
+     "read": "extract",
+     "sample": "coaching, no sample"
+    },
+    {
+     "id": "and",
+     "tier": 1,
+     "title": "Three single-joint hip extension exercises in trained women",
+     "author": "Andersen V et al.",
+     "year": "2021",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33948095/",
+     "read": "abstract",
+     "sample": "15 women"
+    },
+    {
+     "id": "lar",
+     "tier": 1,
+     "title": "Specificity of a back muscle Roman chair exercise",
+     "author": "Lariviere C et al.",
+     "year": "2011",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/20508534/",
+     "read": "abstract",
+     "sample": "34 adults with and without back pain"
+    },
+    {
+     "id": "pla",
+     "tier": 1,
+     "title": "Back muscle fatigue during intermittent prone back extension",
+     "author": "Plamondon A et al.",
+     "year": "2004",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/15265144/",
+     "read": "abstract",
+     "sample": "24 men, 17 women"
+    },
+    {
+     "id": "ds",
+     "tier": 1,
+     "title": "Pelvic stabilisation and hip position in Roman chair back extension",
+     "author": "da Silva RA et al.",
+     "year": "2009",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/19229445/",
+     "read": "abstract",
+     "sample": "11 men, 11 women"
+    },
+    {
+     "id": "par",
+     "tier": 1,
+     "title": "Hand and knee positions in Roman chair trunk extension",
+     "author": "Park SY, Yoo WG",
+     "year": "2014",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/25245250/",
+     "read": "abstract",
+     "sample": "18 male athletes"
+    },
+    {
+     "id": "clk",
+     "tier": 1,
+     "title": "Gender differences in back extensor fatigability",
+     "author": "Clark BC et al.",
+     "year": "2003",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/12576411/",
+     "read": "abstract",
+     "sample": "10 men, 10 women"
+    },
+    {
+     "id": "preg",
+     "tier": 1,
+     "title": "2025 review of exercise in pregnancy",
+     "author": "Review authors",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12798931/",
+     "read": "full",
+     "sample": "review"
+    }
+   ],
+   "build": [
+    {
+     "text": "Pad height must suit your body: top edge just under the hip bones, so hips can bend.",
+     "basis": "geometry"
+    },
+    {
+     "text": "Long torso makes the same move harder; start with arms crossed, no weight.",
+     "basis": "geometry"
+    }
+   ],
+   "motion": [
+    "Top: hips and knees straight; torso in line with legs, about 45 deg from vertical; spine neutral; arms crossed; shoulder blades relaxed.",
+    "Lower: hips flex over the pad to roughly 60 to 90 deg (estimate); knees fixed; torso hangs toward vertical; spine stays long.",
+    "Raise: hips extend; torso swings up; legs and ankles stay locked.",
+    "Finish: torso in line with legs; no hyperextension; arms unchanged."
+   ],
+   "views": {
+    "best": "side",
+    "second": "back: shows an even rise without twisting."
+   },
+   "checks": {
+    "men": "18 male athletes: bending the knees raised glute and back activity on a Roman chair. Back extensor studies found no major activation pattern difference between sexes.",
+    "women": "15 trained women had high hamstring and glute activity. Women held an isometric extension longer than men in one study; same technique.",
+    "height": "No height study; none found in 2 searches. Adjust the pad to your hips."
+   }
+  }
+ ]
+}

@@ -1,0 +1,1895 @@
+{
+ "exercises": [
+  {
+   "name": "Front Squat",
+   "setup": "Bar on the front of your shoulders, elbows high. Feet about shoulder width. Safeties just below your lowest point.",
+   "phases": [
+    {
+     "name": "Brace",
+     "do": "Stand tall, elbows up, big belly breath, tighten middle.",
+     "feel": "Bar resting on shoulders, not hands.",
+     "breath": "in",
+     "muscles": {
+      "quads": {
+       "level": 2,
+       "action": "holding"
+      },
+      "glutes": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      },
+      "obliques": {
+       "level": 2,
+       "action": "holding"
+      },
+      "upperback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned from coaching: high elbows make a shelf for the bar and help the upper back stay straight. Levels are estimates.",
+     "sources": [
+      "squ",
+      "sbs"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Knees forward, sit straight down, elbows stay up.",
+     "feel": "Thighs stretching, chest tall.",
+     "breath": "hold",
+     "muscles": {
+      "quads": {
+       "level": 3,
+       "action": "lengthening"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "adductors": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "upperback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      },
+      "obliques": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "holding"
+      },
+      "calves": {
+       "level": 1,
+       "action": "lengthening"
+      }
+     },
+     "evidence": "Trunk stays more upright than in a back squat (measured). Muscle levels are estimates from knee and hip bend.",
+     "sources": [
+      "yavuz",
+      "sbs"
+     ]
+    },
+    {
+     "name": "Bottom",
+     "do": "Go as deep as feet, back and elbows allow.",
+     "feel": "Deep stretch in thighs.",
+     "breath": "hold",
+     "muscles": {
+      "quads": {
+       "level": 3,
+       "action": "holding"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "holding"
+      },
+      "adductors": {
+       "level": 2,
+       "action": "holding"
+      },
+      "upperback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      },
+      "obliques": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "holding"
+      },
+      "calves": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned. Measured EMG shows front, full and parallel squats give similar glute and outer thigh activity.",
+     "sources": [
+      "contreras"
+     ]
+    },
+    {
+     "name": "Drive up",
+     "do": "Lead with your elbows and push the floor away.",
+     "feel": "Thighs work hardest, glutes join.",
+     "breath": "out",
+     "muscles": {
+      "quads": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "glutes": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "adductors": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "upperback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      },
+      "obliques": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "holding"
+      },
+      "calves": {
+       "level": 1,
+       "action": "shortening"
+      }
+     },
+     "evidence": "Muscle work is higher going up than down (measured). Which muscles lead is partly reasoned.",
+     "sources": [
+      "gullett",
+      "yavuz"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Elbows drop",
+     "fix": "Drive elbows up and keep them up.",
+     "why": "The upper back rounds and the bar slides forward.",
+     "sources": [
+      "squ",
+      "sbs"
+     ]
+    },
+    {
+     "wrong": "Hips shoot back",
+     "fix": "Let knees travel forward and stay tall.",
+     "why": "The bar can roll off your shoulders.",
+     "sources": [
+      "sbs"
+     ]
+    },
+    {
+     "wrong": "Gripping tight with sore wrists",
+     "fix": "Loosen fingers, or use straps or crossed arms.",
+     "why": "Forcing the grip strains wrists and elbows.",
+     "sources": [
+      "squ",
+      "sbs"
+     ]
+    },
+    {
+     "wrong": "Heels lift",
+     "fix": "Reduce depth, or raise heels on a small plate.",
+     "why": "Whole-foot contact keeps you balanced; raised heels allowed more depth.",
+     "sources": [
+      "squ",
+      "bozkurt"
+     ]
+    }
+   ],
+   "safety": "Use rack safeties, only go as deep as you can control with a steady back and flat feet, and stop if anything hurts. Hold your breath only briefly, and breathe again each rep. If you are pregnant, have recently given birth, or have high blood pressure or a heart condition, check with your doctor first. If you leak urine or feel heaviness low in your pelvis, lighten the load, end your sets earlier, and see a pelvic floor physio. If you wear a belt, try lighter sets without it.",
+   "build": [
+    {
+     "text": "Long thighs or short torso: staying upright may be harder. Try a slightly wider stance, or use a heel raise.",
+     "basis": "coaching opinion"
+    },
+    {
+     "text": "Stiff wrists or long forearms: straps or crossed arms let the elbows stay high.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    "Brace: hips and knees straight, torso near vertical (0 to 5 degrees, estimate), neutral spine, shoulder blades forward and up, upper arms about level with floor, bar over mid-foot on front delts.",
+    "Lower: knees travel forward past toes and out over them, hips go down and slightly back, torso tips about 20 to 35 degrees (estimate), elbows stay high, bar drops vertically.",
+    "Bottom: thighs parallel or lower, shins about 30 to 40 degrees from vertical (estimate), heels down, spine neutral, elbows high, bar still over mid-foot.",
+    "Drive up: hips and chest rise together, knees straighten and stay over toes, torso returns to vertical, elbows lead, bar travels straight up."
+   ],
+   "views": {
+    "best": "side: shows upright torso, high elbows, knee travel, depth and a straight bar path.",
+    "second": "front: shows knees tracking over toes, stance width and even elbows."
+   },
+   "bestSecondView": "front: shows knees tracking over toes, stance width and even elbows.",
+   "checks": {
+    "men": "Studies compared front with back squats in trained lifters (sex often not stated); heel position was tested in 12 men. More upright trunk than back squat; same cues apply to men.",
+    "women": "Tested in 13 women (muscle activity) and 24 women (training growth, similar to back squat; one left with shoulder pain). No separate technique found in 2 searches comparing sexes.",
+    "height": "No front squat study by height or limb length found in 4 searches. Coaching says long thighs make it harder. One 11-man back squat study found segment ratios did not clearly predict lean; ankle range did."
+   },
+   "disagreements": [
+    {
+     "topic": "Front squat more quad-focused than back squat?",
+     "positions": "One study saw more inner-quad activity in front squats; others saw similar activity. Force estimates suggest similar knee demand at the same relative effort.",
+     "default": "Show quads as the main muscle without claiming it beats the back squat.",
+     "sources": [
+      "yavuz",
+      "gullett",
+      "krzy"
+     ]
+    },
+    {
+     "topic": "Easier on the knees?",
+     "positions": "One study found lower knee compression in front squats than back squats.",
+     "default": "Offer it as an option, not as a treatment.",
+     "sources": [
+      "gullett"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "squ",
+     "tier": 2,
+     "title": "How to Perfect the Front Squat",
+     "author": "Squat University",
+     "year": "2016",
+     "url": "https://squatuniversity.com/2016/04/07/how-to-perfect-the-front-squat/",
+     "read": "extract",
+     "sample": "coaching guidance, no sample"
+    },
+    {
+     "id": "sbs",
+     "tier": 2,
+     "title": "How to Squat: The Definitive Guide",
+     "author": "Stronger by Science",
+     "year": "n.d.",
+     "url": "https://www.strongerbyscience.com/how-to-squat/",
+     "read": "extract",
+     "sample": "coaching guidance, no sample"
+    },
+    {
+     "id": "yavuz",
+     "tier": 1,
+     "title": "Kinematic and EMG activities during front and back squat variations in maximum loads",
+     "author": "Yavuz HU et al.",
+     "year": "2015",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/25630691/",
+     "read": "abstract",
+     "sample": "12 people, sex not stated in abstract"
+    },
+    {
+     "id": "contreras",
+     "tier": 1,
+     "title": "Gluteus maximus, biceps femoris, and vastus lateralis EMG in parallel, full, and front squats",
+     "author": "Contreras B et al.",
+     "year": "2016",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/26252837/",
+     "read": "abstract",
+     "sample": "13 women"
+    },
+    {
+     "id": "gullett",
+     "tier": 1,
+     "title": "A biomechanical comparison of back and front squats in healthy trained individuals",
+     "author": "Gullett JC et al.",
+     "year": "2009",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/19002072/",
+     "read": "abstract",
+     "sample": "15 trained people, sex not stated in abstract"
+    },
+    {
+     "id": "bozkurt",
+     "tier": 1,
+     "title": "Responses to foot-position variations during front and back squat exercises",
+     "author": "Bozkurt O et al.",
+     "year": "2026",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12820588/",
+     "read": "extract",
+     "sample": "12 trained men"
+    },
+    {
+     "id": "krzy",
+     "tier": 1,
+     "title": "Load-dependent mechanical demands of the lower extremity during the back and front squat",
+     "author": "Krzyszkowski J, Kipp K",
+     "year": "2020",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32544021/",
+     "read": "abstract",
+     "sample": "11 college athletes"
+    },
+    {
+     "id": "acefs",
+     "tier": 1,
+     "title": "Front Squat (exercise library, dumbbell version)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/22/front-squat/",
+     "read": "extract",
+     "sample": "coaching guidance, no sample"
+    },
+    {
+     "id": "exsq",
+     "tier": 2,
+     "title": "Squat Customization",
+     "author": "ExRx.net",
+     "year": "n.d.",
+     "url": "https://exrx.net/Kinesiology/SquatCustomization",
+     "read": "extract",
+     "sample": "coaching guidance, no sample"
+    },
+    {
+     "id": "fuglsang",
+     "tier": 1,
+     "title": "Effect of ankle mobility and segment ratios on trunk lean in the barbell back squat",
+     "author": "Fuglsang EI et al.",
+     "year": "2017",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/28301442/",
+     "read": "abstract",
+     "sample": "11 men"
+    },
+    {
+     "id": "enes",
+     "tier": 1,
+     "title": "Effects of squat variations on strength and quadriceps hypertrophy in recreationally trained females",
+     "author": "Enes A et al.",
+     "year": "2024",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11235860/",
+     "read": "extract",
+     "sample": "24 women completed"
+    }
+   ]
+  },
+  {
+   "name": "Goblet Squat",
+   "setup": "Hold one dumbbell or kettlebell at your chest, elbows pointing down. Feet about shoulder width, toes slightly out.",
+   "phases": [
+    {
+     "name": "Set",
+     "do": "Stand tall, weight close to chest, brace your middle.",
+     "feel": "Trunk tight, whole foot planted.",
+     "breath": "in",
+     "muscles": {
+      "quads": {
+       "level": 2,
+       "action": "holding"
+      },
+      "glutes": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      },
+      "obliques": {
+       "level": 1,
+       "action": "holding"
+      },
+      "upperback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "biceps": {
+       "level": 2,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned: arms and trunk hold the weight while the legs stay straight.",
+     "sources": [
+      "aceg"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Sit down between your knees, chest up.",
+     "feel": "Thighs and glutes stretching.",
+     "breath": "in",
+     "muscles": {
+      "quads": {
+       "level": 3,
+       "action": "lengthening"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "adductors": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      },
+      "obliques": {
+       "level": 1,
+       "action": "holding"
+      },
+      "upperback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "biceps": {
+       "level": 2,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "calves": {
+       "level": 1,
+       "action": "lengthening"
+      }
+     },
+     "evidence": "Reasoned from knee and hip bend. Levels are estimates.",
+     "sources": [
+      "aceg",
+      "exg"
+     ]
+    },
+    {
+     "name": "Bottom",
+     "do": "Elbows inside knees, heels down, chest tall.",
+     "feel": "Deep stretch in hips and thighs.",
+     "breath": "hold",
+     "muscles": {
+      "quads": {
+       "level": 3,
+       "action": "holding"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "holding"
+      },
+      "adductors": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      },
+      "obliques": {
+       "level": 1,
+       "action": "holding"
+      },
+      "upperback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "biceps": {
+       "level": 2,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "calves": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned. ExRx goes just past parallel; ACE goes until hips are below knees.",
+     "sources": [
+      "aceg",
+      "exg"
+     ]
+    },
+    {
+     "name": "Stand",
+     "do": "Push through whole feet and stand up tall.",
+     "feel": "Thighs and glutes squeezing.",
+     "breath": "out",
+     "muscles": {
+      "quads": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "adductors": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      },
+      "obliques": {
+       "level": 1,
+       "action": "holding"
+      },
+      "upperback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "biceps": {
+       "level": 2,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "calves": {
+       "level": 1,
+       "action": "shortening"
+      }
+     },
+     "evidence": "Quad activity was measured in goblet squats at 30% of body weight. Other levels are reasoned.",
+     "sources": [
+      "collins",
+      "aceg"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Weight drifts away from chest",
+     "fix": "Keep it touching or close, elbows in.",
+     "why": "A far weight pulls you forward and tires your arms.",
+     "sources": [
+      "aceg"
+     ]
+    },
+    {
+     "wrong": "Chest folds forward",
+     "fix": "Keep chest high and sit between your heels.",
+     "why": "Keeps the back position steady.",
+     "sources": [
+      "aceg",
+      "exg"
+     ]
+    },
+    {
+     "wrong": "Heels lift",
+     "fix": "Widen stance a little or squat less deep.",
+     "why": "Keep weight spread across the whole foot.",
+     "sources": [
+      "exg",
+      "aceg"
+     ]
+    },
+    {
+     "wrong": "Knees drift off toe line",
+     "fix": "Point knees the same way as your feet.",
+     "why": "Keeps hips, knees and feet lined up.",
+     "sources": [
+      "exg",
+      "acefs"
+     ]
+    }
+   ],
+   "safety": "Go only as deep as your back stays steady and heels stay down. Breathe every rep. Pregnant, recently gave birth, or heart or blood pressure problems: check with your doctor. Leaking or pelvic heaviness: go lighter and see a physio.",
+   "build": [
+    {
+     "text": "Long thighs: turn toes out and widen your stance a little so hips can drop between your knees.",
+     "basis": "coaching judgement"
+    },
+    {
+     "text": "Short arms or a big dumbbell: elbows may not reach inside the knees. That is fine.",
+     "basis": "geometry"
+    }
+   ],
+   "motion": [
+    "Set: hips and knees straight, torso vertical, neutral spine, shoulder blades relaxed back, elbows bent close to ribs, weight under chin against chest.",
+    "Lower: hips back and down, knees forward and out, torso tips about 15 to 30 degrees (estimate), elbows stay tucked, weight drops vertically over mid-foot.",
+    "Bottom: thighs just below parallel if comfortable, elbows inside knees, shins about 30 to 40 degrees (estimate), heels down, chest up.",
+    "Stand: hips and knees extend together, torso returns to vertical, weight stays at chest."
+   ],
+   "views": {
+    "best": "side: shows torso angle, depth, heels and the weight close to the chest.",
+    "second": "front: shows elbows inside knees, knees over toes and stance."
+   },
+   "bestSecondView": "front: shows elbows inside knees, knees over toes and stance.",
+   "checks": {
+    "men": "16 men did goblet squats in one study, with lower front-thigh activity than the women. It gives no reason to change technique.",
+    "women": "16 women in the same study showed more quad activity than men at 30% of body weight. A muscle-signal difference, not a technique rule; coach the same way.",
+    "height": "None found in 2 searches. Adjust stance and depth to your proportions; a tall lifter may simply need a heavier or differently held weight."
+   },
+   "disagreements": [
+    {
+     "topic": "Depth",
+     "positions": "ExRx: just past parallel. ACE: until hips are below the knees.",
+     "default": "As deep as the back stays steady and heels stay down, around parallel or lower.",
+     "sources": [
+      "exg",
+      "aceg"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "aceg",
+     "tier": 1,
+     "title": "Goblet Squat (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/362/goblet-squat/",
+     "read": "extract",
+     "sample": "coaching guidance, no sample"
+    },
+    {
+     "id": "exg",
+     "tier": 2,
+     "title": "Kettlebell Goblet Squat",
+     "author": "ExRx.net",
+     "year": "n.d.",
+     "url": "https://exrx.net/WeightExercises/Kettlebell/KBGobletSquat",
+     "read": "extract",
+     "sample": "coaching guidance, no sample"
+    },
+    {
+     "id": "collins",
+     "tier": 1,
+     "title": "Muscle activity and kinetics between the goblet squat and landmine squat in men and women",
+     "author": "Collins KS et al.",
+     "year": "2021",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34341315/",
+     "read": "abstract",
+     "sample": "16 men, 16 women"
+    },
+    {
+     "id": "acefs",
+     "tier": 1,
+     "title": "Front Squat (exercise library, dumbbell version)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/22/front-squat/",
+     "read": "extract",
+     "sample": "coaching guidance, no sample"
+    }
+   ]
+  },
+  {
+   "name": "Leg Press",
+   "setup": "Hips and back flat on the pad, feet shoulder width mid-platform. Set seat so knees start bent about 90 degrees or more.",
+   "phases": [
+    {
+     "name": "Set",
+     "do": "Feet flat, grip handles, brace, then release the safeties.",
+     "feel": "Back and hips glued to pad.",
+     "breath": "in",
+     "muscles": {
+      "quads": {
+       "level": 2,
+       "action": "holding"
+      },
+      "glutes": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned. ACE says keep back and tailbone against the pad with abs braced.",
+     "sources": [
+      "acelp"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Bend knees slowly, knees following your toes.",
+     "feel": "Thighs and glutes stretching.",
+     "breath": "in",
+     "muscles": {
+      "quads": {
+       "level": 3,
+       "action": "lengthening"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "adductors": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "hamstrings": {
+       "level": 1,
+       "action": "holding"
+      },
+      "calves": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Quads are the main muscle and hamstring activity is low (measured). Glute and inner thigh levels are estimates.",
+     "sources": [
+      "wilk",
+      "esc01"
+     ]
+    },
+    {
+     "name": "Bottom",
+     "do": "Stop before your hips or lower back lift.",
+     "feel": "Deep stretch, hips still on pad.",
+     "breath": "hold",
+     "muscles": {
+      "quads": {
+       "level": 3,
+       "action": "holding"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "holding"
+      },
+      "adductors": {
+       "level": 2,
+       "action": "holding"
+      },
+      "hamstrings": {
+       "level": 1,
+       "action": "holding"
+      },
+      "calves": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Knee forces rise with knee bend (measured). The stop point is guidance, not tested.",
+     "sources": [
+      "esc01",
+      "acelp",
+      "exlp"
+     ]
+    },
+    {
+     "name": "Press",
+     "do": "Push through whole feet; stop just short of locking.",
+     "feel": "Front thighs working hard.",
+     "breath": "out",
+     "muscles": {
+      "quads": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "adductors": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "hamstrings": {
+       "level": 1,
+       "action": "holding"
+      },
+      "calves": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Muscle activity is higher while the knees straighten (measured). Hamstrings stay low.",
+     "sources": [
+      "esc01",
+      "wilk",
+      "martin"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Hips or lower back peel off the pad",
+     "fix": "Cut the depth or move the backrest back.",
+     "why": "The lower back rounds under load.",
+     "sources": [
+      "acelp",
+      "exlp"
+     ]
+    },
+    {
+     "wrong": "Snapping the knees straight",
+     "fix": "Finish with knees very slightly bent.",
+     "why": "Keeps the load on the muscles, not slammed into the joint.",
+     "sources": [
+      "acelp"
+     ]
+    },
+    {
+     "wrong": "Heels lifting",
+     "fix": "Move feet higher or reduce depth.",
+     "why": "Press with the whole foot.",
+     "sources": [
+      "acelp",
+      "exlp"
+     ]
+    },
+    {
+     "wrong": "Knees drifting off the toe line",
+     "fix": "Point knees where toes point.",
+     "why": "Keeps knees and feet lined up.",
+     "sources": [
+      "acelp",
+      "exlp"
+     ]
+    }
+   ],
+   "safety": "Know where the safety catches are before loading. Never let your hips curl off the pad. Breathe each rep. Pregnant, recently gave birth, or heart or blood pressure problems: ask your doctor. Leaking or pelvic heaviness: go lighter, see a physio.",
+   "build": [
+    {
+     "text": "Tall or long thighs: move seat or backrest away, place feet higher, and stop before hips lift.",
+     "basis": "geometry and coaching"
+    },
+    {
+     "text": "Short: bring the seat closer so you reach full range. A firm pad behind your back can help if the seat cannot.",
+     "basis": "geometry"
+    },
+    {
+     "text": "Backrest adjustable: a more reclined back gave more outer-quad activity than 90 degrees in trained men.",
+     "basis": "one small study"
+    }
+   ],
+   "motion": [
+    "Set: hips and back on pad, spine neutral, knees bent about 90 degrees or more, shins roughly parallel to platform push line, feet flat, hands on handles.",
+    "Lower: knees bend and travel toward chest and slightly out, hips flex, pelvis and spine stay still, platform moves toward body on its rail.",
+    "Bottom: knees bent about 90 to 110 degrees or deeper if hips stay down, heels down, thighs near but not squashing the ribs.",
+    "Press: knees and hips extend together along the rail, stopping with knees about 5 to 10 degrees short of straight."
+   ],
+   "views": {
+    "best": "side: shows knee bend, hips staying on the pad, foot height and lockout.",
+    "second": "front: shows knees tracking over toes and stance width."
+   },
+   "bestSecondView": "front: shows knees tracking over toes and stance width.",
+   "checks": {
+    "men": "Knee forces and EMG tested in 10 male lifters; backrest angle in 15 trained men. Foot angle and width made little difference to muscle activity. Use a comfortable stance.",
+    "women": "One study tested trained men and women: activity patterns differed slightly, stance changes did not matter. A 13 plus 13 study found no knee alignment difference. Same technique.",
+    "height": "No study by height or limb length found in 3 searches. Set the seat by knee angle and hip contact, not by seat number."
+   },
+   "disagreements": [
+    {
+     "topic": "Foot height changes the muscle",
+     "positions": "ExRx: high feet favour glutes, low feet quads. A 10-man study found no knee force difference between high and low; wide high stance raised hamstring activity.",
+     "default": "Feet mid-platform; move only for comfort or to keep hips down.",
+     "sources": [
+      "exlp",
+      "esc01"
+     ]
+    },
+    {
+     "topic": "How deep",
+     "positions": "Coaches often say as deep as possible. A study found about 100 degrees of knee bend grew quads as well as about 154.",
+     "default": "At least about 90 to 100 degrees; deeper only if hips and back stay down.",
+     "sources": [
+      "larlp"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "acelp",
+     "tier": 1,
+     "title": "Seated Leg Press (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/154/seated-leg-press/",
+     "read": "extract",
+     "sample": "coaching guidance, no sample"
+    },
+    {
+     "id": "wilk",
+     "tier": 1,
+     "title": "Tibiofemoral forces and EMG during open and closed kinetic chain exercises",
+     "author": "Wilk KE et al.",
+     "year": "1996",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/8827313/",
+     "read": "abstract",
+     "sample": "10 men"
+    },
+    {
+     "id": "esc01",
+     "tier": 1,
+     "title": "Effects of technique variations on knee biomechanics during the squat and leg press",
+     "author": "Escamilla RF et al.",
+     "year": "2001",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/11528346/",
+     "read": "abstract",
+     "sample": "10 male lifters"
+    },
+    {
+     "id": "exlp",
+     "tier": 2,
+     "title": "Sled 45 degree Leg Press",
+     "author": "ExRx.net",
+     "year": "n.d.",
+     "url": "https://exrx.net/WeightExercises/Quadriceps/SL45LegPress",
+     "read": "extract",
+     "sample": "coaching guidance, no sample"
+    },
+    {
+     "id": "martin",
+     "tier": 1,
+     "title": "Feet position and velocity: muscle activation and kinematics in the inclined leg press",
+     "author": "Martin-Fuentes I et al.",
+     "year": "2022",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34085847/",
+     "read": "abstract",
+     "sample": "trained men and women, numbers not in abstract"
+    },
+    {
+     "id": "larlp",
+     "tier": 1,
+     "title": "Knee flexion range of motion and quadriceps hypertrophy during leg press training",
+     "author": "Larsen S et al.",
+     "year": "2025",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40113586/",
+     "read": "abstract",
+     "sample": "23 trained people, sex split not stated in abstract"
+    },
+    {
+     "id": "lieb",
+     "tier": 1,
+     "title": "Effect of gender on force, muscle activity and knee alignment in maximum eccentric leg press",
+     "author": "Liebensteiner MC et al.",
+     "year": "2012",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/21647657/",
+     "read": "abstract",
+     "sample": "13 women, 13 men"
+    },
+    {
+     "id": "marchetti",
+     "tier": 1,
+     "title": "Backseat inclination affects myoelectric activation in the inclined leg press",
+     "author": "Marchetti PH et al.",
+     "year": "2023",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37184975/",
+     "read": "abstract",
+     "sample": "15 trained men"
+    }
+   ]
+  },
+  {
+   "name": "Hack Squat",
+   "setup": "Back and hips on the pad, shoulders under the pads, feet shoulder width mid-platform, knees soft at the top.",
+   "phases": [
+    {
+     "name": "Set",
+     "do": "Brace, straighten your legs, release the safety handles.",
+     "feel": "Back pinned to pad.",
+     "breath": "in",
+     "muscles": {
+      "quads": {
+       "level": 2,
+       "action": "holding"
+      },
+      "glutes": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "calves": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned from ExRx setup. The pad supports the trunk, so trunk muscles work less than in a barbell squat.",
+     "sources": [
+      "exhs",
+      "clark"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Bend knees and hips, sliding down under control.",
+     "feel": "Front thighs stretching.",
+     "breath": "in",
+     "muscles": {
+      "quads": {
+       "level": 3,
+       "action": "lengthening"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "adductors": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "calves": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned from knee bend; no study of muscle levels by phase was found.",
+     "sources": [
+      "exhs"
+     ]
+    },
+    {
+     "name": "Bottom",
+     "do": "Go deep while heels and hips stay put.",
+     "feel": "Strong stretch in thighs.",
+     "breath": "hold",
+     "muscles": {
+      "quads": {
+       "level": 3,
+       "action": "holding"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "holding"
+      },
+      "adductors": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "calves": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned. ExRx lowers until knees are just short of fully bent, only as far as the pelvis stays on the pad.",
+     "sources": [
+      "exhs"
+     ]
+    },
+    {
+     "name": "Drive",
+     "do": "Push through whole feet, stop just short of locking.",
+     "feel": "Thighs working hard.",
+     "breath": "out",
+     "muscles": {
+      "quads": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "adductors": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "calves": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned. Trunk activity was lower than in a back squat at the same relative load (measured).",
+     "sources": [
+      "exhs",
+      "clark"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Heels lifting",
+     "fix": "Move feet higher on the platform or stop higher.",
+     "why": "Push with heel and forefoot. ACE says the same for the leg press.",
+     "sources": [
+      "exhs",
+      "acelp"
+     ]
+    },
+    {
+     "wrong": "Hips lifting off the pad at the bottom",
+     "fix": "Stop just before that point.",
+     "why": "The pelvis pulls away when hip range runs out.",
+     "sources": [
+      "exhs",
+      "acelp"
+     ]
+    },
+    {
+     "wrong": "Knees caving in",
+     "fix": "Keep knees pointing the same way as feet.",
+     "why": "Keeps knees and feet lined up.",
+     "sources": [
+      "exhs",
+      "acelp"
+     ]
+    }
+   ],
+   "safety": "Set the stops if the machine has them and learn the safety handles first. Breathe each rep. Pregnant, recently gave birth, or heart or blood pressure problems: ask your doctor. Leaking or pelvic heaviness: go lighter, see a physio.",
+   "build": [
+    {
+     "text": "Tall or long thighs: feet higher and a little wider. Stop where heels and hips stay down.",
+     "basis": "coaching judgement"
+    },
+    {
+     "text": "Short: set shoulder pads or start height so you can unlock without tiptoes and still reach full depth.",
+     "basis": "geometry"
+    }
+   ],
+   "motion": [
+    "Set: torso lies along the sled, about 30 to 45 degrees from vertical depending on the machine (estimate), spine neutral, knees soft, feet slightly in front of hips, hands on handles.",
+    "Lower: sled slides down the rail, knees travel forward over toes, hips flex, torso angle does not change.",
+    "Bottom: knees bent about 90 to 130 degrees (estimate), heels down, hips and back on pad.",
+    "Drive: knees and hips extend together, sled rises on the rail, stop just short of lockout."
+   ],
+   "views": {
+    "best": "side: shows sled angle, knee travel, depth, heels and hip contact.",
+    "second": "front: shows knees tracking over toes and foot width."
+   },
+   "bestSecondView": "front: shows knees tracking over toes and foot width.",
+   "checks": {
+    "men": "One study of 10 men compared trunk muscle activity with the back squat. No technique study found in 2 searches.",
+    "women": "None found in 2 searches. Use the same technique.",
+    "height": "None found in 3 searches. Set foot height so heels and hips stay down; tall lifters usually need feet higher."
+   },
+   "disagreements": [
+    {
+     "topic": "Foot placement",
+     "positions": "ExRx says higher feet favour glutes and lower feet quads. No hack squat study testing this was found in 2 searches.",
+     "default": "Mid-platform; adjust for comfort and heel contact.",
+     "sources": [
+      "exhs"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "exhs",
+     "tier": 2,
+     "title": "Sled Hack Squat",
+     "author": "ExRx.net",
+     "year": "n.d.",
+     "url": "https://exrx.net/WeightExercises/Quadriceps/SLHackSquat",
+     "read": "extract",
+     "sample": "coaching guidance, no sample"
+    },
+    {
+     "id": "clark",
+     "tier": 1,
+     "title": "Trunk muscle activation in the back and hack squat at the same relative loads",
+     "author": "Clark DR et al.",
+     "year": "2019",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/28704312/",
+     "read": "abstract",
+     "sample": "10 men"
+    },
+    {
+     "id": "acelp",
+     "tier": 1,
+     "title": "Seated Leg Press (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/154/seated-leg-press/",
+     "read": "extract",
+     "sample": "coaching guidance, no sample"
+    }
+   ]
+  },
+  {
+   "name": "Leg Extension",
+   "setup": "Knee joint level with the machine's pivot, pad on lower shin above the ankle, backrest reclined a little if possible.",
+   "phases": [
+    {
+     "name": "Set",
+     "do": "Sit back, hold the handles, knees fully bent.",
+     "feel": "Hips down, thighs supported.",
+     "breath": "in",
+     "muscles": {
+      "quads": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned. Starting with deep knee bend matters: growth was better with the long-length part of the range.",
+     "sources": [
+      "pedrosa",
+      "exle"
+     ]
+    },
+    {
+     "name": "Extend",
+     "do": "Straighten your knees smoothly. No kicking.",
+     "feel": "Front thighs squeezing.",
+     "breath": "out",
+     "muscles": {
+      "quads": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Quads are the main muscle. Rectus femoris activity is higher than in squats or leg press (measured).",
+     "sources": [
+      "esc98"
+     ]
+    },
+    {
+     "name": "Top",
+     "do": "Finish nearly straight, pause briefly.",
+     "feel": "Hard thigh squeeze.",
+     "breath": "hold",
+     "muscles": {
+      "quads": {
+       "level": 3,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Quad activity in knee extension is greatest near straight (measured).",
+     "sources": [
+      "esc98",
+      "exle"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Lower slowly until knees are well bent.",
+     "feel": "Thighs stretching.",
+     "breath": "in",
+     "muscles": {
+      "quads": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Level is reasoned. Training near the bent position grew more muscle than the near-straight part.",
+     "sources": [
+      "pedrosa"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Cutting off the bottom",
+     "fix": "Start and finish each rep with knees well bent.",
+     "why": "The bent part of the range built more muscle.",
+     "sources": [
+      "pedrosa"
+     ]
+    },
+    {
+     "wrong": "Hips lifting off the seat",
+     "fix": "Lighten the load and hold the handles.",
+     "why": "Keeps the knee lined up and the movement strict.",
+     "sources": [
+      "exle"
+     ]
+    },
+    {
+     "wrong": "Knee not level with the pivot",
+     "fix": "Move the backrest until they line up.",
+     "why": "The machine then turns where your knee turns.",
+     "sources": [
+      "exle"
+     ]
+    }
+   ],
+   "safety": "Stop if the front of your knee hurts. After knee ligament or kneecap surgery, ask your physio what range to use: the near-straight part loads the cruciate ligament.",
+   "build": [
+    {
+     "text": "Tall: move the backrest back until knee meets pivot, then set the ankle pad just above the ankle.",
+     "basis": "geometry"
+    },
+    {
+     "text": "Short: bring the backrest forward or add a back pad, and shorten the shin pad arm.",
+     "basis": "geometry"
+    },
+    {
+     "text": "Reclining the backrest grew more of the quad muscle crossing the hip than sitting upright.",
+     "basis": "one study, untrained men"
+    }
+   ],
+   "motion": [
+    "Set: hips on seat, torso reclined up to about 40 to 50 degrees from upright if the seat allows, knees bent 90 to 100 degrees, ankle pad on lower shin, hands on handles.",
+    "Extend: only the knees move; lever arm swings about the knee-level pivot; hips, spine and shoulders stay still.",
+    "Top: knees at or just short of straight (0 to 10 degrees), thighs stay on seat.",
+    "Lower: knees bend back to 90 to 100 degrees under control; weight stack does not slam."
+   ],
+   "views": {
+    "best": "side: shows pivot alignment, knee range, backrest angle and pad position.",
+    "second": "front: shows both legs moving evenly and foot rotation."
+   },
+   "bestSecondView": "front: shows both legs moving evenly and foot rotation.",
+   "checks": {
+    "men": "Recline tested in 22 untrained men and 9 male bodybuilders. A more open hip favoured the rectus femoris. Recline the seat if you can.",
+    "women": "Range tested in 50 untrained women; growth versus squat in 63 women. No study showing a different technique was found in 2 searches.",
+    "height": "None found in 3 searches. Fit the machine to your knee: backrest depth first, then shin pad length."
+   },
+   "disagreements": [
+    {
+     "topic": "Knee safety of leg extensions",
+     "positions": "Forces show cruciate ligament strain near straight; a cadaver-based model found kneecap stress not significantly higher than closed-chain moves.",
+     "default": "Fine for healthy knees; modify range only for pain or after surgery.",
+     "sources": [
+      "wilk",
+      "cohen"
+     ]
+    },
+    {
+     "topic": "Turning the feet",
+     "positions": "One EMG study: toes in raised outer and inner quad activity, toes out raised rectus femoris. No growth study seen.",
+     "default": "Keep feet neutral.",
+     "sources": [
+      "stout"
+     ]
+    },
+    {
+     "topic": "Upright or reclined",
+     "positions": "Trials favour a reclined seat for rectus femoris, with no difference in the outer quad.",
+     "default": "Recline moderately; upright is still useful.",
+     "sources": [
+      "larle",
+      "mitsuya",
+      "sbsle"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "pedrosa",
+     "tier": 1,
+     "title": "From full to partials: range of motion training and hypertrophy in young women",
+     "author": "Pedrosa GF et al.",
+     "year": "2025",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40366729/",
+     "read": "abstract",
+     "sample": "50 untrained women, control group included"
+    },
+    {
+     "id": "exle",
+     "tier": 2,
+     "title": "Lever Leg Extension (plate loaded)",
+     "author": "ExRx.net",
+     "year": "n.d.",
+     "url": "https://exrx.net/WeightExercises/Quadriceps/LVLegExtensionPL",
+     "read": "extract",
+     "sample": "coaching guidance, no sample"
+    },
+    {
+     "id": "esc98",
+     "tier": 1,
+     "title": "Biomechanics of the knee during closed and open kinetic chain exercises",
+     "author": "Escamilla RF et al.",
+     "year": "1998",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/9565938/",
+     "read": "abstract",
+     "sample": "10 men"
+    },
+    {
+     "id": "wilk",
+     "tier": 1,
+     "title": "Tibiofemoral forces and EMG during open and closed kinetic chain exercises",
+     "author": "Wilk KE et al.",
+     "year": "1996",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/8827313/",
+     "read": "abstract",
+     "sample": "10 men"
+    },
+    {
+     "id": "cohen",
+     "tier": 1,
+     "title": "Patellofemoral stresses during open and closed kinetic chain exercises",
+     "author": "Cohen ZA et al.",
+     "year": "2001",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/11476390/",
+     "read": "abstract",
+     "sample": "computer model of 5 cadaver knees"
+    },
+    {
+     "id": "stout",
+     "tier": 1,
+     "title": "Impact of foot position on quadriceps EMG during leg extension",
+     "author": "Stoutenberg M et al.",
+     "year": "2005",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/16437818/",
+     "read": "abstract",
+     "sample": "24 men and women"
+    },
+    {
+     "id": "larle",
+     "tier": 1,
+     "title": "Effects of hip flexion angle on quadriceps hypertrophy in the leg extension",
+     "author": "Larsen S et al.",
+     "year": "2025",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39699974/",
+     "read": "abstract",
+     "sample": "22 untrained men"
+    },
+    {
+     "id": "mitsuya",
+     "tier": 1,
+     "title": "Hip flexion angle affects rectus femoris activity in leg extension",
+     "author": "Mitsuya H et al.",
+     "year": "2023",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36795130/",
+     "read": "abstract",
+     "sample": "9 male bodybuilders"
+    },
+    {
+     "id": "sbsle",
+     "tier": 2,
+     "title": "Could a small leg extension tweak double your muscle growth?",
+     "author": "Stronger by Science",
+     "year": "n.d.",
+     "url": "https://www.strongerbyscience.com/leg-extension-muscle-growth/",
+     "read": "extract",
+     "sample": "coaching guidance, no sample"
+    }
+   ]
+  },
+  {
+   "name": "Smith Machine Squat",
+   "setup": "Bar on upper back, feet under or slightly ahead of it, shoulder width. Set safety catches just below your lowest point.",
+   "phases": [
+    {
+     "name": "Unhook",
+     "do": "Brace, stand up and rotate the hooks free.",
+     "feel": "Bar secure, trunk tight.",
+     "breath": "in",
+     "muscles": {
+      "quads": {
+       "level": 2,
+       "action": "holding"
+      },
+      "glutes": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      },
+      "obliques": {
+       "level": 1,
+       "action": "holding"
+      },
+      "upperback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned. The rails guide the bar.",
+     "sources": [
+      "exsm"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Sit down between your knees, chest up.",
+     "feel": "Thighs and glutes stretching.",
+     "breath": "hold",
+     "muscles": {
+      "quads": {
+       "level": 3,
+       "action": "lengthening"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "adductors": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "upperback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "obliques": {
+       "level": 1,
+       "action": "holding"
+      },
+      "calves": {
+       "level": 1,
+       "action": "lengthening"
+      }
+     },
+     "evidence": "Quad growth is measured for this lift; phase levels are estimates.",
+     "sources": [
+      "zab",
+      "kass"
+     ]
+    },
+    {
+     "name": "Bottom",
+     "do": "Lowest solid depth, heels down, back steady.",
+     "feel": "Deep stretch in legs.",
+     "breath": "hold",
+     "muscles": {
+      "quads": {
+       "level": 3,
+       "action": "holding"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "holding"
+      },
+      "adductors": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "upperback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "obliques": {
+       "level": 1,
+       "action": "holding"
+      },
+      "calves": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned. Glute and inner thigh levels are estimates.",
+     "sources": [
+      "exsm"
+     ]
+    },
+    {
+     "name": "Drive",
+     "do": "Push the floor away, then hook the bar after the set.",
+     "feel": "Thighs and glutes squeezing.",
+     "breath": "out",
+     "muscles": {
+      "quads": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "glutes": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "adductors": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "upperback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "obliques": {
+       "level": 1,
+       "action": "holding"
+      },
+      "calves": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Training studies measured quad growth; free and Smith squat activity results conflict.",
+     "sources": [
+      "kass",
+      "marc26",
+      "schwan"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Feet walked far forward",
+     "fix": "Keep feet under or only slightly ahead of bar.",
+     "why": "The lower back is likely to round at the bottom.",
+     "sources": [
+      "exsma"
+     ]
+    },
+    {
+     "wrong": "Heels lift",
+     "fix": "Move feet forward a few centimetres or reduce depth.",
+     "why": "Keep weight across heel and forefoot.",
+     "sources": [
+      "exsm",
+      "exsma"
+     ]
+    },
+    {
+     "wrong": "Knees caving in",
+     "fix": "Keep knees in line with toes.",
+     "why": "Keeps knees and feet lined up.",
+     "sources": [
+      "exsm"
+     ]
+    },
+    {
+     "wrong": "Catches not set",
+     "fix": "Set them below your lowest point before loading.",
+     "why": "They stop the bar if you cannot stand up.",
+     "sources": [
+      "exsm"
+     ]
+    }
+   ],
+   "safety": "Set the safety catches, only go as deep as you can control with a steady back and flat feet, and stop if anything hurts. Hold your breath only briefly, and breathe again each rep. If you are pregnant, have recently given birth, or have high blood pressure or a heart condition, check with your doctor first. If you leak urine or feel heaviness low in your pelvis, lighten the load, end your sets earlier, and see a pelvic floor physio. If you wear a belt, try lighter sets without it.",
+   "build": [
+    {
+     "text": "Tall or long thighs: set feet a few centimetres further forward, never so far that your lower back rounds.",
+     "basis": "coaching judgement"
+    },
+    {
+     "text": "Short: lower the hooks so you can unrack without tiptoes, and set the catches to your own depth.",
+     "basis": "geometry"
+    }
+   ],
+   "motion": [
+    "Unhook: hips and knees straighten, torso near vertical (0 to 10 degrees, estimate), shoulder blades back and down, hands just outside shoulders, wrists turn to free hooks.",
+    "Lower: bar slides on fixed rails, hips back and down, knees forward and out, torso tips about 15 to 35 degrees (estimate), spine neutral.",
+    "Bottom: thighs about parallel or lower, shins about 20 to 35 degrees (estimate), heels down, bar on rails.",
+    "Drive: hips and knees extend together, bar travels the rail line, turn hooks in only at the top."
+   ],
+   "views": {
+    "best": "side: shows foot position relative to the rail, back position and depth.",
+    "second": "front: shows knees over toes and even bar."
+   },
+   "bestSecondView": "front: shows knees over toes and even bar.",
+   "checks": {
+    "men": "19 trained men showed no significant muscle activity difference from free squats; small 6-person study favoured free weight. Same squat technique.",
+    "women": "63 women grew outer thigh well with Smith squats; 14 women took part in a trial against free squats. No separate technique found.",
+    "height": "None found in 3 searches. Because the bar path is fixed, adjust foot position and hook height to your proportions."
+   },
+   "disagreements": [
+    {
+     "topic": "Muscle activity vs free squat",
+     "positions": "A 6-person study found more activity with free weight; a 19-man study found no significant difference; training growth was comparable.",
+     "default": "Treat as a comparable leg builder, less demanding for balance.",
+     "sources": [
+      "schwan",
+      "marc26",
+      "marc25"
+     ]
+    },
+    {
+     "topic": "Feet forward",
+     "positions": "Common advice puts feet forward; ExRx warns this invites lower back rounding and suggests only small changes from a normal squat. A model shows equipment tilt also shifts loads.",
+     "default": "Under the bar or only slightly ahead.",
+     "sources": [
+      "exsma",
+      "bisc"
+     ]
+    },
+    {
+     "topic": "Bar path fit",
+     "positions": "The rail may be upright or tilted, and it fixes the path for every body.",
+     "default": "Test with an empty bar before loading.",
+     "sources": [
+      "bisc"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "exsm",
+     "tier": 2,
+     "title": "Smith Squat",
+     "author": "ExRx.net",
+     "year": "n.d.",
+     "url": "https://exrx.net/WeightExercises/Quadriceps/SMSquat",
+     "read": "extract",
+     "sample": "coaching guidance, no sample"
+    },
+    {
+     "id": "zab",
+     "tier": 1,
+     "title": "The role of exercise selection in regional muscle hypertrophy",
+     "author": "Zabaleta-Korta A et al.",
+     "year": "2021",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34743671/",
+     "read": "abstract",
+     "sample": "number and sex not stated in abstract"
+    },
+    {
+     "id": "kass",
+     "tier": 1,
+     "title": "Hypertrophy and strength: back squat vs leg extension",
+     "author": "Kassiano W et al.",
+     "year": "2026",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41379528/",
+     "read": "abstract",
+     "sample": "63 untrained women"
+    },
+    {
+     "id": "marc26",
+     "tier": 1,
+     "title": "Eccentric and concentric neuromuscular demands of free-weight and Smith machine back squats",
+     "author": "Marcos-Frutos D et al.",
+     "year": "2026",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43239295/",
+     "read": "abstract",
+     "sample": "19 trained men"
+    },
+    {
+     "id": "schwan",
+     "tier": 1,
+     "title": "A comparison of free weight squat to Smith machine squat using electromyography",
+     "author": "Schwanbeck S et al.",
+     "year": "2009",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/19855308/",
+     "read": "abstract",
+     "sample": "6 people"
+    },
+    {
+     "id": "exsma",
+     "tier": 2,
+     "title": "Author's Analysis of Smith Squat",
+     "author": "ExRx.net",
+     "year": "n.d.",
+     "url": "https://exrx.net/Kinesiology/SmithSquat1",
+     "read": "extract",
+     "sample": "coaching guidance, no sample"
+    },
+    {
+     "id": "marc25",
+     "tier": 1,
+     "title": "Comparative effects of the free weights and Smith machine squat and bench press",
+     "author": "Marcos-Frutos D et al.",
+     "year": "2025",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39740659/",
+     "read": "abstract",
+     "sample": "37 students, 14 women"
+    },
+    {
+     "id": "bisc",
+     "tier": 1,
+     "title": "Joint torques and reaction forces during squatting with an inclined Smith machine",
+     "author": "Biscarini A et al.",
+     "year": "2013",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/23343708/",
+     "read": "abstract",
+     "sample": "computer model"
+    },
+    {
+     "id": "fuglsang",
+     "tier": 1,
+     "title": "Effect of ankle mobility and segment ratios on trunk lean in the barbell back squat",
+     "author": "Fuglsang EI et al.",
+     "year": "2017",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/28301442/",
+     "read": "abstract",
+     "sample": "11 men"
+    }
+   ]
+  }
+ ]
+}

@@ -56,7 +56,9 @@ Order for each family: researcher, animator, automatic tests, reviewer, then at 
 - **Same faults, same family.** The other barbell squats share the old hand and bar position, so wave 1 starts there.
 - **Notes set the order of the picture.** If a note says "blades first", the drawing needs a key pose for it.
 - **Torso rule.** Each brief says which of hips, spine, shoulder blades and limbs move, and by how much, so nothing is stiff or swinging by accident.
-- **Carry over to wave 1:** squat knees slide back about 3 units near the bottom; add a halfway pose to the shared squat.
+- **Balance is worked out, not drawn.** `squatB`, `hingeB` and `bal` in moves.js find the lean or arm angle that keeps the weight over mid-foot. Use them for every standing barbell lift.
+- **Lying lifts** use a standing muscle view as the second angle, because the front view hides the body.
+- **Height changes the settings, not the form.** Fit notes cover seat, pads and bar height. No tall or short figure.
 - **Two bodies, one movement.** Every form test runs on the male and female figure. Each brief also asks whether evidence supports a real difference; if not, the movement stays shared. Fit notes are written by build (long thighs, short arms), not by sex.
 - **Read the paper, not the snippet.** PubMed, PubMed Central, Europe PMC and ANSUR II body data are open in the GYMMY environment. Mark each source "full" or "abstract". Search for women-only studies on every lift, and say so when there are none.
 - **Pregnancy note** on lifts done face down or lying on the back.

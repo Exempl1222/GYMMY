@@ -325,8 +325,8 @@
    ],
    "build": [
     {
-     "text": "Long thighs for your height: expect to lean forward more. That is fine if your back stays flat and the bar stays over mid-foot.",
-     "basis": "geometry"
+     "text": "Long thighs for your height, or stiff ankles: you may lean forward more. That is fine if your back stays flat and the bar stays over mid-foot.",
+     "basis": "geometry; PubMed 28301442 (11 men: ankle movement mattered, proportions did not clearly)"
     },
     {
      "text": "Knees drifting in: a slightly wider stance with toes turned out often helps.",
@@ -889,21 +889,21 @@
    ],
    "mistakes": [
     {
-     "wrong": "Swinging and leaning far back",
+     "wrong": "Swinging to move the weight",
      "fix": "Keep the same lean. Move your arms and shoulder blades, not your hips.",
-     "why": "Momentum and a big lean shift work off the lats.",
+     "why": "Swinging lets momentum do the work. A lean you hold still is fine: at 30 degrees lat activity did not change.",
      "sources": [
-      "s1",
+      "s4",
       "s7"
      ]
     },
     {
      "wrong": "Pulling behind the neck",
      "fix": "Pull to the front, to your upper chest.",
-     "why": "Harder shoulder position with no clear benefit.",
+     "why": "Harder shoulder position. In 14 men neither version won throughout: the front pull was better for the lats in one half of the rep, behind the neck in the other.",
      "sources": [
-      "s6",
-      "s7"
+      "s7",
+      "s9"
      ]
     },
     {
@@ -929,7 +929,7 @@
    "disagreements": [
     {
      "topic": "Grip width",
-     "positions": "Coaching lore says wider hits lats more; a 2014 EMG comparison and a 2025 study found little difference across widths.",
+     "positions": "Coaching lore says wider hits lats more; a 2014 EMG comparison and a 2025 study found little difference across widths. A 2002 study of 10 men found most lat activity with a wide front grip.",
      "default": "Slightly wider than shoulders, whatever feels comfortable.",
      "sources": [
       "s2",
@@ -947,7 +947,7 @@
     },
     {
      "topic": "Lean back amount",
-     "positions": "Coaches suggest anything from minimal to about 20 to 30 degrees; ACE says no more than about 30.",
+     "positions": "Coaches suggest anything from minimal to about 20 to 30 degrees; ACE says no more than about 30. In 40 men (PMC12452428), 30 degrees against upright left lat activity unchanged and raised rear shoulder activity.",
      "default": "A slight lean of roughly 10 to 30 degrees, held still.",
      "sources": [
       "s1",
@@ -1035,6 +1035,16 @@
      "year": "n.d.",
      "url": "https://blog.nasm.org/biomechanics-of-the-lat-pulldown",
      "read": "search extract"
+    },
+    {
+     "id": "s9",
+     "tier": 1,
+     "title": "High-Density Electromyography Excitation in Front vs. Back Lat Pull-Down Prime Movers",
+     "author": "Padovan et al.",
+     "year": "2024",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38689585/",
+     "read": "abstract",
+     "sample": "14 men"
     }
    ],
    "build": [

@@ -273,7 +273,7 @@ I ran five searches and read summaries only. Two attempts to open full papers we
 - **Sure:** high that it is common and worth a note. Medium on breathing out: lifters report using breathing strategies, but I found no trial showing it works.
 
 ### Should fix: the working answer overstates two gaps
-In `docs/research/sex-differences.md`:
+In `docs/research/body-differences.md`:
 - "No direct male and female comparison of the lift found" (deadlift) is wrong. Besides the study above, there is [one on strength and muscle co-activation after ten weeks of deadlift training](https://pubmed.ncbi.nlm.nih.gov/25198235/). I could not read its results.
 - "No sex comparison found" (pulldown) should say "none on technique or muscle use".
 - For pregnancy, add the [survey of 679 women who lifted heavy](https://pubmed.ncbi.nlm.nih.gov/36331580/). Outcomes were similar whether or not they used breath holding. It is self-reported.
@@ -312,7 +312,7 @@ Tying these to build and not to sex is the right call. The tone is fine.
 
 # Round 5
 
-Checked: the claims in `docs/research/sex-differences.md` against the saved papers, the body survey numbers, the new safety and build lines, and the measured female figure.
+Checked: the claims in `docs/research/body-differences.md` against the saved papers, the body survey numbers, the new safety and build lines, and the measured female figure.
 
 | Item | Verdict |
 |---|---|

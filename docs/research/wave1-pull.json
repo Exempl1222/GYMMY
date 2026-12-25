@@ -1,0 +1,1531 @@
+{
+ "exercises": [
+  {
+   "name": "Pull-Up",
+   "setup": "Overhand grip just wider than shoulders. Hang with straight arms, legs still, ribs down.",
+   "phases": [
+    {
+     "name": "Hang",
+     "do": "Grip the bar, arms straight, body still. Brace.",
+     "feel": "Stretch down your sides, grip working.",
+     "breath": "in",
+     "muscles": {
+      "lats": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "upperback": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned from mechanics. Not measured separately.",
+     "sources": [
+      "acepull",
+      "exrxpull"
+     ]
+    },
+    {
+     "name": "Pull",
+     "do": "Set shoulders down, then drive elbows toward your ribs.",
+     "feel": "Back and arms pulling together.",
+     "breath": "out",
+     "muscles": {
+      "lats": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "biceps": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "upperback": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "chest": {
+       "level": 1,
+       "action": "shortening"
+      },
+      "reardelts": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "EMG: lats and biceps high, lower traps active and higher than in chin-ups. Levels are estimates.",
+     "sources": [
+      "youdas",
+      "acepull",
+      "dickie"
+     ]
+    },
+    {
+     "name": "Top",
+     "do": "Chin over the bar, chest up, brief pause.",
+     "feel": "Lats and arms squeezed tight.",
+     "breath": "hold",
+     "muscles": {
+      "lats": {
+       "level": 3,
+       "action": "holding"
+      },
+      "biceps": {
+       "level": 2,
+       "action": "holding"
+      },
+      "upperback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "reardelts": {
+       "level": 2,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned. Sequence study puts biceps and lats late in the pull.",
+     "sources": [
+      "youdas"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Lower under control until your arms are straight.",
+     "feel": "Slow stretch through your back.",
+     "breath": "in",
+     "muscles": {
+      "lats": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "biceps": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "upperback": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "EMG: arm and chest muscles work less lowering than lifting. Levels are estimates.",
+     "sources": [
+      "dickie",
+      "exrxpull"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Kicking and swinging",
+     "fix": "Keep legs quiet. Use assistance if you cannot pull strictly.",
+     "why": "A kip adds hip and knee motion and lowers biceps work.",
+     "sources": [
+      "kip",
+      "acepull"
+     ]
+    },
+    {
+     "wrong": "Grip far too wide",
+     "fix": "Hands shoulder width or slightly wider.",
+     "why": "Wide grip cuts range, adds shoulder load and showed more impingement-linked positions.",
+     "sources": [
+      "exrxpull",
+      "pouly",
+      "prinold"
+     ]
+    },
+    {
+     "wrong": "Stopping short at the bottom",
+     "fix": "Lower until arms and shoulders are straight.",
+     "why": "Keeps the full range.",
+     "sources": [
+      "exrxpull",
+      "urban"
+     ]
+    },
+    {
+     "wrong": "Shrugging into the pull",
+     "fix": "Draw shoulder blades down and back before and during the pull.",
+     "why": "Sets the shoulders while the back does the work.",
+     "sources": [
+      "acepull",
+      "youdas"
+     ]
+    }
+   ],
+   "safety": "Stop for shoulder or elbow pain. Use a box to get on and off, lower under control and do not drop. Wide grips load the shoulder more.",
+   "bestSecondView": "back: shows shoulder blades moving down and together, grip width and left to right evenness.",
+   "disagreements": [
+    {
+     "topic": "Grip width",
+     "positions": "Wide grip raised relative lat work in one model; a 2026 study found more chest and abs and 7% more shoulder moment when wide.",
+     "default": "About shoulder width or a little more.",
+     "sources": [
+      "urban",
+      "pouly"
+     ]
+    },
+    {
+     "topic": "Body lean",
+     "positions": "No measured lean value was found. Coaching asks for a braced trunk without swinging.",
+     "default": "Slight lean back, no swing. The 10 to 20 degrees is reasoned.",
+     "sources": [
+      "acepull",
+      "acedib"
+     ]
+    },
+    {
+     "topic": "Top position",
+     "positions": "ExRx: chin above bar. ACE: chin level with bar or hands.",
+     "default": "Chin just over the bar.",
+     "sources": [
+      "exrxpull",
+      "acepull"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "youdas",
+     "tier": 1,
+     "title": "Surface EMG and elbow motion during a pull-up, chin-up or Perfect-Pullup",
+     "author": "Youdas JW et al.",
+     "year": "2010",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/21068680/",
+     "read": "abstract",
+     "sample": "21 men, 4 women"
+    },
+    {
+     "id": "dickie",
+     "tier": 1,
+     "title": "Electromyographic analysis of muscle activation during pull-up variations",
+     "author": "Dickie JA et al.",
+     "year": "2017",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/28011412/",
+     "read": "abstract",
+     "sample": "19 men"
+    },
+    {
+     "id": "prinold",
+     "tier": 1,
+     "title": "Scapula kinematics of pull-up techniques: avoiding impingement risk",
+     "author": "Prinold JA, Bull AM",
+     "year": "2016",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/26383875/",
+     "read": "full",
+     "sample": "11 regular pull-up performers"
+    },
+    {
+     "id": "urban",
+     "tier": 1,
+     "title": "Avoiding high-risk rotator cuff loading: muscle force during three pull-up techniques",
+     "author": "Urbanczyk CA et al.",
+     "year": "2020",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32715526/",
+     "read": "abstract",
+     "sample": "11 men"
+    },
+    {
+     "id": "pouly",
+     "tier": 1,
+     "title": "Effects of grip width and angle on sEMG, kinematics and moments during pull-ups",
+     "author": "Pouly T et al.",
+     "year": "2026",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42950064/",
+     "read": "abstract",
+     "sample": "21 men"
+    },
+    {
+     "id": "sanchez",
+     "tier": 1,
+     "title": "Determinant factors of pull-up performance in trained athletes",
+     "author": "Sanchez-Moreno M et al.",
+     "year": "2016",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/26176615/",
+     "read": "abstract",
+     "sample": "25 men"
+    },
+    {
+     "id": "flanagan",
+     "tier": 1,
+     "title": "Training college-age women to perform the pull-up exercise",
+     "author": "Flanagan SP et al.",
+     "year": "2003",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/12659476/",
+     "read": "abstract",
+     "sample": "college-age women, number not in abstract"
+    },
+    {
+     "id": "johnson",
+     "tier": 1,
+     "title": "Relationship of lat-pull repetitions and pull-ups to maximal strength in men and women",
+     "author": "Johnson D et al.",
+     "year": "2009",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/19387371/",
+     "read": "abstract",
+     "sample": "35 men, 23 women"
+    },
+    {
+     "id": "halet",
+     "tier": 1,
+     "title": "Relationship of 1RM lat-pull to pull-up and lat-pull repetitions in women swimmers",
+     "author": "Halet KA et al.",
+     "year": "2009",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/19620915/",
+     "read": "abstract",
+     "sample": "28 women"
+    },
+    {
+     "id": "acepull",
+     "tier": 1,
+     "title": "Pull-ups (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/191/pull-ups/",
+     "read": "extract",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "acedib",
+     "tier": 1,
+     "title": "The ACE Do It Better Series: Chin-ups",
+     "author": "ACE",
+     "year": "2025",
+     "url": "https://www.acefitness.org/continuing-education/certified/february-2025/8800/the-ace-do-it-better-series-chin-ups/",
+     "read": "extract",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "exrxpull",
+     "tier": 2,
+     "title": "Pull-up",
+     "author": "ExRx",
+     "year": "n.d.",
+     "url": "https://exrx.net/WeightExercises/LatissimusDorsi/BWPullup",
+     "read": "extract",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "kip",
+     "tier": 1,
+     "title": "Kinematics and muscle activation with a kipping action during a pull-up",
+     "author": "Dinunzio C et al.",
+     "year": "2019",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/29768093/",
+     "read": "abstract",
+     "sample": "11 athletes"
+    }
+   ],
+   "build": [
+    {
+     "text": "Longer arms travel further each rep. Fewer reps is expected; use assistance and count quality.",
+     "basis": "geometry"
+    },
+    {
+     "text": "Short and cannot reach the bar: use a box, and step down rather than drop.",
+     "basis": "coaching judgement"
+    },
+    {
+     "text": "Tall with a low bar: bend knees behind you so feet clear the floor.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Hang",
+     "line": "Hips and knees still, legs slightly behind or straight down. Trunk near vertical. Arms straight overhead, bar fixed, blades raised and rotated up."
+    },
+    {
+     "phase": "Pull",
+     "line": "Body rises. Blades move down first, then together (about 22 degrees of protraction to retraction travel). Elbows bend (about 93 degrees of elbow travel measured). Trunk tips back slightly, reasoned 10 to 20 degrees. Hips and knees still."
+    },
+    {
+     "phase": "Top",
+     "line": "Chin just over the fixed bar. Elbows fully bent, down by the ribs, blades down and back, chest up, neck neutral. No hip or knee movement."
+    },
+    {
+     "phase": "Lower",
+     "line": "Reverse the path slowly. Elbows straighten fully, blades rise and rotate up last, trunk returns to vertical, legs stay quiet."
+    }
+   ],
+   "views": {
+    "best": "side: elbow path, body lean and swing.",
+    "second": "back: shoulder blades, grip width, evenness."
+   },
+   "checks": {
+    "men": "Mostly men: 21 men and 4 women, then 19, 11 and 21 men, compared grips and muscle use. Shoulder blades travelled about 22 degrees protraction to retraction (11 people). Cue blades down, then together.",
+    "women": "Studies tested strength, not technique: training let some college women reach a pull-up, linked to strength relative to lean mass and body fat. No technique difference found in 3 searches. Use band or machine assistance and slow lowers.",
+    "height": "Height or arm length technique: none found in 4 searches. Heavier people did fewer pull-ups in 25 men and 28 women; arm length added little in the women. Longer arms mean a longer pull (geometry). Scale reps with assistance, keep the same cues."
+   }
+  },
+  {
+   "name": "Chin-Up",
+   "setup": "Underhand grip about shoulder width. Hang with straight arms, legs still, ribs down.",
+   "phases": [
+    {
+     "name": "Hang",
+     "do": "Grip the bar, arms straight, body still. Brace.",
+     "feel": "Stretch down your sides, grip working.",
+     "breath": "in",
+     "muscles": {
+      "lats": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "upperback": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned from mechanics. Not measured separately.",
+     "sources": [
+      "acechin",
+      "exrxchin"
+     ]
+    },
+    {
+     "name": "Pull",
+     "do": "Set shoulders down, then drive elbows toward your ribs.",
+     "feel": "Back and arms pulling together.",
+     "breath": "out",
+     "muscles": {
+      "lats": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "biceps": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "upperback": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "chest": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "reardelts": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "EMG: lats and biceps high; biceps and chest higher than in pull-ups. Levels are estimates.",
+     "sources": [
+      "youdas",
+      "acechin",
+      "dickie"
+     ]
+    },
+    {
+     "name": "Top",
+     "do": "Chin over the bar, chest up, brief pause.",
+     "feel": "Lats and arms squeezed tight.",
+     "breath": "hold",
+     "muscles": {
+      "lats": {
+       "level": 3,
+       "action": "holding"
+      },
+      "biceps": {
+       "level": 3,
+       "action": "holding"
+      },
+      "upperback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "reardelts": {
+       "level": 2,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned. Sequence study puts biceps and lats late in the pull.",
+     "sources": [
+      "youdas"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Lower under control until your arms are straight.",
+     "feel": "Slow stretch through your back.",
+     "breath": "in",
+     "muscles": {
+      "lats": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "biceps": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "upperback": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "EMG: arm and chest muscles work less lowering than lifting. Levels are estimates.",
+     "sources": [
+      "dickie",
+      "exrxchin"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Kicking and swinging",
+     "fix": "Keep your body vertical and quiet.",
+     "why": "Momentum replaces muscle work.",
+     "sources": [
+      "acechin"
+     ]
+    },
+    {
+     "wrong": "Half reps",
+     "fix": "Start each rep from straight arms and shoulders.",
+     "why": "Keeps the full range.",
+     "sources": [
+      "exrxchin",
+      "urban"
+     ]
+    },
+    {
+     "wrong": "Elbows flaring out",
+     "fix": "Drive elbows down, in front of your body.",
+     "why": "ACE's recommended path.",
+     "sources": [
+      "acechin",
+      "acedib"
+     ]
+    }
+   ],
+   "safety": "Stop for shoulder, elbow or wrist pain; try neutral handles. The underhand grip puts the shoulder in strong rotation at the bottom, so move smoothly. Step down, do not drop.",
+   "bestSecondView": "back: shows shoulder blades and whether both sides pull evenly.",
+   "disagreements": [
+    {
+     "topic": "Shoulder risk",
+     "positions": "Kinematics link the underhand grip to more impingement risk from strong shoulder rotation; no injuries were measured. Other authors advise using all grips.",
+     "default": "Keep chin-ups; switch grip if the shoulder hurts.",
+     "sources": [
+      "prinold",
+      "urban"
+     ]
+    },
+    {
+     "topic": "Top position",
+     "positions": "ExRx chin-up: until elbows are at sides. ACE cues chest toward bar with elbows past ribs.",
+     "default": "Chin over bar, elbows by ribs.",
+     "sources": [
+      "exrxchin",
+      "acedib"
+     ]
+    },
+    {
+     "topic": "Grip and lats",
+     "positions": "Biceps and chest were higher than in pull-ups; lat work was broadly similar across grips.",
+     "default": "Choose by comfort and goal.",
+     "sources": [
+      "youdas",
+      "dickie"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "youdas",
+     "tier": 1,
+     "title": "Surface EMG and elbow motion during a pull-up, chin-up or Perfect-Pullup",
+     "author": "Youdas JW et al.",
+     "year": "2010",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/21068680/",
+     "read": "abstract",
+     "sample": "21 men, 4 women"
+    },
+    {
+     "id": "dickie",
+     "tier": 1,
+     "title": "Electromyographic analysis of muscle activation during pull-up variations",
+     "author": "Dickie JA et al.",
+     "year": "2017",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/28011412/",
+     "read": "abstract",
+     "sample": "19 men"
+    },
+    {
+     "id": "prinold",
+     "tier": 1,
+     "title": "Scapula kinematics of pull-up techniques: avoiding impingement risk",
+     "author": "Prinold JA, Bull AM",
+     "year": "2016",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/26383875/",
+     "read": "full",
+     "sample": "11 regular pull-up performers"
+    },
+    {
+     "id": "urban",
+     "tier": 1,
+     "title": "Avoiding high-risk rotator cuff loading: muscle force during three pull-up techniques",
+     "author": "Urbanczyk CA et al.",
+     "year": "2020",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32715526/",
+     "read": "abstract",
+     "sample": "11 men"
+    },
+    {
+     "id": "sanchez",
+     "tier": 1,
+     "title": "Determinant factors of pull-up performance in trained athletes",
+     "author": "Sanchez-Moreno M et al.",
+     "year": "2016",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/26176615/",
+     "read": "abstract",
+     "sample": "25 men"
+    },
+    {
+     "id": "flanagan",
+     "tier": 1,
+     "title": "Training college-age women to perform the pull-up exercise",
+     "author": "Flanagan SP et al.",
+     "year": "2003",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/12659476/",
+     "read": "abstract",
+     "sample": "college-age women, number not in abstract"
+    },
+    {
+     "id": "johnson",
+     "tier": 1,
+     "title": "Relationship of lat-pull repetitions and pull-ups to maximal strength in men and women",
+     "author": "Johnson D et al.",
+     "year": "2009",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/19387371/",
+     "read": "abstract",
+     "sample": "35 men, 23 women"
+    },
+    {
+     "id": "halet",
+     "tier": 1,
+     "title": "Relationship of 1RM lat-pull to pull-up and lat-pull repetitions in women swimmers",
+     "author": "Halet KA et al.",
+     "year": "2009",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/19620915/",
+     "read": "abstract",
+     "sample": "28 women"
+    },
+    {
+     "id": "acechin",
+     "tier": 1,
+     "title": "Chin-ups (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/190/chin-ups/",
+     "read": "extract",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "acedib",
+     "tier": 1,
+     "title": "The ACE Do It Better Series: Chin-ups",
+     "author": "ACE",
+     "year": "2025",
+     "url": "https://www.acefitness.org/continuing-education/certified/february-2025/8800/the-ace-do-it-better-series-chin-ups/",
+     "read": "extract",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "exrxchin",
+     "tier": 2,
+     "title": "Chin-up",
+     "author": "ExRx",
+     "year": "n.d.",
+     "url": "https://exrx.net/WeightExercises/LatissimusDorsi/BWUnderhandChinup",
+     "read": "extract",
+     "sample": "guidance, no sample"
+    }
+   ],
+   "build": [
+    {
+     "text": "Longer arms travel further each rep. Fewer reps is expected; use assistance and count quality.",
+     "basis": "geometry"
+    },
+    {
+     "text": "Short and cannot reach the bar: use a box, and step down rather than drop.",
+     "basis": "coaching judgement"
+    },
+    {
+     "text": "Tall with a low bar: bend knees behind you so feet clear the floor.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Hang",
+     "line": "Hips and knees still, legs slightly behind or straight down. Trunk near vertical. Arms straight overhead, bar fixed, blades raised and rotated up."
+    },
+    {
+     "phase": "Pull",
+     "line": "Body rises. Blades move down first, then together (about 17 degrees of protraction to retraction travel). Elbows bend (about 100 degrees of elbow travel measured). Trunk tips back slightly, reasoned 10 to 20 degrees. Hips and knees still."
+    },
+    {
+     "phase": "Top",
+     "line": "Chin just over the fixed bar. Elbows fully bent, down by the ribs, blades down and back, chest up, neck neutral. No hip or knee movement."
+    },
+    {
+     "phase": "Lower",
+     "line": "Reverse the path slowly. Elbows straighten fully, blades rise and rotate up last, trunk returns to vertical, legs stay quiet."
+    }
+   ],
+   "views": {
+    "best": "side: elbow path, lean and swing.",
+    "second": "front: grip width and elbows staying in front."
+   },
+   "checks": {
+    "men": "Mostly men: 21 men and 4 women, then 19 and 11 men, compared grips. No men-only technique rule found. Expect about 17 degrees of blade protraction to retraction travel.",
+    "women": "Studies tested strength, not technique: training let some college women reach a pull-up, linked to strength relative to lean mass and body fat. No technique difference found in 3 searches. Use band or machine assistance and slow lowers.",
+    "height": "Height or arm length technique: none found in 4 searches. Heavier people did fewer pull-ups in 25 men and 28 women; arm length added little in the women. Longer arms mean a longer pull (geometry). Scale reps with assistance, keep the same cues."
+   }
+  },
+  {
+   "name": "Close-Grip Lat Pulldown",
+   "setup": "Thighs snug under pads, palms facing each other on the close handle. Lean back slightly and hold.",
+   "phases": [
+    {
+     "name": "Reach",
+     "do": "Arms long, ribs down, shoulders rise a little.",
+     "feel": "Long stretch down your sides.",
+     "breath": "in",
+     "muscles": {
+      "lats": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "upperback": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned. Not measured separately.",
+     "sources": [
+      "exrxclose"
+     ]
+    },
+    {
+     "name": "Pull",
+     "do": "Shoulders down, then elbows down toward your front ribs.",
+     "feel": "Under your armpits and upper arms.",
+     "breath": "out",
+     "muscles": {
+      "lats": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "biceps": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "upperback": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "chest": {
+       "level": 1,
+       "action": "shortening"
+      },
+      "reardelts": {
+       "level": 1,
+       "action": "shortening"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "EMG: lats similar across handles; V handle raised biceps. Levels are estimates.",
+     "sources": [
+      "lu",
+      "lusk",
+      "exrxclose"
+     ]
+    },
+    {
+     "name": "Squeeze",
+     "do": "Handle to upper chest, chest up, pause.",
+     "feel": "Lats tight, shoulder blades together.",
+     "breath": "hold",
+     "muscles": {
+      "lats": {
+       "level": 3,
+       "action": "holding"
+      },
+      "biceps": {
+       "level": 2,
+       "action": "holding"
+      },
+      "upperback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "reardelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned. The pause is not measured.",
+     "sources": [
+      "exrxclose"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": "Let the handle rise slowly until arms are straight.",
+     "feel": "Slow stretch through your lats.",
+     "breath": "in",
+     "muscles": {
+      "lats": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "biceps": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "upperback": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "EMG split by phase exists for attachments; levels are estimates.",
+     "sources": [
+      "lu"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Heaving the trunk back",
+     "fix": "Set a slight lean, under 30 degrees, and keep it.",
+     "why": "Extra lean during the pull takes over from the arms and back.",
+     "sources": [
+      "acelat"
+     ]
+    },
+    {
+     "wrong": "Stopping short at the top",
+     "fix": "Let arms and shoulders fully extend each rep.",
+     "why": "Keeps the full range.",
+     "sources": [
+      "acelat",
+      "exrxclose"
+     ]
+    },
+    {
+     "wrong": "Pulling until elbows go far behind",
+     "fix": "Stop at the upper chest.",
+     "why": "Going further adds shoulder stress.",
+     "sources": [
+      "acelat",
+      "exrxclose"
+     ]
+    }
+   ],
+   "safety": "Choose a weight you can lower under control, keep the handle in front of you and stop if shoulders or elbows hurt.",
+   "bestSecondView": "back: shows shoulder blades and even pulling on both sides.",
+   "disagreements": [
+    {
+     "topic": "Is close grip worse for lats?",
+     "positions": "One 10-man study found the wide front grip highest; three later studies found no lat difference by width or handle.",
+     "default": "Use it if comfortable; do not expect more or less lat work.",
+     "sources": [
+      "signorile",
+      "lusk",
+      "buonsenso",
+      "lu"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "exrxclose",
+     "tier": 2,
+     "title": "Cable Close Grip Pulldown",
+     "author": "ExRx",
+     "year": "n.d.",
+     "url": "https://exrx.net/WeightExercises/LatissimusDorsi/CBCloseGripPulldown",
+     "read": "extract",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "acelat",
+     "tier": 1,
+     "title": "Seated Lat Pulldown (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/158/seated-lat-pulldown/",
+     "read": "extract",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "lu",
+     "tier": 1,
+     "title": "Effects of attachment type on sEMG amplitude during the front lat pulldown",
+     "author": "Lu D et al.",
+     "year": "2026",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43129335/",
+     "read": "abstract",
+     "sample": "16 men"
+    },
+    {
+     "id": "lusk",
+     "tier": 1,
+     "title": "Grip width and forearm orientation effects during the lat pull-down",
+     "author": "Lusk SJ et al.",
+     "year": "2010",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/20543740/",
+     "read": "abstract",
+     "sample": "12 men"
+    },
+    {
+     "id": "signorile",
+     "tier": 1,
+     "title": "Muscle use with various hand positions during the lat pull-down",
+     "author": "Signorile JF et al.",
+     "year": "2002",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/12423182/",
+     "read": "abstract",
+     "sample": "10 men"
+    },
+    {
+     "id": "buonsenso",
+     "tier": 1,
+     "title": "EMG of back muscles during lat pulldown: grip variations and forearm orientation",
+     "author": "Buonsenso A et al.",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12452428/",
+     "read": "full",
+     "sample": "40 men"
+    },
+    {
+     "id": "andersen",
+     "tier": 1,
+     "title": "Effects of grip width on muscle strength and activation in the lat pull-down",
+     "author": "Andersen V et al.",
+     "year": "2014",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24662157/",
+     "read": "abstract",
+     "sample": "15 men"
+    }
+   ],
+   "build": [
+    {
+     "text": "Long arms may reach full stretch high up: check the weight stack does not bottom or top out.",
+     "basis": "coaching judgement"
+    },
+    {
+     "text": "Short: set the pad snug and put feet on a step if they dangle.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Reach",
+     "line": "Seated, hips about 90, thighs under pads, trunk 0 to 15 degrees back. Arms straight overhead, blades raised. Handle straight up the cable."
+    },
+    {
+     "phase": "Pull",
+     "line": "Hips and knees still. Trunk held, at most about 30 degrees back. Blades go down and back, elbows drive down in front of the ribs and handle comes to upper chest."
+    },
+    {
+     "phase": "Squeeze",
+     "line": "Handle at upper chest, elbows by sides or slightly in front, forearms in line with cable, blades down and together, chest up."
+    },
+    {
+     "phase": "Return",
+     "line": "Handle rises along the same line. Elbows straighten fully, blades rise last, trunk angle unchanged."
+    }
+   ],
+   "views": {
+    "best": "side: trunk lean and elbow path.",
+    "second": "back: shoulder blades and evenness."
+   },
+   "checks": {
+    "men": "Trials were in 10 to 40 men, comparing grips and handles. Lats were similar across handles in most; no men-only technique change found. Pick the handle that feels good.",
+    "women": "Close handle technique in women: none found in 3 searches. Use the same cues.",
+    "height": "Height or arm length: none found in 3 searches. Set pad and seat to your body."
+   }
+  },
+  {
+   "name": "Straight-Arm Pulldown",
+   "setup": "Face a high cable, hands shoulder width on the bar. Hinge forward slightly, knees soft, brace.",
+   "phases": [
+    {
+     "name": "Reach",
+     "do": "Arms up and forward, elbows soft and fixed.",
+     "feel": "Stretch along your sides.",
+     "breath": "in",
+     "muscles": {
+      "lats": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "triceps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "upperback": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned from mechanics.",
+     "sources": [
+      "exrxsa",
+      "acesa"
+     ]
+    },
+    {
+     "name": "Sweep",
+     "do": "Sweep the bar down in an arc to your thighs.",
+     "feel": "Sides of your back doing the work.",
+     "breath": "out",
+     "muscles": {
+      "lats": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "triceps": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      },
+      "reardelts": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "upperback": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "EMG: lats and triceps had the highest activity. Levels are estimates.",
+     "sources": [
+      "muyor"
+     ]
+    },
+    {
+     "name": "Squeeze",
+     "do": "Upper arms by your sides, chest tall, pause.",
+     "feel": "Tight under your armpits.",
+     "breath": "hold",
+     "muscles": {
+      "lats": {
+       "level": 3,
+       "action": "holding"
+      },
+      "triceps": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      },
+      "reardelts": {
+       "level": 2,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned. The pause is not measured.",
+     "sources": [
+      "exrxsa"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": "Let the bar rise slowly along the same arc.",
+     "feel": "Slow stretch, ribs stay down.",
+     "breath": "in",
+     "muscles": {
+      "lats": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "triceps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      },
+      "upperback": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned from mechanics.",
+     "sources": [
+      "exrxsa"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Bending and straightening the elbows",
+     "fix": "Lock in one soft bend and move at the shoulder.",
+     "why": "Otherwise it becomes a pushdown or pulldown.",
+     "sources": [
+      "exrxsa",
+      "acesa"
+     ]
+    },
+    {
+     "wrong": "Arching the lower back at the top",
+     "fix": "Brace, ribs down; stop the reach where your back stays put.",
+     "why": "Extra reach from the spine is not shoulder movement.",
+     "sources": [
+      "acesa",
+      "exrxsa"
+     ]
+    },
+    {
+     "wrong": "Rocking to move the weight",
+     "fix": "Keep hips and trunk still; go lighter.",
+     "why": "The arms should be the only thing moving.",
+     "sources": [
+      "acesa",
+      "exrxsa"
+     ]
+    }
+   ],
+   "safety": "Use a light weight first. Only reach as high as your shoulders allow without pain or back arching.",
+   "bestSecondView": "back: shows lats and whether both arms move evenly.",
+   "disagreements": [
+    {
+     "topic": "Elbow bend",
+     "positions": "ExRx: fixed bend of about 30 degrees. ACE: arms straight.",
+     "default": "Soft, fixed bend.",
+     "sources": [
+      "exrxsa",
+      "acesa"
+     ]
+    },
+    {
+     "topic": "End point",
+     "positions": "ACE: hands to front of waist. ExRx: upper arms to sides.",
+     "default": "Stop when upper arms reach your sides, about thigh level.",
+     "sources": [
+      "acesa",
+      "exrxsa"
+     ]
+    },
+    {
+     "topic": "Grip width",
+     "positions": "Shoulder width and 1.5 times gave similar muscle activity.",
+     "default": "Shoulder width.",
+     "sources": [
+      "muyor"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "muyor",
+     "tier": 1,
+     "title": "Electromyographic activity during barbell pullover and straight arm pulldown",
+     "author": "Muyor JM et al.",
+     "year": "2022",
+     "url": "https://www.researchgate.net/publication/365077201_Comparison_of_Electromyographic_Activity_during_Barbell_Pullover_and_Straight_Arm_Pulldown_Exercises",
+     "read": "extract",
+     "sample": "20 active adults, sex not reported"
+    },
+    {
+     "id": "exrxsa",
+     "tier": 2,
+     "title": "Cable bent-over pullover (straight-arm pulldown)",
+     "author": "ExRx",
+     "year": "n.d.",
+     "url": "https://exrx.net/WeightExercises/LatissimusDorsi/CBBentoverPullover",
+     "read": "extract",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "acesa",
+     "tier": 1,
+     "title": "Straight Arm Pressdown (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/334/straight-arm-pressdown/",
+     "read": "extract",
+     "sample": "guidance, no sample"
+    }
+   ],
+   "build": [
+    {
+     "text": "Long arms make the weight feel heavier at the same stack setting. Go lighter.",
+     "basis": "geometry"
+    },
+    {
+     "text": "Tall: step back and hinge more so the stack does not stop the reach.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Reach",
+     "line": "Stand, hips hinged 10 to 30 degrees, knees soft. Spine neutral. Arms up near head height or above, elbows fixed, blades raised."
+    },
+    {
+     "phase": "Sweep",
+     "line": "Hips, knees, trunk still. Shoulders extend, hands travel an arc of roughly 100 to 130 degrees toward thighs. Blades go down."
+    },
+    {
+     "phase": "Squeeze",
+     "line": "Upper arms at sides, bar near thighs, blades down, chest tall, elbows unchanged."
+    },
+    {
+     "phase": "Return",
+     "line": "Same arc upward until shoulders are flexed again, blades rise, ribs stay down."
+    }
+   ],
+   "views": {
+    "best": "side: the arc of the arms and trunk angle.",
+    "second": "back: lats and symmetry."
+   },
+   "checks": {
+    "men": "Men-only data: none found in 3 searches. The one EMG study (20 active adults, sex not reported) compared it with a pullover.",
+    "women": "Women-specific data: none found in 3 searches. Use the same cues.",
+    "height": "Height or arm length: none found in 3 searches. Stand far enough back to get a full arc."
+   }
+  },
+  {
+   "name": "Dead Hang",
+   "setup": "Box under the bar. Overhand grip about shoulder width, thumbs wrapped. Ease your feet off.",
+   "phases": [
+    {
+     "name": "Grip",
+     "do": "Grip hard, then shift weight slowly from your feet.",
+     "feel": "Fingers and forearms taking the load.",
+     "breath": "steady",
+     "muscles": {
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 1,
+       "action": "holding"
+      },
+      "upperback": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned from mechanics.",
+     "sources": [
+      "acehang",
+      "conv"
+     ]
+    },
+    {
+     "name": "Hang",
+     "do": "Arms straight, shoulder blades lightly engaged, body still.",
+     "feel": "Grip working, gentle stretch up top.",
+     "breath": "steady",
+     "muscles": {
+      "forearms": {
+       "level": 3,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 1,
+       "action": "holding"
+      },
+      "upperback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Coaching opinion: ACE advises an active, controlled shoulder. Levels are estimates.",
+     "sources": [
+      "acehang",
+      "acepull",
+      "sbsgrip"
+     ]
+    },
+    {
+     "name": "Step off",
+     "do": "Find the box, take your weight, then let go.",
+     "feel": "Grip releasing, shoulders relaxing.",
+     "breath": "steady",
+     "muscles": {
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 1,
+       "action": "holding"
+      },
+      "upperback": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned.",
+     "sources": [
+      "conv"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Dropping into the hang",
+     "fix": "Ease onto your hands from a box.",
+     "why": "A sudden load is hard on shoulders.",
+     "sources": [
+      "conv",
+      "acehang"
+     ]
+    },
+    {
+     "wrong": "Going fully slack in the shoulders",
+     "fix": "Keep light tension around the shoulder blades.",
+     "why": "Control keeps the joint in a safer position.",
+     "sources": [
+      "acehang",
+      "conv"
+     ]
+    },
+    {
+     "wrong": "Swinging or kicking",
+     "fix": "Stay still with ribs down.",
+     "why": "Adds grip load you did not plan.",
+     "sources": [
+      "conv",
+      "acehang"
+     ]
+    }
+   ],
+   "safety": "Skip or ask a physio first if your shoulder has dislocated, feels unstable or is very loose. Stop for pain, numbness or tingling. Start with about 10 seconds.",
+   "bestSecondView": "side: shows ribs, hips and shoulder position relative to the ears.",
+   "disagreements": [
+    {
+     "topic": "Active or relaxed",
+     "positions": "ACE favours an active, controlled shoulder. Fully relaxed hangs are used elsewhere as a stretch; no trial comparing them was found.",
+     "default": "Light tension in the shoulder blades.",
+     "sources": [
+      "acehang",
+      "conv"
+     ]
+    },
+    {
+     "topic": "How long",
+     "positions": "Stronger by Science: 2 sets of 20 to 40 seconds, twice a week, for grip. The Conversation: start short and build.",
+     "default": "Start near 10 seconds, build to 20 to 40.",
+     "sources": [
+      "sbsgrip",
+      "conv"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "acehang",
+     "tier": 1,
+     "title": "The Truth Behind the Trends (dead hangs)",
+     "author": "ACE",
+     "year": "2025",
+     "url": "https://www.acefitness.org/continuing-education/certified/june-2025/8887/the-truth-behind-the-trends/",
+     "read": "extract",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "acepull",
+     "tier": 1,
+     "title": "Pull-ups (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/191/pull-ups/",
+     "read": "extract",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "sbsgrip",
+     "tier": 2,
+     "title": "The Evidence-Based Guide to Grip Strength Training and Forearm Muscle Development",
+     "author": "Stronger by Science",
+     "year": "n.d.",
+     "url": "https://www.strongerbyscience.com/grip/",
+     "read": "extract",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "conv",
+     "tier": 2,
+     "title": "What are dead hangs? Shoulder pain risks and how to do them safely",
+     "author": "Ganderton C, Warby S (The Conversation)",
+     "year": "2023",
+     "url": "https://theconversation.com/what-are-dead-hangs-what-are-the-shoulder-pain-risks-and-how-do-i-do-them-safely-202346",
+     "read": "extract",
+     "sample": "expert opinion, no sample"
+    },
+    {
+     "id": "dindorf",
+     "tier": 1,
+     "title": "Factors influencing maximum climbing specific holding time",
+     "author": "Dindorf C et al.",
+     "year": "2022",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36412757/",
+     "read": "abstract",
+     "sample": "27 women, 21 men"
+    }
+   ],
+   "build": [
+    {
+     "text": "Heavier bodies hang for less time. Keep feet lightly on a box to reduce load.",
+     "basis": "measured: body weight lowered fingerboard hold time"
+    },
+    {
+     "text": "Tall with a low bar: bend knees behind you.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Grip",
+     "line": "Feet on box, knees bent, trunk vertical, arms straight overhead, weight moving gradually to hands."
+    },
+    {
+     "phase": "Hang",
+     "line": "Feet off, hips and knees still, trunk vertical, ribs down, elbows straight, blades raised but lightly held, ears not buried."
+    },
+    {
+     "phase": "Step off",
+     "line": "Feet return to box, knees soften, hands release after weight is on the feet."
+    }
+   ],
+   "views": {
+    "best": "front: grip width, symmetry, shoulders.",
+    "second": "side: rib flare and body swing."
+   },
+   "checks": {
+    "men": "Men versus women hang technique: none found in 3 searches. One fingerboard study (27 women, 21 men) linked hold time to body weight and pull-up count.",
+    "women": "Women-specific technique: none found in 3 searches. Use a box to reduce load as needed.",
+    "height": "Height: none found in 3 searches. Body weight mattered for hold time on a fingerboard."
+   }
+  }
+ ]
+}

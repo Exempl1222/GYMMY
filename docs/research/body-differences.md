@@ -80,3 +80,47 @@ Measured from [ANSUR II](https://www.openlab.psu.edu/ansur2/), 1,986 women and 4
 | 10% shorter | 37 degrees |
 | Standard | 42 degrees |
 | 10% longer | 47 degrees |
+
+# Is the male figure right?
+
+Checked against the same survey (4,082 men), and against its leanest quarter by waist size, since a gym figure should not carry average body fat.
+
+| Share of height | Survey, all men | Leanest quarter | Our figure before | Now |
+|---|---|---|---|---|
+| Waist width | 18.6% | 16.3% | 14.2% | 16.1% |
+| Hip width | 19.7% | 18.4% | 19.0% | same |
+| Shoulder width, with muscle | 29.1% | 27.3% | 27.9% | same |
+| Chest depth | 14.5% | 12.9% | 14.6% | same |
+| Shin, knee to ankle | 23.8% | not checked | 24.3% | same |
+| Thigh, hip to knee | 23.3% | not checked | 24.3% | same |
+
+- The waist was too narrow and is fixed on both bodies. The female figure keeps its measured ratio to the male one.
+- Arms and calves are drawn a little thicker than average on purpose, so the muscles can be seen.
+- Studies of men for the three pilot lifts back the same cues:
+  - **Pulldown:** grip width made little difference to lat activity in [15 men](https://pubmed.ncbi.nlm.nih.gov/24662157/), and front against behind the neck was mixed in [14 men](https://pubmed.ncbi.nlm.nih.gov/38689585/), each ahead in one half of the rep (abstracts). In [40 men](https://pmc.ncbi.nlm.nih.gov/articles/PMC12452428/) (full), leaning back 30 degrees left lat activity unchanged. **We had said a big lean takes work off the lats; that is corrected.**
+  - **Squat:** at 85% of max, muscle use was the same in [14 men and 14 women](https://pubmed.ncbi.nlm.nih.gov/32032232/), except that men used the outer hamstring more on the way down (abstract). Hamstrings are not a target muscle in the squat, so the hot spots stay shared.
+
+# Tall and short people
+
+**Answer: technique does not change with height. Machine settings and plate height do.**
+
+Shortest tenth against tallest tenth of each sex, as a share of height:
+
+| Tall compared with short | Men (164 cm, 188 cm) | Women (152 cm, 174 cm) |
+|---|---|---|
+| Thigh | 2.6% longer | 1.3% longer |
+| Shin | 3.2% longer | 3.0% longer |
+| Torso, hip to shoulder | 1.0% shorter | 0.3% shorter |
+| Shoulder width | 5% narrower | 4% narrower |
+
+- People of the same sex differ far more than that: thigh share runs from about 8% below average to 9% above in men. **Height is a poor guide to build.**
+- The drawings are scaled to height, so a tall and a short figure would look almost the same. We do not add them.
+- **Build may matter less than coaches say.** In [11 men](https://pubmed.ncbi.nlm.nih.gov/28301442/) (abstract), thigh and torso proportions did not reliably predict squat lean. More ankle movement went with a more upright torso. Eleven people is too few to settle it, so the build note says "may".
+
+What does change is anything with a fixed size:
+
+| Fixed thing | Short | Tall | What to do |
+|---|---|---|---|
+| Deadlift bar on full plates, 22.5 cm up | 15% of height (152 cm) | 12% of height (188 cm) | Tall: the bar starts relatively lower. Raise it on blocks if your back rounds |
+| Seat height, floor to back of knee | 36 cm (women), 39 cm (men) | 42 cm (women), 47 cm (men) | Set the seat first, add a step if feet dangle |
+| Seat depth, back to knee crease | 45 cm (women), 47 cm (men) | 52 cm (women), 54 cm (men) | Move the back pad so knees line up with the machine's pivot |

@@ -1,8 +1,19 @@
-/* built from docs/research/pilot.json */
+/* built by tools/build_guide.py from docs/research */
 const GUIDE=[
  {
   "name": "Back Squat",
   "setup": "Bar on your upper back, not your neck. Feet about shoulder width. Safeties just below your lowest point.",
+  "safety": "Use rack safeties, only go as deep as you can control with a steady back and flat feet, and stop if anything hurts. Hold your breath only briefly, and breathe again each rep. If you are pregnant, have recently given birth, or have high blood pressure or a heart condition, check with your doctor first. If you leak urine or feel heaviness low in your pelvis, lighten the load, end your sets earlier, and see a pelvic floor physio. If you wear a belt, try lighter sets without it.",
+  "build": [
+   {
+    "text": "Long thighs for your height, or stiff ankles: you may lean forward more. That is fine if your back stays flat and the bar stays over mid-foot.",
+    "basis": "geometry; PubMed 28301442 (11 men: ankle movement mattered, proportions did not clearly)"
+   },
+   {
+    "text": "Knees drifting in: a slightly wider stance with toes turned out often helps.",
+    "basis": "coaching judgement"
+   }
+  ],
   "phases": [
    {
     "name": "Brace",
@@ -199,66 +210,71 @@ const GUIDE=[
     ]
    }
   ],
-  "safety": "Use rack safeties, only go as deep as you can control with a steady back and flat feet, and stop if anything hurts. Hold your breath only briefly, and breathe again each rep. If you are pregnant, have recently given birth, or have high blood pressure or a heart condition, check with your doctor first. If you leak urine or feel heaviness low in your pelvis, lighten the load, end your sets earlier, and see a pelvic floor physio. If you wear a belt, try lighter sets without it.",
-  "bestSecondView": "front: shows knees tracking over toes (or caving in), even weight shift, and stance width.",
   "sources": [
    {
     "id": "s1",
     "title": "Effects of squat training with different depths on lower limb muscle volumes",
     "author": "Kubo K et al.",
     "year": "2019",
-    "url": "https://link.springer.com/doi/10.1007/s00421-019-04181-y"
+    "url": "https://link.springer.com/doi/10.1007/s00421-019-04181-y",
+    "read": "search extract"
    },
    {
     "id": "s3",
     "title": "A Biomechanical Review of the Squat Exercise: Implications for Clinical Practice",
     "author": "Straub RK, Powers CM",
     "year": "2024",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/38576836/"
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38576836/",
+    "read": "search extract"
    },
    {
     "id": "s4",
     "title": "Bodyweight Squat (exercise library)",
     "author": "ACE",
-    "year": "",
-    "url": "https://www.acefitness.org/resources/everyone/exercise-library/135/bodyweight-squat/"
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/135/bodyweight-squat/",
+    "read": "search extract"
    },
    {
     "id": "s5",
     "title": "Squats Are Secretly an Adductor Exercise",
     "author": "Stronger by Science",
-    "year": "",
-    "url": "https://www.strongerbyscience.com/squats-adductors/"
+    "url": "https://www.strongerbyscience.com/squats-adductors/",
+    "read": "search extract"
    },
    {
     "id": "s6",
     "title": "The Sticking Point in the Squat: What Causes It and What To Do About It",
     "author": "Stronger by Science",
-    "year": "",
-    "url": "https://www.strongerbyscience.com/the-sticking-point-in-the-squat-what-causes-it-and-what-to-do-about-it/"
+    "url": "https://www.strongerbyscience.com/the-sticking-point-in-the-squat-what-causes-it-and-what-to-do-about-it/",
+    "read": "search extract"
    },
    {
     "id": "s7",
     "title": "How to Squat: The Definitive Guide",
     "author": "Stronger by Science",
-    "year": "",
-    "url": "https://www.strongerbyscience.com/how-to-squat/"
-   }
-  ],
-  "build": [
-   {
-    "text": "Long thighs for your height: expect to lean forward more. That is fine if your back stays flat and the bar stays over mid-foot.",
-    "basis": "geometry"
-   },
-   {
-    "text": "Knees drifting in: a slightly wider stance with toes turned out often helps.",
-    "basis": "coaching judgement"
+    "url": "https://www.strongerbyscience.com/how-to-squat/",
+    "read": "search extract"
    }
   ]
  },
  {
   "name": "Deadlift",
   "setup": "Bar over mid-foot, feet hip width, hands just outside your legs, back flat.",
+  "safety": "Start light, keep your back position steady and the bar close, and end the set when your form starts to slip. Hold your breath only briefly, and breathe again each rep. If you are pregnant, have recently given birth, or have high blood pressure or a heart condition, check with your doctor first. If you leak urine or feel heaviness low in your pelvis, lighten the load, end your sets earlier, and see a pelvic floor physio. If you wear a belt, try lighter sets without it.",
+  "build": [
+   {
+    "text": "Long torso or short arms: a sumo or trap bar deadlift may suit you better.",
+    "basis": "extract: new lifters with longer torsos may do slightly better with sumo; short arms and trap bar are coaching judgement"
+   },
+   {
+    "text": "Small plates put the bar lower. If you cannot reach it with a flat back, raise it on blocks or a rack, to about mid-shin or a little higher.",
+    "basis": "geometry"
+   },
+   {
+    "text": "If you leak when you lift, compare stances. In one survey of women powerlifters, more leaked with sumo than conventional.",
+    "basis": "PMC12976749, survey of 1,072 women; an association, not proof of cause"
+   }
+  ],
   "phases": [
    {
     "name": "Brace",
@@ -529,70 +545,67 @@ const GUIDE=[
     ]
    }
   ],
-  "safety": "Start light, keep your back position steady and the bar close, and end the set when your form starts to slip. Hold your breath only briefly, and breathe again each rep. If you are pregnant, have recently given birth, or have high blood pressure or a heart condition, check with your doctor first. If you leak urine or feel heaviness low in your pelvis, lighten the load, end your sets earlier, and see a pelvic floor physio. If you wear a belt, try lighter sets without it.",
-  "bestSecondView": "back: shows glutes, hamstrings, lower back and lats, plus even grip and hips rising level.",
   "sources": [
    {
     "id": "s1",
     "title": "Electromyographic activity in deadlift exercise and its variants. A systematic review",
     "author": "Martín-Fuentes I et al.",
     "year": "2020",
-    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7046193/"
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7046193/",
+    "read": "search extract"
    },
    {
     "id": "s4",
     "title": "Barbell Deadlift",
     "author": "ExRx.net",
-    "year": "",
-    "url": "https://exrx.net/WeightExercises/ErectorSpinae/BBDeadlift"
+    "url": "https://exrx.net/WeightExercises/ErectorSpinae/BBDeadlift",
+    "read": "search extract"
    },
    {
     "id": "s5",
     "title": "How to Deadlift: The Definitive Guide",
     "author": "Stronger by Science",
-    "year": "",
-    "url": "https://www.strongerbyscience.com/how-to-deadlift/"
+    "url": "https://www.strongerbyscience.com/how-to-deadlift/",
+    "read": "search extract"
    },
    {
     "id": "s6",
     "title": "The Importance of the Lats in the Deadlift",
     "author": "Stronger by Science",
-    "year": "",
-    "url": "https://www.strongerbyscience.com/lats-in-the-deadlift/"
+    "url": "https://www.strongerbyscience.com/lats-in-the-deadlift/",
+    "read": "search extract"
    },
    {
     "id": "s7",
     "title": "Deadlift Form (mastering the deadlift)",
     "author": "ACE",
-    "year": "",
-    "url": "https://www.acefitness.org/education-and-resources/lifestyle/blog/3584/mastering-the-deadlift/"
+    "url": "https://www.acefitness.org/education-and-resources/lifestyle/blog/3584/mastering-the-deadlift/",
+    "read": "search extract"
    },
    {
     "id": "s8",
     "title": "How To CORRECTLY Deadlift (ft. Ed Coan and Dr. Stuart McGill)",
     "author": "Squat University",
     "year": "2024",
-    "url": "https://squatuniversity.com/2024/10/30/how-to-correctly-deadlift-ft-ed-coan-dr-stuart-mcgill/"
-   }
-  ],
-  "build": [
-   {
-    "text": "Long torso or short arms: a sumo or trap bar deadlift may suit you better.",
-    "basis": "extract: new lifters with longer torsos may do slightly better with sumo; short arms and trap bar are coaching judgement"
-   },
-   {
-    "text": "Small plates put the bar lower. If you cannot reach it with a flat back, raise it on blocks or a rack, to about mid-shin or a little higher.",
-    "basis": "geometry"
-   },
-   {
-    "text": "If you leak when you lift, compare stances. In one survey of women powerlifters, more leaked with sumo than conventional.",
-    "basis": "PMC12976749, survey of 1,072 women; an association, not proof of cause"
+    "url": "https://squatuniversity.com/2024/10/30/how-to-correctly-deadlift-ft-ed-coan-dr-stuart-mcgill/",
+    "read": "search extract"
    }
   ]
  },
  {
   "name": "Lat Pulldown",
   "setup": "Thighs snug under the pads, overhand grip a bit wider than shoulders. Lean back slightly, then keep that lean.",
+  "safety": "Pull in front of your body, choose a weight you can lower under control, and stop if your shoulders hurt.",
+  "build": [
+   {
+    "text": "Set your grip from your own shoulder width, not the marks on the bar.",
+    "basis": "geometry"
+   },
+   {
+    "text": "Feet not flat on the floor: lower the seat or pad first if it adjusts, or put a step under your feet.",
+    "basis": "coaching judgement"
+   }
+  ],
   "phases": [
    {
     "name": "Reach",
@@ -735,21 +748,21 @@ const GUIDE=[
   ],
   "mistakes": [
    {
-    "wrong": "Swinging and leaning far back",
+    "wrong": "Swinging to move the weight",
     "fix": "Keep the same lean. Move your arms and shoulder blades, not your hips.",
-    "why": "Momentum and a big lean shift work off the lats.",
+    "why": "Swinging lets momentum do the work. A lean you hold still is fine: at 30 degrees lat activity did not change.",
     "sources": [
-     "s1",
+     "s4",
      "s7"
     ]
    },
    {
     "wrong": "Pulling behind the neck",
     "fix": "Pull to the front, to your upper chest.",
-    "why": "Harder shoulder position with no clear benefit.",
+    "why": "Harder shoulder position. In 14 men neither version won throughout: the front pull was better for the lats in one half of the rep, behind the neck in the other.",
     "sources": [
-     "s6",
-     "s7"
+     "s7",
+     "s9"
     ]
    },
    {
@@ -770,60 +783,5164 @@ const GUIDE=[
     ]
    }
   ],
-  "safety": "Pull in front of your body, choose a weight you can lower under control, and stop if your shoulders hurt.",
-  "bestSecondView": "back: shows lats, shoulder blades moving down and together, and left and right evenness.",
   "sources": [
    {
     "id": "s1",
     "title": "Seated Lat Pulldown (exercise library)",
     "author": "ACE",
-    "year": "",
-    "url": "https://www.acefitness.org/resources/everyone/exercise-library/158/seated-lat-pulldown/"
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/158/seated-lat-pulldown/",
+    "read": "search extract"
    },
    {
     "id": "s2",
     "title": "Effect of grip width on muscle activity in the lat pull-down (J Strength Cond Res)",
     "author": "Andersen V et al.",
     "year": "2014",
-    "url": "https://www.pubmed.gov/24662157/"
+    "url": "https://www.pubmed.gov/24662157/",
+    "read": "search extract"
+   },
+   {
+    "id": "s4",
+    "title": "Electromyographic Analysis of Back Muscle Activation During Lat Pulldown Exercise: Effects of Grip Variations and Forearm Orientation",
+    "author": "Buonsenso et al.",
+    "year": "2025",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12452428/",
+    "read": "search extract"
    },
    {
     "id": "s5",
     "title": "Voluntary increase in latissimus dorsi muscle activity during the lat pull-down following expert instruction",
     "author": "Snyder BJ, Leech JR",
     "year": "2009",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/19826307/"
-   },
-   {
-    "id": "s6",
-    "title": "Electromyographic analysis of three different types of lat pull-down",
-    "author": "Sperandei S et al.",
-    "year": "2009",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/19855327/"
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19826307/",
+    "read": "search extract"
    },
    {
     "id": "s7",
     "title": "The Biomechanics of the Lat Pulldown: Muscles, Grip and Form",
     "author": "NASM",
-    "year": "",
-    "url": "https://www.nasm.org/resource-center/blog/training/the-biomechanics-of-the-lat-pulldown-muscles-grip-and-form"
+    "url": "https://www.nasm.org/resource-center/blog/training/the-biomechanics-of-the-lat-pulldown-muscles-grip-and-form",
+    "read": "search extract"
    },
    {
     "id": "s8",
     "title": "Biomechanics of the lat pulldown",
     "author": "NASM",
-    "year": "",
-    "url": "https://blog.nasm.org/biomechanics-of-the-lat-pulldown"
+    "url": "https://blog.nasm.org/biomechanics-of-the-lat-pulldown",
+    "read": "search extract"
+   },
+   {
+    "id": "s9",
+    "title": "High-Density Electromyography Excitation in Front vs. Back Lat Pull-Down Prime Movers",
+    "author": "Padovan et al.",
+    "year": "2024",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38689585/",
+    "read": "abstract"
    }
-  ],
+  ]
+ },
+ {
+  "name": "Romanian Deadlift",
+  "setup": "Stand tall holding the bar, hands just outside legs, feet hip width. Soften your knees and keep that bend.",
+  "safety": "Start light, keep your back position steady and the bar close, and end the set when form slips. Hold your breath only briefly, and breathe again each rep. If you are pregnant, have recently given birth, or have high blood pressure or a heart condition, check with your doctor first. If you leak urine or feel heaviness low in your pelvis, lighten the load, end your sets earlier, and see a pelvic floor physio. If you wear a belt, try lighter sets without it.",
   "build": [
    {
-    "text": "Set your grip from your own shoulder width, not the marks on the bar.",
+    "text": "Flexible hamstrings reach mid-shin; stiffer ones stop near the knees. Depth is set by back position, not the floor.",
+    "basis": "coaching judgement"
+   },
+   {
+    "text": "Long arms bring the bar lower for the same hip bend. Do not chase a shin target.",
+    "basis": "geometry"
+   }
+  ],
+  "phases": [
+   {
+    "name": "Brace",
+    "do": "Stand tall, ribs down, shoulders set, bar on thighs.",
+    "feel": "Feet rooted, trunk tight.",
+    "breath": "in",
+    "muscles": {
+     "lowback": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 2,
+      "action": "holding"
+     },
+     "traps": {
+      "level": 1,
+      "action": "holding"
+     },
+     "upperback": {
+      "level": 1,
+      "action": "holding"
+     },
+     "glutes": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "nsca",
+     "acerdl"
+    ]
+   },
+   {
+    "name": "Hinge back",
+    "do": "Push hips back; slide the bar down your thighs.",
+    "feel": "Growing stretch behind your thighs.",
+    "breath": "hold",
+    "muscles": {
+     "hamstrings": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "glutes": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "adductors": {
+      "level": 1,
+      "action": "lengthening"
+     },
+     "lowback": {
+      "level": 2,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 2,
+      "action": "holding"
+     },
+     "lats": {
+      "level": 2,
+      "action": "holding"
+     },
+     "upperback": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "nsca",
+     "cor"
+    ]
+   },
+   {
+    "name": "Bottom",
+    "do": "Stop just below knees, or when your back would round.",
+    "feel": "Strong hamstring stretch, flat back.",
+    "breath": "hold",
+    "muscles": {
+     "hamstrings": {
+      "level": 3,
+      "action": "holding"
+     },
+     "glutes": {
+      "level": 2,
+      "action": "holding"
+     },
+     "adductors": {
+      "level": 1,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 2,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 2,
+      "action": "holding"
+     },
+     "lats": {
+      "level": 2,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "nsca",
+     "acerdl"
+    ]
+   },
+   {
+    "name": "Drive up",
+    "do": "Push hips forward to stand tall. No lean back.",
+    "feel": "Glutes squeeze, hamstrings pull.",
+    "breath": "out",
+    "muscles": {
+     "glutes": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "hamstrings": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "adductors": {
+      "level": 2,
+      "action": "shortening"
+     },
+     "lowback": {
+      "level": 2,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 2,
+      "action": "holding"
+     },
+     "lats": {
+      "level": 1,
+      "action": "holding"
+     },
+     "upperback": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "del",
+     "mca",
+     "cor"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Turning it into a squat",
+    "fix": "Keep the knee bend fixed and send hips back.",
+    "why": "Knee travel turns a hinge into a different lift.",
+    "sources": [
+     "nsca",
+     "acerdl"
+    ]
+   },
+   {
+    "wrong": "Rounding to reach lower",
+    "fix": "Stop where your back can stay the same shape.",
+    "why": "Depth comes from your hips, not your spine.",
+    "sources": [
+     "nsca",
+     "acerdl"
+    ]
+   },
+   {
+    "wrong": "Letting the bar drift forward",
+    "fix": "Keep the bar touching or nearly touching your legs.",
+    "why": "A far bar is harder on the lower back.",
+    "sources": [
+     "nsca"
+    ]
+   },
+   {
+    "wrong": "Forcing it to the floor",
+    "fix": "End below the knees or around mid-shin.",
+    "why": "The useful depth depends on your hamstring length.",
+    "sources": [
+     "nsca",
+     "acerdl"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "nsca",
+    "title": "Romanian Deadlift (RDL), Kinetic Select",
+    "author": "NSCA",
+    "year": "2019",
+    "url": "https://www.nsca.com/education/articles/kinetic-select/romanian-deadlift-rdl/",
+    "read": "extract"
+   },
+   {
+    "id": "acerdl",
+    "title": "ACE Do it Better series: the Romanian deadlift",
+    "author": "ACE",
+    "year": "2025",
+    "url": "https://www.acefitness.org/continuing-education/certified/may-2025/8865/the-ace-do-it-better-series-the-romanian-deadlift/",
+    "read": "extract"
+   },
+   {
+    "id": "cor",
+    "title": "EMG analysis of Romanian, step-Romanian and stiff-leg deadlift",
+    "author": "Coratella G et al.",
+    "year": "2022",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8835508/",
+    "read": "full"
+   },
+   {
+    "id": "del",
+    "title": "Back squat, Romanian deadlift and barbell hip thrust muscle activity",
+    "author": "Delgado J et al.",
+    "year": "2019",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31356511/",
+    "read": "abstract"
+   },
+   {
+    "id": "mca",
+    "title": "Muscle activation during various hamstring exercises",
+    "author": "McAllister MJ et al.",
+    "year": "2014",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24149748/",
+    "read": "abstract"
+   }
+  ]
+ },
+ {
+  "name": "Stiff-Leg Deadlift",
+  "setup": "Bar over mid-foot, on low blocks if you cannot reach the floor with a flat back. Feet hip width, knees nearly straight.",
+  "safety": "Start light, stop the bar where your back would round, and end the set when form slips. Hold your breath only briefly, and breathe again each rep. If you are pregnant, have recently given birth, or have high blood pressure or a heart condition, check with your doctor first. If you leak urine or feel heaviness low in your pelvis, lighten the load, end your sets earlier, and see a pelvic floor physio. If you wear a belt, try lighter sets without it.",
+  "build": [
+   {
+    "text": "Cannot reach the bar with a flat back: raise the bar on blocks or bend your knees a little more.",
+    "basis": "coaching judgement"
+   },
+   {
+    "text": "Very flexible, plates touching early: stand on a low step only if your back stays flat.",
+    "basis": "coaching judgement"
+   }
+  ],
+  "phases": [
+   {
+    "name": "Set up",
+    "do": "Hinge to the bar, flat back, hips high.",
+    "feel": "Hamstrings already tight.",
+    "breath": "in",
+    "muscles": {
+     "hamstrings": {
+      "level": 2,
+      "action": "holding"
+     },
+     "glutes": {
+      "level": 1,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 2,
+      "action": "holding"
+     },
+     "lats": {
+      "level": 2,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 2,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "upperback": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "exsl",
+     "cor"
+    ]
+   },
+   {
+    "name": "Stand up",
+    "do": "Drive hips forward, knees staying almost straight.",
+    "feel": "Hamstrings and glutes pulling.",
+    "breath": "hold",
+    "muscles": {
+     "glutes": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "hamstrings": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "adductors": {
+      "level": 2,
+      "action": "shortening"
+     },
+     "lowback": {
+      "level": 2,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 2,
+      "action": "holding"
+     },
+     "lats": {
+      "level": 1,
+      "action": "holding"
+     },
+     "upperback": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "cor",
+     "kaw"
+    ]
+   },
+   {
+    "name": "Stand tall",
+    "do": "Finish upright, glutes tight, no lean back.",
+    "feel": "Glutes squeeze, weight settled.",
+    "breath": "out",
+    "muscles": {
+     "glutes": {
+      "level": 2,
+      "action": "holding"
+     },
+     "hamstrings": {
+      "level": 1,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 2,
+      "action": "holding"
+     },
+     "traps": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "exsl"
+    ]
+   },
+   {
+    "name": "Lower",
+    "do": "Push hips back; lower the bar close to legs.",
+    "feel": "Deep stretch behind the thighs.",
+    "breath": "in",
+    "muscles": {
+     "hamstrings": {
+      "level": 3,
+      "action": "lengthening"
+     },
+     "glutes": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "adductors": {
+      "level": 1,
+      "action": "lengthening"
+     },
+     "lowback": {
+      "level": 2,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 2,
+      "action": "holding"
+     },
+     "lats": {
+      "level": 2,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "cor"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Bending the knees more each rep",
+    "fix": "Set a small bend and freeze it.",
+    "why": "It turns into a Romanian or regular deadlift.",
+    "sources": [
+     "cor",
+     "exsl"
+    ]
+   },
+   {
+    "wrong": "Rounding to touch the floor",
+    "fix": "Stop where your back would round, even above floor.",
+    "why": "Range comes from your hips, not your spine.",
+    "sources": [
+     "exsl",
+     "spine"
+    ]
+   },
+   {
+    "wrong": "Using your Romanian deadlift weight",
+    "fix": "Start lighter and build up.",
+    "why": "Straight knees are harder to control.",
+    "sources": [
+     "exsl"
+    ]
+   },
+   {
+    "wrong": "Bar swinging away from your legs",
+    "fix": "Keep arms straight and the bar close.",
+    "why": "A far bar is harder on the lower back.",
+    "sources": [
+     "exsl"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "exsl",
+    "title": "Barbell Straight-back Stiff-leg Deadlift",
+    "author": "ExRx.net",
+    "url": "https://exrx.net/WeightExercises/GluteusMaximus/BBStrBackStiffLegDeadlift",
+    "read": "extract"
+   },
+   {
+    "id": "cor",
+    "title": "EMG analysis of Romanian, step-Romanian and stiff-leg deadlift",
+    "author": "Coratella G et al.",
+    "year": "2022",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8835508/",
+    "read": "full"
+   },
+   {
+    "id": "kaw",
+    "title": "Hip joint position and hamstring EMG during stiff-leg deadlift",
+    "author": "Kawama R et al.",
+    "year": "2021",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32032234/",
+    "read": "abstract"
+   },
+   {
+    "id": "spine",
+    "title": "Spine alignment during the deadlift: men and women",
+    "author": "Gustafsson and colleagues",
+    "year": "2022",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9528690/",
+    "read": "full"
+   }
+  ]
+ },
+ {
+  "name": "Good Morning",
+  "setup": "Bar across your upper back, not neck, in a rack. Feet about shoulder width, knees soft. Set safeties.",
+  "safety": "Start light, set rack safeties, keep the bar on your upper back and stop before your back rounds. Hold your breath only briefly, and breathe again each rep. If you are pregnant, have recently given birth, or have high blood pressure or a heart condition, check with your doctor first. If you leak urine or feel heaviness low in your pelvis, lighten the load, end your sets earlier, and see a pelvic floor physio. If you wear a belt, try lighter sets without it.",
+  "build": [
+   {
+    "text": "Long torso puts the bar farther from your hips, so use less weight and judge depth by back shape.",
     "basis": "geometry"
    },
    {
-    "text": "Feet not flat on the floor: lower the seat or pad first if it adjusts, or put a step under your feet.",
+    "text": "Tight hamstrings: stop earlier and bend your knees a little more, then keep that bend.",
     "basis": "coaching judgement"
+   }
+  ],
+  "phases": [
+   {
+    "name": "Brace",
+    "do": "Squeeze bar into back, big breath, brace.",
+    "feel": "Tight from shoulders to feet.",
+    "breath": "in",
+    "muscles": {
+     "lowback": {
+      "level": 2,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 2,
+      "action": "holding"
+     },
+     "upperback": {
+      "level": 2,
+      "action": "holding"
+     },
+     "obliques": {
+      "level": 1,
+      "action": "holding"
+     },
+     "glutes": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "vig"
+    ]
+   },
+   {
+    "name": "Bow",
+    "do": "Push hips back; chest tips forward toward the floor.",
+    "feel": "Stretch behind thighs, back working.",
+    "breath": "hold",
+    "muscles": {
+     "hamstrings": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "glutes": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "adductors": {
+      "level": 1,
+      "action": "lengthening"
+     },
+     "lowback": {
+      "level": 3,
+      "action": "holding"
+     },
+     "upperback": {
+      "level": 2,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 2,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "vig",
+     "mca"
+    ]
+   },
+   {
+    "name": "Bottom",
+    "do": "Stop near flat torso, or when back would round.",
+    "feel": "Full hamstring stretch, spine steady.",
+    "breath": "hold",
+    "muscles": {
+     "hamstrings": {
+      "level": 3,
+      "action": "holding"
+     },
+     "glutes": {
+      "level": 2,
+      "action": "holding"
+     },
+     "adductors": {
+      "level": 1,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 3,
+      "action": "holding"
+     },
+     "upperback": {
+      "level": 2,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 2,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "nscagm",
+     "vig"
+    ]
+   },
+   {
+    "name": "Stand",
+    "do": "Drive hips forward and lift your chest together.",
+    "feel": "Glutes and hamstrings pull you upright.",
+    "breath": "out",
+    "muscles": {
+     "glutes": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "hamstrings": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "adductors": {
+      "level": 2,
+      "action": "shortening"
+     },
+     "lowback": {
+      "level": 3,
+      "action": "holding"
+     },
+     "upperback": {
+      "level": 2,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "vig",
+     "jae"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Rounding your back to get lower",
+    "fix": "Stop where your back can stay firm.",
+    "why": "The bar is far from your hips, loading the back.",
+    "sources": [
+     "nscagm",
+     "vig"
+    ]
+   },
+   {
+    "wrong": "Knees bending more as it gets heavy",
+    "fix": "Keep the knee bend the same; drop the weight.",
+    "why": "Knee bend grew with load and shortened the hamstrings.",
+    "sources": [
+     "vig"
+    ]
+   },
+   {
+    "wrong": "Squatting it",
+    "fix": "Send hips back, not down.",
+    "why": "It stops being a hinge.",
+    "sources": [
+     "nscagm",
+     "vig"
+    ]
+   },
+   {
+    "wrong": "Loading it like a squat",
+    "fix": "Start light and add slowly.",
+    "why": "It is a light, controlled assistance lift.",
+    "sources": [
+     "nscagm"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "vig",
+    "title": "Effects of load on good morning kinematics and EMG activity",
+    "author": "Vigotsky AD et al.",
+    "year": "2015",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4304869/",
+    "read": "full"
+   },
+   {
+    "id": "mca",
+    "title": "Muscle activation during various hamstring exercises",
+    "author": "McAllister MJ et al.",
+    "year": "2014",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24149748/",
+    "read": "abstract"
+   },
+   {
+    "id": "nscagm",
+    "title": "Exercise progressions following posterior chain muscle injury (good morning)",
+    "author": "NSCA",
+    "url": "https://www.nsca.com/education/articles/nsca-coach/exercise-progressions-for-resuming-strength-training-following-posterior-chain-muscle-injury/",
+    "read": "extract"
+   },
+   {
+    "id": "jae",
+    "title": "Female lower body muscle forces: squats, split squats and good mornings",
+    "author": "Jaeggi JS et al.",
+    "year": "2024",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11036218/",
+    "read": "extract"
+   }
+  ]
+ },
+ {
+  "name": "Rack Pull",
+  "setup": "Bar on rack pins or blocks around knee height. Feet hip width, hands just outside legs, shins near the bar.",
+  "safety": "Use solid pins or blocks, lower under control, and add weight slowly since this lift allows very heavy loads. Hold your breath only briefly, and breathe again each rep. If you are pregnant, have recently given birth, or have high blood pressure or a heart condition, check with your doctor first. If you leak urine or feel heaviness low in your pelvis, lighten the load, end your sets earlier, and see a pelvic floor physio. If you wear a belt, try lighter sets without it.",
+  "build": [
+   {
+    "text": "Set pin height by where the bar meets your leg, not by a hole number. Start just below the knee.",
+    "basis": "geometry"
+   },
+   {
+    "text": "Long arms or short torso change your start angle at the same pin height; adjust pins, not your back.",
+    "basis": "geometry"
+   }
+  ],
+  "phases": [
+   {
+    "name": "Set up",
+    "do": "Hinge to the bar, flat back, pull out slack.",
+    "feel": "Back and legs tense before moving.",
+    "breath": "in",
+    "muscles": {
+     "lowback": {
+      "level": 2,
+      "action": "holding"
+     },
+     "lats": {
+      "level": 2,
+      "action": "holding"
+     },
+     "upperback": {
+      "level": 2,
+      "action": "holding"
+     },
+     "traps": {
+      "level": 2,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 2,
+      "action": "holding"
+     },
+     "glutes": {
+      "level": 1,
+      "action": "holding"
+     },
+     "hamstrings": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "exrp",
+     "sbs"
+    ]
+   },
+   {
+    "name": "Pull",
+    "do": "Drive hips forward and stand, bar against thighs.",
+    "feel": "Glutes and whole back working.",
+    "breath": "hold",
+    "muscles": {
+     "glutes": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "hamstrings": {
+      "level": 2,
+      "action": "shortening"
+     },
+     "quads": {
+      "level": 1,
+      "action": "shortening"
+     },
+     "adductors": {
+      "level": 1,
+      "action": "shortening"
+     },
+     "lowback": {
+      "level": 2,
+      "action": "holding"
+     },
+     "upperback": {
+      "level": 2,
+      "action": "holding"
+     },
+     "traps": {
+      "level": 3,
+      "action": "holding"
+     },
+     "lats": {
+      "level": 2,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 3,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "exrp",
+     "sbs"
+    ]
+   },
+   {
+    "name": "Lock out",
+    "do": "Stand tall, hips through, no lean back.",
+    "feel": "Glutes tight, shoulders held.",
+    "breath": "out",
+    "muscles": {
+     "glutes": {
+      "level": 3,
+      "action": "holding"
+     },
+     "traps": {
+      "level": 3,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 3,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 2,
+      "action": "holding"
+     },
+     "upperback": {
+      "level": 2,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "exrp"
+    ]
+   },
+   {
+    "name": "Lower",
+    "do": "Hips back, set the bar quietly on pins.",
+    "feel": "Controlled stretch in hamstrings.",
+    "breath": "hold",
+    "muscles": {
+     "hamstrings": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "glutes": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "lowback": {
+      "level": 2,
+      "action": "holding"
+     },
+     "traps": {
+      "level": 2,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 2,
+      "action": "holding"
+     },
+     "lats": {
+      "level": 2,
+      "action": "holding"
+     },
+     "upperback": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "sbs",
+     "exrp"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Squatting under the bar",
+    "fix": "Set up like your deadlift at that height.",
+    "why": "It stops carrying over to your deadlift.",
+    "sources": [
+     "sbs"
+    ]
+   },
+   {
+    "wrong": "Leaning back at the top",
+    "fix": "Finish upright with glutes squeezed.",
+    "why": "Extra arching loads the lower back for nothing.",
+    "sources": [
+     "sbs"
+    ]
+   },
+   {
+    "wrong": "Heaving off the pins",
+    "fix": "Take up slack, then push smoothly.",
+    "why": "Yanking breaks your back position.",
+    "sources": [
+     "sbs",
+     "exrp"
+    ]
+   },
+   {
+    "wrong": "Piling on weight too fast",
+    "fix": "Add slowly, even though you can lift more.",
+    "why": "Partial pulls allow much heavier loads.",
+    "sources": [
+     "gil"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "exrp",
+    "title": "Barbell Rack Pull",
+    "author": "ExRx.net",
+    "url": "https://exrx.net/WeightExercises/GluteusMaximus/BBRackPull",
+    "read": "extract"
+   },
+   {
+    "id": "sbs",
+    "title": "How to Deadlift: The Definitive Guide",
+    "author": "Stronger by Science",
+    "url": "https://www.strongerbyscience.com/how-to-deadlift/",
+    "read": "extract"
+   },
+   {
+    "id": "gil",
+    "title": "Partial and full range of motion deadlift 1RM",
+    "author": "Gillingham B et al.",
+    "year": "2023",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36730557/",
+    "read": "abstract"
+   }
+  ]
+ },
+ {
+  "name": "Sumo Deadlift",
+  "setup": "Wide stance, toes turned out, shins vertical at the bar. Arms straight down inside your legs, bar over mid-foot.",
+  "safety": "Start light, keep knees tracking your toes and the bar close, and stop if your hips or groin hurt. Hold your breath only briefly, and breathe again each rep. If you are pregnant, have recently given birth, or have high blood pressure or a heart condition, check with your doctor first. If you leak urine or feel heaviness low in your pelvis, lighten the load, end your sets earlier, and see a pelvic floor physio. If you wear a belt, try lighter sets without it.",
+  "build": [
+   {
+    "text": "Choose stance and toe angle by hip comfort; hip shape differs and may suit conventional better.",
+    "basis": "coaching judgement"
+   },
+   {
+    "text": "Short arms or long torso often suit sumo, but test both styles; body shape predicts little.",
+    "basis": "study"
+   }
+  ],
+  "phases": [
+   {
+    "name": "Set up",
+    "do": "Knees out over toes, chest up, pull out slack.",
+    "feel": "Inner thighs and glutes loaded.",
+    "breath": "in",
+    "muscles": {
+     "quads": {
+      "level": 2,
+      "action": "holding"
+     },
+     "glutes": {
+      "level": 2,
+      "action": "holding"
+     },
+     "adductors": {
+      "level": 2,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 2,
+      "action": "holding"
+     },
+     "lats": {
+      "level": 2,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 2,
+      "action": "holding"
+     },
+     "upperback": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "sbs",
+     "esc"
+    ]
+   },
+   {
+    "name": "Off floor",
+    "do": "Push the floor apart and drive up.",
+    "feel": "Quads and hips pushing hard.",
+    "breath": "hold",
+    "muscles": {
+     "quads": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "glutes": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "adductors": {
+      "level": 2,
+      "action": "shortening"
+     },
+     "hamstrings": {
+      "level": 2,
+      "action": "shortening"
+     },
+     "lowback": {
+      "level": 2,
+      "action": "holding"
+     },
+     "lats": {
+      "level": 2,
+      "action": "holding"
+     },
+     "traps": {
+      "level": 2,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 3,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "esc",
+     "han"
+    ]
+   },
+   {
+    "name": "Lock out",
+    "do": "Bring hips through and stand tall.",
+    "feel": "Glutes finish, no leaning back.",
+    "breath": "out",
+    "muscles": {
+     "glutes": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "hamstrings": {
+      "level": 2,
+      "action": "shortening"
+     },
+     "adductors": {
+      "level": 2,
+      "action": "shortening"
+     },
+     "quads": {
+      "level": 2,
+      "action": "shortening"
+     },
+     "lowback": {
+      "level": 2,
+      "action": "holding"
+     },
+     "traps": {
+      "level": 2,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 3,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "gun",
+     "sbs"
+    ]
+   },
+   {
+    "name": "Lower",
+    "do": "Hips back, then bend knees, bar close.",
+    "feel": "Controlled stretch, back steady.",
+    "breath": "in",
+    "muscles": {
+     "quads": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "glutes": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "hamstrings": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "adductors": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "lowback": {
+      "level": 2,
+      "action": "holding"
+     },
+     "lats": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 2,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "esc"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Knees caving in",
+    "fix": "Push knees out in line with toes.",
+    "why": "Keeps the hips close to the bar and tracking steady.",
+    "sources": [
+     "sbs",
+     "han"
+    ]
+   },
+   {
+    "wrong": "Hips shooting up first",
+    "fix": "Push with legs; chest and hips rise together.",
+    "why": "Otherwise the back takes over.",
+    "sources": [
+     "sbs"
+    ]
+   },
+   {
+    "wrong": "Stance as wide as possible",
+    "fix": "Start where shins look vertical from front and side.",
+    "why": "Very wide can cost strength and comfort.",
+    "sources": [
+     "sbs"
+    ]
+   },
+   {
+    "wrong": "Jerking the bar off the floor",
+    "fix": "Tighten against the bar, then push.",
+    "why": "Sumo starts slowly; yanking loses position.",
+    "sources": [
+     "sbs"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "sbs",
+    "title": "How to Deadlift: The Definitive Guide",
+    "author": "Stronger by Science",
+    "url": "https://www.strongerbyscience.com/how-to-deadlift/",
+    "read": "extract"
+   },
+   {
+    "id": "esc",
+    "title": "3D biomechanical analysis of sumo and conventional deadlifts",
+    "author": "Escamilla RF et al.",
+    "year": "2000",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10912892/",
+    "read": "abstract"
+   },
+   {
+    "id": "han",
+    "title": "Biomechanical analysis of conventional and sumo deadlift",
+    "author": "Hanen NC et al.",
+    "year": "2025",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12148905/",
+    "read": "full"
+   },
+   {
+    "id": "gun",
+    "title": "Conventional, sumo and hex-bar deadlifts in trained women",
+    "author": "Gundersen AH et al.",
+    "year": "2025",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39705135/",
+    "read": "abstract"
+   }
+  ]
+ },
+ {
+  "name": "Cable Pull-Through",
+  "setup": "Low pulley behind you, rope between your legs. Step forward until tight, feet just wider than hips.",
+  "safety": "Step far enough to keep tension without being pulled off balance, keep your back steady and stop if it hurts.",
+  "build": [
+   {
+    "text": "Long legs: stand a step farther from the stack so the rope and weight clear you.",
+    "basis": "geometry"
+   },
+   {
+    "text": "Balance feels hard: widen your stance or step closer and use less weight.",
+    "basis": "coaching judgement"
+   }
+  ],
+  "phases": [
+   {
+    "name": "Stand tall",
+    "do": "Arms long, rope by your groin, ribs down.",
+    "feel": "Glutes on, balanced.",
+    "breath": "in",
+    "muscles": {
+     "glutes": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "dic",
+     "acerdl"
+    ]
+   },
+   {
+    "name": "Hinge back",
+    "do": "Push hips back; let rope travel behind you.",
+    "feel": "Stretch in glutes and hamstrings.",
+    "breath": "in",
+    "muscles": {
+     "glutes": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "hamstrings": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "adductors": {
+      "level": 1,
+      "action": "lengthening"
+     },
+     "lowback": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "acerdl",
+     "acekb"
+    ]
+   },
+   {
+    "name": "Drive",
+    "do": "Snap hips forward, arms staying long.",
+    "feel": "Glutes squeeze to stand.",
+    "breath": "out",
+    "muscles": {
+     "glutes": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "hamstrings": {
+      "level": 2,
+      "action": "shortening"
+     },
+     "adductors": {
+      "level": 1,
+      "action": "shortening"
+     },
+     "lowback": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "dic"
+    ]
+   },
+   {
+    "name": "Squeeze",
+    "do": "Stand tall and squeeze. Do not lean back.",
+    "feel": "Hard glute squeeze, steady spine.",
+    "breath": "hold",
+    "muscles": {
+     "glutes": {
+      "level": 3,
+      "action": "holding"
+     },
+     "hamstrings": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 2,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "sbs"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Squatting the weight",
+    "fix": "Send hips back, knees only slightly bent.",
+    "why": "The exercise is a hip hinge.",
+    "sources": [
+     "acekb",
+     "acerdl"
+    ]
+   },
+   {
+    "wrong": "Pulling with your arms",
+    "fix": "Treat arms as straps; move from hips.",
+    "why": "Hips should do the work.",
+    "sources": [
+     "acekb"
+    ]
+   },
+   {
+    "wrong": "Leaning back at the top",
+    "fix": "Finish upright with ribs down.",
+    "why": "Extra arch is not more glute work.",
+    "sources": [
+     "sbs"
+    ]
+   },
+   {
+    "wrong": "Rounding to reach far back",
+    "fix": "Stop the hinge when your back would bend.",
+    "why": "Range comes from hips.",
+    "sources": [
+     "acerdl"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "dic",
+    "title": "Muscle recruitment across three straight-legged hinge exercises",
+    "author": "Dicus JR et al.",
+    "year": "2023",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37113509/",
+    "read": "abstract"
+   },
+   {
+    "id": "acerdl",
+    "title": "ACE Do it Better series: the Romanian deadlift",
+    "author": "ACE",
+    "year": "2025",
+    "url": "https://www.acefitness.org/continuing-education/certified/may-2025/8865/the-ace-do-it-better-series-the-romanian-deadlift/",
+    "read": "extract"
+   },
+   {
+    "id": "acekb",
+    "title": "ACE Do it Better series: the two-handed kettlebell swing",
+    "author": "ACE",
+    "year": "2025",
+    "url": "https://www.acefitness.org/continuing-education/certified/january-2025/8788/the-ace-do-it-better-series-the-two-handed-kettlebell-swing/",
+    "read": "extract"
+   },
+   {
+    "id": "sbs",
+    "title": "How to Deadlift: The Definitive Guide",
+    "author": "Stronger by Science",
+    "url": "https://www.strongerbyscience.com/how-to-deadlift/",
+    "read": "extract"
+   }
+  ]
+ },
+ {
+  "name": "Kettlebell Swing",
+  "setup": "Bell a short step ahead, feet about shoulder width. Hinge, hold the handle, tip the bell toward you.",
+  "safety": "Learn the hip hinge first, clear the space around you, keep a firm grip and stop if your back hurts. Check with a doctor first if pregnant or recently postnatal.",
+  "build": [
+   {
+    "text": "Long arms or legs: let the bell pass above knee height, high between thighs.",
+    "basis": "geometry"
+   },
+   {
+    "text": "Short or light lifters: choose the bell by clean hinge form, not a standard weight.",
+    "basis": "coaching judgement"
+   }
+  ],
+  "phases": [
+   {
+    "name": "Hike",
+    "do": "Pull bell back high between your thighs.",
+    "feel": "Hamstrings load, back flat.",
+    "breath": "in",
+    "muscles": {
+     "hamstrings": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "glutes": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "lats": {
+      "level": 2,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 2,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 2,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "acekb",
+     "mcg"
+    ]
+   },
+   {
+    "name": "Hip snap",
+    "do": "Stand up fast; let the hips throw the bell.",
+    "feel": "Sharp glute squeeze.",
+    "breath": "out",
+    "muscles": {
+     "glutes": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "hamstrings": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "quads": {
+      "level": 1,
+      "action": "shortening"
+     },
+     "lowback": {
+      "level": 2,
+      "action": "shortening"
+     },
+     "forearms": {
+      "level": 2,
+      "action": "holding"
+     },
+     "lats": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 2,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "mcg",
+     "delm"
+    ]
+   },
+   {
+    "name": "Float",
+    "do": "Stand tall as bell rises to chest height.",
+    "feel": "Body like a plank, arms loose.",
+    "breath": "hold",
+    "muscles": {
+     "glutes": {
+      "level": 2,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 3,
+      "action": "holding"
+     },
+     "obliques": {
+      "level": 1,
+      "action": "holding"
+     },
+     "quads": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 2,
+      "action": "holding"
+     },
+     "frontdelts": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "mcg",
+     "acekb"
+    ]
+   },
+   {
+    "name": "Fall",
+    "do": "Wait, then hinge as arms reach your ribs.",
+    "feel": "Catch the weight with your hips.",
+    "breath": "in",
+    "muscles": {
+     "hamstrings": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "glutes": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "lowback": {
+      "level": 2,
+      "action": "holding"
+     },
+     "lats": {
+      "level": 2,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 2,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "acekb"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Squatting instead of hinging",
+    "fix": "Hips go back; shins stay nearly upright.",
+    "why": "The hinge swing showed more hamstring activity.",
+    "sources": [
+     "acekb",
+     "delm"
+    ]
+   },
+   {
+    "wrong": "Lifting with your arms",
+    "fix": "Let the hips drive; arms just guide.",
+    "why": "The power should come from your hips.",
+    "sources": [
+     "acekb"
+    ]
+   },
+   {
+    "wrong": "Leaning back at the top",
+    "fix": "Finish upright, abs tight.",
+    "why": "Leaning past vertical loads the lower back.",
+    "sources": [
+     "acekb"
+    ]
+   },
+   {
+    "wrong": "Rounding at the bottom",
+    "fix": "Keep a long flat back; use a lighter bell.",
+    "why": "Swings put real load through the lower back.",
+    "sources": [
+     "mcg",
+     "acekb"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "acekb",
+    "title": "ACE Do it Better series: the two-handed kettlebell swing",
+    "author": "ACE",
+    "year": "2025",
+    "url": "https://www.acefitness.org/continuing-education/certified/january-2025/8788/the-ace-do-it-better-series-the-two-handed-kettlebell-swing/",
+    "read": "extract"
+   },
+   {
+    "id": "mcg",
+    "title": "Kettlebell swing, snatch and carry: muscle activation and low back loads",
+    "author": "McGill SM, Marshall LW",
+    "year": "2012",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21997449/",
+    "read": "abstract"
+   },
+   {
+    "id": "delm",
+    "title": "Hamstring activity during three kettlebell swing styles",
+    "author": "Del Monte MJ et al.",
+    "year": "2020",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28930870/",
+    "read": "abstract"
+   }
+  ]
+ },
+ {
+  "name": "Hip Thrust",
+  "setup": "Upper back on a fixed bench edge, padded bar over your hips, feet shoulder width, knees bent.",
+  "safety": "Fix the bench so it cannot slide, pad the bar and roll it on carefully. From the second trimester keep lying-back work short. Hold your breath only briefly, and breathe again each rep. If you are pregnant, have recently given birth, or have high blood pressure or a heart condition, check with your doctor first. If you leak urine or feel heaviness low in your pelvis, lighten the load, end your sets earlier, and see a pelvic floor physio. If you wear a belt, try lighter sets without it.",
+  "build": [
+   {
+    "text": "Shorter lifters may need a lower bench; taller lifters a higher one. About 40 to 46 cm suits many.",
+    "basis": "coaching judgement"
+   },
+   {
+    "text": "Long thighs: move feet until shins are upright at the top, rather than copying someone.",
+    "basis": "geometry"
+   }
+  ],
+  "phases": [
+   {
+    "name": "Bottom",
+    "do": "Hips low, chin slightly down, ribs down.",
+    "feel": "Glutes stretched, feet planted.",
+    "breath": "in",
+    "muscles": {
+     "glutes": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "hamstrings": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "quads": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "exht",
+     "plo"
+    ]
+   },
+   {
+    "name": "Drive",
+    "do": "Push through your feet and raise your hips.",
+    "feel": "Glutes doing the lifting.",
+    "breath": "hold",
+    "muscles": {
+     "glutes": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "hamstrings": {
+      "level": 2,
+      "action": "shortening"
+     },
+     "quads": {
+      "level": 2,
+      "action": "shortening"
+     },
+     "adductors": {
+      "level": 1,
+      "action": "shortening"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "con",
+     "del",
+     "plo"
+    ]
+   },
+   {
+    "name": "Lockout",
+    "do": "Level torso, shins upright, squeeze hard.",
+    "feel": "Strong squeeze, low back quiet.",
+    "breath": "out",
+    "muscles": {
+     "glutes": {
+      "level": 3,
+      "action": "holding"
+     },
+     "hamstrings": {
+      "level": 2,
+      "action": "holding"
+     },
+     "quads": {
+      "level": 2,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 2,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "plo",
+     "exht"
+    ]
+   },
+   {
+    "name": "Lower",
+    "do": "Lower hips slowly, ribs still down.",
+    "feel": "Glutes lengthening under control.",
+    "breath": "in",
+    "muscles": {
+     "glutes": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "hamstrings": {
+      "level": 1,
+      "action": "holding"
+     },
+     "quads": {
+      "level": 1,
+      "action": "lengthening"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "plo"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Arching your lower back at the top",
+    "fix": "Stop at level; keep ribs down.",
+    "why": "The height should come from your hips.",
+    "sources": [
+     "exht"
+    ]
+   },
+   {
+    "wrong": "Feet too far or too close",
+    "fix": "Set feet so shins are upright at the top.",
+    "why": "It is the position used in training research.",
+    "sources": [
+     "plo"
+    ]
+   },
+   {
+    "wrong": "Stopping short",
+    "fix": "Reach thighs and torso in one line.",
+    "why": "The top is where the lift is aimed.",
+    "sources": [
+     "plo",
+     "acebht"
+    ]
+   },
+   {
+    "wrong": "Sliding bench or rolling bar",
+    "fix": "Brace the bench; hold and pad the bar.",
+    "why": "A moving setup spoils control.",
+    "sources": [
+     "exht"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "exht",
+    "title": "Barbell Hip Thrust",
+    "author": "ExRx.net",
+    "url": "https://exrx.net/WeightExercises/GluteusMaximus/BBHipThrust",
+    "read": "extract"
+   },
+   {
+    "id": "plo",
+    "title": "Hip thrust and back squat training elicit similar gluteus hypertrophy",
+    "author": "Plotkin DL et al.",
+    "year": "2023",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10349977/",
+    "read": "full"
+   },
+   {
+    "id": "con",
+    "title": "Gluteus maximus, biceps femoris and vastus lateralis EMG: squat vs hip thrust",
+    "author": "Contreras B et al.",
+    "year": "2015",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26214739/",
+    "read": "abstract"
+   },
+   {
+    "id": "del",
+    "title": "Back squat, Romanian deadlift and barbell hip thrust muscle activity",
+    "author": "Delgado J et al.",
+    "year": "2019",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31356511/",
+    "read": "abstract"
+   },
+   {
+    "id": "acebht",
+    "title": "8 Butt-toning Moves (bench hip thruster)",
+    "author": "ACE",
+    "url": "https://www.acefitness.org/resources/pros/expert-articles/6355/8-butt-toning-moves/",
+    "read": "extract"
+   }
+  ]
+ },
+ {
+  "name": "Glute Bridge",
+  "setup": "Lie on your back, knees bent, feet flat and hip width. Optional bar or weight over hips.",
+  "safety": "Stop if your back hurts. In pregnancy check with your doctor first; from the second trimester keep lying-on-back exercise short. Pad any weight on your hips.",
+  "build": [
+   {
+    "text": "Long thighs or short shins: find the heel spot where your glutes, not hamstrings, work.",
+    "basis": "coaching judgement"
+   }
+  ],
+  "phases": [
+   {
+    "name": "Start",
+    "do": "Brace gently, flatten ribs toward hips.",
+    "feel": "Feet heavy, abs on.",
+    "breath": "in",
+    "muscles": {
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "glutes": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "aceb"
+    ]
+   },
+   {
+    "name": "Lift",
+    "do": "Press through feet and raise your hips.",
+    "feel": "Glutes squeezing, not lower back.",
+    "breath": "out",
+    "muscles": {
+     "glutes": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "hamstrings": {
+      "level": 2,
+      "action": "shortening"
+     },
+     "adductors": {
+      "level": 1,
+      "action": "shortening"
+     },
+     "lowback": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "kha",
+     "ho"
+    ]
+   },
+   {
+    "name": "Top",
+    "do": "Body in one line, squeeze and hold.",
+    "feel": "Tight glutes.",
+    "breath": "steady",
+    "muscles": {
+     "glutes": {
+      "level": 3,
+      "action": "holding"
+     },
+     "hamstrings": {
+      "level": 2,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 2,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "ho",
+     "aceb"
+    ]
+   },
+   {
+    "name": "Lower",
+    "do": "Lower slowly until hips nearly touch.",
+    "feel": "Glutes easing down under control.",
+    "breath": "in",
+    "muscles": {
+     "glutes": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "hamstrings": {
+      "level": 1,
+      "action": "lengthening"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "aceb"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Pushing hips too high",
+    "fix": "Stop when knees, hips, shoulders line up.",
+    "why": "Going higher arches the lower back.",
+    "sources": [
+     "aceb"
+    ]
+   },
+   {
+    "wrong": "Feet far from your hips",
+    "fix": "Walk heels closer, knees bent 90 degrees or more.",
+    "why": "Far feet shift work to hamstrings and back.",
+    "sources": [
+     "ho"
+    ]
+   },
+   {
+    "wrong": "Ribs flaring",
+    "fix": "Keep ribs down and abs braced.",
+    "why": "Keeps the movement at your hips.",
+    "sources": [
+     "aceb"
+    ]
+   },
+   {
+    "wrong": "Rushing the reps",
+    "fix": "Pause briefly at the top.",
+    "why": "Control shows whether your glutes are lifting.",
+    "sources": [
+     "aceb"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "aceb",
+    "title": "How To Do a Glute Bridge (exercise library)",
+    "author": "ACE",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/49/glute-bridge/",
+    "read": "extract"
+   },
+   {
+    "id": "kha",
+    "title": "EMG of trunk and thigh muscles in ACL rehabilitation exercises",
+    "author": "Khaiyat OA, Norris J",
+    "year": "2018",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29706723/",
+    "read": "abstract"
+   },
+   {
+    "id": "ho",
+    "title": "Knee flexion angle in supine bridge and trunk/pelvic muscle activity",
+    "author": "Ho IMK et al.",
+    "year": "2020",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32567954/",
+    "read": "abstract"
+   }
+  ]
+ },
+ {
+  "name": "Cable Kickback",
+  "setup": "Ankle cuff on a low pulley, face the stack, hold the frame, lean forward slightly, weight on standing leg.",
+  "safety": "Hold the frame for balance, check the cuff is secure, keep your back still and stop if hips or back hurt.",
+  "build": [
+   {
+    "text": "Long legs: raise the start by standing farther back or use a box if the stack touches early.",
+    "basis": "coaching judgement"
+   },
+   {
+    "text": "Balance limits you: use two hands on the frame and less weight.",
+    "basis": "coaching judgement"
+   }
+  ],
+  "phases": [
+   {
+    "name": "Start",
+    "do": "Working knee slightly forward, hips square, abs braced.",
+    "feel": "Standing hip steady.",
+    "breath": "in",
+    "muscles": {
+     "glutes": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abductors": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "exk"
+    ]
+   },
+   {
+    "name": "Kick back",
+    "do": "Push the leg back and slightly straighten knee.",
+    "feel": "Working glute squeezes.",
+    "breath": "out",
+    "muscles": {
+     "glutes": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "hamstrings": {
+      "level": 2,
+      "action": "shortening"
+     },
+     "lowback": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 2,
+      "action": "holding"
+     },
+     "obliques": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abductors": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "att",
+     "exk"
+    ]
+   },
+   {
+    "name": "Squeeze",
+    "do": "Hold where hips stay square, back unarched.",
+    "feel": "Glute tight, back quiet.",
+    "breath": "hold",
+    "muscles": {
+     "glutes": {
+      "level": 3,
+      "action": "holding"
+     },
+     "hamstrings": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 2,
+      "action": "holding"
+     },
+     "obliques": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abductors": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "lew"
+    ]
+   },
+   {
+    "name": "Return",
+    "do": "Bring the leg forward slowly, body still.",
+    "feel": "Controlled stretch in the glute.",
+    "breath": "in",
+    "muscles": {
+     "glutes": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "hamstrings": {
+      "level": 1,
+      "action": "lengthening"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abductors": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "exk"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Arching your back to kick higher",
+    "fix": "Stop the leg where your pelvis stays still.",
+    "why": "Extra height comes from your back, not glutes.",
+    "sources": [
+     "lew",
+     "exk"
+    ]
+   },
+   {
+    "wrong": "Turning hips open",
+    "fix": "Keep both hips facing the stack.",
+    "why": "Keeps the work at the hip, not the trunk.",
+    "sources": [
+     "lew"
+    ]
+   },
+   {
+    "wrong": "Swinging the weight",
+    "fix": "Use less weight and move smoothly.",
+    "why": "Momentum does the work for you.",
+    "sources": [
+     "exk"
+    ]
+   },
+   {
+    "wrong": "Leading with your foot and hamstrings",
+    "fix": "Think: squeeze the glute to move the thigh.",
+    "why": "Cues raised glute activity in prone extension.",
+    "sources": [
+     "lew"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "exk",
+    "title": "Cable Glute Kickback",
+    "author": "ExRx.net",
+    "url": "https://exrx.net/WeightExercises/GluteusMaximus/CBGluteKickback",
+    "read": "extract"
+   },
+   {
+    "id": "att",
+    "title": "Regional gluteal hypertrophy: hip extension vs hip abduction training",
+    "author": "Attarieh P et al.",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42842490/",
+    "read": "abstract"
+   },
+   {
+    "id": "lew",
+    "title": "Muscle activation and movement during prone hip extension in women",
+    "author": "Lewis CL, Sahrmann SA",
+    "year": "2009",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19478835/",
+    "read": "abstract"
+   }
+  ]
+ },
+ {
+  "name": "Hip Abduction Machine",
+  "setup": "Sit back against the pad, pads outside your knees, feet on rests. Start with legs together.",
+  "safety": "Adjust pads before loading, use a comfortable range and stop if you feel hip or groin pain.",
+  "build": [
+   {
+    "text": "Short legs or small frame: seat and start pads as close in as comfort allows.",
+    "basis": "coaching judgement"
+   },
+   {
+    "text": "Larger body: get in with pads apart, then bring them in once seated.",
+    "basis": "coaching judgement"
+   }
+  ],
+  "phases": [
+   {
+    "name": "Start",
+    "do": "Sit tall or slightly forward, hold handles.",
+    "feel": "Settled, hips heavy.",
+    "breath": "in",
+    "muscles": {
+     "abductors": {
+      "level": 1,
+      "action": "holding"
+     },
+     "glutes": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "exab"
+    ]
+   },
+   {
+    "name": "Press out",
+    "do": "Push knees apart evenly and smoothly.",
+    "feel": "Side of the hips working.",
+    "breath": "out",
+    "muscles": {
+     "abductors": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "glutes": {
+      "level": 2,
+      "action": "shortening"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "paz"
+    ]
+   },
+   {
+    "name": "Hold",
+    "do": "Pause wide without rocking your pelvis.",
+    "feel": "Burn at upper, outer hips.",
+    "breath": "hold",
+    "muscles": {
+     "abductors": {
+      "level": 3,
+      "action": "holding"
+     },
+     "glutes": {
+      "level": 2,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "paz",
+     "bra"
+    ]
+   },
+   {
+    "name": "Return",
+    "do": "Let knees come in slowly. Do not clank.",
+    "feel": "Hips resist on the way.",
+    "breath": "in",
+    "muscles": {
+     "abductors": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "glutes": {
+      "level": 1,
+      "action": "lengthening"
+     }
+    },
+    "sources": [
+     "paz"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Bouncing the plates",
+    "fix": "Slow down and stop just before they touch.",
+    "why": "Keeps tension and control.",
+    "sources": [
+     "exab"
+    ]
+   },
+   {
+    "wrong": "Using momentum or rocking",
+    "fix": "Keep your torso still; lower the weight.",
+    "why": "Rocking moves your body, not your hips.",
+    "sources": [
+     "exab"
+    ]
+   },
+   {
+    "wrong": "Forcing a very wide start",
+    "fix": "Set the start where hips feel comfortable.",
+    "why": "Range is personal; pinching is a warning.",
+    "sources": [
+     "exqa"
+    ]
+   },
+   {
+    "wrong": "Only tiny pulses",
+    "fix": "Use your full comfortable range.",
+    "why": "Full reps are what the studies tested.",
+    "sources": [
+     "paz"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "exab",
+    "title": "Lever Seated Hip Abduction",
+    "author": "ExRx.net",
+    "url": "https://exrx.net/WeightExercises/HipAbductor/LVSeatedHipAbduction",
+    "read": "extract"
+   },
+   {
+    "id": "paz",
+    "title": "Hip abduction machine vs free exercises for gluteus medius",
+    "author": "de Almeida Paz I et al.",
+    "year": "2022",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35500965/",
+    "read": "abstract"
+   },
+   {
+    "id": "bra",
+    "title": "Hip exercises: elastic resistance vs machines",
+    "author": "Brandt M et al.",
+    "year": "2013",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3867074/",
+    "read": "abstract"
+   },
+   {
+    "id": "exqa",
+    "title": "Hip Abductor and Hip Adductor Exercises (Q&A)",
+    "author": "ExRx.net",
+    "url": "https://exrx.net/Questions/HipAbductorAdductor",
+    "read": "extract"
+   }
+  ]
+ },
+ {
+  "name": "Back Extension",
+  "setup": "On a 45 degree bench, pad just below hip bones, ankles locked, arms crossed on chest.",
+  "safety": "Use a locked, stable bench and start with bodyweight. Stop if your back hurts. Skip it in pregnancy from the second trimester (face down), and check with your doctor earlier.",
+  "build": [
+   {
+    "text": "Pad height must suit your body: top edge just under the hip bones, so hips can bend.",
+    "basis": "geometry"
+   },
+   {
+    "text": "Long torso makes the same move harder; start with arms crossed, no weight.",
+    "basis": "geometry"
+   }
+  ],
+  "phases": [
+   {
+    "name": "Top",
+    "do": "Hold your body in one straight line.",
+    "feel": "Glutes, hamstrings, back gently on.",
+    "breath": "in",
+    "muscles": {
+     "glutes": {
+      "level": 2,
+      "action": "holding"
+     },
+     "hamstrings": {
+      "level": 2,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 2,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "exbx"
+    ]
+   },
+   {
+    "name": "Lower",
+    "do": "Hinge at hips, back long, until stretched.",
+    "feel": "Hamstrings stretch.",
+    "breath": "in",
+    "muscles": {
+     "hamstrings": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "glutes": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "lowback": {
+      "level": 2,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "acebx",
+     "exbx"
+    ]
+   },
+   {
+    "name": "Raise",
+    "do": "Drive hips into pad and lift your chest.",
+    "feel": "Back of hips pulling you up.",
+    "breath": "out",
+    "muscles": {
+     "hamstrings": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "glutes": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "lowback": {
+      "level": 2,
+      "action": "holding"
+     },
+     "upperback": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "and"
+    ]
+   },
+   {
+    "name": "Finish",
+    "do": "Stop level with your legs. Squeeze glutes.",
+    "feel": "Tight glutes, no big arch.",
+    "breath": "hold",
+    "muscles": {
+     "glutes": {
+      "level": 3,
+      "action": "holding"
+     },
+     "hamstrings": {
+      "level": 2,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 2,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "and",
+     "exbx"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Arching past a straight line",
+    "fix": "Stop when body and legs line up.",
+    "why": "The extra arch is unnecessary load on the back.",
+    "sources": [
+     "exbx",
+     "acebx"
+    ]
+   },
+   {
+    "wrong": "Pad too high on your belly",
+    "fix": "Set it just below the hips.",
+    "why": "The pad blocks the hips from moving.",
+    "sources": [
+     "acebx"
+    ]
+   },
+   {
+    "wrong": "Swinging or bouncing",
+    "fix": "Move slowly, pause, then reverse.",
+    "why": "Tired lifters shift how the spine moves.",
+    "sources": [
+     "exbx",
+     "lar"
+    ]
+   },
+   {
+    "wrong": "Adding weight too soon",
+    "fix": "Master bodyweight, then hold a plate to chest.",
+    "why": "A load increases back and hamstring demand.",
+    "sources": [
+     "exbx",
+     "pla"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "exbx",
+    "title": "Weighted 45 degree Back Extension",
+    "author": "ExRx.net",
+    "url": "https://exrx.net/WeightExercises/ErectorSpinae/Wt45BackExtension",
+    "read": "extract"
+   },
+   {
+    "id": "acebx",
+    "title": "6 Creative Drills for Building Strong Glutes",
+    "author": "ACE",
+    "url": "https://www.acefitness.org/resources/pros/expert-articles/5419/6-creative-drills-for-building-strong-glutes/",
+    "read": "extract"
+   },
+   {
+    "id": "and",
+    "title": "Three single-joint hip extension exercises in trained women",
+    "author": "Andersen V et al.",
+    "year": "2021",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33948095/",
+    "read": "abstract"
+   },
+   {
+    "id": "lar",
+    "title": "Specificity of a back muscle Roman chair exercise",
+    "author": "Lariviere C et al.",
+    "year": "2011",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20508534/",
+    "read": "abstract"
+   },
+   {
+    "id": "pla",
+    "title": "Back muscle fatigue during intermittent prone back extension",
+    "author": "Plamondon A et al.",
+    "year": "2004",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15265144/",
+    "read": "abstract"
+   }
+  ]
+ },
+ {
+  "name": "Pull-Up",
+  "setup": "Overhand grip just wider than shoulders. Hang with straight arms, legs still, ribs down.",
+  "safety": "Stop for shoulder or elbow pain. Use a box to get on and off, lower under control and do not drop. Wide grips load the shoulder more.",
+  "build": [
+   {
+    "text": "Longer arms travel further each rep. Fewer reps is expected; use assistance and count quality.",
+    "basis": "geometry"
+   },
+   {
+    "text": "Short and cannot reach the bar: use a box, and step down rather than drop.",
+    "basis": "coaching judgement"
+   },
+   {
+    "text": "Tall with a low bar: bend knees behind you so feet clear the floor.",
+    "basis": "coaching judgement"
+   }
+  ],
+  "phases": [
+   {
+    "name": "Hang",
+    "do": "Grip the bar, arms straight, body still. Brace.",
+    "feel": "Stretch down your sides, grip working.",
+    "breath": "in",
+    "muscles": {
+     "lats": {
+      "level": 1,
+      "action": "lengthening"
+     },
+     "forearms": {
+      "level": 2,
+      "action": "holding"
+     },
+     "upperback": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "acepull",
+     "exrxpull"
+    ]
+   },
+   {
+    "name": "Pull",
+    "do": "Set shoulders down, then drive elbows toward your ribs.",
+    "feel": "Back and arms pulling together.",
+    "breath": "out",
+    "muscles": {
+     "lats": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "biceps": {
+      "level": 2,
+      "action": "shortening"
+     },
+     "upperback": {
+      "level": 2,
+      "action": "shortening"
+     },
+     "chest": {
+      "level": 1,
+      "action": "shortening"
+     },
+     "reardelts": {
+      "level": 2,
+      "action": "shortening"
+     },
+     "forearms": {
+      "level": 2,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 2,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "youdas",
+     "acepull",
+     "dickie"
+    ]
+   },
+   {
+    "name": "Top",
+    "do": "Chin over the bar, chest up, brief pause.",
+    "feel": "Lats and arms squeezed tight.",
+    "breath": "hold",
+    "muscles": {
+     "lats": {
+      "level": 3,
+      "action": "holding"
+     },
+     "biceps": {
+      "level": 2,
+      "action": "holding"
+     },
+     "upperback": {
+      "level": 2,
+      "action": "holding"
+     },
+     "reardelts": {
+      "level": 2,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 2,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "youdas"
+    ]
+   },
+   {
+    "name": "Lower",
+    "do": "Lower under control until your arms are straight.",
+    "feel": "Slow stretch through your back.",
+    "breath": "in",
+    "muscles": {
+     "lats": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "biceps": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "upperback": {
+      "level": 1,
+      "action": "lengthening"
+     },
+     "forearms": {
+      "level": 2,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "dickie",
+     "exrxpull"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Kicking and swinging",
+    "fix": "Keep legs quiet. Use assistance if you cannot pull strictly.",
+    "why": "A kip adds hip and knee motion and lowers biceps work.",
+    "sources": [
+     "kip",
+     "acepull"
+    ]
+   },
+   {
+    "wrong": "Grip far too wide",
+    "fix": "Hands shoulder width or slightly wider.",
+    "why": "Wide grip cuts range, adds shoulder load and showed more impingement-linked positions.",
+    "sources": [
+     "exrxpull",
+     "pouly",
+     "prinold"
+    ]
+   },
+   {
+    "wrong": "Stopping short at the bottom",
+    "fix": "Lower until arms and shoulders are straight.",
+    "why": "Keeps the full range.",
+    "sources": [
+     "exrxpull",
+     "urban"
+    ]
+   },
+   {
+    "wrong": "Shrugging into the pull",
+    "fix": "Draw shoulder blades down and back before and during the pull.",
+    "why": "Sets the shoulders while the back does the work.",
+    "sources": [
+     "acepull",
+     "youdas"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "youdas",
+    "title": "Surface EMG and elbow motion during a pull-up, chin-up or Perfect-Pullup",
+    "author": "Youdas JW et al.",
+    "year": "2010",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21068680/",
+    "read": "abstract"
+   },
+   {
+    "id": "dickie",
+    "title": "Electromyographic analysis of muscle activation during pull-up variations",
+    "author": "Dickie JA et al.",
+    "year": "2017",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28011412/",
+    "read": "abstract"
+   },
+   {
+    "id": "prinold",
+    "title": "Scapula kinematics of pull-up techniques: avoiding impingement risk",
+    "author": "Prinold JA, Bull AM",
+    "year": "2016",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26383875/",
+    "read": "full"
+   },
+   {
+    "id": "urban",
+    "title": "Avoiding high-risk rotator cuff loading: muscle force during three pull-up techniques",
+    "author": "Urbanczyk CA et al.",
+    "year": "2020",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32715526/",
+    "read": "abstract"
+   },
+   {
+    "id": "pouly",
+    "title": "Effects of grip width and angle on sEMG, kinematics and moments during pull-ups",
+    "author": "Pouly T et al.",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42950064/",
+    "read": "abstract"
+   },
+   {
+    "id": "acepull",
+    "title": "Pull-ups (exercise library)",
+    "author": "ACE",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/191/pull-ups/",
+    "read": "extract"
+   },
+   {
+    "id": "exrxpull",
+    "title": "Pull-up",
+    "author": "ExRx",
+    "url": "https://exrx.net/WeightExercises/LatissimusDorsi/BWPullup",
+    "read": "extract"
+   },
+   {
+    "id": "kip",
+    "title": "Kinematics and muscle activation with a kipping action during a pull-up",
+    "author": "Dinunzio C et al.",
+    "year": "2019",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29768093/",
+    "read": "abstract"
+   }
+  ]
+ },
+ {
+  "name": "Chin-Up",
+  "setup": "Underhand grip about shoulder width. Hang with straight arms, legs still, ribs down.",
+  "safety": "Stop for shoulder, elbow or wrist pain; try neutral handles. The underhand grip puts the shoulder in strong rotation at the bottom, so move smoothly. Step down, do not drop.",
+  "build": [
+   {
+    "text": "Longer arms travel further each rep. Fewer reps is expected; use assistance and count quality.",
+    "basis": "geometry"
+   },
+   {
+    "text": "Short and cannot reach the bar: use a box, and step down rather than drop.",
+    "basis": "coaching judgement"
+   },
+   {
+    "text": "Tall with a low bar: bend knees behind you so feet clear the floor.",
+    "basis": "coaching judgement"
+   }
+  ],
+  "phases": [
+   {
+    "name": "Hang",
+    "do": "Grip the bar, arms straight, body still. Brace.",
+    "feel": "Stretch down your sides, grip working.",
+    "breath": "in",
+    "muscles": {
+     "lats": {
+      "level": 1,
+      "action": "lengthening"
+     },
+     "forearms": {
+      "level": 2,
+      "action": "holding"
+     },
+     "upperback": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "acechin",
+     "exrxchin"
+    ]
+   },
+   {
+    "name": "Pull",
+    "do": "Set shoulders down, then drive elbows toward your ribs.",
+    "feel": "Back and arms pulling together.",
+    "breath": "out",
+    "muscles": {
+     "lats": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "biceps": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "upperback": {
+      "level": 2,
+      "action": "shortening"
+     },
+     "chest": {
+      "level": 2,
+      "action": "shortening"
+     },
+     "reardelts": {
+      "level": 2,
+      "action": "shortening"
+     },
+     "forearms": {
+      "level": 2,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 2,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "youdas",
+     "acechin",
+     "dickie"
+    ]
+   },
+   {
+    "name": "Top",
+    "do": "Chin over the bar, chest up, brief pause.",
+    "feel": "Lats and arms squeezed tight.",
+    "breath": "hold",
+    "muscles": {
+     "lats": {
+      "level": 3,
+      "action": "holding"
+     },
+     "biceps": {
+      "level": 3,
+      "action": "holding"
+     },
+     "upperback": {
+      "level": 2,
+      "action": "holding"
+     },
+     "reardelts": {
+      "level": 2,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 2,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "youdas"
+    ]
+   },
+   {
+    "name": "Lower",
+    "do": "Lower under control until your arms are straight.",
+    "feel": "Slow stretch through your back.",
+    "breath": "in",
+    "muscles": {
+     "lats": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "biceps": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "upperback": {
+      "level": 1,
+      "action": "lengthening"
+     },
+     "forearms": {
+      "level": 2,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "dickie",
+     "exrxchin"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Kicking and swinging",
+    "fix": "Keep your body vertical and quiet.",
+    "why": "Momentum replaces muscle work.",
+    "sources": [
+     "acechin"
+    ]
+   },
+   {
+    "wrong": "Half reps",
+    "fix": "Start each rep from straight arms and shoulders.",
+    "why": "Keeps the full range.",
+    "sources": [
+     "exrxchin",
+     "urban"
+    ]
+   },
+   {
+    "wrong": "Elbows flaring out",
+    "fix": "Drive elbows down, in front of your body.",
+    "why": "ACE's recommended path.",
+    "sources": [
+     "acechin",
+     "acedib"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "youdas",
+    "title": "Surface EMG and elbow motion during a pull-up, chin-up or Perfect-Pullup",
+    "author": "Youdas JW et al.",
+    "year": "2010",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21068680/",
+    "read": "abstract"
+   },
+   {
+    "id": "dickie",
+    "title": "Electromyographic analysis of muscle activation during pull-up variations",
+    "author": "Dickie JA et al.",
+    "year": "2017",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28011412/",
+    "read": "abstract"
+   },
+   {
+    "id": "urban",
+    "title": "Avoiding high-risk rotator cuff loading: muscle force during three pull-up techniques",
+    "author": "Urbanczyk CA et al.",
+    "year": "2020",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32715526/",
+    "read": "abstract"
+   },
+   {
+    "id": "acechin",
+    "title": "Chin-ups (exercise library)",
+    "author": "ACE",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/190/chin-ups/",
+    "read": "extract"
+   },
+   {
+    "id": "acedib",
+    "title": "The ACE Do It Better Series: Chin-ups",
+    "author": "ACE",
+    "year": "2025",
+    "url": "https://www.acefitness.org/continuing-education/certified/february-2025/8800/the-ace-do-it-better-series-chin-ups/",
+    "read": "extract"
+   },
+   {
+    "id": "exrxchin",
+    "title": "Chin-up",
+    "author": "ExRx",
+    "url": "https://exrx.net/WeightExercises/LatissimusDorsi/BWUnderhandChinup",
+    "read": "extract"
+   }
+  ]
+ },
+ {
+  "name": "Close-Grip Lat Pulldown",
+  "setup": "Thighs snug under pads, palms facing each other on the close handle. Lean back slightly and hold.",
+  "safety": "Choose a weight you can lower under control, keep the handle in front of you and stop if shoulders or elbows hurt.",
+  "build": [
+   {
+    "text": "Long arms may reach full stretch high up: check the weight stack does not bottom or top out.",
+    "basis": "coaching judgement"
+   },
+   {
+    "text": "Short: set the pad snug and put feet on a step if they dangle.",
+    "basis": "coaching judgement"
+   }
+  ],
+  "phases": [
+   {
+    "name": "Reach",
+    "do": "Arms long, ribs down, shoulders rise a little.",
+    "feel": "Long stretch down your sides.",
+    "breath": "in",
+    "muscles": {
+     "lats": {
+      "level": 1,
+      "action": "lengthening"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     },
+     "upperback": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "exrxclose"
+    ]
+   },
+   {
+    "name": "Pull",
+    "do": "Shoulders down, then elbows down toward your front ribs.",
+    "feel": "Under your armpits and upper arms.",
+    "breath": "out",
+    "muscles": {
+     "lats": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "biceps": {
+      "level": 2,
+      "action": "shortening"
+     },
+     "upperback": {
+      "level": 2,
+      "action": "shortening"
+     },
+     "chest": {
+      "level": 1,
+      "action": "shortening"
+     },
+     "reardelts": {
+      "level": 1,
+      "action": "shortening"
+     },
+     "forearms": {
+      "level": 2,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "lu",
+     "lusk",
+     "exrxclose"
+    ]
+   },
+   {
+    "name": "Squeeze",
+    "do": "Handle to upper chest, chest up, pause.",
+    "feel": "Lats tight, shoulder blades together.",
+    "breath": "hold",
+    "muscles": {
+     "lats": {
+      "level": 3,
+      "action": "holding"
+     },
+     "biceps": {
+      "level": 2,
+      "action": "holding"
+     },
+     "upperback": {
+      "level": 2,
+      "action": "holding"
+     },
+     "reardelts": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 2,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "exrxclose"
+    ]
+   },
+   {
+    "name": "Return",
+    "do": "Let the handle rise slowly until arms are straight.",
+    "feel": "Slow stretch through your lats.",
+    "breath": "in",
+    "muscles": {
+     "lats": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "biceps": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "upperback": {
+      "level": 1,
+      "action": "lengthening"
+     },
+     "forearms": {
+      "level": 2,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "lu"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Heaving the trunk back",
+    "fix": "Set a slight lean, under 30 degrees, and keep it.",
+    "why": "Extra lean during the pull takes over from the arms and back.",
+    "sources": [
+     "acelat"
+    ]
+   },
+   {
+    "wrong": "Stopping short at the top",
+    "fix": "Let arms and shoulders fully extend each rep.",
+    "why": "Keeps the full range.",
+    "sources": [
+     "acelat",
+     "exrxclose"
+    ]
+   },
+   {
+    "wrong": "Pulling until elbows go far behind",
+    "fix": "Stop at the upper chest.",
+    "why": "Going further adds shoulder stress.",
+    "sources": [
+     "acelat",
+     "exrxclose"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "exrxclose",
+    "title": "Cable Close Grip Pulldown",
+    "author": "ExRx",
+    "url": "https://exrx.net/WeightExercises/LatissimusDorsi/CBCloseGripPulldown",
+    "read": "extract"
+   },
+   {
+    "id": "acelat",
+    "title": "Seated Lat Pulldown (exercise library)",
+    "author": "ACE",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/158/seated-lat-pulldown/",
+    "read": "extract"
+   },
+   {
+    "id": "lu",
+    "title": "Effects of attachment type on sEMG amplitude during the front lat pulldown",
+    "author": "Lu D et al.",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43129335/",
+    "read": "abstract"
+   },
+   {
+    "id": "lusk",
+    "title": "Grip width and forearm orientation effects during the lat pull-down",
+    "author": "Lusk SJ et al.",
+    "year": "2010",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20543740/",
+    "read": "abstract"
+   }
+  ]
+ },
+ {
+  "name": "Straight-Arm Pulldown",
+  "setup": "Face a high cable, hands shoulder width on the bar. Hinge forward slightly, knees soft, brace.",
+  "safety": "Use a light weight first. Only reach as high as your shoulders allow without pain or back arching.",
+  "build": [
+   {
+    "text": "Long arms make the weight feel heavier at the same stack setting. Go lighter.",
+    "basis": "geometry"
+   },
+   {
+    "text": "Tall: step back and hinge more so the stack does not stop the reach.",
+    "basis": "coaching judgement"
+   }
+  ],
+  "phases": [
+   {
+    "name": "Reach",
+    "do": "Arms up and forward, elbows soft and fixed.",
+    "feel": "Stretch along your sides.",
+    "breath": "in",
+    "muscles": {
+     "lats": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "triceps": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "upperback": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "exrxsa",
+     "acesa"
+    ]
+   },
+   {
+    "name": "Sweep",
+    "do": "Sweep the bar down in an arc to your thighs.",
+    "feel": "Sides of your back doing the work.",
+    "breath": "out",
+    "muscles": {
+     "lats": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "triceps": {
+      "level": 2,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 2,
+      "action": "holding"
+     },
+     "reardelts": {
+      "level": 2,
+      "action": "shortening"
+     },
+     "upperback": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "muyor"
+    ]
+   },
+   {
+    "name": "Squeeze",
+    "do": "Upper arms by your sides, chest tall, pause.",
+    "feel": "Tight under your armpits.",
+    "breath": "hold",
+    "muscles": {
+     "lats": {
+      "level": 3,
+      "action": "holding"
+     },
+     "triceps": {
+      "level": 2,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 2,
+      "action": "holding"
+     },
+     "reardelts": {
+      "level": 2,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "exrxsa"
+    ]
+   },
+   {
+    "name": "Return",
+    "do": "Let the bar rise slowly along the same arc.",
+    "feel": "Slow stretch, ribs stay down.",
+    "breath": "in",
+    "muscles": {
+     "lats": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "triceps": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 2,
+      "action": "holding"
+     },
+     "upperback": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "exrxsa"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Bending and straightening the elbows",
+    "fix": "Lock in one soft bend and move at the shoulder.",
+    "why": "Otherwise it becomes a pushdown or pulldown.",
+    "sources": [
+     "exrxsa",
+     "acesa"
+    ]
+   },
+   {
+    "wrong": "Arching the lower back at the top",
+    "fix": "Brace, ribs down; stop the reach where your back stays put.",
+    "why": "Extra reach from the spine is not shoulder movement.",
+    "sources": [
+     "acesa",
+     "exrxsa"
+    ]
+   },
+   {
+    "wrong": "Rocking to move the weight",
+    "fix": "Keep hips and trunk still; go lighter.",
+    "why": "The arms should be the only thing moving.",
+    "sources": [
+     "acesa",
+     "exrxsa"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "muyor",
+    "title": "Electromyographic activity during barbell pullover and straight arm pulldown",
+    "author": "Muyor JM et al.",
+    "year": "2022",
+    "url": "https://www.researchgate.net/publication/365077201_Comparison_of_Electromyographic_Activity_during_Barbell_Pullover_and_Straight_Arm_Pulldown_Exercises",
+    "read": "extract"
+   },
+   {
+    "id": "exrxsa",
+    "title": "Cable bent-over pullover (straight-arm pulldown)",
+    "author": "ExRx",
+    "url": "https://exrx.net/WeightExercises/LatissimusDorsi/CBBentoverPullover",
+    "read": "extract"
+   },
+   {
+    "id": "acesa",
+    "title": "Straight Arm Pressdown (exercise library)",
+    "author": "ACE",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/334/straight-arm-pressdown/",
+    "read": "extract"
+   }
+  ]
+ },
+ {
+  "name": "Dead Hang",
+  "setup": "Box under the bar. Overhand grip about shoulder width, thumbs wrapped. Ease your feet off.",
+  "safety": "Skip or ask a physio first if your shoulder has dislocated, feels unstable or is very loose. Stop for pain, numbness or tingling. Start with about 10 seconds.",
+  "build": [
+   {
+    "text": "Heavier bodies hang for less time. Keep feet lightly on a box to reduce load.",
+    "basis": "measured: body weight lowered fingerboard hold time"
+   },
+   {
+    "text": "Tall with a low bar: bend knees behind you.",
+    "basis": "coaching judgement"
+   }
+  ],
+  "phases": [
+   {
+    "name": "Grip",
+    "do": "Grip hard, then shift weight slowly from your feet.",
+    "feel": "Fingers and forearms taking the load.",
+    "breath": "steady",
+    "muscles": {
+     "forearms": {
+      "level": 2,
+      "action": "holding"
+     },
+     "lats": {
+      "level": 1,
+      "action": "holding"
+     },
+     "upperback": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "acehang",
+     "conv"
+    ]
+   },
+   {
+    "name": "Hang",
+    "do": "Arms straight, shoulder blades lightly engaged, body still.",
+    "feel": "Grip working, gentle stretch up top.",
+    "breath": "steady",
+    "muscles": {
+     "forearms": {
+      "level": 3,
+      "action": "holding"
+     },
+     "lats": {
+      "level": 1,
+      "action": "holding"
+     },
+     "upperback": {
+      "level": 2,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "acehang",
+     "acepull",
+     "sbsgrip"
+    ]
+   },
+   {
+    "name": "Step off",
+    "do": "Find the box, take your weight, then let go.",
+    "feel": "Grip releasing, shoulders relaxing.",
+    "breath": "steady",
+    "muscles": {
+     "forearms": {
+      "level": 2,
+      "action": "holding"
+     },
+     "lats": {
+      "level": 1,
+      "action": "holding"
+     },
+     "upperback": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "conv"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Dropping into the hang",
+    "fix": "Ease onto your hands from a box.",
+    "why": "A sudden load is hard on shoulders.",
+    "sources": [
+     "conv",
+     "acehang"
+    ]
+   },
+   {
+    "wrong": "Going fully slack in the shoulders",
+    "fix": "Keep light tension around the shoulder blades.",
+    "why": "Control keeps the joint in a safer position.",
+    "sources": [
+     "acehang",
+     "conv"
+    ]
+   },
+   {
+    "wrong": "Swinging or kicking",
+    "fix": "Stay still with ribs down.",
+    "why": "Adds grip load you did not plan.",
+    "sources": [
+     "conv",
+     "acehang"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "acehang",
+    "title": "The Truth Behind the Trends (dead hangs)",
+    "author": "ACE",
+    "year": "2025",
+    "url": "https://www.acefitness.org/continuing-education/certified/june-2025/8887/the-truth-behind-the-trends/",
+    "read": "extract"
+   },
+   {
+    "id": "acepull",
+    "title": "Pull-ups (exercise library)",
+    "author": "ACE",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/191/pull-ups/",
+    "read": "extract"
+   },
+   {
+    "id": "sbsgrip",
+    "title": "The Evidence-Based Guide to Grip Strength Training and Forearm Muscle Development",
+    "author": "Stronger by Science",
+    "url": "https://www.strongerbyscience.com/grip/",
+    "read": "extract"
+   },
+   {
+    "id": "conv",
+    "title": "What are dead hangs? Shoulder pain risks and how to do them safely",
+    "author": "Ganderton C, Warby S (The Conversation)",
+    "year": "2023",
+    "url": "https://theconversation.com/what-are-dead-hangs-what-are-the-shoulder-pain-risks-and-how-do-i-do-them-safely-202346",
+    "read": "extract"
+   }
+  ]
+ },
+ {
+  "name": "Front Squat",
+  "setup": "Bar on the front of your shoulders, elbows high. Feet about shoulder width. Safeties just below your lowest point.",
+  "safety": "Use rack safeties, only go as deep as you can control with a steady back and flat feet, and stop if anything hurts. Hold your breath only briefly, and breathe again each rep. If you are pregnant, have recently given birth, or have high blood pressure or a heart condition, check with your doctor first. If you leak urine or feel heaviness low in your pelvis, lighten the load, end your sets earlier, and see a pelvic floor physio. If you wear a belt, try lighter sets without it.",
+  "build": [
+   {
+    "text": "Long thighs or short torso: staying upright may be harder. Try a slightly wider stance, or use a heel raise.",
+    "basis": "coaching opinion"
+   },
+   {
+    "text": "Stiff wrists or long forearms: straps or crossed arms let the elbows stay high.",
+    "basis": "coaching judgement"
+   }
+  ],
+  "phases": [
+   {
+    "name": "Brace",
+    "do": "Stand tall, elbows up, big belly breath, tighten middle.",
+    "feel": "Bar resting on shoulders, not hands.",
+    "breath": "in",
+    "muscles": {
+     "quads": {
+      "level": 2,
+      "action": "holding"
+     },
+     "glutes": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 2,
+      "action": "holding"
+     },
+     "obliques": {
+      "level": 2,
+      "action": "holding"
+     },
+     "upperback": {
+      "level": 2,
+      "action": "holding"
+     },
+     "frontdelts": {
+      "level": 2,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "squ",
+     "sbs"
+    ]
+   },
+   {
+    "name": "Lower",
+    "do": "Knees forward, sit straight down, elbows stay up.",
+    "feel": "Thighs stretching, chest tall.",
+    "breath": "hold",
+    "muscles": {
+     "quads": {
+      "level": 3,
+      "action": "lengthening"
+     },
+     "glutes": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "adductors": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "upperback": {
+      "level": 2,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 2,
+      "action": "holding"
+     },
+     "obliques": {
+      "level": 2,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 2,
+      "action": "holding"
+     },
+     "frontdelts": {
+      "level": 2,
+      "action": "holding"
+     },
+     "calves": {
+      "level": 1,
+      "action": "lengthening"
+     }
+    },
+    "sources": [
+     "yavuz",
+     "sbs"
+    ]
+   },
+   {
+    "name": "Bottom",
+    "do": "Go as deep as feet, back and elbows allow.",
+    "feel": "Deep stretch in thighs.",
+    "breath": "hold",
+    "muscles": {
+     "quads": {
+      "level": 3,
+      "action": "holding"
+     },
+     "glutes": {
+      "level": 2,
+      "action": "holding"
+     },
+     "adductors": {
+      "level": 2,
+      "action": "holding"
+     },
+     "upperback": {
+      "level": 2,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 2,
+      "action": "holding"
+     },
+     "obliques": {
+      "level": 2,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 2,
+      "action": "holding"
+     },
+     "frontdelts": {
+      "level": 2,
+      "action": "holding"
+     },
+     "calves": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "contreras"
+    ]
+   },
+   {
+    "name": "Drive up",
+    "do": "Lead with your elbows and push the floor away.",
+    "feel": "Thighs work hardest, glutes join.",
+    "breath": "out",
+    "muscles": {
+     "quads": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "glutes": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "adductors": {
+      "level": 2,
+      "action": "shortening"
+     },
+     "upperback": {
+      "level": 2,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 2,
+      "action": "holding"
+     },
+     "obliques": {
+      "level": 2,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 2,
+      "action": "holding"
+     },
+     "frontdelts": {
+      "level": 2,
+      "action": "holding"
+     },
+     "calves": {
+      "level": 1,
+      "action": "shortening"
+     }
+    },
+    "sources": [
+     "gullett",
+     "yavuz"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Elbows drop",
+    "fix": "Drive elbows up and keep them up.",
+    "why": "The upper back rounds and the bar slides forward.",
+    "sources": [
+     "squ",
+     "sbs"
+    ]
+   },
+   {
+    "wrong": "Hips shoot back",
+    "fix": "Let knees travel forward and stay tall.",
+    "why": "The bar can roll off your shoulders.",
+    "sources": [
+     "sbs"
+    ]
+   },
+   {
+    "wrong": "Gripping tight with sore wrists",
+    "fix": "Loosen fingers, or use straps or crossed arms.",
+    "why": "Forcing the grip strains wrists and elbows.",
+    "sources": [
+     "squ",
+     "sbs"
+    ]
+   },
+   {
+    "wrong": "Heels lift",
+    "fix": "Reduce depth, or raise heels on a small plate.",
+    "why": "Whole-foot contact keeps you balanced; raised heels allowed more depth.",
+    "sources": [
+     "squ",
+     "bozkurt"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "squ",
+    "title": "How to Perfect the Front Squat",
+    "author": "Squat University",
+    "year": "2016",
+    "url": "https://squatuniversity.com/2016/04/07/how-to-perfect-the-front-squat/",
+    "read": "extract"
+   },
+   {
+    "id": "sbs",
+    "title": "How to Squat: The Definitive Guide",
+    "author": "Stronger by Science",
+    "url": "https://www.strongerbyscience.com/how-to-squat/",
+    "read": "extract"
+   },
+   {
+    "id": "yavuz",
+    "title": "Kinematic and EMG activities during front and back squat variations in maximum loads",
+    "author": "Yavuz HU et al.",
+    "year": "2015",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25630691/",
+    "read": "abstract"
+   },
+   {
+    "id": "contreras",
+    "title": "Gluteus maximus, biceps femoris, and vastus lateralis EMG in parallel, full, and front squats",
+    "author": "Contreras B et al.",
+    "year": "2016",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26252837/",
+    "read": "abstract"
+   },
+   {
+    "id": "gullett",
+    "title": "A biomechanical comparison of back and front squats in healthy trained individuals",
+    "author": "Gullett JC et al.",
+    "year": "2009",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19002072/",
+    "read": "abstract"
+   },
+   {
+    "id": "bozkurt",
+    "title": "Responses to foot-position variations during front and back squat exercises",
+    "author": "Bozkurt O et al.",
+    "year": "2026",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12820588/",
+    "read": "extract"
+   }
+  ]
+ },
+ {
+  "name": "Goblet Squat",
+  "setup": "Hold one dumbbell or kettlebell at your chest, elbows pointing down. Feet about shoulder width, toes slightly out.",
+  "safety": "Go only as deep as your back stays steady and heels stay down. Breathe every rep. Pregnant, recently gave birth, or heart or blood pressure problems: check with your doctor. Leaking or pelvic heaviness: go lighter and see a physio.",
+  "build": [
+   {
+    "text": "Long thighs: turn toes out and widen your stance a little so hips can drop between your knees.",
+    "basis": "coaching judgement"
+   },
+   {
+    "text": "Short arms or a big dumbbell: elbows may not reach inside the knees. That is fine.",
+    "basis": "geometry"
+   }
+  ],
+  "phases": [
+   {
+    "name": "Set",
+    "do": "Stand tall, weight close to chest, brace your middle.",
+    "feel": "Trunk tight, whole foot planted.",
+    "breath": "in",
+    "muscles": {
+     "quads": {
+      "level": 2,
+      "action": "holding"
+     },
+     "glutes": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 2,
+      "action": "holding"
+     },
+     "obliques": {
+      "level": 1,
+      "action": "holding"
+     },
+     "upperback": {
+      "level": 2,
+      "action": "holding"
+     },
+     "biceps": {
+      "level": 2,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "aceg"
+    ]
+   },
+   {
+    "name": "Lower",
+    "do": "Sit down between your knees, chest up.",
+    "feel": "Thighs and glutes stretching.",
+    "breath": "in",
+    "muscles": {
+     "quads": {
+      "level": 3,
+      "action": "lengthening"
+     },
+     "glutes": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "adductors": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "abs": {
+      "level": 2,
+      "action": "holding"
+     },
+     "obliques": {
+      "level": 1,
+      "action": "holding"
+     },
+     "upperback": {
+      "level": 2,
+      "action": "holding"
+     },
+     "biceps": {
+      "level": 2,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     },
+     "calves": {
+      "level": 1,
+      "action": "lengthening"
+     }
+    },
+    "sources": [
+     "aceg",
+     "exg"
+    ]
+   },
+   {
+    "name": "Bottom",
+    "do": "Elbows inside knees, heels down, chest tall.",
+    "feel": "Deep stretch in hips and thighs.",
+    "breath": "hold",
+    "muscles": {
+     "quads": {
+      "level": 3,
+      "action": "holding"
+     },
+     "glutes": {
+      "level": 2,
+      "action": "holding"
+     },
+     "adductors": {
+      "level": 2,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 2,
+      "action": "holding"
+     },
+     "obliques": {
+      "level": 1,
+      "action": "holding"
+     },
+     "upperback": {
+      "level": 2,
+      "action": "holding"
+     },
+     "biceps": {
+      "level": 2,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     },
+     "calves": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "aceg",
+     "exg"
+    ]
+   },
+   {
+    "name": "Stand",
+    "do": "Push through whole feet and stand up tall.",
+    "feel": "Thighs and glutes squeezing.",
+    "breath": "out",
+    "muscles": {
+     "quads": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "glutes": {
+      "level": 2,
+      "action": "shortening"
+     },
+     "adductors": {
+      "level": 2,
+      "action": "shortening"
+     },
+     "abs": {
+      "level": 2,
+      "action": "holding"
+     },
+     "obliques": {
+      "level": 1,
+      "action": "holding"
+     },
+     "upperback": {
+      "level": 2,
+      "action": "holding"
+     },
+     "biceps": {
+      "level": 2,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     },
+     "calves": {
+      "level": 1,
+      "action": "shortening"
+     }
+    },
+    "sources": [
+     "collins",
+     "aceg"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Weight drifts away from chest",
+    "fix": "Keep it touching or close, elbows in.",
+    "why": "A far weight pulls you forward and tires your arms.",
+    "sources": [
+     "aceg"
+    ]
+   },
+   {
+    "wrong": "Chest folds forward",
+    "fix": "Keep chest high and sit between your heels.",
+    "why": "Keeps the back position steady.",
+    "sources": [
+     "aceg",
+     "exg"
+    ]
+   },
+   {
+    "wrong": "Heels lift",
+    "fix": "Widen stance a little or squat less deep.",
+    "why": "Keep weight spread across the whole foot.",
+    "sources": [
+     "exg",
+     "aceg"
+    ]
+   },
+   {
+    "wrong": "Knees drift off toe line",
+    "fix": "Point knees the same way as your feet.",
+    "why": "Keeps hips, knees and feet lined up.",
+    "sources": [
+     "exg",
+     "acefs"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "aceg",
+    "title": "Goblet Squat (exercise library)",
+    "author": "ACE",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/362/goblet-squat/",
+    "read": "extract"
+   },
+   {
+    "id": "exg",
+    "title": "Kettlebell Goblet Squat",
+    "author": "ExRx.net",
+    "url": "https://exrx.net/WeightExercises/Kettlebell/KBGobletSquat",
+    "read": "extract"
+   },
+   {
+    "id": "collins",
+    "title": "Muscle activity and kinetics between the goblet squat and landmine squat in men and women",
+    "author": "Collins KS et al.",
+    "year": "2021",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34341315/",
+    "read": "abstract"
+   },
+   {
+    "id": "acefs",
+    "title": "Front Squat (exercise library, dumbbell version)",
+    "author": "ACE",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/22/front-squat/",
+    "read": "extract"
+   }
+  ]
+ },
+ {
+  "name": "Leg Press",
+  "setup": "Hips and back flat on the pad, feet shoulder width mid-platform. Set seat so knees start bent about 90 degrees or more.",
+  "safety": "Know where the safety catches are before loading. Never let your hips curl off the pad. Breathe each rep. Pregnant, recently gave birth, or heart or blood pressure problems: ask your doctor. Leaking or pelvic heaviness: go lighter, see a physio.",
+  "build": [
+   {
+    "text": "Tall or long thighs: move seat or backrest away, place feet higher, and stop before hips lift.",
+    "basis": "geometry and coaching"
+   },
+   {
+    "text": "Short: bring the seat closer so you reach full range. A firm pad behind your back can help if the seat cannot.",
+    "basis": "geometry"
+   },
+   {
+    "text": "Backrest adjustable: a more reclined back gave more outer-quad activity than 90 degrees in trained men.",
+    "basis": "one small study"
+   }
+  ],
+  "phases": [
+   {
+    "name": "Set",
+    "do": "Feet flat, grip handles, brace, then release the safeties.",
+    "feel": "Back and hips glued to pad.",
+    "breath": "in",
+    "muscles": {
+     "quads": {
+      "level": 2,
+      "action": "holding"
+     },
+     "glutes": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "acelp"
+    ]
+   },
+   {
+    "name": "Lower",
+    "do": "Bend knees slowly, knees following your toes.",
+    "feel": "Thighs and glutes stretching.",
+    "breath": "in",
+    "muscles": {
+     "quads": {
+      "level": 3,
+      "action": "lengthening"
+     },
+     "glutes": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "adductors": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "hamstrings": {
+      "level": 1,
+      "action": "holding"
+     },
+     "calves": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "wilk",
+     "esc01"
+    ]
+   },
+   {
+    "name": "Bottom",
+    "do": "Stop before your hips or lower back lift.",
+    "feel": "Deep stretch, hips still on pad.",
+    "breath": "hold",
+    "muscles": {
+     "quads": {
+      "level": 3,
+      "action": "holding"
+     },
+     "glutes": {
+      "level": 2,
+      "action": "holding"
+     },
+     "adductors": {
+      "level": 2,
+      "action": "holding"
+     },
+     "hamstrings": {
+      "level": 1,
+      "action": "holding"
+     },
+     "calves": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "esc01",
+     "acelp",
+     "exlp"
+    ]
+   },
+   {
+    "name": "Press",
+    "do": "Push through whole feet; stop just short of locking.",
+    "feel": "Front thighs working hard.",
+    "breath": "out",
+    "muscles": {
+     "quads": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "glutes": {
+      "level": 2,
+      "action": "shortening"
+     },
+     "adductors": {
+      "level": 2,
+      "action": "shortening"
+     },
+     "hamstrings": {
+      "level": 1,
+      "action": "holding"
+     },
+     "calves": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "esc01",
+     "wilk",
+     "martin"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Hips or lower back peel off the pad",
+    "fix": "Cut the depth or move the backrest back.",
+    "why": "The lower back rounds under load.",
+    "sources": [
+     "acelp",
+     "exlp"
+    ]
+   },
+   {
+    "wrong": "Snapping the knees straight",
+    "fix": "Finish with knees very slightly bent.",
+    "why": "Keeps the load on the muscles, not slammed into the joint.",
+    "sources": [
+     "acelp"
+    ]
+   },
+   {
+    "wrong": "Heels lifting",
+    "fix": "Move feet higher or reduce depth.",
+    "why": "Press with the whole foot.",
+    "sources": [
+     "acelp",
+     "exlp"
+    ]
+   },
+   {
+    "wrong": "Knees drifting off the toe line",
+    "fix": "Point knees where toes point.",
+    "why": "Keeps knees and feet lined up.",
+    "sources": [
+     "acelp",
+     "exlp"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "acelp",
+    "title": "Seated Leg Press (exercise library)",
+    "author": "ACE",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/154/seated-leg-press/",
+    "read": "extract"
+   },
+   {
+    "id": "wilk",
+    "title": "Tibiofemoral forces and EMG during open and closed kinetic chain exercises",
+    "author": "Wilk KE et al.",
+    "year": "1996",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/8827313/",
+    "read": "abstract"
+   },
+   {
+    "id": "esc01",
+    "title": "Effects of technique variations on knee biomechanics during the squat and leg press",
+    "author": "Escamilla RF et al.",
+    "year": "2001",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11528346/",
+    "read": "abstract"
+   },
+   {
+    "id": "exlp",
+    "title": "Sled 45 degree Leg Press",
+    "author": "ExRx.net",
+    "url": "https://exrx.net/WeightExercises/Quadriceps/SL45LegPress",
+    "read": "extract"
+   },
+   {
+    "id": "martin",
+    "title": "Feet position and velocity: muscle activation and kinematics in the inclined leg press",
+    "author": "Martin-Fuentes I et al.",
+    "year": "2022",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34085847/",
+    "read": "abstract"
+   }
+  ]
+ },
+ {
+  "name": "Hack Squat",
+  "setup": "Back and hips on the pad, shoulders under the pads, feet shoulder width mid-platform, knees soft at the top.",
+  "safety": "Set the stops if the machine has them and learn the safety handles first. Breathe each rep. Pregnant, recently gave birth, or heart or blood pressure problems: ask your doctor. Leaking or pelvic heaviness: go lighter, see a physio.",
+  "build": [
+   {
+    "text": "Tall or long thighs: feet higher and a little wider. Stop where heels and hips stay down.",
+    "basis": "coaching judgement"
+   },
+   {
+    "text": "Short: set shoulder pads or start height so you can unlock without tiptoes and still reach full depth.",
+    "basis": "geometry"
+   }
+  ],
+  "phases": [
+   {
+    "name": "Set",
+    "do": "Brace, straighten your legs, release the safety handles.",
+    "feel": "Back pinned to pad.",
+    "breath": "in",
+    "muscles": {
+     "quads": {
+      "level": 2,
+      "action": "holding"
+     },
+     "glutes": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "calves": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "exhs",
+     "clark"
+    ]
+   },
+   {
+    "name": "Lower",
+    "do": "Bend knees and hips, sliding down under control.",
+    "feel": "Front thighs stretching.",
+    "breath": "in",
+    "muscles": {
+     "quads": {
+      "level": 3,
+      "action": "lengthening"
+     },
+     "glutes": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "adductors": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "calves": {
+      "level": 1,
+      "action": "lengthening"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "exhs"
+    ]
+   },
+   {
+    "name": "Bottom",
+    "do": "Go deep while heels and hips stay put.",
+    "feel": "Strong stretch in thighs.",
+    "breath": "hold",
+    "muscles": {
+     "quads": {
+      "level": 3,
+      "action": "holding"
+     },
+     "glutes": {
+      "level": 2,
+      "action": "holding"
+     },
+     "adductors": {
+      "level": 2,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "calves": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "exhs"
+    ]
+   },
+   {
+    "name": "Drive",
+    "do": "Push through whole feet, stop just short of locking.",
+    "feel": "Thighs working hard.",
+    "breath": "out",
+    "muscles": {
+     "quads": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "glutes": {
+      "level": 2,
+      "action": "shortening"
+     },
+     "adductors": {
+      "level": 2,
+      "action": "shortening"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "calves": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "exhs",
+     "clark"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Heels lifting",
+    "fix": "Move feet higher on the platform or stop higher.",
+    "why": "Push with heel and forefoot. ACE says the same for the leg press.",
+    "sources": [
+     "exhs",
+     "acelp"
+    ]
+   },
+   {
+    "wrong": "Hips lifting off the pad at the bottom",
+    "fix": "Stop just before that point.",
+    "why": "The pelvis pulls away when hip range runs out.",
+    "sources": [
+     "exhs",
+     "acelp"
+    ]
+   },
+   {
+    "wrong": "Knees caving in",
+    "fix": "Keep knees pointing the same way as feet.",
+    "why": "Keeps knees and feet lined up.",
+    "sources": [
+     "exhs",
+     "acelp"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "exhs",
+    "title": "Sled Hack Squat",
+    "author": "ExRx.net",
+    "url": "https://exrx.net/WeightExercises/Quadriceps/SLHackSquat",
+    "read": "extract"
+   },
+   {
+    "id": "clark",
+    "title": "Trunk muscle activation in the back and hack squat at the same relative loads",
+    "author": "Clark DR et al.",
+    "year": "2019",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28704312/",
+    "read": "abstract"
+   },
+   {
+    "id": "acelp",
+    "title": "Seated Leg Press (exercise library)",
+    "author": "ACE",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/154/seated-leg-press/",
+    "read": "extract"
+   }
+  ]
+ },
+ {
+  "name": "Leg Extension",
+  "setup": "Knee joint level with the machine's pivot, pad on lower shin above the ankle, backrest reclined a little if possible.",
+  "safety": "Stop if the front of your knee hurts. After knee ligament or kneecap surgery, ask your physio what range to use: the near-straight part loads the cruciate ligament.",
+  "build": [
+   {
+    "text": "Tall: move the backrest back until knee meets pivot, then set the ankle pad just above the ankle.",
+    "basis": "geometry"
+   },
+   {
+    "text": "Short: bring the backrest forward or add a back pad, and shorten the shin pad arm.",
+    "basis": "geometry"
+   },
+   {
+    "text": "Reclining the backrest grew more of the quad muscle crossing the hip than sitting upright.",
+    "basis": "one study, untrained men"
+   }
+  ],
+  "phases": [
+   {
+    "name": "Set",
+    "do": "Sit back, hold the handles, knees fully bent.",
+    "feel": "Hips down, thighs supported.",
+    "breath": "in",
+    "muscles": {
+     "quads": {
+      "level": 1,
+      "action": "lengthening"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "pedrosa",
+     "exle"
+    ]
+   },
+   {
+    "name": "Extend",
+    "do": "Straighten your knees smoothly. No kicking.",
+    "feel": "Front thighs squeezing.",
+    "breath": "out",
+    "muscles": {
+     "quads": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "esc98"
+    ]
+   },
+   {
+    "name": "Top",
+    "do": "Finish nearly straight, pause briefly.",
+    "feel": "Hard thigh squeeze.",
+    "breath": "hold",
+    "muscles": {
+     "quads": {
+      "level": 3,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "esc98",
+     "exle"
+    ]
+   },
+   {
+    "name": "Lower",
+    "do": "Lower slowly until knees are well bent.",
+    "feel": "Thighs stretching.",
+    "breath": "in",
+    "muscles": {
+     "quads": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "pedrosa"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Cutting off the bottom",
+    "fix": "Start and finish each rep with knees well bent.",
+    "why": "The bent part of the range built more muscle.",
+    "sources": [
+     "pedrosa"
+    ]
+   },
+   {
+    "wrong": "Hips lifting off the seat",
+    "fix": "Lighten the load and hold the handles.",
+    "why": "Keeps the knee lined up and the movement strict.",
+    "sources": [
+     "exle"
+    ]
+   },
+   {
+    "wrong": "Knee not level with the pivot",
+    "fix": "Move the backrest until they line up.",
+    "why": "The machine then turns where your knee turns.",
+    "sources": [
+     "exle"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "pedrosa",
+    "title": "From full to partials: range of motion training and hypertrophy in young women",
+    "author": "Pedrosa GF et al.",
+    "year": "2025",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40366729/",
+    "read": "abstract"
+   },
+   {
+    "id": "exle",
+    "title": "Lever Leg Extension (plate loaded)",
+    "author": "ExRx.net",
+    "url": "https://exrx.net/WeightExercises/Quadriceps/LVLegExtensionPL",
+    "read": "extract"
+   },
+   {
+    "id": "esc98",
+    "title": "Biomechanics of the knee during closed and open kinetic chain exercises",
+    "author": "Escamilla RF et al.",
+    "year": "1998",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9565938/",
+    "read": "abstract"
+   }
+  ]
+ },
+ {
+  "name": "Smith Machine Squat",
+  "setup": "Bar on upper back, feet under or slightly ahead of it, shoulder width. Set safety catches just below your lowest point.",
+  "safety": "Set the safety catches, only go as deep as you can control with a steady back and flat feet, and stop if anything hurts. Hold your breath only briefly, and breathe again each rep. If you are pregnant, have recently given birth, or have high blood pressure or a heart condition, check with your doctor first. If you leak urine or feel heaviness low in your pelvis, lighten the load, end your sets earlier, and see a pelvic floor physio. If you wear a belt, try lighter sets without it.",
+  "build": [
+   {
+    "text": "Tall or long thighs: set feet a few centimetres further forward, never so far that your lower back rounds.",
+    "basis": "coaching judgement"
+   },
+   {
+    "text": "Short: lower the hooks so you can unrack without tiptoes, and set the catches to your own depth.",
+    "basis": "geometry"
+   }
+  ],
+  "phases": [
+   {
+    "name": "Unhook",
+    "do": "Brace, stand up and rotate the hooks free.",
+    "feel": "Bar secure, trunk tight.",
+    "breath": "in",
+    "muscles": {
+     "quads": {
+      "level": 2,
+      "action": "holding"
+     },
+     "glutes": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 2,
+      "action": "holding"
+     },
+     "obliques": {
+      "level": 1,
+      "action": "holding"
+     },
+     "upperback": {
+      "level": 2,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "exsm"
+    ]
+   },
+   {
+    "name": "Lower",
+    "do": "Sit down between your knees, chest up.",
+    "feel": "Thighs and glutes stretching.",
+    "breath": "hold",
+    "muscles": {
+     "quads": {
+      "level": 3,
+      "action": "lengthening"
+     },
+     "glutes": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "adductors": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "abs": {
+      "level": 2,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 2,
+      "action": "holding"
+     },
+     "upperback": {
+      "level": 2,
+      "action": "holding"
+     },
+     "obliques": {
+      "level": 1,
+      "action": "holding"
+     },
+     "calves": {
+      "level": 1,
+      "action": "lengthening"
+     }
+    },
+    "sources": [
+     "zab",
+     "kass"
+    ]
+   },
+   {
+    "name": "Bottom",
+    "do": "Lowest solid depth, heels down, back steady.",
+    "feel": "Deep stretch in legs.",
+    "breath": "hold",
+    "muscles": {
+     "quads": {
+      "level": 3,
+      "action": "holding"
+     },
+     "glutes": {
+      "level": 2,
+      "action": "holding"
+     },
+     "adductors": {
+      "level": 2,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 2,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 2,
+      "action": "holding"
+     },
+     "upperback": {
+      "level": 2,
+      "action": "holding"
+     },
+     "obliques": {
+      "level": 1,
+      "action": "holding"
+     },
+     "calves": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "exsm"
+    ]
+   },
+   {
+    "name": "Drive",
+    "do": "Push the floor away, then hook the bar after the set.",
+    "feel": "Thighs and glutes squeezing.",
+    "breath": "out",
+    "muscles": {
+     "quads": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "glutes": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "adductors": {
+      "level": 2,
+      "action": "shortening"
+     },
+     "abs": {
+      "level": 2,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 2,
+      "action": "holding"
+     },
+     "upperback": {
+      "level": 2,
+      "action": "holding"
+     },
+     "obliques": {
+      "level": 1,
+      "action": "holding"
+     },
+     "calves": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "kass",
+     "marc26",
+     "schwan"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Feet walked far forward",
+    "fix": "Keep feet under or only slightly ahead of bar.",
+    "why": "The lower back is likely to round at the bottom.",
+    "sources": [
+     "exsma"
+    ]
+   },
+   {
+    "wrong": "Heels lift",
+    "fix": "Move feet forward a few centimetres or reduce depth.",
+    "why": "Keep weight across heel and forefoot.",
+    "sources": [
+     "exsm",
+     "exsma"
+    ]
+   },
+   {
+    "wrong": "Knees caving in",
+    "fix": "Keep knees in line with toes.",
+    "why": "Keeps knees and feet lined up.",
+    "sources": [
+     "exsm"
+    ]
+   },
+   {
+    "wrong": "Catches not set",
+    "fix": "Set them below your lowest point before loading.",
+    "why": "They stop the bar if you cannot stand up.",
+    "sources": [
+     "exsm"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "exsm",
+    "title": "Smith Squat",
+    "author": "ExRx.net",
+    "url": "https://exrx.net/WeightExercises/Quadriceps/SMSquat",
+    "read": "extract"
+   },
+   {
+    "id": "zab",
+    "title": "The role of exercise selection in regional muscle hypertrophy",
+    "author": "Zabaleta-Korta A et al.",
+    "year": "2021",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34743671/",
+    "read": "abstract"
+   },
+   {
+    "id": "kass",
+    "title": "Hypertrophy and strength: back squat vs leg extension",
+    "author": "Kassiano W et al.",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41379528/",
+    "read": "abstract"
+   },
+   {
+    "id": "marc26",
+    "title": "Eccentric and concentric neuromuscular demands of free-weight and Smith machine back squats",
+    "author": "Marcos-Frutos D et al.",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43239295/",
+    "read": "abstract"
+   },
+   {
+    "id": "schwan",
+    "title": "A comparison of free weight squat to Smith machine squat using electromyography",
+    "author": "Schwanbeck S et al.",
+    "year": "2009",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19855308/",
+    "read": "abstract"
+   },
+   {
+    "id": "exsma",
+    "title": "Author's Analysis of Smith Squat",
+    "author": "ExRx.net",
+    "url": "https://exrx.net/Kinesiology/SmithSquat1",
+    "read": "extract"
    }
   ]
  }
