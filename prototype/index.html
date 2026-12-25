@@ -18,11 +18,11 @@ p{margin:0 0 12px;max-width:66ch;color:var(--mut)}
 .ctl{min-width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--card2);font-weight:600;font-size:14px;padding:0 10px}
 .figs{display:grid;grid-template-columns:1fr 1fr;gap:6px}.figs.one{grid-template-columns:1fr}.figs button{position:relative;padding:0;border:1px solid var(--line);border-radius:14px;background:var(--card2);overflow:hidden;display:block}
 .figs div{pointer-events:none}.figs svg{display:block;width:100%;height:182px}.figs.one svg{height:230px}.figs span{position:absolute;left:10px;top:7px;font-size:13px;color:var(--mut)}
-.now{display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:2px;height:46px;align-items:center;padding:0 2px;white-space:nowrap;font-size:13px;line-height:1.2;font-weight:600}.now span{position:relative;padding-left:17px}.now small{display:block;font-weight:400;font-size:13px;color:var(--mut)}.now i{position:absolute;left:0;top:3px;width:11px;height:11px;border-radius:4px}
-.ph{display:grid;gap:4px}.ph button{position:relative;text-align:left;border:1px solid transparent;border-radius:12px;background:none;padding:7px 58px 8px 10px;overflow:hidden;min-height:44px;font-size:14px;line-height:1.35}
+.now{display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:3px 2px;min-height:46px;align-items:center;padding:6px 2px 4px;white-space:nowrap;font-size:13px;line-height:1.2;font-weight:600}.now span{position:relative;padding-left:17px}.now small{display:block;font-weight:400;font-size:12px;line-height:1.15;color:var(--mut)}.now i{position:absolute;left:0;top:3px;width:11px;height:11px;border-radius:4px}
+.ph{display:grid;gap:2px}.ph button{position:relative;text-align:left;border:1px solid transparent;border-radius:12px;background:none;padding:5px 52px 6px 10px;overflow:hidden;min-height:44px;font-size:14px;line-height:1.35}
 .ph b{font-size:14px;margin-right:6px}.ph span{font-size:14px;line-height:1.35;color:var(--mut)}.ph em{display:block;font-style:normal;margin-top:2px}
 .ph .on{background:var(--card2);border-color:var(--line)}.ph .on b{color:var(--acc)}.ph .on span{color:var(--tx)}.ph .on em{color:#ffb27a}.ph .lock{border-color:var(--acc)}
-.ph i{position:absolute;right:8px;top:8px;font-style:normal;font-size:13px;color:var(--mut)}.ph .on i{color:var(--tx)}.su{font-size:14px;line-height:1.35;margin:0 0 6px;padding:0 10px}.su b{color:var(--tx)}
+.ph i{position:absolute;right:8px;top:6px;font-style:normal;font-size:13px;color:var(--mut)}.ph .on i{color:var(--tx)}.su{font-size:14px;line-height:1.35;margin:0 0 6px;padding:0 10px}.su b{color:var(--tx)}
 .ph u{position:absolute;left:0;bottom:0;height:3px;background:var(--acc);width:0}
 details{border-top:1px solid var(--line)}summary{min-height:46px;display:flex;align-items:center;justify-content:space-between;cursor:pointer;font-weight:600;font-size:15px;list-style:none}summary::after{content:"+";color:var(--mut);font-size:20px}details[open] summary::after{content:"\2212"}summary::-webkit-details-marker{display:none}
 details ul{margin:0 0 12px;padding-left:18px;font-size:14px}details li{margin-bottom:7px}details a{color:var(--acc)}
@@ -60,20 +60,16 @@ const M=MOVES,G=GUIDE,$=s=>document.querySelector(s),esc=s=>String(s??'').replac
 let cur='Back Squat',lay='two',flip=0,lock=-1,on=!matchMedia('(prefers-reduced-motion: reduce)').matches,slow=1,t=0,prev=0,last=-1;
 const mus=n=>M.EX[n].main.map(m=>M.NAMES[m]).join(', '),g=()=>G.find(x=>x.name===cur),ease=k=>k*k*(3-2*k);
 const pose=(c,seg,k)=>{const f=M.C[c].f,p=seg.slice(1);if(p.length<2)return f[p[0]];return M.along(M.C[c],p,ease(k))};
-const top=p=>Object.entries(p.muscles).sort((a,b)=>b[1].level-a[1].level).slice(0,3),lv=p=>Object.fromEntries(top(p).map(([m,v])=>[m,v.level]));
-function blend(i,k){   // hot spots now: this phase, easing from the one before and into the next
-  const P=g().phases,R=REP[cur],n=P.length,S=j=>lv(P[j]),tall=(o,j,k)=>{if(R.fade!==j)return o;const e=ease(Math.max(0,(k-.45)/.55));return Object.fromEntries(Object.entries(o).map(([m,v])=>[m,v+(Math.min(v,1.3)-v)*e]))};
-  const a=tall(S(i),i,k),b=S(lock>=0?i:(i+1)%n),y=lock>=0?i:(i+n-1)%n,z=lock>=0?S(i):tall(S(y),y,1),q=ease(Math.max(0,(k-.75)/.25))/2,w=(1-ease(Math.min(1,k/.25)))/2,o={};
-  new Set([...Object.keys(a),...Object.keys(b),...Object.keys(z)]).forEach(m=>o[m]=(a[m]||0)*(1-q-w)+(b[m]||0)*q+(z[m]||0)*w);return o}
 const at=()=>{const T=REP[cur].t;if(lock>=0)return[lock,(t%(T[lock][0]+500))/T[lock][0]>1?1:(t%(T[lock][0]+500))/T[lock][0]];let x=t%T.reduce((s,q)=>s+q[0],0);for(let i=0;i<T.length;i++){if(x<T[i][0])return[i,x/T[i][0]];x-=T[i][0]}return[0,0]};
 function paint(){
-  const[i,k]=at(),r=REP[cur],l=blend(i,k),vs=lay==='two'?r.v:[r.v[flip]];
+  const[i,k]=at(),r=REP[cur],l=hot(g(),r,lock>=0?k*r.t[i][0]:r.t.slice(0,i).reduce((s,q)=>s+q[0],0)+k*r.t[i][0],lock),vs=lay==='two'?r.v:[r.v[flip]];
   if(last<0)$('#figs').innerHTML=vs.map(()=>'<button data-flip><span></span><div></div></button>').join('');
   document.querySelectorAll('#figs button').forEach((b,j)=>{const v=vs[j];b.firstChild.textContent=v[2]+(lay==='one'?' view, tap to flip':'');b.lastChild.innerHTML=v[0]==='map'?M.framed('stand',M.C.stand.f[0],{lv:l},v[1],[0,lay==='two'?88:140,111],''):M.framed(v[0],pose(v[0],r.t[i],k),{lv:l},v[1]||undefined,[v[3],lay==='two'?94:150,r.h+8],'')});
   document.querySelectorAll('#ph button').forEach((b,j)=>{const u=b.querySelector('u');u.style.width=j===i?k*100+'%':0});
   if(i!==last){last=i;const p=g().phases[i];
     document.querySelectorAll('#ph button').forEach((b,j)=>{b.classList.toggle('on',j===i);b.classList.toggle('lock',j===lock);b.setAttribute('aria-pressed',j===lock)});
-    $('#now').innerHTML=top(p).map(([m,v])=>`<span><i style="background:${M.heat(Math.max(1,v.level))}"></i>${M.NAMES[m]}<small>${{shortening:'Squeezing',lengthening:'Stretching',holding:'Holding'}[v.action]}</small></span>`).join('')}
+    $('#now').innerHTML=litSet(g()).map(m=>`<span data-m="${m}"><i></i>${M.NAMES[m]}<small>${p.muscles[m]?{shortening:'Squeezing',lengthening:'Stretching',holding:'Holding'}[p.muscles[m].action]:'Low'}</small></span>`).join('')}
+  document.querySelectorAll('#now span').forEach(s=>{const v=l[s.dataset.m];s.firstChild.style.cssText=`background:${M.heat(Math.max(1,v))};opacity:${Math.max(.25,Math.min(1,v))}`});
 }
 function sheet(){
   const e=g(),best={},src=Object.fromEntries((e.sources||[]).map(s=>[s.id,s]));e.phases.forEach(p=>Object.entries(p.muscles).forEach(([m,v])=>best[m]=Math.max(best[m]||0,v.level)));
@@ -89,7 +85,7 @@ function sheet(){
   <details><summary>Your history</summary><p class="sm">Personal best and recent sets, as the app shows today.</p></details>`;
   last=-1;paint();
 }
-const th=n=>{const e=G.find(x=>x.name===n);if(!e){const x={id:'x',name:n};return M.thumb(x)}const v=REP[n].v[0],b={};e.phases.forEach(p=>top(p).forEach(([m,q])=>{if(q.level>1)b[m]=Math.max(b[m]||0,q.level)}));/* same muscles the animation lights up */const[q,...z]=REP[n].thumb||[M.C[v[0]].f.length-1,-7,66,66];return M.framed(v[0],M.C[v[0]].f[q],{lv:b},undefined,z,'')};
+const th=n=>{const e=G.find(x=>x.name===n);if(!e){const x={id:'x',name:n};return M.thumb(x)}const v=REP[n].v[0],b={};litSet(e).forEach(m=>b[m]=Math.max(...e.phases.map(p=>p.muscles[m]?p.muscles[m].level:0)));/* same muscles the animation lights up */const[q,...z]=REP[n].thumb||[M.C[v[0]].f.length-1,-7,66,66];return M.framed(v[0],M.C[v[0]].f[q],{lv:b},undefined,z,'')};
 const row=(n,x='',c='')=>`<button class="row ${c}" data-o="${n}">${x}${th(n)}<div><b>${n}</b><span class="sm">${mus(n)}</span></div></button>`;
 const shots=()=>$('#shots').innerHTML=[
  ['Exercises list',`${row('Back Squat')}${row('Deadlift')}${row('Lat Pulldown')}`,'The picture replaces the plain row. The line under the name shows the main muscles instead of repeating the group you already filtered by.'],

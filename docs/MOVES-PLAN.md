@@ -60,6 +60,7 @@ Order for each family: researcher, animator, automatic tests, reviewer, then at 
 - **Lying lifts** use a standing muscle view as the second angle, because the front view hides the body.
 - **Fixed-knee hinges.** Romanian, stiff-leg and good morning hold their knee bend all the way down, and a test keeps the three apart.
 - **Every named muscle must be seen.** The side view shows all of them, faded where an arm or weight covers it. Front and back views show what faces you. Run `node tools/check_visible.mjs`; it must report 0 hidden.
+- **Colours move like effort.** Each lift has one fixed set of up to five muscles, each at its own level in every phase. Fades take about a second in real time, never a share of the phase. End holds last at least 1 second, except in fast lifts such as the swing.
 - **Draw everything in a test.** One test renders every exercise and view on both bodies. Pose tests alone missed a drawing that crashed.
 - **One writer per file.** A researcher still saving its file overwrote a lead edit. Edit a record only after its researcher has handed back.
 - **Height changes the settings, not the form.** Fit notes cover seat, pads and bar height. No tall or short figure.

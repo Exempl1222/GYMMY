@@ -95,7 +95,13 @@ test('nothing vanishes between poses: every view draws whole all the way through
     for(const[id,c]of Object.entries(M.C))for(let i=0;i+1<c.f.length;i++)for(let k=1;k<10;k++)look(id,c,M.mix(c.f[i],c.f[i+1],k/10))}
   M.setBody('m');assert.deepEqual([...bad],[])});
 test('every muscle a phase names can be seen in one of its two views',()=>{
-  const get=(f,n)=>new Function(readFileSync(new URL('../prototype/'+f,import.meta.url),'utf8')+';return '+n)(),REP=get('rep.js','REP'),miss=[];
-  for(const e of get('guide.js','GUIDE'))e.phases.forEach((p,i)=>Object.entries(p.muscles).sort((a,b)=>b[1].level-a[1].level).slice(0,3).forEach(([m])=>{
+  const get=(f,n)=>new Function(readFileSync(new URL('../prototype/'+f,import.meta.url),'utf8')+';return '+n)(),REP=get('rep.js','REP'),lit=get('rep.js','litSet'),miss=[];
+  for(const e of get('guide.js','GUIDE'))e.phases.forEach((p,i)=>lit(e).forEach(m=>{
     const r=REP[e.name];if(!r.v.some(([id,v])=>{const f=lv=>id==='map'?M.figure(M.C.stand,M.C.stand.f[0],{lv},v):M.figure(M.C[id],M.C[id].f[r.t[i].at(-1)],{lv},v||undefined);return f({[m]:3})!==f({})}))miss.push(`${e.name}, ${p.name}: ${m}`)}));
   assert.deepEqual(miss,[])});
+test('hot spots rise and fall like effort: no flashing in short holds, and they still reach their level',()=>{
+  const get=(f,n)=>new Function(readFileSync(new URL('../prototype/'+f,import.meta.url),'utf8')+';return '+n)(),{REP,hot,litSet}=get('rep.js','{REP,hot,litSet}');
+  for(const e of get('guide.js','GUIDE')){const r=REP[e.name],tot=r.t.reduce((s,q)=>s+q[0],0),set=litSet(e),peak={};assert.ok(set.length&&set.length<6,e.name);
+    for(let x=0;x<tot;x+=20){const a=hot(e,r,x),b=hot(e,r,x+100);assert.deepEqual(Object.keys(a),set);
+      for(const m of set){peak[m]=Math.max(peak[m]||0,a[m]);assert.ok(Math.abs(a[m]-b[m])<.65,`${e.name} ${m} jumps ${Math.abs(a[m]-b[m]).toFixed(2)} in 0.1 s`)}}
+    for(const m of set){const want=Math.max(...e.phases.map(p=>p.muscles[m]?p.muscles[m].level:0));assert.ok(peak[m]>want-.75,`${e.name} ${m} only reaches ${peak[m].toFixed(1)} of ${want}`)}}});
