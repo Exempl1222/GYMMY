@@ -1,8 +1,8 @@
 # Exercise guide: plan and working rules
 
-Status: wave 1 (26 squat, hinge and vertical pull lifts) is live in the app. The other lifts show a simple drawing marked as not reviewed, and those in `HOLD` in `moves.js` show only their muscles. Waves 2 to 4 start when the owner says so.
+Status: wave 1 (26 squat, hinge and vertical pull lifts) is live in the app. The other lifts show a simple drawing marked as not reviewed, and those in `HOLD` in `moves.js` show only their muscles. Waves 2, 3 and 4 are in progress, each on its own branch.
 
-Wave 2 brief: `docs/WAVE-2.md`.
+Briefs: `docs/WAVE-2.md`, `docs/WAVE-3.md`, `docs/WAVE-4.md`.
 
 **Reviewers: follow the `exercise-check` skill (`.claude/skills/exercise-check/SKILL.md`).** It holds every check in one place.
 
@@ -96,7 +96,7 @@ Total: 128. Wave sizes: 1 = 26, 2 = 35, 3 = 37, 4 = 30.
 
 1. Now: layout and the three pilot exercises.
 2. After wave 1: the biggest lifts, where form matters most.
-3. Before main, which is the live site.
+3. Before main, which is the live site. A trainer's check is welcome at any time but does not hold a wave back.
 
 ## Limits
 
