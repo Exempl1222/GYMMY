@@ -1,0 +1,3805 @@
+{
+ "exercises": [
+  {
+   "name": "Overhead Press",
+   "setup": "Bar on your upper chest, elbows slightly in front. Feet hip width, ribs down.",
+   "phases": [
+    {
+     "name": "Rack",
+     "do": "Brace, squeeze glutes, forearms upright under the bar.",
+     "feel": "Weight resting over your heels and midfoot.",
+     "breath": "in",
+     "muscles": {
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "triceps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "traps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      },
+      "glutes": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned. Start position from ACE and a study protocol.",
+     "sources": [
+      "ace71",
+      "corpress"
+     ]
+    },
+    {
+     "name": "Press",
+     "do": "Head back a little, press close to your face.",
+     "feel": "Front of shoulders driving.",
+     "breath": "hold",
+     "muscles": {
+      "frontdelts": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "sidedelts": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "triceps": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "traps": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      },
+      "glutes": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Front deltoid activity is high in barbell pressing (measured). Levels are estimates.",
+     "sources": [
+      "saeter",
+      "corpress",
+      "ichi"
+     ]
+    },
+    {
+     "name": "Lockout",
+     "do": "Head through, bar over midfoot, arms straight.",
+     "feel": "Shoulders up and solid, ribs down.",
+     "breath": "out",
+     "muscles": {
+      "frontdelts": {
+       "level": 2,
+       "action": "holding"
+      },
+      "sidedelts": {
+       "level": 2,
+       "action": "holding"
+      },
+      "triceps": {
+       "level": 3,
+       "action": "holding"
+      },
+      "traps": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      },
+      "glutes": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Scapular upward rotation in military press measured. Levels reasoned.",
+     "sources": [
+      "ichi",
+      "squ"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Lower close to your face to your upper chest.",
+     "feel": "Shoulders slow the bar.",
+     "breath": "in",
+     "muscles": {
+      "frontdelts": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "sidedelts": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "triceps": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "traps": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Deltoids work less lowering than lifting (measured). Levels are estimates.",
+     "sources": [
+      "corpress"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Leaning back and arching the lower back",
+     "fix": "Squeeze glutes, ribs down, use less weight.",
+     "why": "Big backbends came with a long list of lower back injuries in the old competition press.",
+     "sources": [
+      "soriano"
+     ]
+    },
+    {
+     "wrong": "Pushing the bar out in front",
+     "fix": "Move your head back, then bring it through under the bar.",
+     "why": "A bar over the midfoot and shoulders needs less shoulder effort and balance correction.",
+     "sources": [],
+     "basis": "coaching judgement and geometry"
+    },
+    {
+     "wrong": "Using your knees to start the bar",
+     "fix": "Keep legs straight. A knee dip makes it a push press.",
+     "why": "Leg drive moves work from the shoulders to the legs.",
+     "sources": [
+      "soriano"
+     ]
+    },
+    {
+     "wrong": "Lowering the bar behind your neck",
+     "fix": "Keep the bar in front.",
+     "why": "Behind-neck pressing was linked with signs of shoulder instability in 159 men.",
+     "sources": [
+      "instab"
+     ]
+    }
+   ],
+   "safety": "Set rack safeties just below the start height, and step back only as far as you can return. Hold your breath only briefly, and breathe again each rep. If you are pregnant, have recently given birth, or have high blood pressure or a heart condition, check with your doctor first. If you leak urine or feel heaviness low in your pelvis, lighten the load, end your sets earlier, and see a pelvic floor physio. If you wear a belt, try lighter sets without it.",
+   "bestSecondView": "front: grip just outside shoulders, elbows out and forward, bar level",
+   "disagreements": [
+    {
+     "topic": "Pressing behind the neck",
+     "positions": "For: 8 male bodybuilders showed more side and rear deltoid activity behind the neck; a 3D study of 33 people judged both safe for people with good shoulder mobility and trunk control, but men went past their passive outward rotation behind the head. Against: a survey with tests of 159 men linked behind-neck pressing and pulldowns with signs of front shoulder instability (a link, not a cause).",
+     "default": "Press in front of the head. Do not teach behind the neck.",
+     "sources": [
+      "corpress",
+      "mckean",
+      "instab"
+     ]
+    },
+    {
+     "topic": "Grip width",
+     "positions": "In 11 trained men a narrower grip lifted more and used more shoulder and elbow movement; a wider grip took load off the elbows and put more on the shoulders.",
+     "default": "Just outside the shoulders, forearms upright.",
+     "sources": [
+      "gund",
+      "ace71"
+     ]
+    },
+    {
+     "topic": "Elbows at the start",
+     "positions": "ACE: pointed straight ahead. Coaching also places them only just in front of the bar.",
+     "default": "Elbows slightly in front of the bar, forearms near upright from the side.",
+     "sources": [
+      "ace71",
+      "ace43"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "ace71",
+     "tier": 1,
+     "title": "Standing Shoulder Press (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/71/standing-shoulder-press/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "corpress",
+     "tier": 1,
+     "title": "Front vs Back and Barbell vs Machine Overhead Press: An Electromyographic Analysis and Implications For Resistance Training",
+     "author": "Coratella G et al.",
+     "year": "2022",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9354811/",
+     "read": "full",
+     "sample": "8 male bodybuilders"
+    },
+    {
+     "id": "saeter",
+     "tier": 1,
+     "title": "Effects of body position and loading modality on muscle activity and strength in shoulder presses",
+     "author": "Saeterbakken AH, Fimland MS",
+     "year": "2013",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/23096062/",
+     "read": "abstract",
+     "sample": "15 men"
+    },
+    {
+     "id": "ichi",
+     "tier": 1,
+     "title": "Kinematic characteristics of the scapula and clavicle during military press exercise and shoulder flexion",
+     "author": "Ichihashi N et al.",
+     "year": "2014",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24439246/",
+     "read": "abstract",
+     "sample": "16 men"
+    },
+    {
+     "id": "squ",
+     "tier": 2,
+     "title": "Why We Develop Shoulder Pain",
+     "author": "Squat University",
+     "year": "2018",
+     "url": "https://squatuniversity.com/2018/07/19/why-we-develop-shoulder-pain/",
+     "read": "extract",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "soriano",
+     "tier": 1,
+     "title": "Weightlifting Overhead Pressing Derivatives: A Review of the Literature",
+     "author": "Soriano MA, Suchomel TJ, Comfort P",
+     "year": "2019",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6548056/",
+     "read": "full",
+     "sample": "review of 13 studies"
+    },
+    {
+     "id": "instab",
+     "tier": 1,
+     "title": "Characteristics of anterior shoulder instability and hyperlaxity in the weight-training population",
+     "author": "Kolber MJ et al.",
+     "year": "2013",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/22836608/",
+     "read": "abstract",
+     "sample": "159 men"
+    },
+    {
+     "id": "gund",
+     "tier": 1,
+     "title": "The impact of grip width on kinetics and kinematics in the shoulder press among resistance-trained men",
+     "author": "Gundersen AH et al.",
+     "year": "2026",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41335596/",
+     "read": "abstract",
+     "sample": "11 men"
+    },
+    {
+     "id": "mckean",
+     "tier": 1,
+     "title": "Overhead shoulder press - In-front of the head or behind the head?",
+     "author": "McKean MR, Burkett BJ",
+     "year": "2015",
+     "url": "https://doaj.org/article/662f2cf45fe94c50b07e7c0704b7edc8",
+     "read": "extract",
+     "sample": "33 people, men and women"
+    },
+    {
+     "id": "ace43",
+     "tier": 1,
+     "title": "Seated Shoulder Press, barbell (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/43/seated-shoulder-press/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "kuru",
+     "tier": 1,
+     "title": "Effects of sex differences on scapular motion during arm elevation",
+     "author": "Nagamatsu T et al.",
+     "year": "2015",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4849248/",
+     "read": "abstract",
+     "sample": "18 men, 19 women"
+    },
+    {
+     "id": "habe",
+     "tier": 1,
+     "title": "Sex-Related Differences in Scapular Kinematics During Elevation of the Arm in Asymptomatic Children and Adults",
+     "author": "Habechian FA et al.",
+     "year": "2016",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/27341188/",
+     "read": "abstract",
+     "sample": "58 men, 58 women, 53 children"
+    },
+    {
+     "id": "picco",
+     "tier": 1,
+     "title": "Scapular Kinematics by Sex Across Elevation Planes",
+     "author": "Picco BR, Vidt ME, Dickerson CR",
+     "year": "2018",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/29091536/",
+     "read": "abstract",
+     "sample": "men and women, number not in abstract"
+    }
+   ],
+   "build": [
+    {
+     "text": "Long forearms or stiff wrists: move your grip slightly in or out until forearms are upright.",
+     "basis": "coaching judgement"
+    },
+    {
+     "text": "A slightly narrower grip gives a longer path, and let trained men lift more in one seated study.",
+     "basis": "study of 11 men",
+     "sources": [
+      "gund"
+     ]
+    },
+    {
+     "text": "Low ceiling or rack: check overhead room before you load.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Rack",
+     "line": "Standing. Hips and knees straight, trunk vertical (0 deg), lower back neutral. Bar rests high on the upper chest at collarbone height, just in front of the neck. Hands just outside shoulders. Elbows below and a little in front of the bar (upper arm about 20 to 40 deg forward of the trunk, reasoned), forearms near vertical."
+    },
+    {
+     "phase": "Press",
+     "line": "Legs do not move. Bar rises in a nearly straight vertical line. Head and neck move back a few cm as it passes the chin and nose. Elbows go out and forward as they extend. Upper arm ends near 170 to 180 deg of elevation. Shoulder blades turn upward steadily from about forehead height."
+    },
+    {
+     "phase": "Lockout",
+     "line": "Elbows straight, bar over the shoulder and midfoot, at or just behind the line of the head. Head comes forward so ears sit in line with or just ahead of the arms. Shoulder blades fully turned up and slightly lifted. Trunk vertical, no more than a few degrees of lean."
+    },
+    {
+     "phase": "Lower",
+     "line": "Reverse the path: head moves back to let the bar pass, bar returns to the upper chest, elbows finish slightly in front. Hips and knees stay straight. Differs from Push Press: no knee bend at any time."
+    }
+   ],
+   "views": {
+    "best": "side: bar path, head moving back then through, no leg drive, trunk upright",
+    "second": "front: grip just outside shoulders, elbows out and forward, bar level"
+   },
+   "checks": {
+    "men": "Studies of male lifters: 15 men (deltoids worked more pressing dumbbells than a barbell, and standing more than seated in several comparisons), 16 men (shoulder blades turned up and tipped back more than in a front arm raise), 11 men (grip width). Same cues.",
+    "women": "No difference in pressing technique for women was found in 3 searches. A 33-person study found men and women held the lower back differently in seated pressing, and studies of shoulder blade movement by sex disagree. Same cues for everyone; keep ribs down.",
+    "height": "None found in 5 searches on arm or limb length and pressing. Longer arms move the weight further (geometry). Forearms stay upright at the start whatever the build."
+   }
+  },
+  {
+   "name": "Dumbbell Shoulder Press",
+   "setup": "Sit tall against an upright backrest, feet flat. Dumbbells at shoulder height, elbows slightly in front.",
+   "phases": [
+    {
+     "name": "Start",
+     "do": "Set feet, brace, forearms upright under the dumbbells.",
+     "feel": "Back and head resting on the pad.",
+     "breath": "in",
+     "muscles": {
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "sidedelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "triceps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "traps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned. Position from ACE.",
+     "sources": [
+      "ace45"
+     ]
+    },
+    {
+     "name": "Press",
+     "do": "Press up and slightly in until arms are straight.",
+     "feel": "Front and sides of shoulders working hard.",
+     "breath": "out",
+     "muscles": {
+      "frontdelts": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "sidedelts": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "triceps": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "traps": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Anterior and side deltoid activity measured; dumbbell press topped ACE front deltoid test. Levels are estimates.",
+     "sources": [
+      "saeter",
+      "acedelt"
+     ]
+    },
+    {
+     "name": "Top",
+     "do": "Arms straight, not slammed, dumbbells over your shoulders.",
+     "feel": "Shoulders holding the weights steady.",
+     "breath": "steady",
+     "muscles": {
+      "frontdelts": {
+       "level": 2,
+       "action": "holding"
+      },
+      "sidedelts": {
+       "level": 2,
+       "action": "holding"
+      },
+      "triceps": {
+       "level": 3,
+       "action": "holding"
+      },
+      "traps": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned.",
+     "sources": [
+      "ace45"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Lower slowly to shoulder height.",
+     "feel": "Controlled stretch on the shoulders.",
+     "breath": "in",
+     "muscles": {
+      "frontdelts": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "sidedelts": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "triceps": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "traps": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Lowering works the muscles less than lifting (seen in barbell and machine presses). Levels are estimates.",
+     "sources": [
+      "ace45",
+      "corpress"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Arching the lower back off the pad",
+     "fix": "Ribs down, stay on the pad, use less weight.",
+     "why": "Arching turns it into a leaning press and loads the lower back.",
+     "sources": [
+      "ace45"
+     ]
+    },
+    {
+     "wrong": "Elbows flared straight out, far behind",
+     "fix": "Point elbows slightly forward.",
+     "why": "ACE coaching says this is more comfortable and less likely to pinch.",
+     "sources": [
+      "ace45",
+      "aceswap"
+     ]
+    },
+    {
+     "wrong": "Dropping the weights on the way down",
+     "fix": "Pull them down under control.",
+     "why": "Keeps the shoulder steady.",
+     "sources": [
+      "ace45"
+     ]
+    },
+    {
+     "wrong": "Stopping well short at the top",
+     "fix": "Straighten your arms without snapping the elbows.",
+     "why": "Uses the full range.",
+     "sources": [
+      "ace45"
+     ]
+    }
+   ],
+   "safety": "Use a weight you can get into place yourself or have a spotter pass it. Lower under control, do not drop the dumbbells beside you, and stop if a shoulder hurts.",
+   "bestSecondView": "side: backrest, lower back, elbows slightly forward",
+   "disagreements": [
+    {
+     "topic": "Seated or standing",
+     "positions": "Standing gave more deltoid activity than seated in several comparisons, but the seated dumbbell press allowed about 10% more load (15 men).",
+     "default": "Seated with back support for this lift.",
+     "sources": [
+      "saeter"
+     ]
+    },
+    {
+     "topic": "Shoulder blades",
+     "positions": "ACE says pull them down and back and hold. A motion study of the barbell military press saw them turn upward and lift at the collarbone as the arms rose.",
+     "default": "Sit tall; let the shoulder blades turn up as the arms rise. Do not force them down.",
+     "sources": [
+      "ace45",
+      "ichi"
+     ]
+    },
+    {
+     "topic": "End of range",
+     "positions": "ACE dumbbell: elbows fully extended. ACE machine: extended but not locked.",
+     "default": "Straight but not snapped.",
+     "sources": [
+      "ace45",
+      "ace186"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "ace45",
+     "tier": 1,
+     "title": "Seated Overhead Press, dumbbell (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/45/seated-overhead-press/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "saeter",
+     "tier": 1,
+     "title": "Effects of body position and loading modality on muscle activity and strength in shoulder presses",
+     "author": "Saeterbakken AH, Fimland MS",
+     "year": "2013",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/23096062/",
+     "read": "abstract",
+     "sample": "15 men"
+    },
+    {
+     "id": "acedelt",
+     "tier": 1,
+     "title": "Dynamite Delts: ACE Research Identifies Top Shoulder Exercises (ACE commissioned, not peer reviewed)",
+     "author": "ACE",
+     "year": "2014",
+     "url": "https://www.acefitness.org/continuing-education/prosource/september-2014/4972/dynamite-delts-ace-research-identifies-top-shoulder-exercises/",
+     "read": "full",
+     "sample": "16 men"
+    },
+    {
+     "id": "corpress",
+     "tier": 1,
+     "title": "Front vs Back and Barbell vs Machine Overhead Press: An Electromyographic Analysis and Implications For Resistance Training",
+     "author": "Coratella G et al.",
+     "year": "2022",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9354811/",
+     "read": "full",
+     "sample": "8 male bodybuilders"
+    },
+    {
+     "id": "aceswap",
+     "tier": 1,
+     "title": "Train This, Not That: The Upper-body Edition",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/pros/expert-articles/5277/train-this-not-that-the-upper-body-edition/",
+     "read": "extract",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "ichi",
+     "tier": 1,
+     "title": "Kinematic characteristics of the scapula and clavicle during military press exercise and shoulder flexion",
+     "author": "Ichihashi N et al.",
+     "year": "2014",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24439246/",
+     "read": "abstract",
+     "sample": "16 men"
+    },
+    {
+     "id": "ace186",
+     "tier": 1,
+     "title": "Seated Shoulder Press, machine (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/186/seated-shoulder-press/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "luczak",
+     "tier": 1,
+     "title": "Shoulder Muscle Activation of Novice and Resistance Trained Women during Variations of Dumbbell Press Exercises",
+     "author": "Luczak J, Bosak A, Riemann BL",
+     "year": "2013",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4590897/",
+     "read": "full",
+     "sample": "24 women"
+    }
+   ],
+   "build": [
+    {
+     "text": "Feet not flat on the floor: put plates or a step under them.",
+     "basis": "coaching judgement"
+    },
+    {
+     "text": "Lower only as far as your shoulders go comfortably; about ear to chin height is fine.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Start",
+     "line": "Seated, hips and knees about 90 deg, feet flat. Backrest 75 to 90 deg from the floor (one press study used 80). Dumbbells beside the head at ear to chin height, elbows about 80 to 90 deg bent, forearms vertical, upper arms about 20 to 30 deg forward of straight out to the side."
+    },
+    {
+     "phase": "Press",
+     "line": "Only arms and shoulder blades move. Dumbbells travel up and a little inward in a gentle arc. Upper arm from about 70 to 90 deg elevation to about 170. Elbows extend to straight. Shoulder blades turn upward. Palms stay forward."
+    },
+    {
+     "phase": "Top",
+     "line": "Elbows straight, dumbbells over shoulders, close but not touching. Head stays still on the pad (no head-through, unlike the barbell)."
+    },
+    {
+     "phase": "Lower",
+     "line": "Same arc back down to ear to chin height, elbows ending slightly forward."
+    }
+   ],
+   "views": {
+    "best": "front: the two dumbbells moving up and in, elbow position",
+    "second": "side: backrest, lower back, elbows slightly forward"
+   },
+   "checks": {
+    "men": "Studies of 15 men (seated and standing, barbell and dumbbell) and 16 men (ACE test). Same cues.",
+    "women": "A study of 24 women found upper trapezius and front deltoid worked more in the shoulder press than in incline or bench press, with no difference between trained and novice women. No technique difference found in 3 searches.",
+    "height": "None found in 5 searches on arm or limb length and pressing. Longer arms move the weight further (geometry). Forearms stay upright at the start whatever the build."
+   }
+  },
+  {
+   "name": "Arnold Press",
+   "setup": "Sit tall against an upright backrest. Dumbbells in front of your shoulders, palms facing you, elbows forward.",
+   "phases": [
+    {
+     "name": "Start",
+     "do": "Elbows in front, palms toward your face. Brace.",
+     "feel": "Front of shoulders ready, back supported.",
+     "breath": "in",
+     "muscles": {
+      "frontdelts": {
+       "level": 2,
+       "action": "holding"
+      },
+      "biceps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned. Start position from ExRx.",
+     "sources": [
+      "exarn"
+     ]
+    },
+    {
+     "name": "Turn press",
+     "do": "Open elbows out while pressing, turning palms forward.",
+     "feel": "Front, then sides of shoulders working.",
+     "breath": "out",
+     "muscles": {
+      "frontdelts": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "sidedelts": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "triceps": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "traps": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "No measurement of the Arnold press was opened. Reasoned from dumbbell press studies.",
+     "sources": [
+      "exarn",
+      "saeter"
+     ]
+    },
+    {
+     "name": "Top",
+     "do": "Arms straight overhead, palms forward.",
+     "feel": "Shoulders holding steady.",
+     "breath": "steady",
+     "muscles": {
+      "frontdelts": {
+       "level": 2,
+       "action": "holding"
+      },
+      "sidedelts": {
+       "level": 2,
+       "action": "holding"
+      },
+      "triceps": {
+       "level": 3,
+       "action": "holding"
+      },
+      "traps": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned.",
+     "sources": [
+      "exarn"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": "Lower, turning palms back toward you, elbows forward.",
+     "feel": "Controlled stretch across the shoulders.",
+     "breath": "in",
+     "muscles": {
+      "frontdelts": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "sidedelts": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "triceps": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "traps": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "biceps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Lowering works the muscles less than lifting (measured in other presses). Levels are estimates.",
+     "sources": [
+      "exarn",
+      "ace45",
+      "corpress"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Twisting all at once, then pressing",
+     "fix": "Turn gradually as the arms rise.",
+     "why": "A smooth turn keeps the weights under control.",
+     "sources": [],
+     "basis": "coaching judgement"
+    },
+    {
+     "wrong": "Arching the lower back",
+     "fix": "Ribs down, stay on the pad.",
+     "why": "The pad is there to stop you leaning into the press.",
+     "sources": [
+      "ace45"
+     ]
+    },
+    {
+     "wrong": "Going heavier than your normal press allows",
+     "fix": "Start lighter than your dumbbell shoulder press.",
+     "why": "The turn adds a coordination demand.",
+     "sources": [],
+     "basis": "coaching judgement"
+    },
+    {
+     "wrong": "Dropping the weights on the way down",
+     "fix": "Turn and lower under control.",
+     "why": "Keeps the shoulder steady.",
+     "sources": [
+      "ace45"
+     ]
+    }
+   ],
+   "safety": "Use a light weight until the turn is smooth. Lower under control. Stop if the turning causes pain or clicking with pain, and use a normal dumbbell press instead.",
+   "bestSecondView": "side: elbows starting well in front of the trunk",
+   "disagreements": [
+    {
+     "topic": "Does the turn help",
+     "positions": "Coaching sites claim more deltoid work from the turn; no study of the Arnold press was found in 2 searches, so no extra benefit is claimed here.",
+     "default": "Treat it as a press variation, not a better press.",
+     "sources": [
+      "exarn"
+     ]
+    },
+    {
+     "topic": "Elbows",
+     "positions": "ExRx describes the movement with the elbows flaring out as you press and a slight forward lean; with a backrest the trunk stays on the pad.",
+     "default": "Elbows open to slightly forward of the sides, trunk on the pad.",
+     "sources": [
+      "exarn",
+      "ace45"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "exarn",
+     "tier": 2,
+     "title": "Dumbbell Arnold Press",
+     "author": "ExRx",
+     "year": "n.d.",
+     "url": "https://exrx.net/WeightExercises/DeltoidAnterior/DBArnoldPress",
+     "read": "extract",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "saeter",
+     "tier": 1,
+     "title": "Effects of body position and loading modality on muscle activity and strength in shoulder presses",
+     "author": "Saeterbakken AH, Fimland MS",
+     "year": "2013",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/23096062/",
+     "read": "abstract",
+     "sample": "15 men"
+    },
+    {
+     "id": "ace45",
+     "tier": 1,
+     "title": "Seated Overhead Press, dumbbell (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/45/seated-overhead-press/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "corpress",
+     "tier": 1,
+     "title": "Front vs Back and Barbell vs Machine Overhead Press: An Electromyographic Analysis and Implications For Resistance Training",
+     "author": "Coratella G et al.",
+     "year": "2022",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9354811/",
+     "read": "full",
+     "sample": "8 male bodybuilders"
+    },
+    {
+     "id": "luczak",
+     "tier": 1,
+     "title": "Shoulder Muscle Activation of Novice and Resistance Trained Women during Variations of Dumbbell Press Exercises",
+     "author": "Luczak J, Bosak A, Riemann BL",
+     "year": "2013",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4590897/",
+     "read": "full",
+     "sample": "24 women"
+    }
+   ],
+   "build": [
+    {
+     "text": "Stiff shoulders: turn less, or keep elbows a little forward at the top.",
+     "basis": "coaching judgement"
+    },
+    {
+     "text": "Feet not flat on the floor: put plates or a step under them.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Start",
+     "line": "Seated, back supported. Upper arms in front of the trunk, near vertical to about 30 deg of flexion, elbows close to the ribs and fully bent, dumbbells at chin height, palms facing the face (forearms supinated)."
+    },
+    {
+     "phase": "Turn press",
+     "line": "Upper arms swing out to the sides (from forward to about 20 to 30 deg forward of the side) while rising; palms rotate 180 deg to face forward, finishing the turn by about head height. Elbows extend. Shoulder blades turn upward."
+    },
+    {
+     "phase": "Top",
+     "line": "Same as dumbbell press top: elbows straight, palms forward, dumbbells over shoulders."
+    },
+    {
+     "phase": "Return",
+     "line": "Exact reverse: elbows come forward and together, palms turn back to face you. Differs from Dumbbell Shoulder Press: start position in front and the rotation."
+    }
+   ],
+   "views": {
+    "best": "front: elbows opening and palms turning",
+    "second": "side: elbows starting well in front of the trunk"
+   },
+   "checks": {
+    "men": "No study of the Arnold press opened; 2 searches. Press evidence comes from male and female dumbbell press studies.",
+    "women": "None found for the Arnold press in 2 searches. Use the same cues.",
+    "height": "None found in 2 searches. Elbow and dumbbell positions follow forearm length (geometry)."
+   }
+  },
+  {
+   "name": "Machine Shoulder Press",
+   "setup": "Set the seat so handles start level with or just above your shoulders. Back on the pad, feet planted.",
+   "phases": [
+    {
+     "name": "Start",
+     "do": "Grip handles, wrists straight, elbows slightly forward, brace.",
+     "feel": "Back supported, shoulders ready.",
+     "breath": "in",
+     "muscles": {
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "sidedelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "triceps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "traps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned. Position from ACE.",
+     "sources": [
+      "ace186"
+     ]
+    },
+    {
+     "name": "Press",
+     "do": "Press up until arms are nearly straight.",
+     "feel": "Shoulders and triceps pushing.",
+     "breath": "out",
+     "muscles": {
+      "frontdelts": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "sidedelts": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "triceps": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "traps": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Muscle activity measured on a machine; less than with a barbell. Levels are estimates.",
+     "sources": [
+      "corpress",
+      "ace186"
+     ]
+    },
+    {
+     "name": "Top",
+     "do": "Pause, elbows soft, lower back keeps its natural curve.",
+     "feel": "Shoulders holding, not shrugged hard.",
+     "breath": "steady",
+     "muscles": {
+      "frontdelts": {
+       "level": 2,
+       "action": "holding"
+      },
+      "sidedelts": {
+       "level": 2,
+       "action": "holding"
+      },
+      "triceps": {
+       "level": 3,
+       "action": "holding"
+      },
+      "traps": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned.",
+     "sources": [
+      "ace186"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Pull the handles down slowly to the start.",
+     "feel": "Controlled stretch on the shoulders.",
+     "breath": "in",
+     "muscles": {
+      "frontdelts": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "sidedelts": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "triceps": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "traps": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "lats": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE cues the lats on the way down. Levels are estimates.",
+     "sources": [
+      "ace186",
+      "corpress"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Seat too low or too high",
+     "fix": "Start with handles at or just above shoulder height.",
+     "why": "This gives a comfortable start and full press.",
+     "sources": [
+      "ace186"
+     ]
+    },
+    {
+     "wrong": "Arching away from the pad",
+     "fix": "Ribs down, hips back, less weight.",
+     "why": "Keeps the lower back out of the lift.",
+     "sources": [
+      "ace186"
+     ]
+    },
+    {
+     "wrong": "Locking the elbows hard",
+     "fix": "Stop just short of locked.",
+     "why": "Keeps the muscles in charge of the weight.",
+     "sources": [
+      "ace186"
+     ]
+    },
+    {
+     "wrong": "Letting the weights crash down",
+     "fix": "Lower under control.",
+     "why": "The shoulder is less stable overhead.",
+     "sources": [
+      "ace186"
+     ]
+    }
+   ],
+   "safety": "Take the weight before releasing any stop, and set the stop before letting go. Check the pin. Lower under control and stop if a shoulder hurts.",
+   "bestSecondView": "front: handle path and elbow position",
+   "disagreements": [
+    {
+     "topic": "Machine or barbell",
+     "positions": "In 8 male bodybuilders the barbell gave more overall muscle activity than the machine; activity is not the same as growth.",
+     "default": "Both are sound choices.",
+     "sources": [
+      "corpress"
+     ]
+    },
+    {
+     "topic": "Shoulder blades",
+     "positions": "ACE says hold them down and back. A barbell press motion study saw them turn upward as the arms rose.",
+     "default": "Sit tall against the pad; do not force the blades down.",
+     "sources": [
+      "ace186",
+      "ichi"
+     ]
+    },
+    {
+     "topic": "Lower back",
+     "positions": "ACE: keep the natural arch and do not press it into the pad.",
+     "default": "Natural curve, ribs down.",
+     "sources": [
+      "ace186"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "ace186",
+     "tier": 1,
+     "title": "Seated Shoulder Press, machine (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/186/seated-shoulder-press/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "corpress",
+     "tier": 1,
+     "title": "Front vs Back and Barbell vs Machine Overhead Press: An Electromyographic Analysis and Implications For Resistance Training",
+     "author": "Coratella G et al.",
+     "year": "2022",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9354811/",
+     "read": "full",
+     "sample": "8 male bodybuilders"
+    },
+    {
+     "id": "ichi",
+     "tier": 1,
+     "title": "Kinematic characteristics of the scapula and clavicle during military press exercise and shoulder flexion",
+     "author": "Ichihashi N et al.",
+     "year": "2014",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24439246/",
+     "read": "abstract",
+     "sample": "16 men"
+    }
+   ],
+   "build": [
+    {
+     "text": "Feet do not reach the floor: use the foot rests or a step.",
+     "basis": "coaching judgement",
+     "sources": [
+      "ace186"
+     ]
+    },
+    {
+     "text": "Short or long upper body: adjust the seat until the handles start at shoulder height.",
+     "basis": "geometry",
+     "sources": [
+      "ace186"
+     ]
+    },
+    {
+     "text": "Two grips on the machine: pick the one that keeps wrists straight and shoulders comfortable.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Start",
+     "line": "Seated, hips and knees about 90 deg, trunk on a pad near vertical (80 to 90 deg). Handles level with or just above shoulders, elbows about 90 deg or more bent, slightly forward of the trunk line (about 30 deg forward of straight out, ACE 4 and 8 o clock)."
+    },
+    {
+     "phase": "Press",
+     "line": "Handles follow the machine arc, up and usually a little inward. Elbows extend, upper arms to about 160 to 170 deg. Trunk and legs still."
+    },
+    {
+     "phase": "Top",
+     "line": "Elbows just short of straight, handles close together overhead if the machine converges."
+    },
+    {
+     "phase": "Lower",
+     "line": "Same arc back, elbows returning to the start. Differs from free presses: machine frame, handles on fixed levers, no balance or head movement."
+    }
+   ],
+   "views": {
+    "best": "side: seat, pad, handle height and lever arc",
+    "second": "front: handle path and elbow position"
+   },
+   "checks": {
+    "men": "Coratella tested 8 male bodybuilders on a barbell and a machine press. Same cues.",
+    "women": "No women-specific machine press technique found in 2 searches. Same cues; set the seat to the person.",
+    "height": "None found in 2 searches. Height changes the seat setting, not the movement."
+   }
+  },
+  {
+   "name": "Push Press",
+   "setup": "Bar on your front shoulders, elbows slightly forward. Feet hip width.",
+   "phases": [
+    {
+     "name": "Rack",
+     "do": "Stand tall, brace, bar on shoulders.",
+     "feel": "Trunk tight.",
+     "breath": "in",
+     "muscles": {
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "triceps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "traps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      },
+      "quads": {
+       "level": 1,
+       "action": "holding"
+      },
+      "glutes": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned. Rack position from ACE.",
+     "sources": [
+      "ace24",
+      "ace71"
+     ]
+    },
+    {
+     "name": "Dip",
+     "do": "Short knee bend, hips straight down.",
+     "feel": "Thighs load like a spring.",
+     "breath": "hold",
+     "muscles": {
+      "quads": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "calves": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "traps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Dip and drive are the two leg phases (review). Levels are estimates.",
+     "sources": [
+      "soriano",
+      "renals"
+     ]
+    },
+    {
+     "name": "Drive",
+     "do": "Snap legs straight, then press.",
+     "feel": "Legs launch, shoulders finish.",
+     "breath": "hold",
+     "muscles": {
+      "quads": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "glutes": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "calves": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "sidedelts": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "triceps": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "traps": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Force plate studies show the legs drive the bar. Muscle levels are estimates.",
+     "sources": [
+      "soriano",
+      "lake",
+      "ace24"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": "Arms locked, head through, legs straight.",
+     "feel": "Whole body holds the bar.",
+     "breath": "out",
+     "muscles": {
+      "frontdelts": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "sidedelts": {
+       "level": 2,
+       "action": "holding"
+      },
+      "triceps": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "traps": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      },
+      "glutes": {
+       "level": 1,
+       "action": "holding"
+      },
+      "quads": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned.",
+     "sources": [
+      "squ",
+      "soriano"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Lower the bar slowly to your shoulders.",
+     "feel": "Arms slow the bar.",
+     "breath": "in",
+     "muscles": {
+      "frontdelts": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "triceps": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "quads": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "glutes": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "traps": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "sources": [
+      "corpress"
+     ],
+     "evidence": "reasoned: coaching judgement, mirrors the lowering of the overhead press"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Dipping like a squat",
+     "fix": "Keep the dip short and quick.",
+     "why": "A deep or slow dip loses the bounce. Trained athletes dipped about 17 cm.",
+     "sources": [
+      "renals",
+      "hindle",
+      "soriano"
+     ]
+    },
+    {
+     "wrong": "Tipping the chest forward in the dip",
+     "fix": "Drop straight down, chest up, heels down.",
+     "why": "A vertical dip sends the bar up, not forward.",
+     "sources": [
+      "soriano"
+     ]
+    },
+    {
+     "wrong": "Pressing before the legs finish",
+     "fix": "Legs first, arms take over.",
+     "why": "Force passes from the legs through the trunk to the arms.",
+     "sources": [
+      "soriano"
+     ]
+    },
+    {
+     "wrong": "Dropping the bar onto your shoulders",
+     "fix": "Lower under control and soften your knees as it lands.",
+     "why": "Spreads the landing through your legs.",
+     "sources": [],
+     "basis": "coaching judgement"
+    }
+   ],
+   "safety": "Set rack safeties below the lowest point of your dip so they never stop the drive. Hold your breath only briefly, and breathe again each rep. If you are pregnant, have recently given birth, or have high blood pressure or a heart condition, check with your doctor first. If you leak urine or feel heaviness low in your pelvis, lighten the load, end your sets earlier, and see a pelvic floor physio. If you wear a belt, try lighter sets without it.",
+   "bestSecondView": "front: bar level, knees over toes in the dip",
+   "disagreements": [
+    {
+     "topic": "Dip depth",
+     "positions": "Weightlifting research says dip quickly and keep it vertical; no ideal depth was found. Measured barbell dips were about 17 to 18 cm.",
+     "default": "A short quick dip, about 10% of your height or less (coaching judgement).",
+     "sources": [
+      "soriano",
+      "renals",
+      "hindle"
+     ]
+    },
+    {
+     "topic": "Elbows at the start",
+     "positions": "ACE push press: elbows pointing away from the body. ACE standing press: elbows straight ahead.",
+     "default": "Elbows under and slightly in front of the bar (coaching judgement).",
+     "sources": [
+      "ace24",
+      "ace71"
+     ]
+    },
+    {
+     "topic": "Pressing behind the neck",
+     "positions": "For: 8 male bodybuilders showed more side and rear deltoid activity behind the neck; a 3D study of 33 people judged both safe for people with good shoulder mobility and trunk control, but men went past their passive outward rotation behind the head. Against: a survey with tests of 159 men linked behind-neck pressing and pulldowns with signs of front shoulder instability (a link, not a cause).",
+     "default": "Press in front of the head. Do not teach behind the neck.",
+     "sources": [
+      "corpress",
+      "mckean",
+      "instab"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "ace24",
+     "tier": 1,
+     "title": "Push Press (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/24/push-press/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "ace71",
+     "tier": 1,
+     "title": "Standing Shoulder Press (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/71/standing-shoulder-press/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "soriano",
+     "tier": 1,
+     "title": "Weightlifting Overhead Pressing Derivatives: A Review of the Literature",
+     "author": "Soriano MA, Suchomel TJ, Comfort P",
+     "year": "2019",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6548056/",
+     "read": "full",
+     "sample": "review of 13 studies"
+    },
+    {
+     "id": "renals",
+     "tier": 1,
+     "title": "Strongman Log Push Press: The Effect Log Diameter has on Force-Time Characteristics",
+     "author": "Renals L et al.",
+     "year": "2018",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30052599/",
+     "read": "abstract",
+     "sample": "10 experienced athletes"
+    },
+    {
+     "id": "lake",
+     "tier": 1,
+     "title": "Power and impulse applied during push press exercise",
+     "author": "Lake JP, Mundy PD, Comfort P",
+     "year": "2014",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24584046/",
+     "read": "abstract",
+     "sample": "17 men"
+    },
+    {
+     "id": "squ",
+     "tier": 2,
+     "title": "Why We Develop Shoulder Pain",
+     "author": "Squat University",
+     "year": "2018",
+     "url": "https://squatuniversity.com/2018/07/19/why-we-develop-shoulder-pain/",
+     "read": "extract",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "hindle",
+     "tier": 1,
+     "title": "The Biomechanics and Applications of Strongman Exercises: a Systematic Review",
+     "author": "Hindle BR et al.",
+     "year": "2019",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6901656/",
+     "read": "full",
+     "sample": "systematic review; push press rows from two studies"
+    },
+    {
+     "id": "corpress",
+     "tier": 1,
+     "title": "Front vs Back and Barbell vs Machine Overhead Press: An Electromyographic Analysis and Implications For Resistance Training",
+     "author": "Coratella G et al.",
+     "year": "2022",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9354811/",
+     "read": "full",
+     "sample": "8 male bodybuilders"
+    },
+    {
+     "id": "mckean",
+     "tier": 1,
+     "title": "Overhead shoulder press - In-front of the head or behind the head?",
+     "author": "McKean MR, Burkett BJ",
+     "year": "2015",
+     "url": "https://doaj.org/article/662f2cf45fe94c50b07e7c0704b7edc8",
+     "read": "extract",
+     "sample": "33 people, men and women"
+    },
+    {
+     "id": "instab",
+     "tier": 1,
+     "title": "Characteristics of anterior shoulder instability and hyperlaxity in the weight-training population",
+     "author": "Kolber MJ et al.",
+     "year": "2013",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/22836608/",
+     "read": "abstract",
+     "sample": "159 men"
+    },
+    {
+     "id": "sor24",
+     "tier": 1,
+     "title": "No differences in weightlifting overhead pressing exercises kinetics",
+     "author": "Soriano MA et al.",
+     "year": "2024",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34704894/",
+     "read": "abstract",
+     "sample": "16 lifters: 12 men, 4 women"
+    }
+   ],
+   "build": [
+    {
+     "text": "Long thighs or stiff ankles: keep the dip shorter so your heels stay down.",
+     "basis": "coaching judgement"
+    },
+    {
+     "text": "Long forearms: let elbows sit slightly lower, bar still resting on your shoulders.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Rack",
+     "line": "Standing, hips and knees straight, trunk vertical. Bar rests on the front of the shoulders, not held only by the arms. Elbows slightly in front of the bar, hands just outside shoulders."
+    },
+    {
+     "phase": "Dip",
+     "line": "Knees bend to roughly 50 to 70 deg (my geometry estimate from a measured dip of about 17 cm, not a measured angle). Hips travel straight down, trunk stays within about 5 deg of vertical, heels down, bar drops the same distance, arms unchanged. Quick: about a quarter to half a second (from jerk studies), no pause at the bottom."
+    },
+    {
+     "phase": "Drive",
+     "line": "Knees, hips and ankles extend together fast; heels may lift briefly at the end. Bar leaves the shoulders as the legs near straight, then elbows extend. Head moves back as the bar passes the face. Bar path vertical."
+    },
+    {
+     "phase": "Finish",
+     "line": "Legs straight, elbows locked, bar over midfoot, head through, shoulder blades turned up. Lower to the shoulders with a small knee give. Differs from Overhead Press: visible knee dip and a fast, uneven tempo."
+    }
+   ],
+   "views": {
+    "best": "side: dip depth, vertical trunk, bar path",
+    "second": "front: bar level, knees over toes in the dip"
+   },
+   "checks": {
+    "men": "Trained men: 17 men for power and load, 10 athletes for the barbell dip, and a review of weightlifting studies. Same cues.",
+    "women": "One push press and jerk study included 4 women among 16 and did not report a sex difference in technique in its abstract. None found specific to women in 2 searches.",
+    "height": "None found in 2 searches. Dip depth scales with leg length (geometry)."
+   }
+  },
+  {
+   "name": "Lateral Raise",
+   "setup": "Stand tall, dumbbells by your thighs, elbows slightly bent. Ribs down.",
+   "phases": [
+    {
+     "name": "Start",
+     "do": "Arms by your sides, slight elbow bend, brace.",
+     "feel": "Shoulders relaxed and down, not shrugged.",
+     "breath": "in",
+     "muscles": {
+      "sidedelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "traps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned.",
+     "sources": [
+      "ace26"
+     ]
+    },
+    {
+     "name": "Raise",
+     "do": "Lead with elbows out to the sides, slightly forward.",
+     "feel": "Sides of your shoulders working.",
+     "breath": "out",
+     "muscles": {
+      "sidedelts": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "traps": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Side deltoid activity measured; trapezius activity was high in women. Levels are estimates.",
+     "sources": [
+      "corraise",
+      "ace26",
+      "ander"
+     ]
+    },
+    {
+     "name": "Top",
+     "do": "Stop at shoulder height, thumbs level or slightly up.",
+     "feel": "Side shoulders squeezing.",
+     "breath": "steady",
+     "muscles": {
+      "sidedelts": {
+       "level": 3,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "holding"
+      },
+      "traps": {
+       "level": 2,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned.",
+     "sources": [
+      "ace26",
+      "larsen"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Lower slowly to your thighs.",
+     "feel": "Side shoulders resisting the weight.",
+     "breath": "in",
+     "muscles": {
+      "sidedelts": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "traps": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Lowering measured with the same pattern of muscles. Levels are estimates.",
+     "sources": [
+      "corraise",
+      "ace26"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Swinging with the hips and back",
+     "fix": "Stay still and use lighter dumbbells.",
+     "why": "Momentum takes work away from the shoulders.",
+     "sources": [
+      "ace26",
+      "larsen"
+     ]
+    },
+    {
+     "wrong": "Raising well above shoulder height",
+     "fix": "Stop when arms are level.",
+     "why": "Raises above 90 degrees were linked with impingement signs.",
+     "sources": [
+      "imping"
+     ]
+    },
+    {
+     "wrong": "Tipping the thumbs down",
+     "fix": "Keep thumbs level or slightly up.",
+     "why": "Turning the arm in shrinks the space in the shoulder.",
+     "sources": [
+      "escam",
+      "ace26"
+     ]
+    },
+    {
+     "wrong": "Bending the elbows a lot",
+     "fix": "Keep only a soft bend.",
+     "why": "A right-angle bend shortens the lever and lowered side deltoid activity.",
+     "sources": [
+      "corraise"
+     ]
+    }
+   ],
+   "safety": "Use a light weight you can lower slowly. Stop at shoulder height and stop the set if the top of your shoulder pinches or hurts.",
+   "bestSecondView": "side: trunk still, arms slightly in front of the body",
+   "disagreements": [
+    {
+     "topic": "How high to raise the arms",
+     "positions": "Above 90 deg: in 77 men, lateral raises and upright rows above 90 deg went with signs of impingement (a link, not a cause). A review found the gap under the shoulder roof is often smallest below 70 deg, so the height rule is not proven. ACE and a growth study stop at shoulder height.",
+     "default": "Stop at shoulder height.",
+     "sources": [
+      "imping",
+      "lawr",
+      "ace26",
+      "larsen"
+     ]
+    },
+    {
+     "topic": "Thumb and arm rotation",
+     "positions": "Thumbs down: a review ranked it highest for side deltoid, and in 10 male bodybuilders it gave the most rear deltoid and trapezius. But turning the arm in while raising it shrinks the space under the shoulder roof. Thumbs forward gave more side deltoid than thumbs up; thumbs up gave more front deltoid. ACE turns slightly out above 60 to 70 deg.",
+     "default": "Never thumbs down. Thumbs level or slightly up.",
+     "sources": [
+      "corraise",
+      "rabello",
+      "escam",
+      "ace26"
+     ]
+    },
+    {
+     "topic": "Plane of the raise",
+     "positions": "A growth study raised straight out to the side, allowing about halfway toward the angled (scapular) plane if it hurt. ACE: out to the sides with elbows slightly ahead of the hands.",
+     "default": "About 10 to 30 deg in front of straight out.",
+     "sources": [
+      "larsen",
+      "ace26"
+     ]
+    },
+    {
+     "topic": "Shoulder blades",
+     "positions": "ACE says hold them down and back. Raising the arm normally turns the shoulder blade upward (45 to 55 deg at full height).",
+     "default": "Do not shrug first, but let the blades turn up as the arms rise.",
+     "sources": [
+      "ace26",
+      "escam"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "ace26",
+     "tier": 1,
+     "title": "Lateral Raise (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/26/lateral-raise/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "corraise",
+     "tier": 1,
+     "title": "An Electromyographic Analysis of Lateral Raise Variations and Frontal Raise in Competitive Bodybuilders",
+     "author": "Coratella G et al.",
+     "year": "2020",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7503819/",
+     "read": "full",
+     "sample": "10 male bodybuilders"
+    },
+    {
+     "id": "ander",
+     "tier": 1,
+     "title": "Muscle activation during selected strength exercises in women with chronic neck muscle pain",
+     "author": "Andersen LL et al.",
+     "year": "2008",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/18339796/",
+     "read": "abstract",
+     "sample": "12 women with neck pain"
+    },
+    {
+     "id": "larsen",
+     "tier": 1,
+     "title": "Dumbbell versus cable lateral raises for lateral deltoid hypertrophy: an experimental study",
+     "author": "Larsen S et al.",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12277279/",
+     "read": "full",
+     "sample": "24 trained: 16 men, 8 women"
+    },
+    {
+     "id": "imping",
+     "tier": 1,
+     "title": "Characteristics of shoulder impingement in the recreational weight-training population",
+     "author": "Kolber MJ et al.",
+     "year": "2014",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24077379/",
+     "read": "abstract",
+     "sample": "77 men"
+    },
+    {
+     "id": "escam",
+     "tier": 1,
+     "title": "Shoulder muscle activity and function in common shoulder rehabilitation exercises",
+     "author": "Escamilla RF et al.",
+     "year": "2009",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/19769415/",
+     "read": "abstract",
+     "sample": "review"
+    },
+    {
+     "id": "lawr",
+     "tier": 1,
+     "title": "Shoulder kinematics impact subacromial proximities: a review of the literature",
+     "author": "Lawrence RL, Braman JP, Ludewig PM",
+     "year": "2020",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/31377124/",
+     "read": "abstract",
+     "sample": "review"
+    },
+    {
+     "id": "rabello",
+     "tier": 1,
+     "title": "Activation of the three deltoid muscle portions during common strengthening exercises: A systematic review",
+     "author": "Rabello R et al.",
+     "year": "2024",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39593452/",
+     "read": "abstract",
+     "sample": "review of 33 studies"
+    },
+    {
+     "id": "jakob",
+     "tier": 1,
+     "title": "Evaluation of muscle activity during a standardized shoulder resistance training bout in novice individuals",
+     "author": "Jakobsen MD et al.",
+     "year": "2012",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/22067242/",
+     "read": "abstract",
+     "sample": "12 women"
+    }
+   ],
+   "build": [
+    {
+     "text": "Long arms: expect lighter dumbbells than others your size.",
+     "basis": "geometry"
+    },
+    {
+     "text": "Shoulder pinches straight out to the side: move your arms a little further forward.",
+     "basis": "study protocol",
+     "sources": [
+      "larsen"
+     ]
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Start",
+     "line": "Standing, hips and knees straight, trunk vertical (slight forward tilt of under 10 deg is fine). Arms hang, dumbbells beside or just in front of the thighs, palms in, elbows bent about 10 to 20 deg."
+    },
+    {
+     "phase": "Raise",
+     "line": "Arms abduct from near 0 to 90 deg in a plane 10 to 30 deg in front of the side. Elbow angle fixed. Elbows move up level with or just above the hands. Shoulder blades turn up (about 20 to 30 deg by the top, estimate). Above 60 to 70 deg a slight outward turn."
+    },
+    {
+     "phase": "Top",
+     "line": "Upper arms parallel to the floor, not higher, thumbs level or a little up. Neck long."
+    },
+    {
+     "phase": "Lower",
+     "line": "Same path, slower, back to the thighs. Trunk and legs do not move. Differs from Front Raise: arms travel out to the sides."
+    }
+   ],
+   "views": {
+    "best": "front: the arms spreading to shoulder height",
+    "second": "side: trunk still, arms slightly in front of the body"
+   },
+   "checks": {
+    "men": "10 male bodybuilders compared rotations and elbow bend; 77 men linked height above 90 deg with impingement signs.",
+    "women": "Studies with women: 12 neck-pain workers and 12 novices (side and front raises, shrugs: high trapezius activity) and 8 of 24 in a raise growth study. No form difference found in 3 searches. Same cues; start light.",
+    "height": "None found in 3 searches. Longer arms make the same dumbbell harder (geometry), so choose the load by control, not by number."
+   }
+  },
+  {
+   "name": "Cable Lateral Raise",
+   "setup": "Stand side-on to a low-set pulley, handle in the far hand. Stand tall, hold the frame if needed.",
+   "phases": [
+    {
+     "name": "Start",
+     "do": "Handle just in front of your hips, elbow soft.",
+     "feel": "Gentle stretch at the side shoulder.",
+     "breath": "in",
+     "muscles": {
+      "sidedelts": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "traps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "obliques": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned. Set-up from ACE.",
+     "sources": [
+      "ace354",
+      "larsen"
+     ]
+    },
+    {
+     "name": "Raise",
+     "do": "Raise your arm out sideways to shoulder height.",
+     "feel": "Side shoulder pulling against the cable.",
+     "breath": "out",
+     "muscles": {
+      "sidedelts": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "traps": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "obliques": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Dumbbell and cable raises grew the side deltoid similarly. Muscle levels are estimates.",
+     "sources": [
+      "larsen",
+      "ace354",
+      "corraise"
+     ]
+    },
+    {
+     "name": "Top",
+     "do": "Pause level with your shoulder, body still.",
+     "feel": "Side shoulder squeezing.",
+     "breath": "steady",
+     "muscles": {
+      "sidedelts": {
+       "level": 3,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "holding"
+      },
+      "traps": {
+       "level": 2,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "obliques": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned.",
+     "sources": [
+      "ace354"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Return slowly, keeping tension on the cable.",
+     "feel": "Slow stretch through the side shoulder.",
+     "breath": "in",
+     "muscles": {
+      "sidedelts": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "traps": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "obliques": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned.",
+     "sources": [
+      "ace354",
+      "larsen"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Leaning or twisting to heave it up",
+     "fix": "Stand still, lighten the stack.",
+     "why": "Keeps the work on the shoulder.",
+     "sources": [
+      "ace354",
+      "larsen"
+     ]
+    },
+    {
+     "wrong": "Raising above shoulder height",
+     "fix": "Stop when the arm is level.",
+     "why": "Raises above 90 degrees were linked with impingement signs.",
+     "sources": [
+      "imping"
+     ]
+    },
+    {
+     "wrong": "Turning the thumb down",
+     "fix": "Keep thumb level or slightly up.",
+     "why": "Turning the arm in shrinks the space in the shoulder.",
+     "sources": [
+      "escam"
+     ]
+    },
+    {
+     "wrong": "Pulling with a bent elbow",
+     "fix": "Keep the same soft bend all the way.",
+     "why": "Bending turns it into a different pull and shortens the lever.",
+     "sources": [
+      "corraise"
+     ]
+    }
+   ],
+   "safety": "Check the pin and pulley. Keep control so the stack does not yank your arm down. Stop if the shoulder pinches. Do both sides.",
+   "bestSecondView": "side: arm slightly in front of the body, no lean",
+   "disagreements": [
+    {
+     "topic": "Cable against dumbbell",
+     "positions": "8 weeks, 24 trained people: similar side deltoid growth with each.",
+     "default": "Use either.",
+     "sources": [
+      "larsen"
+     ]
+    },
+    {
+     "topic": "Pulley height",
+     "positions": "ACE: about waist height. Growth study: level with the hanging hand, so the pull is hardest at the bottom.",
+     "default": "Low, near hanging-hand height; never above the waist.",
+     "sources": [
+      "ace354",
+      "larsen"
+     ]
+    },
+    {
+     "topic": "Cable in front or behind",
+     "positions": "ACE passes the cable in front of the body. Running it behind the back was not studied in anything opened.",
+     "default": "In front.",
+     "sources": [
+      "ace354"
+     ]
+    },
+    {
+     "topic": "How high to raise the arms",
+     "positions": "Above 90 deg: in 77 men, lateral raises and upright rows above 90 deg went with signs of impingement (a link, not a cause). A review found the gap under the shoulder roof is often smallest below 70 deg, so the height rule is not proven. ACE and a growth study stop at shoulder height.",
+     "default": "Stop at shoulder height.",
+     "sources": [
+      "imping",
+      "lawr",
+      "ace26",
+      "larsen"
+     ]
+    },
+    {
+     "topic": "Thumb and arm rotation",
+     "positions": "Thumbs down: a review ranked it highest for side deltoid, and in 10 male bodybuilders it gave the most rear deltoid and trapezius. But turning the arm in while raising it shrinks the space under the shoulder roof. Thumbs forward gave more side deltoid than thumbs up; thumbs up gave more front deltoid. ACE turns slightly out above 60 to 70 deg.",
+     "default": "Never thumbs down. Thumbs level or slightly up.",
+     "sources": [
+      "corraise",
+      "rabello",
+      "escam",
+      "ace26"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "ace354",
+     "tier": 1,
+     "title": "Single-arm Lateral Raise, cable (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/354/single-arm-lateral-raise/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "larsen",
+     "tier": 1,
+     "title": "Dumbbell versus cable lateral raises for lateral deltoid hypertrophy: an experimental study",
+     "author": "Larsen S et al.",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12277279/",
+     "read": "full",
+     "sample": "24 trained: 16 men, 8 women"
+    },
+    {
+     "id": "corraise",
+     "tier": 1,
+     "title": "An Electromyographic Analysis of Lateral Raise Variations and Frontal Raise in Competitive Bodybuilders",
+     "author": "Coratella G et al.",
+     "year": "2020",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7503819/",
+     "read": "full",
+     "sample": "10 male bodybuilders"
+    },
+    {
+     "id": "imping",
+     "tier": 1,
+     "title": "Characteristics of shoulder impingement in the recreational weight-training population",
+     "author": "Kolber MJ et al.",
+     "year": "2014",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24077379/",
+     "read": "abstract",
+     "sample": "77 men"
+    },
+    {
+     "id": "escam",
+     "tier": 1,
+     "title": "Shoulder muscle activity and function in common shoulder rehabilitation exercises",
+     "author": "Escamilla RF et al.",
+     "year": "2009",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/19769415/",
+     "read": "abstract",
+     "sample": "review"
+    },
+    {
+     "id": "lawr",
+     "tier": 1,
+     "title": "Shoulder kinematics impact subacromial proximities: a review of the literature",
+     "author": "Lawrence RL, Braman JP, Ludewig PM",
+     "year": "2020",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/31377124/",
+     "read": "abstract",
+     "sample": "review"
+    },
+    {
+     "id": "ace26",
+     "tier": 1,
+     "title": "Lateral Raise (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/26/lateral-raise/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "rabello",
+     "tier": 1,
+     "title": "Activation of the three deltoid muscle portions during common strengthening exercises: A systematic review",
+     "author": "Rabello R et al.",
+     "year": "2024",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39593452/",
+     "read": "abstract",
+     "sample": "review of 33 studies"
+    }
+   ],
+   "build": [
+    {
+     "text": "Adjustable pulley: set it between floor and hand height; a growth study put it near hanging-hand height.",
+     "basis": "study protocol",
+     "sources": [
+      "larsen"
+     ]
+    },
+    {
+     "text": "Long arms: step a little further from the pulley and use less weight.",
+     "basis": "geometry"
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Start",
+     "line": "Standing side-on, working arm farthest from the stack, trunk vertical, free hand may hold the upright. Working hand just in front of the thigh, elbow bent 10 to 20 deg. Cable runs from the low pulley in front of the legs."
+    },
+    {
+     "phase": "Raise",
+     "line": "Arm abducts 0 to 90 deg, 10 to 30 deg in front of the side, elbow angle fixed. Cable stays a straight line from pulley to hand and never crosses the face. Blade turns up."
+    },
+    {
+     "phase": "Top",
+     "line": "Upper arm level with the shoulder."
+    },
+    {
+     "phase": "Lower",
+     "line": "Same path, slow, stopping before the plates touch. Differs from Lateral Raise: one arm, cable line from the opposite side."
+    }
+   ],
+   "views": {
+    "best": "front: cable line, one arm raising, trunk upright",
+    "second": "side: arm slightly in front of the body, no lean"
+   },
+   "checks": {
+    "men": "Larsen: 16 men among 24, within each person cable against dumbbell. Coratella (dumbbell raises) 10 men.",
+    "women": "Larsen included 8 women; its main result covers men and women together. No sex difference in cable raise technique found in 2 searches.",
+    "height": "None found in 2 searches. Set pulley and distance to your arm length (geometry)."
+   }
+  },
+  {
+   "name": "Front Raise",
+   "setup": "Stand tall, dumbbells on the front of your thighs, elbows soft. Ribs down.",
+   "phases": [
+    {
+     "name": "Start",
+     "do": "Dumbbells touching thighs, brace.",
+     "feel": "Shoulders down, body quiet.",
+     "breath": "in",
+     "muscles": {
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned. Position from ACE.",
+     "sources": [
+      "ace54"
+     ]
+    },
+    {
+     "name": "Raise",
+     "do": "Lift both arms forward to shoulder height.",
+     "feel": "Front of your shoulders working.",
+     "breath": "out",
+     "muscles": {
+      "frontdelts": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "sidedelts": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "chest": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "traps": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Front deltoid and upper chest activity higher than side raises (measured). Levels are estimates.",
+     "sources": [
+      "corraise",
+      "ace54"
+     ]
+    },
+    {
+     "name": "Top",
+     "do": "Pause level, ribs down, no lean back.",
+     "feel": "Front shoulders squeezing.",
+     "breath": "steady",
+     "muscles": {
+      "frontdelts": {
+       "level": 3,
+       "action": "holding"
+      },
+      "sidedelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "chest": {
+       "level": 1,
+       "action": "holding"
+      },
+      "traps": {
+       "level": 2,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned.",
+     "sources": [
+      "ace54"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Lower slowly back to your thighs.",
+     "feel": "Front shoulders resisting the weight.",
+     "breath": "in",
+     "muscles": {
+      "frontdelts": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "sidedelts": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "chest": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "traps": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Lowering showed a similar muscle pattern. Levels are estimates.",
+     "sources": [
+      "corraise",
+      "ace54"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Leaning back to swing the weights",
+     "fix": "Stand still and go lighter.",
+     "why": "Swinging moves the work off the shoulders.",
+     "sources": [
+      "ace54"
+     ]
+    },
+    {
+     "wrong": "Lifting above shoulder height",
+     "fix": "Stop when arms are level.",
+     "why": "ACE stops level. Above 90 degrees, raises to the side were linked with pinching signs.",
+     "sources": [
+      "ace54",
+      "imping"
+     ]
+    },
+    {
+     "wrong": "Stiffening the elbows hard",
+     "fix": "Keep a soft bend.",
+     "why": "Comfort on the elbows.",
+     "sources": [
+      "ace54"
+     ]
+    },
+    {
+     "wrong": "Dropping the weights",
+     "fix": "Lower under control.",
+     "why": "Keeps the muscle working.",
+     "sources": [
+      "ace54"
+     ]
+    }
+   ],
+   "safety": "Start light, since the weights are far from your body. Keep your lower back still and stop if the front or top of your shoulder hurts.",
+   "bestSecondView": "front: arms shoulder width apart, not drifting out",
+   "disagreements": [
+    {
+     "topic": "Height",
+     "positions": "ACE and the comparison study stop at shoulder height (90 deg). Other sources take arms higher.",
+     "default": "Shoulder height.",
+     "sources": [
+      "ace54",
+      "corraise"
+     ]
+    },
+    {
+     "topic": "Hand position",
+     "positions": "ACE starts palms facing the thighs and turns the thumbs up a little above 60 to 70 deg; the comparison study kept the palms down, thumb to thumb.",
+     "default": "Palms down or slightly turned so thumbs sit a little up.",
+     "sources": [
+      "ace54",
+      "corraise"
+     ]
+    },
+    {
+     "topic": "Is it needed",
+     "positions": "ACE: presses already work the front deltoid, so raises and presses double up.",
+     "default": "Keep it as an optional extra.",
+     "sources": [
+      "acedelt"
+     ]
+    },
+    {
+     "topic": "Shoulder blades",
+     "positions": "ACE says hold them down and back; raising the arm normally turns the blade upward.",
+     "default": "Do not shrug, but let the blades turn up.",
+     "sources": [
+      "ace54",
+      "escam"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "ace54",
+     "tier": 1,
+     "title": "Front Raise (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/54/front-raise/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "corraise",
+     "tier": 1,
+     "title": "An Electromyographic Analysis of Lateral Raise Variations and Frontal Raise in Competitive Bodybuilders",
+     "author": "Coratella G et al.",
+     "year": "2020",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7503819/",
+     "read": "full",
+     "sample": "10 male bodybuilders"
+    },
+    {
+     "id": "imping",
+     "tier": 1,
+     "title": "Characteristics of shoulder impingement in the recreational weight-training population",
+     "author": "Kolber MJ et al.",
+     "year": "2014",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24077379/",
+     "read": "abstract",
+     "sample": "77 men"
+    },
+    {
+     "id": "acedelt",
+     "tier": 1,
+     "title": "Dynamite Delts: ACE Research Identifies Top Shoulder Exercises (ACE commissioned, not peer reviewed)",
+     "author": "ACE",
+     "year": "2014",
+     "url": "https://www.acefitness.org/continuing-education/prosource/september-2014/4972/dynamite-delts-ace-research-identifies-top-shoulder-exercises/",
+     "read": "full",
+     "sample": "16 men"
+    },
+    {
+     "id": "escam",
+     "tier": 1,
+     "title": "Shoulder muscle activity and function in common shoulder rehabilitation exercises",
+     "author": "Escamilla RF et al.",
+     "year": "2009",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/19769415/",
+     "read": "abstract",
+     "sample": "review"
+    },
+    {
+     "id": "ander",
+     "tier": 1,
+     "title": "Muscle activation during selected strength exercises in women with chronic neck muscle pain",
+     "author": "Andersen LL et al.",
+     "year": "2008",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/18339796/",
+     "read": "abstract",
+     "sample": "12 women with neck pain"
+    },
+    {
+     "id": "jakob",
+     "tier": 1,
+     "title": "Evaluation of muscle activity during a standardized shoulder resistance training bout in novice individuals",
+     "author": "Jakobsen MD et al.",
+     "year": "2012",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/22067242/",
+     "read": "abstract",
+     "sample": "12 women"
+    },
+    {
+     "id": "larsen",
+     "tier": 1,
+     "title": "Dumbbell versus cable lateral raises for lateral deltoid hypertrophy: an experimental study",
+     "author": "Larsen S et al.",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12277279/",
+     "read": "full",
+     "sample": "24 trained: 16 men, 8 women"
+    }
+   ],
+   "build": [
+    {
+     "text": "Long arms: the same dumbbell is harder, so go lighter.",
+     "basis": "geometry"
+    },
+    {
+     "text": "Back sways: stand with one foot ahead of the other.",
+     "basis": "coaching judgement",
+     "sources": [
+      "ace54"
+     ]
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Start",
+     "line": "Standing, hips and knees straight, trunk vertical, split or hip-width stance. Dumbbells on the fronts of the thighs, palms back, elbows bent 5 to 15 deg."
+    },
+    {
+     "phase": "Raise",
+     "line": "Shoulders flex 0 to 90 deg in the forward plane, arms about shoulder width apart. Elbow angle fixed. Elbows rise with or slightly above the hands. Slight outward turn above 60 to 70 deg."
+    },
+    {
+     "phase": "Top",
+     "line": "Arms parallel to the floor, pointing straight ahead. No backward lean."
+    },
+    {
+     "phase": "Lower",
+     "line": "Same path, slow. Differs from Lateral Raise: arms go forward, visible as an arc in the side view."
+    }
+   ],
+   "views": {
+    "best": "side: arm arc to shoulder height and trunk staying still",
+    "second": "front: arms shoulder width apart, not drifting out"
+   },
+   "checks": {
+    "men": "10 male bodybuilders (front raise against side raises); 16 men (ACE test).",
+    "women": "Studies with women: 12 neck-pain workers and 12 novices (side and front raises, shrugs: high trapezius activity) and 8 of 24 in a raise growth study. No form difference found in 3 searches. Same cues; start light.",
+    "height": "None found in 3 searches. Longer arms make the same dumbbell harder (geometry), so choose the load by control, not by number."
+   }
+  },
+  {
+   "name": "Upright Row",
+   "setup": "Stand tall, bar resting in front of your thighs, ribs down.",
+   "phases": [
+    {
+     "name": "Hang",
+     "do": "Arms straight, shoulders relaxed, brace.",
+     "feel": "Weight hanging from your grip.",
+     "breath": "in",
+     "muscles": {
+      "traps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "sidedelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned.",
+     "sources": [
+      "exup"
+     ]
+    },
+    {
+     "name": "Pull",
+     "do": "Elbows lead up and out, bar close to body.",
+     "feel": "Sides of shoulders and upper back.",
+     "breath": "out",
+     "muscles": {
+      "sidedelts": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "traps": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "biceps": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "reardelts": {
+       "level": 1,
+       "action": "shortening"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Deltoid and trapezius activity measured. Levels are estimates.",
+     "sources": [
+      "mcall",
+      "ander",
+      "exup"
+     ]
+    },
+    {
+     "name": "Top",
+     "do": "Stop with elbows just below shoulder height.",
+     "feel": "Upper back and side shoulders squeezing.",
+     "breath": "steady",
+     "muscles": {
+      "sidedelts": {
+       "level": 3,
+       "action": "holding"
+      },
+      "traps": {
+       "level": 3,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "holding"
+      },
+      "biceps": {
+       "level": 2,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned. Height limit from a study of 77 men.",
+     "sources": [
+      "imping"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Lower slowly until your arms are straight.",
+     "feel": "Controlled release through the shoulders.",
+     "breath": "in",
+     "muscles": {
+      "sidedelts": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "traps": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "biceps": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Lowering activity measured with wider grips. Levels are estimates.",
+     "sources": [
+      "mcall"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Pulling elbows above shoulder height",
+     "fix": "Stop just below shoulder level.",
+     "why": "Upright rows above 90 degrees were linked with impingement signs.",
+     "sources": [
+      "imping"
+     ]
+    },
+    {
+     "wrong": "Hands close together",
+     "fix": "Grip at shoulder width or wider.",
+     "why": "Wider grips gave more deltoid and trapezius and less biceps.",
+     "sources": [
+      "mcall",
+      "exup"
+     ]
+    },
+    {
+     "wrong": "Heaving with hips or back",
+     "fix": "Stand still and lighten the bar.",
+     "why": "Momentum takes over the lift.",
+     "sources": [],
+     "basis": "coaching judgement"
+    },
+    {
+     "wrong": "Bar drifting away from you",
+     "fix": "Keep it close to your body.",
+     "why": "A close bar is easier on your shoulders and back.",
+     "sources": [
+      "exup"
+     ]
+    }
+   ],
+   "safety": "Keep the weight moderate. Stop at once for pinching at the top of the shoulder. If it keeps pinching, do lateral raises instead.",
+   "bestSecondView": "side: bar close to body, trunk still",
+   "disagreements": [
+    {
+     "topic": "How high",
+     "positions": "ExRx pulls the bar to the neck. A study of 77 men linked rows above 90 deg with impingement signs. A review found the space under the shoulder roof is often smallest below 70 deg, so height alone is not proven.",
+     "default": "Elbows just below shoulder height; bar ends around lower chest.",
+     "sources": [
+      "exup",
+      "imping",
+      "lawr"
+     ]
+    },
+    {
+     "topic": "Grip width",
+     "positions": "ExRx: shoulder width or slightly narrower. 16 men: wider (twice shoulder width) gave more deltoid and trapezius activity.",
+     "default": "Shoulder width to about one and a half times it.",
+     "sources": [
+      "exup",
+      "mcall"
+     ]
+    },
+    {
+     "topic": "Whether to do it",
+     "positions": "ACE: poor muscle activity in its test and it pinches; use lateral raises. In women with neck pain it gave high trapezius activity with small loads.",
+     "default": "Optional; offer lateral raise as the swap.",
+     "sources": [
+      "acedelt",
+      "aceswap",
+      "ander"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "exup",
+     "tier": 2,
+     "title": "Barbell Upright Row",
+     "author": "ExRx",
+     "year": "n.d.",
+     "url": "https://exrx.net/WeightExercises/DeltoidLateral/BBUprightRow",
+     "read": "extract",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "mcall",
+     "tier": 1,
+     "title": "Effect of grip width on electromyographic activity during the upright row",
+     "author": "McAllister MJ et al.",
+     "year": "2013",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/22362088/",
+     "read": "abstract",
+     "sample": "16 men"
+    },
+    {
+     "id": "ander",
+     "tier": 1,
+     "title": "Muscle activation during selected strength exercises in women with chronic neck muscle pain",
+     "author": "Andersen LL et al.",
+     "year": "2008",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/18339796/",
+     "read": "abstract",
+     "sample": "12 women with neck pain"
+    },
+    {
+     "id": "imping",
+     "tier": 1,
+     "title": "Characteristics of shoulder impingement in the recreational weight-training population",
+     "author": "Kolber MJ et al.",
+     "year": "2014",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24077379/",
+     "read": "abstract",
+     "sample": "77 men"
+    },
+    {
+     "id": "lawr",
+     "tier": 1,
+     "title": "Shoulder kinematics impact subacromial proximities: a review of the literature",
+     "author": "Lawrence RL, Braman JP, Ludewig PM",
+     "year": "2020",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/31377124/",
+     "read": "abstract",
+     "sample": "review"
+    },
+    {
+     "id": "acedelt",
+     "tier": 1,
+     "title": "Dynamite Delts: ACE Research Identifies Top Shoulder Exercises (ACE commissioned, not peer reviewed)",
+     "author": "ACE",
+     "year": "2014",
+     "url": "https://www.acefitness.org/continuing-education/prosource/september-2014/4972/dynamite-delts-ace-research-identifies-top-shoulder-exercises/",
+     "read": "full",
+     "sample": "16 men"
+    },
+    {
+     "id": "aceswap",
+     "tier": 1,
+     "title": "Train This, Not That: The Upper-body Edition",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/pros/expert-articles/5277/train-this-not-that-the-upper-body-edition/",
+     "read": "extract",
+     "sample": "guidance, no sample"
+    }
+   ],
+   "build": [
+    {
+     "text": "Hands wider than you think: many people need more than shoulder width to feel comfortable.",
+     "basis": "study of 16 men",
+     "sources": [
+      "mcall"
+     ]
+    },
+    {
+     "text": "Long arms: elbows reach the limit early, so stop there even if the bar is low.",
+     "basis": "geometry",
+     "sources": [
+      "imping"
+     ]
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Hang",
+     "line": "Standing, hips and knees straight, trunk vertical. Bar against the front of the thighs, hands shoulder width to slightly wider, overhand, arms straight."
+    },
+    {
+     "phase": "Pull",
+     "line": "Elbows bend and rise out to the sides, about 10 to 30 deg in front of the side plane, always above the wrists. Bar slides straight up close to the body. Shoulder blades lift and turn up a little."
+    },
+    {
+     "phase": "Top",
+     "line": "Elbows about 80 to 90 deg of abduction, just below shoulder level; bar at lower to mid chest, never to the chin."
+    },
+    {
+     "phase": "Lower",
+     "line": "Same path down to straight arms. Differs from shrug: elbows bend and rise."
+    }
+   ],
+   "views": {
+    "best": "front: elbow height against shoulder height and grip width",
+    "second": "side: bar close to body, trunk still"
+   },
+   "checks": {
+    "men": "16 men (grip width); 77 men (height and impingement signs); 16 men (ACE test).",
+    "women": "In 12 women with neck pain upright rows worked the trapezius hard with light loads. No women-specific technique found in 2 searches.",
+    "height": "None found in 2 searches. Arm length changes where the bar ends; judge by elbow height, not bar height."
+   }
+  },
+  {
+   "name": "Barbell Shrug",
+   "setup": "Stand tall, bar resting at your thighs, arms straight, knees soft.",
+   "phases": [
+    {
+     "name": "Hang",
+     "do": "Grip, stand tall, chin level, brace.",
+     "feel": "Upper back lengthened, grip holding.",
+     "breath": "in",
+     "muscles": {
+      "traps": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "upperback": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned. Set-up from ACE.",
+     "sources": [
+      "ace72"
+     ]
+    },
+    {
+     "name": "Shrug",
+     "do": "Lift shoulders straight up toward your ears.",
+     "feel": "Top of your shoulders squeezing.",
+     "breath": "out",
+     "muscles": {
+      "traps": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "upperback": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Shrug gave high upper trapezius activity. Levels are estimates.",
+     "sources": [
+      "ace72",
+      "ekstrom",
+      "ander"
+     ]
+    },
+    {
+     "name": "Top",
+     "do": "Pause at the top, arms straight, neck still.",
+     "feel": "Traps tight.",
+     "breath": "steady",
+     "muscles": {
+      "traps": {
+       "level": 3,
+       "action": "holding"
+      },
+      "upperback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned.",
+     "sources": [
+      "ace72"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Lower shoulders slowly all the way down.",
+     "feel": "Traps stretching under control.",
+     "breath": "in",
+     "muscles": {
+      "traps": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "upperback": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned.",
+     "sources": [
+      "ace72"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Rolling the shoulders",
+     "fix": "Go straight up and down.",
+     "why": "ACE coaching: the lift is elevation only.",
+     "sources": [
+      "ace72"
+     ]
+    },
+    {
+     "wrong": "Bending the elbows",
+     "fix": "Keep arms straight like straps.",
+     "why": "Bending moves work to the arms.",
+     "sources": [
+      "ace75"
+     ]
+    },
+    {
+     "wrong": "Poking the head forward",
+     "fix": "Keep ears over shoulders.",
+     "why": "Keeps the neck still under load.",
+     "sources": [
+      "ace75"
+     ]
+    },
+    {
+     "wrong": "Short jerky reps with too much weight",
+     "fix": "Lighten and use the full path.",
+     "why": "Full lift and lower trains the whole range.",
+     "sources": [
+      "ace72",
+      "exshr"
+     ]
+    }
+   ],
+   "safety": "Set rack safeties or pins just below the hang, and lift from there. Stop for neck pain. Hold your breath only briefly, and breathe again each rep. If you are pregnant, have recently given birth, or have high blood pressure or a heart condition, check with your doctor first. If you leak urine or feel heaviness low in your pelvis, lighten the load, end your sets earlier, and see a pelvic floor physio. If you wear a belt, try lighter sets without it.",
+   "bestSecondView": "side: bar in front of thighs, head still",
+   "disagreements": [
+    {
+     "topic": "Arms by the sides or slightly out",
+     "positions": "A shrug with arms 30 deg out worked the upper trapezius more than a standard shrug (37 people, some with unstable shoulders). In 20 people with drooping shoulder blades, 90 deg out worked it more than 30. Standard barbell and dumbbell shrugs keep the arms down.",
+     "default": "Arms hang naturally; dumbbells may sit slightly away from the thighs.",
+     "sources": [
+      "pizz",
+      "choi",
+      "ace75"
+     ]
+    },
+    {
+     "topic": "Rolling the shoulders",
+     "positions": "ACE says do not roll them; some lifters roll. No study of rolling was opened.",
+     "default": "Straight up and straight down.",
+     "sources": [
+      "ace72",
+      "ace75"
+     ]
+    },
+    {
+     "topic": "Shoulder blades first",
+     "positions": "ACE dumbbell page says set them down and back and hold, then shrug. These pull against the lift.",
+     "default": "Stand tall, then shrug straight up.",
+     "sources": [
+      "ace75",
+      "ace72"
+     ]
+    },
+    {
+     "topic": "How high",
+     "positions": "ACE: as high as possible to the ears. ExRx: a level shoulder slope can be enough.",
+     "default": "As high as you can without bending arms or poking head forward.",
+     "sources": [
+      "ace72",
+      "exshr"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "ace72",
+     "tier": 1,
+     "title": "Shrug, barbell (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/72/shrug/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "ekstrom",
+     "tier": 1,
+     "title": "Surface electromyographic analysis of exercises for the trapezius and serratus anterior muscles",
+     "author": "Ekstrom RA et al.",
+     "year": "2003",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/12774999/",
+     "read": "abstract",
+     "sample": "30 people"
+    },
+    {
+     "id": "ander",
+     "tier": 1,
+     "title": "Muscle activation during selected strength exercises in women with chronic neck muscle pain",
+     "author": "Andersen LL et al.",
+     "year": "2008",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/18339796/",
+     "read": "abstract",
+     "sample": "12 women with neck pain"
+    },
+    {
+     "id": "ace75",
+     "tier": 1,
+     "title": "Standing Shrug, dumbbell (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/75/standing-shrug/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "exshr",
+     "tier": 2,
+     "title": "Barbell Shrug",
+     "author": "ExRx",
+     "year": "n.d.",
+     "url": "https://exrx.net/WeightExercises/TrapeziusUpper/BBShrug",
+     "read": "extract",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "pizz",
+     "tier": 1,
+     "title": "Modifying a shrug exercise can facilitate the upward rotator muscles of the scapula",
+     "author": "Pizzari T et al.",
+     "year": "2014",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24342452/",
+     "read": "abstract",
+     "sample": "23 healthy, 14 with unstable shoulders"
+    },
+    {
+     "id": "choi",
+     "tier": 1,
+     "title": "Shrug exercises combined with shoulder abduction improve scapular upward rotator activity and scapular alignment in subjects with scapular downward rotation impairment",
+     "author": "Choi WJ et al.",
+     "year": "2015",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/25553964/",
+     "read": "abstract",
+     "sample": "20 people with drooping shoulder blades"
+    },
+    {
+     "id": "jakob",
+     "tier": 1,
+     "title": "Evaluation of muscle activity during a standardized shoulder resistance training bout in novice individuals",
+     "author": "Jakobsen MD et al.",
+     "year": "2012",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/22067242/",
+     "read": "abstract",
+     "sample": "12 women"
+    },
+    {
+     "id": "szucs",
+     "tier": 1,
+     "title": "Gender differences between muscle activation and onset timing of the four subdivisions of trapezius during humerothoracic elevation",
+     "author": "Szucs KA, Borstad JD",
+     "year": "2013",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24139664/",
+     "read": "abstract",
+     "sample": "12 women, 10 men"
+    }
+   ],
+   "build": [
+    {
+     "text": "Bar rubs long thighs: keep it lightly against them, without hinging forward.",
+     "basis": "coaching judgement"
+    },
+    {
+     "text": "Grip gives out before your traps: use straps.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Hang",
+     "line": "Standing, knees slightly soft, hips straight, trunk vertical. Bar against the front of the thighs, hands just outside the thighs, overhand, elbows straight. Shoulders at their lowest."
+    },
+    {
+     "phase": "Shrug",
+     "line": "Only the shoulder blades move: they rise a few cm toward the ears (reasoned, not measured), turning up slightly. Bar rises the same distance, straight up."
+    },
+    {
+     "phase": "Top",
+     "line": "Shoulders high, head and neck unchanged, elbows straight."
+    },
+    {
+     "phase": "Lower",
+     "line": "Straight down to full depression. No roll. Differs from Dumbbell Shrug: one bar in front of the thighs, seen as a level line."
+    }
+   ],
+   "views": {
+    "best": "front: shoulders rising toward the ears with straight arms",
+    "second": "side: bar in front of thighs, head still"
+   },
+   "checks": {
+    "men": "In 30 people a one-arm shrug gave the most upper trapezius activity of 10 exercises.",
+    "women": "In 12 women with neck pain shrugs gave the highest trapezius activity of five exercises; 12 novice women showed high activity too. One study of 22 people found women used more trapezius than men raising arms. Same cues.",
+    "height": "None found in 2 searches on arm or body length and shrugs."
+   }
+  },
+  {
+   "name": "Dumbbell Shrug",
+   "setup": "Stand tall, dumbbells at your sides, arms straight, knees soft.",
+   "phases": [
+    {
+     "name": "Hang",
+     "do": "Stand tall, chin level, brace.",
+     "feel": "Upper back lengthened, grip holding.",
+     "breath": "in",
+     "muscles": {
+      "traps": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "upperback": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned. Set-up from ACE.",
+     "sources": [
+      "ace75"
+     ]
+    },
+    {
+     "name": "Shrug",
+     "do": "Lift shoulders straight up toward your ears.",
+     "feel": "Top of your shoulders squeezing.",
+     "breath": "out",
+     "muscles": {
+      "traps": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "upperback": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Shrug gave high upper trapezius activity. Levels are estimates.",
+     "sources": [
+      "ace75",
+      "ekstrom",
+      "ander"
+     ]
+    },
+    {
+     "name": "Top",
+     "do": "Pause at the top, arms straight, neck still.",
+     "feel": "Traps tight.",
+     "breath": "steady",
+     "muscles": {
+      "traps": {
+       "level": 3,
+       "action": "holding"
+      },
+      "upperback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned.",
+     "sources": [
+      "ace75"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Lower shoulders slowly all the way down.",
+     "feel": "Traps stretching under control.",
+     "breath": "in",
+     "muscles": {
+      "traps": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "upperback": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned.",
+     "sources": [
+      "ace75"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Rolling the shoulders",
+     "fix": "Go straight up and down.",
+     "why": "ACE coaching: avoid shoulder rotation.",
+     "sources": [
+      "ace75"
+     ]
+    },
+    {
+     "wrong": "Bending the elbows",
+     "fix": "Keep arms straight.",
+     "why": "Bending moves work to the arms.",
+     "sources": [
+      "ace75"
+     ]
+    },
+    {
+     "wrong": "Poking the head forward",
+     "fix": "Keep ears over shoulders.",
+     "why": "Keeps the neck still under load.",
+     "sources": [
+      "ace75"
+     ]
+    },
+    {
+     "wrong": "Swinging the dumbbells off your legs",
+     "fix": "Stand still and lift with the shoulders only.",
+     "why": "Momentum does the work instead.",
+     "sources": [],
+     "basis": "coaching judgement"
+    }
+   ],
+   "safety": "Pick up and put down the dumbbells by bending your knees with a flat back. Stop for neck pain. Set them down if your grip is going.",
+   "bestSecondView": "side: dumbbells level with the hips, head and trunk still",
+   "disagreements": [
+    {
+     "topic": "Arms by the sides or slightly out",
+     "positions": "A shrug with arms 30 deg out worked the upper trapezius more than a standard shrug (37 people, some with unstable shoulders). In 20 people with drooping shoulder blades, 90 deg out worked it more than 30. Standard barbell and dumbbell shrugs keep the arms down.",
+     "default": "Arms hang naturally; dumbbells may sit slightly away from the thighs.",
+     "sources": [
+      "pizz",
+      "choi",
+      "ace75"
+     ]
+    },
+    {
+     "topic": "Rolling the shoulders",
+     "positions": "ACE says do not roll them; some lifters roll. No study of rolling was opened.",
+     "default": "Straight up and straight down.",
+     "sources": [
+      "ace72",
+      "ace75"
+     ]
+    },
+    {
+     "topic": "Shoulder blades first",
+     "positions": "ACE dumbbell page says set them down and back and hold, then shrug. These pull against the lift.",
+     "default": "Stand tall, then shrug straight up.",
+     "sources": [
+      "ace75",
+      "ace72"
+     ]
+    },
+    {
+     "topic": "How high",
+     "positions": "ACE: as high as possible to the ears. ExRx: a level shoulder slope can be enough.",
+     "default": "As high as you can without bending arms or poking head forward.",
+     "sources": [
+      "ace72",
+      "exshr"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "ace75",
+     "tier": 1,
+     "title": "Standing Shrug, dumbbell (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/75/standing-shrug/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "ekstrom",
+     "tier": 1,
+     "title": "Surface electromyographic analysis of exercises for the trapezius and serratus anterior muscles",
+     "author": "Ekstrom RA et al.",
+     "year": "2003",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/12774999/",
+     "read": "abstract",
+     "sample": "30 people"
+    },
+    {
+     "id": "ander",
+     "tier": 1,
+     "title": "Muscle activation during selected strength exercises in women with chronic neck muscle pain",
+     "author": "Andersen LL et al.",
+     "year": "2008",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/18339796/",
+     "read": "abstract",
+     "sample": "12 women with neck pain"
+    },
+    {
+     "id": "pizz",
+     "tier": 1,
+     "title": "Modifying a shrug exercise can facilitate the upward rotator muscles of the scapula",
+     "author": "Pizzari T et al.",
+     "year": "2014",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24342452/",
+     "read": "abstract",
+     "sample": "23 healthy, 14 with unstable shoulders"
+    },
+    {
+     "id": "choi",
+     "tier": 1,
+     "title": "Shrug exercises combined with shoulder abduction improve scapular upward rotator activity and scapular alignment in subjects with scapular downward rotation impairment",
+     "author": "Choi WJ et al.",
+     "year": "2015",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/25553964/",
+     "read": "abstract",
+     "sample": "20 people with drooping shoulder blades"
+    },
+    {
+     "id": "ace72",
+     "tier": 1,
+     "title": "Shrug, barbell (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/72/shrug/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "exshr",
+     "tier": 2,
+     "title": "Barbell Shrug",
+     "author": "ExRx",
+     "year": "n.d.",
+     "url": "https://exrx.net/WeightExercises/TrapeziusUpper/BBShrug",
+     "read": "extract",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "jakob",
+     "tier": 1,
+     "title": "Evaluation of muscle activity during a standardized shoulder resistance training bout in novice individuals",
+     "author": "Jakobsen MD et al.",
+     "year": "2012",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/22067242/",
+     "read": "abstract",
+     "sample": "12 women"
+    },
+    {
+     "id": "szucs",
+     "tier": 1,
+     "title": "Gender differences between muscle activation and onset timing of the four subdivisions of trapezius during humerothoracic elevation",
+     "author": "Szucs KA, Borstad JD",
+     "year": "2013",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24139664/",
+     "read": "abstract",
+     "sample": "12 women, 10 men"
+    }
+   ],
+   "build": [
+    {
+     "text": "Wide hips or thighs in the way: hold dumbbells slightly out from your sides.",
+     "basis": "study of arm position",
+     "sources": [
+      "pizz"
+     ]
+    },
+    {
+     "text": "Grip gives out before your traps: use straps.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Hang",
+     "line": "Standing, trunk vertical, knees soft. Dumbbells beside the thighs, palms facing in, elbows straight. Arms may sit up to about 10 to 30 deg out from the body."
+    },
+    {
+     "phase": "Shrug",
+     "line": "Shoulder blades rise a few cm (reasoned). Dumbbells rise straight up the same distance."
+    },
+    {
+     "phase": "Top",
+     "line": "Shoulders high, head still."
+    },
+    {
+     "phase": "Lower",
+     "line": "Straight down. Differs from Barbell Shrug: weights at the sides, palms in."
+    }
+   ],
+   "views": {
+    "best": "front: both shoulders rising, dumbbells at the sides",
+    "second": "side: dumbbells level with the hips, head and trunk still"
+   },
+   "checks": {
+    "men": "Same trapezius studies as the barbell shrug (30 people).",
+    "women": "In 12 women with neck pain shrugs gave the highest trapezius activity of five exercises; 12 novice women showed high activity too. One study of 22 people found women used more trapezius than men raising arms. Same cues.",
+    "height": "None found in 2 searches on arm or body length and shrugs."
+   }
+  }
+ ]
+}
