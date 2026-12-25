@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GYMMY exercise screens</title>
+<meta name="claude:search" content="Working wireframe for the GYMMY workout tracker's exercise guide. Shows an animated mannequin from two angles with muscle hot spots, form notes that light up with each phase of the rep, and where the guide appears in the app. Dark, lime accent, phone screens.">
+<style>
+:root{color-scheme:dark;--bg:#0f1115;--card:#181b22;--card2:#20242d;--line:#2a2f3a;--tx:#e8eaf0;--mut:#9aa2b5;--acc:#b6ff5c}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,summary:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+main{max-width:1160px;margin:0 auto;padding:28px 16px 64px}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.08;margin:0 0 8px;letter-spacing:-.01em}h2{font-size:24px;line-height:1.15;margin:56px 0 6px}h3{font-size:17px;margin:0 0 4px}
+p{margin:0 0 12px;max-width:66ch;color:var(--mut)}
+.top{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:48px;align-items:start}
+.phone{width:100%;max-width:400px;margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:28px;padding:16px;overflow:hidden}
+.seg{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 18px}.seg button{min-height:44px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card2)}.seg button.on{background:var(--acc);border-color:var(--acc);color:#10140a;font-weight:700}
+.lab{font-weight:600;margin:0;color:var(--tx)}
+.hd{display:flex;align-items:start;gap:10px;margin-bottom:10px}.hd div{flex:1}.hd b{font-size:19px;display:block;line-height:1.2}.hd span,.sm{color:var(--mut);font-size:13px}
+.ctl{min-width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--card2);font-weight:600;font-size:14px;padding:0 10px}
+.figs{display:grid;grid-template-columns:1fr 1fr;gap:6px}.figs.one{grid-template-columns:1fr}.figs button{position:relative;padding:0;border:1px solid var(--line);border-radius:14px;background:var(--card2);overflow:hidden;display:block}
+.figs div{pointer-events:none}.figs svg{display:block;width:100%;height:190px}.figs.one svg{height:230px}.figs span{position:absolute;left:10px;top:7px;font-size:13px;color:var(--mut)}
+.now{display:flex;gap:6px 14px;flex-wrap:wrap;align-content:center;height:38px;overflow:hidden;padding:0 2px;font-size:14px;font-weight:600}.now i{display:inline-block;width:11px;height:11px;border-radius:4px;margin-right:6px}
+.ph{display:grid;gap:4px}.ph button{position:relative;text-align:left;border:1px solid transparent;border-radius:12px;background:none;padding:7px 58px 8px 10px;overflow:hidden;min-height:44px;font-size:14px;line-height:1.35}
+.ph b{font-size:14px;margin-right:6px}.ph span{font-size:14px;line-height:1.35;color:var(--mut)}.ph em{display:block;font-style:normal;margin-top:2px}
+.ph .on{background:var(--card2);border-color:var(--line)}.ph .on b{color:var(--acc)}.ph .on span{color:var(--tx)}.ph .on em{color:#ffb27a}.ph .lock{border-color:var(--acc)}
+.ph i{position:absolute;right:8px;top:8px;font-style:normal;font-size:13px;color:var(--mut)}.ph .on i{color:var(--tx)}.su{font-size:14px;line-height:1.35;margin:0 0 6px;padding:0 10px}.su b{color:var(--tx)}
+.ph u{position:absolute;left:0;bottom:0;height:3px;background:var(--acc);width:0}
+details{border-top:1px solid var(--line)}summary{min-height:46px;display:flex;align-items:center;justify-content:space-between;cursor:pointer;font-weight:600;font-size:15px;list-style:none}summary::after{content:"+";color:var(--mut);font-size:20px}details[open] summary::after{content:"\2212"}summary::-webkit-details-marker{display:none}
+details ul{margin:0 0 12px;padding-left:18px;font-size:14px}details li{margin-bottom:7px}details a{color:var(--acc)}
+.map{display:flex;justify-content:center;gap:14px;padding-bottom:10px}.map svg{height:190px}
+.shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:18px}.shots .phone{padding:14px;border-radius:22px}.shots p{font-size:15px;margin-top:12px}
+.row{display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:8px;margin-bottom:8px}.row svg{width:62px;height:54px;flex:none}.row div{flex:1}.row b{display:block;font-size:14px;line-height:1.25}.row.sel{border-color:var(--acc)}.tick{width:22px;height:22px;border-radius:6px;border:2px solid var(--line);flex:none;text-align:center;line-height:18px;font-size:14px}.sel .tick{background:var(--acc);border-color:var(--acc);color:#10140a}
+.sets{display:grid;grid-template-columns:22px 1fr 1fr 40px;gap:6px;text-align:center;font-size:14px;align-items:center}.sets span{background:var(--card2);border:1px solid var(--line);border-radius:9px;padding:8px 0}.sets small{color:var(--mut)}.sets .d{background:#12301f;border-color:#1d5a37}
+.w{margin-top:0}.top{grid-template-rows:auto 1fr}#sheet{grid-column:2;grid-row:1/3}.wy{grid-column:1}.why{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 28px;margin-top:12px}.why p{margin:0}
+@media(max-width:900px){.top{grid-template-columns:1fr;gap:20px}#sheet,.wy{grid-column:1;grid-row:auto}.top>.phone{scroll-margin-top:8px}.shots{grid-template-columns:1fr;max-width:400px;margin-inline:auto}.why{grid-template-columns:1fr}h2{margin-top:44px}}
+</style></head><body><main>
+<div class="top"><div>
+<h1>One tap from any exercise, and the rep explains itself</h1>
+<p>This is a working wireframe. Both angles run in time. The hot spots change as the work moves between muscles, and the matching form note lights up. In, Hold and Out are your breathing. Tap a phase to loop just that part, and tap it again for the full rep.</p>
+<p class="lab">Exercise</p><div class="seg" id="ex"></div>
+<p class="lab">Compare layouts</p><div class="seg" id="lay"><button data-l="two" class="on">Both angles</button><button data-l="one">One, tap to flip</button></div>
+<p id="layn"></p>
+<p>Hot spot strength is a guide to which muscles work hardest at that moment within this lift. It is not a measurement of you.</p>
+</div>
+<div class="phone" id="sheet"></div><div class="wy"><h2 class="w">Why it is laid out this way</h2>
+<div class="why">
+<div><h3>Text stays put, the highlight moves</h3><p>A phase can last under a second, too short to read a caption that keeps changing. All the notes stay visible and only the highlight travels.</p></div>
+<div><h3>One colour scale</h3><p>Pale to red means how hard a muscle is working. Lime only ever means "you are here" or "tap".</p></div>
+<div><h3>Glance first, detail on request</h3><p>Movement and cues fit on one screen. Mistakes, safety, the full muscle map and sources are folded away.</p></div>
+<div><h3>The second angle earns its place</h3><p>It is chosen per exercise, to show the working muscles or the fault people make most often.</p></div>
+</div>
+</div></div>
+<h2>Where it shows up</h2><p>Three places, always the same small picture. Nothing new appears on the home, template or calendar screens. Tap a picture to open that exercise.</p>
+<div class="shots" id="shots"></div>
+</main>
+<script src="moves.js"></script><script src="guide.js"></script>
+<script>{
+const M=MOVES,G=GUIDE,$=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+/* a rep: phases with a time (ms) and the key poses they travel through; v = the two angles [clip, derived view, label, centre x] */
+const REP={
+ 'Back Squat':{h:108,t:[[900,0],[2000,0,1],[700,1],[1300,1,0]],v:[['squatBack','','Side',-4],['squatBack','SECOND','',0]]},
+ 'Deadlift':{h:108,t:[[1000,0],[1000,0,1],[800,1,2],[900,2],[1800,2,1,0]],v:[['deadlift','','Side',0],['deadlift','SECOND','',0]]},
+ 'Lat Pulldown':{h:114,t:[[900,0],[1200,0,1],[800,1],[1900,1,0]],v:[['pulldown','','Back',0],['pulldownSide','','Side',4]]}};
+const SEC={'Back Squat':'back','Deadlift':'back'};let cur='Back Squat',lay='two',flip=0,lock=-1,on=!matchMedia('(prefers-reduced-motion: reduce)').matches,slow=1,t=0,prev=0,last=-1;
+for(const g of G){const r=REP[g.name],b=(g.bestSecondView||'').split(/[^a-z]/)[0];r.v.forEach(v=>{if(v[1]==='SECOND'){v[1]=g.view2||(['front','back'].includes(b)?b:SEC[g.name]);v[2]=v[1]==='front'?'Front':'Back'}})}
+const mus=n=>M.EX[n].main.map(m=>M.NAMES[m]).join(', '),g=()=>G.find(x=>x.name===cur),ease=k=>k*k*(3-2*k);
+const pose=(c,seg,k)=>{const f=M.C[c].f,p=seg.slice(1);if(p.length<2)return f[p[0]];const v=ease(k)*(p.length-1),i=Math.min(p.length-2,Math.floor(v));return M.mix(f[p[i]],f[p[i+1]],v-i)};
+const lv=p=>Object.fromEntries(Object.entries(p.muscles).map(([m,v])=>[m,v.level]));
+function blend(i,k){const P=g().phases,a=lv(P[i]),b=lv(P[lock>=0?i:(i+1)%P.length]),q=ease(Math.max(0,(k-.75)/.25))/2,z=lv(P[lock>=0?i:(i+P.length-1)%P.length]),w=(1-ease(Math.min(1,k/.25)))/2,o={};new Set([...Object.keys(a),...Object.keys(b),...Object.keys(z)]).forEach(m=>o[m]=(a[m]||0)*(1-q-w)+(b[m]||0)*q+(z[m]||0)*w);return o}
+const at=()=>{const T=REP[cur].t;if(lock>=0)return[lock,(t%(T[lock][0]+500))/T[lock][0]>1?1:(t%(T[lock][0]+500))/T[lock][0]];let x=t%T.reduce((s,q)=>s+q[0],0);for(let i=0;i<T.length;i++){if(x<T[i][0])return[i,x/T[i][0]];x-=T[i][0]}return[0,0]};
+function paint(){
+  const[i,k]=at(),r=REP[cur],l=blend(i,k),vs=lay==='two'?r.v:[r.v[flip]];
+  if(last<0)$('#figs').innerHTML=vs.map(()=>'<button data-flip><span></span><div></div></button>').join('');
+  document.querySelectorAll('#figs button').forEach((b,j)=>{const v=vs[j];b.firstChild.textContent=v[2]+(lay==='one'?' view, tap to flip':'');b.lastChild.innerHTML=M.framed(v[0],pose(v[0],r.t[i],k),{lv:l},v[1]||undefined,[v[3],lay==='two'?94:150,r.h+8],'')});
+  document.querySelectorAll('#ph button').forEach((b,j)=>{const u=b.querySelector('u');u.style.width=j===i?k*100+'%':0});
+  if(i!==last){last=i;const p=g().phases[i];
+    document.querySelectorAll('#ph button').forEach((b,j)=>{b.classList.toggle('on',j===i);b.classList.toggle('lock',j===lock);b.setAttribute('aria-pressed',j===lock)});
+    $('#now').innerHTML=Object.entries(p.muscles).sort((a,b)=>b[1].level-a[1].level).slice(0,3).map(([m,v])=>`<span><i style="background:${M.heat(v.level)}"></i>${M.NAMES[m]}</span>`).join('')}
+}
+function sheet(){
+  const e=g(),best={},src=Object.fromEntries((e.sources||[]).map(s=>[s.id,s]));e.phases.forEach(p=>Object.entries(p.muscles).forEach(([m,v])=>best[m]=Math.max(best[m]||0,v.level)));
+  $('#sheet').innerHTML=`<div class="hd"><div><b>${esc(cur)}</b><span>${mus(cur)}</span></div><button class="ctl" id="spd" aria-label="Speed">${slow===1?'1×':'½×'}</button><button class="ctl" id="pp">${on?'Pause':'Play'}</button></div>
+  <div class="figs${lay==='one'?' one':''}" id="figs"></div><div class="now" id="now"></div>
+  <p class="su"><b>Set up</b> ${esc(e.setup)}</p>
+  <div class="ph" id="ph">${e.phases.map((p,i)=>`<button data-p="${i}"><u></u><b>${esc(p.name)}</b><span>${esc(p.do)}<em>${esc(p.feel)}</em></span><i>${{in:"In",out:"Out",hold:"Hold"}[p.breath]}</i></button>`).join('')}</div>
+  <div style="height:10px"></div>
+  <details><summary>Mistakes and safety</summary><ul>${e.mistakes.map(m=>`<li><b>${esc(m.wrong)}.</b> ${esc(m.fix)}</li>`).join('')}</ul><p class="sm">${esc(e.safety)}</p></details>
+  <details><summary>All muscles used</summary><div class="map">${M.body(M.FM,{lv:best},'Front')}${M.body(M.BM,{lv:best},'Back')}</div><p class="sm">Colours are our estimate of relative effort, not a measurement.</p></details>
+  <details><summary>Sources</summary><p class="sm">Read as search extracts so far, not full pages.</p><ul>${e.sources.map(s=>`<li><a href="${esc(/^https:/.test(s.url)?s.url:'#')}" target="_blank" rel="noopener">${esc(s.title)}</a> <span class="sm">${esc([s.author,s.year].filter(Boolean).join(', '))}</span></li>`).join('')}</ul></details>
+  <details><summary>Your history</summary><p class="sm">Personal best and recent sets, as the app shows today.</p></details>`;
+  last=-1;paint();
+}
+const th=n=>{const e=G.find(x=>x.name===n);if(!e){const x={id:'x',name:n};return M.thumb(x)}const v=REP[n].v[0],b={};e.phases.forEach(p=>Object.entries(p.muscles).forEach(([m,q])=>b[m]=Math.max(b[m]||0,q.level)));return M.framed(v[0],M.C[v[0]].f[n==='Deadlift'?0:1],{lv:b},undefined,[n==='Lat Pulldown'?0:n==='Deadlift'?-2:-7,n==='Lat Pulldown'?100:66,n==='Lat Pulldown'?94:66],'')};
+const row=(n,x='',c='')=>`<button class="row ${c}" data-o="${n}">${x}${th(n)}<div><b>${n}</b><span class="sm">${mus(n)}</span></div></button>`;
+$('#shots').innerHTML=[
+ ['Exercises list',`${row('Back Squat')}${row('Deadlift')}${row('Lat Pulldown')}`,'The picture replaces the plain row. The line under the name shows the main muscles instead of repeating the group you already filtered by.'],
+ ['Adding to a workout',`${row('Back Squat','<span class="tick">✓</span>','sel')}${row('Deadlift','<span class="tick"></span>')}${row('Lat Pulldown','<span class="tick"></span>')}`,'Tap the row to tick it, tap the picture to check the move first. Useful when two names sound alike.'],
+ ['During a workout',`${row('Back Squat')}<div class="sets"><small></small><small>kg</small><small>Reps</small><small></small><small>1</small><span class="d">80</span><span class="d">8</span><span class="d">✓</span><small>2</small><span>80</span><span>8</span><span>✓</span><small>3</small><span>80</span><span>8</span><span>✓</span></div>`,'Only the small picture is added. Sets, weights and the rest timer stay where they are, and closing the guide brings you back to the same set. Weights here are samples.']
+].map(([h,b,p])=>`<div><div class="phone"><h3 style="margin-bottom:10px">${h}</h3>${b}</div><p>${p}</p></div>`).join('');
+$('#ex').innerHTML=G.map(e=>`<button data-e="${e.name}">${e.name}</button>`).join('');
+const NOTE={two:'Recommended. You see the movement and the muscles at the same moment, with nothing to press.',one:'Bigger figure, but you have to remember one angle while looking at the other.'};
+function marks(){document.querySelectorAll('#ex button').forEach(b=>b.classList.toggle('on',b.dataset.e===cur));document.querySelectorAll('#lay button').forEach(b=>b.classList.toggle('on',b.dataset.l===lay));$('#layn').textContent=NOTE[lay]}
+const pick=n=>{cur=n;lock=-1;t=0;flip=0;marks();sheet()};
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+  if(d.e)pick(d.e);else if(d.o){pick(d.o);$('#sheet').scrollIntoView({block:'start'})}
+  else if(d.l){lay=d.l;marks();sheet()}
+  else if('flip'in d){if(lay==='one'){flip=1-flip;paint()}}
+  else if(d.p!==undefined){lock=lock===+d.p?-1:+d.p;t=lock<0?REP[cur].t.slice(0,+d.p).reduce((s,q)=>s+q[0],0):0;last=-1;paint()}
+  else if(b.id==='pp'){on=!on;b.textContent=on?'Pause':'Play'}else if(b.id==='spd'){slow=slow===1?.5:1;b.textContent=slow===1?'1×':'½×'}});
+marks();sheet();
+const loop=n=>{if(on&&prev){t+=Math.min(60,n-prev)*slow;paint()}prev=n;requestAnimationFrame(loop)};requestAnimationFrame(loop);
+}</script></body></html>

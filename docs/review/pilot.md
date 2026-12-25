@@ -1,0 +1,179 @@
+# Pilot review: Back Squat, Deadlift, Lat Pulldown
+
+| Exercise | Verdict | Main reason |
+|---|---|---|
+| Back Squat | **FIX** | Bar sits over the heel, one instruction makes no sense |
+| Deadlift | **FIX** | Bar passes through the knees, back view puts the bar behind the lifter |
+| Lat Pulldown | **FIX** | Back view looks like a behind-the-neck pull, torso rocks |
+
+The structure works: phases, hot spots and feel lines mostly agree, and the notes are short and readable. The faults are fixable in one round.
+
+Positions below are in drawing units (a standing person is about 95 tall, so 1 unit is roughly 2 cm). I read them from the pose data in `moves.js` after spotting the faults in the screenshots. The foot runs from about -3 to 10, so mid-foot is about 4.
+
+## All three exercises
+
+**A1. Must fix. Setup and breathing never reach the user.** The brief has a setup line and a breath cue for each phase, but the prototype shows neither. The squat user never sees "not on your neck" or "set the safeties", and is told to take a big breath but never when to let it go. The safety line is folded inside "Common mistakes".
+- Change: show the setup line above the first phase, a small breath cue on each phase (In / Hold / Out), and rename the fold "Mistakes and safety".
+- Sure: high (screenshots and `prototype/index.html`).
+
+**A2. Should fix. Breath holding has no caution (squat, deadlift).** Holding the breath under heavy load raises blood pressure a lot. A [small leg press study](https://pubmed.ncbi.nlm.nih.gov/7741618/) found much higher pressure with a full breath hold. A [review](https://pubmed.ncbi.nlm.nih.gov/23222073/) says a brief hold is hard to avoid with heavy loads and may help steady the spine, and that the health risk is unconfirmed.
+- Change: add to both safety lines: "Hold your breath only briefly, and breathe again each rep. If you have high blood pressure or a heart condition, check with your doctor first."
+- Sure: high on the pressure rise, medium on the size of the risk.
+
+**A3. Should fix. Nothing says the colours are estimates.** The brief says most phase levels are reasoning, not measurement. The screen does not.
+- Change: under "All muscles used" add: "Colours are our estimate of relative effort, not a measurement."
+- Sure: high.
+
+## Back Squat: FIX
+
+1. **Must fix. All phases, side view: the bar is over the heel, not mid-foot.** It is at -3 standing and about 0 at the bottom, against a mid-foot of about 4. Loaded like that, a lifter would tip backwards. Coaching guides agree on a near-vertical path [over mid-foot](https://powerliftingtechnique.com/squat-bar-path/).
+   - Change: move the hips forward and lean the torso slightly more, so the bar stays between 3 and 5 in every frame. Moving the feet back under the lifter does the same job.
+   - Sure: high.
+2. **Must fix. Lower, text: "Sit down between your hips and knees" makes no sense.**
+   - Change: "Bend your hips and knees together and sit down between your knees, under control."
+   - Sure: high.
+3. **Should fix. All phases, side view: the hands are not on the bar.** They float about 6 to 9 units in front of it, and at the top the elbows point forward like a front squat. The front view is right.
+   - Change: put the hand beside the bar at the shoulder, elbow pointing down and slightly back.
+   - Sure: high on the mismatch, medium on exact elbow angle (I found no source for it in my searches).
+4. **Should fix. Bottom: red lower back competes with the target.** It becomes a named top-three muscle while glutes, which the feel line mentions, drop out. The brief offers no measurement for level 3, and my search found mixed results on how hard the lower back works by phase.
+   - Change: lower back 3 to 2 at Bottom, and list glutes third.
+   - Sure: medium.
+5. **Minor. Bottom and Drive up: thighs and inner thighs merge into one red block**, so the inner-thigh claim cannot be seen.
+   - Change: in the front view move the inner-thigh patch to the inside edge of the thigh and leave a gap.
+   - Sure: high.
+6. **Minor. Drive up: "hardest just above the bottom" is a little low.** The usual sticking point is [above parallel](https://www.strongerbyscience.com/the-sticking-point-in-the-squat-what-causes-it-and-what-to-do-about-it/).
+   - Change: "Squeeze in thighs and glutes, hardest a little way up."
+   - Sure: medium.
+
+Good: depth reaches parallel, feet stay flat, knees track out, hips and chest rise together.
+
+## Deadlift: FIX
+
+1. **Must fix. Push off the floor and Lower, side view: the bar passes through the knees.** When the bar reaches knee height it is at about 5, but the knee is at about 8 with the shin still tipped forward 20 degrees. In real life the knees must move back out of the way. The picture teaches bar-into-knees, and contradicts "bend knees once past the bar" on the way down.
+   - Change: add a key pose with the bar at the knee: shin nearly vertical, hips back and high, torso angle about the same as the start. A pose that fits the figure is hip (-14, 41), torso 63 degrees, knee near 3. End "Push off the floor" there and use the same pose in reverse for "Lower".
+   - Sure: high.
+2. **Must fix. All phases, back view: the bar is drawn over the back of the legs and buttocks.** It looks as if the lifter holds the bar behind them.
+   - Change: draw the bar behind the legs and body in this view, so only the ends and the hands show.
+   - Sure: high.
+3. **Must fix. Lower, text: "then bend knees past the bar" can be read as pushing the knees forward over the bar.** The order itself is right: hips back, then bend once the bar is [past the knees](https://stronglifts.com/deadlift/).
+   - Change: "Breathe in and brace. Push your hips back first. Once the bar is below your knees, bend them."
+   - Sure: high.
+4. **Should fix. Push, Past the knees, Lock out: red forearms outshine the target.** At Lock out, "Forearms" is the second named muscle. Grip matters, but it is not what the lifter should chase.
+   - Change: forearms 3 to 2 in these phases, and keep them out of the top three. At Push the third muscle becomes glutes.
+   - Sure: medium-high (a teaching choice; grip can truly be the limit on heavy sets).
+5. **Should fix. Set up: feel line and hot spots disagree.** The text says hamstring tension, but hamstrings are pale and abs take the third label. Thighs are missing, though they help take up the slack.
+   - Change: hamstrings 1 to 2 and listed third, add quads at 1.
+   - Sure: medium (reasoning).
+6. **Should fix. Set up: jargon.** "Pull the slack out" and "wedged" mean nothing to a newer lifter.
+   - Change: do: "Breathe in, brace, and pull gently until the bar feels tight, before it leaves the floor." Feel: "Tension in your back, lats and hamstrings."
+   - Sure: high.
+7. **Minor. Past the knees: "shoulders back" invites the lean-back** that the next phase warns against.
+   - Change: "Push your hips forward to meet the bar, chest up."
+   - Sure: medium.
+8. **Minor. Set up, side view: hips look low, close to a squat.** They are only about 4 units above the knee. The figure's short arms cause part of this.
+   - Change: raise the hips 2 to 3 units if the hands still reach the bar.
+   - Sure: medium.
+
+Good: bar starts over mid-foot, shoulders just ahead of it, no lean back at the top. Quads and lower back early is consistent with the [EMG review](https://pubmed.ncbi.nlm.nih.gov/32107499/); the switch to glutes and hamstrings later is reasoning.
+
+## Lat Pulldown: FIX
+
+1. **Must fix. Pull, Squeeze and Return, back view: the bar is drawn across the back of the head and neck.** This shows the exact fault the guide warns about, pulling behind the neck, and it is the main view. The authors of an [EMG comparison](https://pubmed.ncbi.nlm.nih.gov/19855327/) say that version should be avoided.
+   - Change: draw the bar behind the head and body in this view, with only the ends and hands visible.
+   - Sure: high.
+2. **Must fix. Pull and Return, side view: the torso rocks from 4 to 18 degrees of lean.** The brief says to hold the lean still and lists swinging as a mistake.
+   - Change: hold about 12 to 15 degrees in every phase and move only the arms.
+   - Sure: high. [ACE](https://www.acefitness.org/resources/everyone/exercise-library/158/seated-lat-pulldown/) allows a slight lean of up to 30 degrees.
+3. **Should fix. Pull and Squeeze: the "Traps" spot sits at the neck, which is the upper traps.** In a pulldown the middle and lower traps do the work. A glow by the neck next to "shoulders down" suggests shrugging.
+   - Change: for this lift move the patch between and below the shoulder blades and label it "Mid and lower traps", or drop it and let "Upper back" cover it.
+   - Sure: high on the position, medium-high on the muscle.
+4. **Should fix. Reach: the note asks for two opposite things.** "Arms long" with a long stretch, then "draw shoulder blades down", which shortens it. The picture shows no shoulder movement. ACE starts the pull by lowering the shoulder blades.
+   - Change: Reach: "Arms long overhead, ribs down. Let your shoulders rise slightly." Pull: "Pull your shoulder blades down, then drive your elbows down and bring the bar to your upper chest."
+   - Sure: medium-high.
+5. **Should fix. Reach: "Forearms" is the first named muscle and brighter than the lats.**
+   - Change: forearms 2 to 1, so lats lead.
+   - Sure: medium.
+6. **Should fix. Squeeze: the two views stop at different heights.** The bar ends at 55 in the back view (about the chin) and 49 in the side view (upper chest).
+   - Change: lower the back view to match: hands at 49, elbows at about 37.
+   - Sure: high.
+7. **Minor. Reach, side view: elbows are bent about 30 degrees** while the note says arms long.
+   - Change: raise the hands, or lower the seat, until the arms are nearly straight.
+   - Sure: high.
+8. **Minor. Pull and Squeeze: the lat patches are narrow strips near the spine**, but the feel line says "under armpits and down your sides".
+   - Change: move them outwards and widen them at the top.
+   - Sure: medium-high.
+
+Good: overhand grip width, front-of-body path in the side view, elbow path, and a controlled return.
+
+## Verified / not verified
+
+I had search summaries, not full papers. "Verified" means the summary supports the claim.
+
+**Verified**
+- Full squats grew glutes and inner thighs more than half squats, and hamstrings did not grow ([Kubo 2019](https://link.springer.com/doi/10.1007/s00421-019-04181-y)). It was a small study: 17 men.
+- Deadlift EMG is higher in the lower back and quads than in glutes and hamstrings, across the whole lift and mixed variations.
+- Hips-first lowering in the deadlift. Support came from StrongLifts and others. The ACE page the brief cites did not come up in my search.
+- Pulldown: lower the shoulder blades first, stop when the elbows start moving backwards, lean no more than 30 degrees (ACE).
+- Pulldown grip width: little overall difference, with wide above narrow for lats only on the [return](https://www.pubmed.gov/24662157/).
+
+**Not verified**
+- Any exact 1 to 3 level by phase. These are estimates.
+- The brief's claim that upper traps and calves work harder near deadlift lockout (Escamilla 2002). The [abstract summary](https://pubmed.ncbi.nlm.nih.gov/11932579/) did not show it. Read the paper or drop the claim.
+- That behind-the-neck pulldowns cause injury. The shoulder risk is mostly reasoning, so the guide's softer wording is right.
+- The squat brief cites an ACE **bodyweight** squat page for barbell points. Replace it with a barbell source.
+- Claims I did not re-check: deep squats and knee health, knees past toes, spine rounding and injury, and grip direction.
+- The moving animation. I saw stills at two moments per phase, plus the pose data.
+
+# Round 2
+
+| Exercise | Verdict | What is left |
+|---|---|---|
+| Back Squat | **FIX (small)** | One pose: "Stand tall" now shows bent knees |
+| Deadlift | **FIX (small)** | Two wording points: flat back, and a breath before lowering |
+| Lat Pulldown | **PASS** | Nothing that blocks |
+
+Checked from the new stills, the updated brief and the pose data. No new web research.
+
+## Round 1 findings, re-checked
+
+| Finding | Result |
+|---|---|
+| A1 Setup, breathing and safety not shown | Fixed |
+| A2 Breath-holding caution | Fixed (both lifts) |
+| A3 "Colours are our estimate" | Fixed (inside "All muscles used") |
+| Squat 1: bar over the heel | Fixed: bar stays at 3.6 to 4.3, mid-foot is about 4. The standing pose got worse, see below |
+| Squat 2: "between your hips and knees" | Fixed |
+| Squat 3: hands off the bar | Fixed |
+| Squat 4: lower back too red at Bottom | Fixed, glutes now listed |
+| Deadlift 1: bar through the knees | Fixed: at knee height the shin is nearly vertical and the bar is just ahead of the knee joint |
+| Deadlift 2: bar drawn behind the lifter | Fixed |
+| Deadlift 3: lowering text | Order fixed. The "breathe in and brace" part was left out, see below |
+| Deadlift 4: forearms outshine the target | Fixed |
+| Deadlift 5: hamstrings and thighs at the start | Mostly fixed. Levels are right, but abs still take the third label |
+| Deadlift 6: jargon | Fixed |
+| Pulldown 1: bar across the back of the neck | Fixed |
+| Pulldown 2: torso rocks | Fixed, lean held at 13 degrees |
+| Pulldown 3: upper traps glow | Fixed by removing it |
+| Pulldown 4: Reach asks for two opposite things | Fixed, and the shoulders now rise slightly in the back view |
+| Pulldown 5: forearms ahead of lats | Fixed |
+| Pulldown 6: views stop at different heights | Fixed, both at 49 |
+
+The minor points were also handled, except that the pulldown lat patches are only slightly wider. That is acceptable.
+
+## Still to fix
+
+1. **Deadlift, new: "flat back" has gone from the main screen.** Shortening the setup and feel lines removed it. The only mention left is "Back rounds as you pull", inside the fold. It is the most important cue for a general lifter.
+   - Change: setup: "Bar over mid-foot, feet hip width, hands just outside your legs, back flat." Push feel: "Thighs squeeze hard, back stays firm and flat."
+   - Sure: high.
+2. **Deadlift: the breathing order does not work.** Lock out says "Out", then Lower says "Hold", so the user is told to lower a heavy bar with no air in. This was already in the brief and is now visible on screen.
+   - Change: Lock out label "Out, then in". If the label must stay one word, start Lower with "Breathe in, brace, hips back first."
+   - Sure: high.
+3. **Back Squat, new: Brace says "Stand tall" but the knees are clearly bent.** The bar fix pushed the hips forward and left the legs short of straight.
+   - Change: top pose hip (4, 48.75), torso 8 degrees. I tested this in the pose solver: the knee bend falls from about 19 to about 7 degrees, and the bar stays near mid-foot at about 3.
+   - Sure: high.
+
+## Optional
+
+- Squat, Drive up: "Out" shows from the first moment, but the brief says to breathe out past the hardest point. "Out near the top" would match.
+- Deadlift, Brace: list hamstrings before abs so the labels match the feel line.
+- Deadlift, Lock out: the unconfirmed Escamilla claim is still in the brief's evidence note. It is not shown to users. Confirm it or remove it.

@@ -1,0 +1,1 @@
+Working wireframe for the exercise guide (three pilot lifts). To open it locally, copy `../moves.js` next to `index.html`. `guide.js` is built from `docs/research/pilot.json`. Not linked from the app.

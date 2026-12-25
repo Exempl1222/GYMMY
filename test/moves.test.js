@@ -30,3 +30,12 @@ test('custom exercises fall back to their muscle group',()=>{
   assert.deepEqual(M.infoFor({id:'c-1',name:'Deadlift',group:'Chest'}).main,['chest']);
   assert.equal(M.infoFor({id:'c-2',name:'Yoga',group:'Cardio'}),null);
 });
+
+const steps=(id,fn)=>{const c=M.C[id];for(let i=0;i<=60;i++){const p=M.timeline(c,i/60);fn(M.solve(c,p),p,i)}};
+test('back squat: the bar stays over mid-foot',()=>steps('squatBack',(o,_,i)=>{
+  const x=o.s[0]-5*o.f[0]+2*o.u[0];assert.ok(x>2.5&&x<5.8,`step ${i}: bar at ${x.toFixed(1)}, mid-foot is about 4`)}));
+test('deadlift: the bar never passes through the knees or drifts from mid-foot',()=>steps('deadlift',(o,_,i)=>{
+  const b=o.A.g,k=o.P.k;assert.ok(b[0]>1.5&&b[0]<7,`step ${i}: bar at ${b[0].toFixed(1)}`);
+  if(Math.abs(b[1]-k[1])<4)assert.ok(k[0]<b[0]+.5,`step ${i}: knee ${k[0].toFixed(1)} is past the bar ${b[0].toFixed(1)}`)}));
+test('lat pulldown: the torso holds still and both views end at the same height',()=>{
+  const[a,b]=M.C.pulldownSide.f,c=M.C.pulldown.f;assert.equal(a.t,b.t);assert.equal(b.H[1],c[1].H[1])});

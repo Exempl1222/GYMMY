@@ -1,63 +1,91 @@
-# Exercise diagrams: plan and working rules
+# Exercise guide: plan and working rules
 
-Status: draft, waiting for the owner's go. No agents have been started.
-
-## Where it stands
-
-- `moves.js` draws all 128 built-in exercises on one mannequin: animated, with key poses, plus a front/back muscle map (main and also working).
-- It is wired into the exercise list, the exercise page, and the exercise name during a workout.
-- `npm test`: 15 of 16 pass. The failing one is Burpees (hands up to 3 units out of reach while dropping to the floor).
-- Muscles were compared with the public-domain free-exercise-db (npm `react-muscle-map`). Main muscles agreed on 81 of 88 name matches; some of those matches were loose, and the rest were compared by hand.
-- Not done: a per-exercise form review, a check on a real phone, a review by anyone who coaches lifting.
+Status: three pilot lifts reviewed, layout prototype ready for the owner (`prototype/`). The full run starts only after the owner approves the layout and the three pilot exercises.
 
 ## Goal
 
-Someone mid-workout opens an exercise and can tell within a few seconds how it moves, what equipment it uses and which muscles it works.
+Open any exercise, before or during a workout, and see how the rep moves from two angles, which muscles work hardest at each moment, and what to do and feel at that moment.
 
-## Done means (every exercise)
+## Where it shows
 
-1. `npm test` passes: limbs reach, nothing goes through the floor, muscles exist on the map.
-2. The key poses match a written form description from a named source, noted in the review log.
-3. It cannot be confused with its neighbours (hammer curl or dumbbell curl, front or back squat).
-4. It reads at list size (72 px) as well as full size.
-5. Main muscles: 1 to 3. Any difference from the reference dataset has a one-line reason in the log.
-6. A reviewer who did not draw it has passed it.
+- Exercises list and the "add exercises" picker: a small picture and the main muscles.
+- During a workout: the same small picture on the exercise card. Closing the guide returns to the same set.
+- Nowhere else. Home, templates and calendar stay as they are.
 
-## Movements, in four batches
+## One record per exercise
 
-| Batch | Groups | Exercises | Look at first |
-|---|---|---|---|
-| A Push | Chest, Shoulders, Triceps | 38 | flies look like standing, not lying; plate hides the face in overhead press; chest and triceps dips look alike |
-| B Pull | Back, Biceps, Forearms | 32 | hammer, dumbbell and rope curls look alike; pull-up and chin-up grip; wrist curls |
-| C Legs | Quads, Hamstrings, Glutes, Calves | 28 | squat plate covers the head; calf raise machine crowds the head; sumo bottom position |
-| D Core, cardio, full body | Core, Cardio, Full Body | 30 | Burpees (failing); Russian twist legs; Pallof press direction; power clean and snatch catch |
+The words, the animation and the hot spots come from the same record, so they cannot drift apart:
+
+    phase -> time, key pose, "do" note, "feel" note, muscles with level 1-3 and squeeze / stretch / hold, sources
+
+The second angle is worked out from the same pose wherever possible. Floor and bench flies need their own drawing.
 
 ## Agents
 
-| Role | Model | Owns | Never touches |
+| Role | Model | Makes | Rule |
 |---|---|---|---|
-| Lead (coordinator) | main session | engine, body map, tests, merges, this file | - |
-| Batch agents, 2 at a time | Sonnet | its own `moves/<batch>.js` and `docs/review/<batch>.md` | engine, app, other batches |
-| Reviewer | Opus, fresh context | verdicts only: pass, or fix with a reason | any code |
+| Lead | main session | engine, layout, merges, final call on conflicts | only one allowed to change the engine |
+| Form researcher | Sonnet | a sourced brief per exercise, by phase | cites only what it has read; records disagreements |
+| Animator | Sonnet | poses, timing, second angle, hot spots | works only from the brief; never invents form |
+| Reviewer | Opus, fresh context | pass, or fix with a reason, per exercise | sees rendered frames, text and sources, not the makers' reasoning; edits nothing |
 
-One shared `moves.js` would have agents overwriting each other, so the lead splits it into an engine and four data files first.
+Order for each family: researcher, animator, automatic tests, reviewer, then at most 2 fix rounds. Up to 3 families run at once, each in its own file. An exercise that still fails goes on the owner's list.
 
-## Cycle
+## What the reviewer checks
 
-0. Lead: fix Burpees, split the file, turn the contact-sheet script into `tools/`. Tests green.
-1. Pilot: batch B only, drawn, reviewed, merged. **Stop: owner looks at the sheet.** Rules get adjusted once, here.
-2. Batches A and C in parallel, then D. Each one: agent fixes, tests, contact sheet, reviewer, at most 2 fix rounds.
-3. Lead: phone-size check of the whole app, final sheet. **Stop: owner approves before main.**
+1. **True:** each note is supported by its cited source.
+2. **Matches:** the picture at that phase shows what the note says.
+3. **Safe:** nothing drawn is a known fault; the usual mistakes are covered.
+4. **Muscles:** levels make sense through the rep, and say if they are measured or reasoned.
+5. **Clear:** cannot be mistaken for a similar exercise, at small size too.
+
+## Sources
+
+- **Tier 1:** peer-reviewed studies, NSCA, ACSM, ACE.
+- **Tier 2:** well-regarded coaches: Stronger by Science, Squat University, Jeff Nippard, Renaissance Periodization, ExRx.
+- A form rule needs tier 1, or two independent tier 2 sources. One influencer alone is never enough.
+- Agents read text, they do not watch video. A video counts only if its transcript was read. Otherwise it can be offered as a "watch" link, never as evidence.
+- Notes are written in our own words, with the source linked.
+
+## What the pilot taught us (now rules)
+
+- **Review pays.** Round 1 failed all three lifts for faults the tests could not see, such as the pulldown bar drawn behind the neck. Every exercise gets the independent review.
+- **A fault that can be measured becomes a test.** Already in: squat bar over mid-foot, deadlift bar clear of the knees, pulldown torso still. Each family adds its own.
+- **Short notes.** "Do" up to 12 words, "feel" up to 8. All phases must end within one phone screen (743 px on a 390 x 844 phone).
+- **Hot spots point at the target.** Grip and bracing muscles never outrank the muscle being trained.
+- **Same faults, same family.** The other barbell squats share the old hand and bar position, so wave 1 starts there.
+- **Open source access is limited.** From this environment agents saw search extracts, not full pages. Until journal and coach sites are allowed, every source is marked "extract only".
+
+## Order of work
+
+| Wave | Family | Exercises | Usual second angle |
+|---|---|---|---|
+| 1 | Squat and leg press | 7 | front or back |
+| 1 | Hinge and glutes | 13 | back |
+| 1 | Vertical pull | 6 | side |
+| 2 | Bench, push-up and dips | 13 | from above or front |
+| 2 | Overhead press and raises | 11 | front |
+| 2 | Rows and rear shoulders | 11 | back |
+| 3 | Single leg, hamstring curls and calves | 12 | front |
+| 3 | Chest flies | 5 | from above or front |
+| 3 | Curls and forearms | 14 | front |
+| 3 | Triceps extensions | 6 | back |
+| 4 | Core | 14 | front |
+| 4 | Olympic, carries and full body | 7 | front |
+| 4 | Cardio | 9 | front or back |
+
+Total: 128. Wave sizes: 1 = 26, 2 = 35, 3 = 37, 4 = 30.
+
+## Owner checkpoints
+
+1. Now: layout and the three pilot exercises.
+2. After wave 1: the biggest lifts, where form matters most.
+3. Before main, which is the live site.
 
 ## Limits
 
-- Work stays on the working branch. Main (which is the live site) only on the owner's yes.
-- No new dependencies, no build step, no paid image generation.
+- Working branch only. No new dependencies, no build step, no paid image generation.
 - No change to saved workouts, sync or the Worker.
-- Engine changes go through the lead, because one can move every drawing.
-- After 2 failed fix rounds an exercise goes on the owner's list instead of looping.
-- Stop and ask if: tests cannot be made green, sources disagree on form, or the work would go beyond this file.
-
-## Later, not in this cycle
-
-Form cues in words, muscles hit per workout or per week, drawings for custom exercises, warm-up and stretching moves.
+- Hot spots are a guide to relative effort within a lift, not a measurement, and the app says so.
+- Not medical advice: no injury or rehab claims.
+- Stop and ask if sources conflict on safety, tests cannot be made green, or work would go beyond this file.
