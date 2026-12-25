@@ -74,7 +74,7 @@ nav#tabs button.on{color:var(--acc)}
 #restbar{display:none;margin:0 10px 8px;border-radius:16px;background:#232a14;border:1px solid #3b4d1a;padding:12px 14px;box-shadow:0 8px 24px #0008}
 #restbar.on{display:block}
 #app.resting #main{padding-bottom:150px}
-#restbar.over{background:#0f3a22;border-color:var(--ok);animation:pulse 1s infinite}
+#restbar.over{background:#0f3a22;border-color:var(--ok);animation:pulse 1s 10}
 @keyframes pulse{50%{box-shadow:0 0 0 4px #35d07f55}}
 .rt{font-size:34px;font-weight:800;font-variant-numeric:tabular-nums;line-height:1}
 .rlab{font-size:13px;color:#cfe3ae}
@@ -545,15 +545,20 @@ function ask(msg,okLabel,cb){
 
 /* ---------- audio / wake lock ---------- */
 let AC=null;
-function audio(){try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();if(AC.state==='suspended')AC.resume()}catch(e){}}
-function alarm(){
-  try{if(navigator.vibrate)navigator.vibrate([250,120,250,120,400])}catch(e){}
-  if(!S.settings.sound||!AC)return;
-  [0,.3,.6].forEach((d,k)=>{const o=AC.createOscillator(),g=AC.createGain(),t=AC.currentTime+d;o.frequency.value=k===2?1175:880;o.connect(g);g.connect(AC.destination);g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.4,t+.03);g.gain.exponentialRampToValueAtTime(.0001,t+.25);o.start(t);o.stop(t+.27)});
+function audio(){try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();if(AC.state!=='running')AC.resume().catch(()=>{})}catch(e){}}   // iPhone also has 'interrupted', after a call or a locked screen
+const setSession=t=>{try{if(navigator.audioSession)navigator.audioSession.type=t}catch(e){}};
+async function alarm(){
+  if(!S.settings.sound)return;
+  try{if(navigator.vibrate)navigator.vibrate([250,120,250,120,400])}catch(e){}   // Android only: iPhone browsers have no vibrate
+  if(!AC)return;
+  // 'playback' is heard with the iPhone silent switch on, but pauses music, so hold it only for the beep
+  if(S.settings.loud!==false){setSession('playback');clearTimeout(alarm.t);alarm.t=setTimeout(()=>setSession('auto'),1500)}
+  if(AC.state!=='running'){const by=Date.now()+1000;try{await AC.resume()}catch(e){return}if(Date.now()>by)return}   // never beep long after the moment
+  [0,.3,.6].forEach((d,k)=>{const o=AC.createOscillator(),g=AC.createGain(),t=AC.currentTime+.1+d;o.frequency.value=k===2?1175:880;o.connect(g);g.connect(AC.destination);g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.4,t+.03);g.gain.exponentialRampToValueAtTime(.0001,t+.25);o.start(t);o.stop(t+.27)});
 }
-let wl=null;
-async function wake(){try{if(S.active&&!wl&&navigator.wakeLock){wl=await navigator.wakeLock.request('screen');wl.addEventListener('release',()=>{wl=null})}else if(!S.active&&wl){wl.release();wl=null}}catch(e){}}
-document.addEventListener('visibilitychange',()=>{if(!document.hidden)wake()});
+let wl=null,wlAsk=false;
+async function wake(){try{if(S.active&&!wl&&!wlAsk&&navigator.wakeLock){wlAsk=true;try{wl=await navigator.wakeLock.request('screen');wl.addEventListener('release',()=>{wl=null})}finally{wlAsk=false}if(!S.active)wake()}else if(!S.active&&wl){wl.release();wl=null}}catch(e){}}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden){wake();if(AC)audio()}});
 
 /* ---------- workout logic ---------- */
 function makeEntry(exId,sets,reps,rest){
@@ -740,11 +745,15 @@ function syncRest(){
   const t=$('#rt');if(t)t.textContent=fmtT(left);
   const p=$('#rp');if(p)p.style.width=Math.min(100,100*(1-left/r.total))+'%';
 }
+function checkRest(){
+  const r=S.active&&S.active.rest;if(!r||r.fired||Date.now()<r.end)return;
+  const late=Date.now()-r.end;r.fired=true;save();if(late<10000)alarm();   // back from a locked phone: the bar says it, no stale beep
+}
 setInterval(()=>{
   const a=S.active;if(!a){syncRest();return}
   const el=$('#elapsed');if(el)el.textContent=fmtDur(Date.now()-a.start);
-  if(a.rest&&!a.rest.fired&&Date.now()>=a.rest.end){a.rest.fired=true;save();alarm()}
-  syncRest();
+  checkRest();syncRest();
+  if(a.rest&&!a.rest.fired){const ms=a.rest.end-Date.now();if(ms<250)setTimeout(()=>{checkRest();syncRest()},ms)}   // land on the exact end, not the next quarter second
 },250);
 
 /* ---------- exercise picker ---------- */
@@ -832,7 +841,10 @@ function openSettings(){
   <label class="f">Units: kg with km, or lb with miles (existing numbers are not converted)</label><select id="su"><option${s.unit==='kg'?' selected':''}>kg</option><option${s.unit==='lb'?' selected':''}>lb</option></select>
   <label class="f">Default rest between sets</label><select id="sr">${REST_OPTS.map(r=>`<option value="${r}"${r===s.rest?' selected':''}>${fmtT(r)}</option>`).join('')}</select>
   <label class="f">Figure in the exercise guide</label><select id="sg"><option value="m">Male</option><option value="f"${s.figure==='f'?' selected':''}>Female</option></select>
-  <label class="tgl"><input type="checkbox" id="ss"${s.sound?' checked':''}> Beep and vibrate when rest ends</label>
+  <label class="tgl"><input type="checkbox" id="ss"${s.sound?' checked':''}> ${navigator.vibrate?'Beep and vibrate':'Beep'} when rest ends</label>
+  ${navigator.audioSession?`<label class="tgl"><input type="checkbox" id="sl"${s.loud!==false?' checked':''}> Beep even in silent mode (may pause your music)</label>`:''}
+  <button class="btn sm" id="st">Test the alarm</button>
+  <small>${navigator.vibrate?'':'Vibration is not available: iPhone browsers do not allow it. '}Keep the screen on and GYMMY open, or the alarm may not go off.</small>
   <div class="row2"><button class="btn" id="sx">Export backup</button><label class="btn" style="text-align:center">Import<input type="file" id="si" accept="application/json" hidden></label></div>
   ${cloud&&cloud.p.claude?'':`<label class="f">Cloud sync (website version)</label><input id="syu" placeholder="Sync server URL (https://…workers.dev)" value="${esc(cfg?cfg.u:'')}"><input id="syk" type="password" autocomplete="off" placeholder="Your personal sync key" value="${esc(cfg?cfg.k:'')}" style="margin-top:6px"><div class="row2" style="margin-top:8px"><button class="btn" id="syc">${cfg?'Update':'Save & connect'}</button>${cfg?'<button class="btn" id="syl">Copy setup link</button><button class="btn" id="syd">Disconnect</button>':''}</div><label class="tgl"><input type="checkbox" id="sys"> Show key</label><div class="row2" style="margin-top:0">${cfg?'<button class="btn" id="syi">Copy invite link for a new person</button>':'<button class="btn" id="syn">Create a new profile</button>'}</div>`}
   <small style="margin-top:10px">${cloud&&cloud.ready?(cloud.p.claude?'Your data is saved to your Claude account and follows you across devices.':`Saving to the profile "${esc(cloud.who||'?')}" on your sync server. Only that profile's key can read it.`):persist?'Data is saved on this device (browser storage). Export a backup now and then.':'⚠ Storage is unavailable, so nothing will be kept after you close this page.'}</small>
@@ -851,6 +863,8 @@ function openSettings(){
   $('#su').onchange=e=>{s.unit=e.target.value;save();render()};
   $('#sr').onchange=e=>{s.rest=+e.target.value;save()};
   $('#sg').onchange=e=>{s.figure=e.target.value;save();render()};
+  $('#st').onclick=()=>{if(!s.sound){toast('Turn the beep on first');return}audio();alarm()};
+  if($('#sl'))$('#sl').onchange=e=>{s.loud=e.target.checked;save()};
   $('#ss').onchange=e=>{s.sound=e.target.checked;save();if(s.sound){audio();alarm()}};
   $('#sx').onclick=()=>{if(window.claude){openModal(`<h3>Backup</h3><small>Copy this text and keep it somewhere safe. Import accepts it as a .json file.</small><textarea id="bk" readonly style="width:100%;height:40dvh;margin-top:8px;background:var(--card2);color:var(--tx);border:1px solid var(--line);border-radius:10px;padding:8px;font:12px monospace"></textarea><div class="row2"><button class="btn" id="bkc">Copy</button><button class="btn primary" data-a="close">Close</button></div>`);$('#bk').value=JSON.stringify(S);$('#bkc').onclick=()=>{$('#bk').select();try{navigator.clipboard.writeText($('#bk').value).then(()=>toast('Copied'),()=>toast('Select the text and copy it'))}catch(e){toast('Select the text and copy it')}};return}const b=new Blob([JSON.stringify(S,null,1)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=`gymmy-backup-${today()}.json`;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
   $('#si').onchange=e=>{const f=e.target.files[0];if(!f)return;f.text().then(t=>{try{const r=JSON.parse(t);if(!r||!Array.isArray(r.history)||!Array.isArray(r.templates))throw 0;ask('Replace everything on this device with this backup?','Import',()=>{const d=DEF();S=Object.assign(d,r,{settings:Object.assign(d.settings,r.settings||{})});save();tplEd=null;render();toast('Backup imported')})}catch(x){toast('That file is not a GYMMY backup')}})};
