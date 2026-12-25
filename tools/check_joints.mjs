@@ -1,0 +1,28 @@
+// Joint limits and "can the body do this" checks, every clip, both bodies, all the way through the rep.
+// Side clips only: a front view has no depth to measure. Run on its own for a list: node tools/check_joints.mjs
+await import('../moves.js');const M=globalThis.MOVES;
+export function check(){
+const an=(a,b)=>Math.atan2(b[0]-a[0],b[1]-a[1])*180/Math.PI,w=a=>((a+540)%360)-180;
+const by={};const add=(id,k,v)=>{const o=by[id]??={};if(!(k in o)||Math.abs(v)>Math.abs(o[k]))o[k]=Math.round(v*10)/10};
+for(const body of['m','f']){M.setBody(body);for(const[id,c]of Object.entries(M.C)){for(let i=0;i<=80;i++){let o;const p=M.timeline(c,i/80);try{o=M.solve(c,p)}catch(e){add(id,'error',1);continue}
+ if(o.m>1.5)add(id,'reach gap',o.m);
+ if(c.v!=='side')continue;
+ for(const[q,s]of[[o.P,'near'],[o.Q,'far']]){const th=an(o.h,q.k),sh=an(q.k,q.a),knee=w(sh-th),tor=an(o.h,o.s),hip=w(180-w(th-tor)*1);
+  // facing +x: knee bends so the shin rotates backwards (heel to bum)
+  if(knee<-6)add(id,'knee bends backwards',knee);if(Math.abs(knee)>150)add(id,'knee too bent',knee);
+  const flex=w(tor+180-th);if(flex>140)add(id,'hip folds past 140',flex);if(flex<-28)add(id,'hip extends past 28',flex);
+  if(Math.min(q.a[1],q.t[1])<-1.5)add(id,'foot under floor',Math.min(q.a[1],q.t[1]));
+  const ft=w(an(q.a,q.t)-an(q.a,q.k));if(Math.abs(ft)<46)add(id,'ankle too closed',Math.abs(ft));if(Math.abs(ft)>179.5)add(id,'ankle too open',Math.abs(ft))}
+ // a bar held in the hands has to pass in front of both legs
+ if(c.p.some(q=>q[0]==='bar'&&!q[2])&&!/bench|skull|ohp|squat/.test(id))for(const q of[o.P])for(const[a,b,t]of[[o.h,q.k,4.6],[q.k,q.a,3]]){const y=o.A.g[1],lo=Math.min(a[1],b[1]),hi=Math.max(a[1],b[1]);if(y>lo&&y<hi){const x=a[0]+(b[0]-a[0])*(y-a[1])/(b[1]-a[1]),pen=x+(t>4?3.6+Math.min(1,Math.abs(y-q.k[1])/8):t)+1-o.A.g[0];if(pen>1.6)add(id,'bar inside leg by',pen)}}
+ for(const[q,s]of[[o.A,'near'],[o.B,'far']]){const ua=an(o.sj,q.e),fa=an(q.e,q.w),el=-w(fa-ua),tor=an(o.h,o.s);let f=w(tor+180-ua);if(f<-100)f+=360; // + = raised in front, elbow + = normal bend
+  if(el<-8&&el>-150)add(id,'elbow bends backwards',el);if(el>158)add(id,'elbow too bent',el);if(f>195)add(id,'arm past overhead',f);if(f<-65)add(id,'arm too far behind',f);
+  if(Math.min(q.w[1],q.e[1])<-1)add(id,'hand under floor',Math.min(q.w[1],q.e[1]));
+  // both hands on one fixed thing: feet and hands that should not slide are checked by eye
+ }}}}M.setBody('m');
+return by}
+// Looked at by eye and accepted, with the reason.
+export const OK={goodmorning:'arms go out to the bar on the back, so the side view foreshortens the elbow',swim:'the arm circles right over',tgu:'lying down, the arm wraps round the measure',snatch:'arms finish slightly behind the head'};
+// Drafts not in the guide yet: must be fixed or explained before they go in.
+export const DRAFT=['burpee','row','climber','bike','elliptical','sled','lungeWalk','lungeRev','calfPress','rowDb'];
+if(process.argv[1]&&import.meta.url.endsWith(process.argv[1].split('/').pop())){const by=check();for(const[id,o]of Object.entries(by))console.log((OK[id]?'accepted ':DRAFT.includes(id)?'draft    ':'FAIL     ')+id+': '+Object.entries(o).map(([a,v])=>a+' '+v).join(', '))}

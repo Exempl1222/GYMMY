@@ -2,7 +2,7 @@
  "exercises": [
   {
    "name": "Pull-Up",
-   "setup": "Overhand grip, palms facing away, just wider than shoulders. Hang with straight arms, legs still, ribs down.",
+   "setup": "Hang with straight arms, legs still, ribs down.",
    "phases": [
     {
      "name": "Hang",
@@ -391,7 +391,7 @@
   },
   {
    "name": "Chin-Up",
-   "setup": "Underhand grip, palms facing you, about shoulder width. Hang with straight arms, legs still, ribs down.",
+   "setup": "Hang with straight arms, legs still, ribs down.",
    "phases": [
     {
      "name": "Hang",
@@ -749,7 +749,7 @@
   },
   {
    "name": "Close-Grip Lat Pulldown",
-   "setup": "Thighs snug under pads, palms facing each other on the close handle. Lean back slightly and hold.",
+   "setup": "Thighs snug under pads. Lean back slightly and hold.",
    "phases": [
     {
      "name": "Reach",
@@ -1045,7 +1045,7 @@
   },
   {
    "name": "Straight-Arm Pulldown",
-   "setup": "Face a high cable, hands shoulder width on the bar. Hinge forward slightly, knees soft, brace.",
+   "setup": "Face a high cable. Hinge forward slightly, knees soft, brace.",
    "phases": [
     {
      "name": "Reach",
@@ -1304,7 +1304,7 @@
   },
   {
    "name": "Dead Hang",
-   "setup": "Box under the bar. Overhand grip about shoulder width, thumbs wrapped. Ease your feet off.",
+   "setup": "Box under the bar. Ease your feet off.",
    "phases": [
     {
      "name": "Grip",

@@ -336,11 +336,11 @@
   },
   {
    "name": "Deadlift",
-   "setup": "Bar over mid-foot, feet hip width, hands just outside your legs, back flat.",
+   "setup": "Bar over mid-foot, feet hip width.",
    "phases": [
     {
      "name": "Brace",
-     "do": "Belly breath, then pull gently until the bar feels tight.",
+     "do": "Back flat, belly breath. Pull gently until the bar feels tight.",
      "feel": "Tension in back, lats and hamstrings.",
      "breath": "in",
      "muscles": {
@@ -742,7 +742,7 @@
   },
   {
    "name": "Lat Pulldown",
-   "setup": "Thighs snug under the pads, overhand grip a bit wider than shoulders. Lean back slightly, then keep that lean.",
+   "setup": "Thighs snug under the pads. Lean back slightly, then keep that lean.",
    "phases": [
     {
      "name": "Reach",

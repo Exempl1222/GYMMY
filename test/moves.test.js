@@ -68,7 +68,7 @@ test('hinges: a stiff-leg deadlift bends the knees less and keeps the hips highe
 test('rack pull and sumo: the bar stays close and never passes through the knees',()=>{for(const id of['rackpull','sumoSide'])steps(id,(o,_,i)=>{
   const b=o.A.g,k=o.P.k;assert.ok(b[0]>1&&b[0]<7.2,`${id} ${i}: bar at ${b[0].toFixed(1)}`);if(id==='rackpull'&&Math.abs(b[1]-k[1])<4)assert.ok(k[0]<b[0]+.5,`${id} ${i}: knee ${k[0].toFixed(1)} past bar ${b[0].toFixed(1)}`)})});
 test('moves where the torso should hold still do',()=>{for(const id of['kickCable','pulldownStraight','pulldownClose','legext','hack','legpress'])for(const p of M.C[id].f)assert.equal(p.t,M.C[id].f[0].t,id)});
-test('swing: the hips lead and the arms follow',()=>{const[a,b,c]=M.C.swing.f;assert.ok(b.t<10&&b.H[1]<c.H[1]-15)});
+test('swing: the hips lead and the arms follow',()=>{const[a,b,c]=M.C.swing.f.map(p=>({t:p.t,y:M.solve(M.C.swing,p).A.w[1]}));assert.ok(b.t<10&&b.y<c.y-15)});
 test('hinges keep the knee bend their notes give, and stay different from each other',()=>{
   const bend=(id,i)=>{const c=M.C[id],o=M.solve(c,c.f[i]),a=(p,q)=>Math.atan2(q[0]-p[0],q[1]-p[1])*180/Math.PI;return Math.abs(a(o.P.a,o.P.k)-a(o.P.k,o.h))};
   const deg=bend('rdl',4),st=bend('stiff',4),gm=bend('goodmorning',4);
@@ -105,3 +105,16 @@ test('hot spots rise and fall like effort: no flashing in short holds, and they 
     for(let x=0;x<tot;x+=20){const a=hot(e,r,x),b=hot(e,r,x+100);assert.deepEqual(Object.keys(a),set);
       for(const m of set){peak[m]=Math.max(peak[m]||0,a[m]);assert.ok(Math.abs(a[m]-b[m])<.65,`${e.name} ${m} jumps ${Math.abs(a[m]-b[m]).toFixed(2)} in 0.1 s`)}}
     for(const m of set){const want=Math.max(...e.phases.map(p=>p.muscles[m]?p.muscles[m].level:0));assert.ok(peak[m]>want-.75,`${e.name} ${m} only reaches ${peak[m].toFixed(1)} of ${want}`)}}});
+test('joints: every pose is one a body can do, and a held bar never passes through a leg',async()=>{
+  const{check,OK,DRAFT}=await import('../tools/check_joints.mjs'),by=check(),bad=Object.keys(by).filter(id=>!OK[id]&&!DRAFT.includes(id));
+  assert.deepEqual(bad.map(id=>id+' '+JSON.stringify(by[id])),[]);
+  const REP=new Function(readFileSync(new URL('../prototype/rep.js',import.meta.url),'utf8')+';return REP')(),used=new Set(Object.values(REP).flatMap(r=>r.v.map(v=>v[0])));DRAFT.forEach(id=>assert.ok(!used.has(id),id+' is in the guide, so it cannot stay a draft'))});
+test('through the legs: both hands stay together, inside the thighs',()=>{
+  for(const id of['pullthrough','swing']){const c=M.C[id];assert.ok(c.thru,id);let low=0;
+    each(id,(o,p)=>{const d=M.mate(p,'back');if(p.t>45){low++;assert.ok(d.A.H[0]<d.A.K[0]-3,`${id}: hand ${d.A.H[0].toFixed(1)}, knee ${d.A.K[0].toFixed(1)}`)}});assert.ok(low>5,id+' hinges')}});
+test('grips: every lift where the hands hold the load shows how, and each picture draws',()=>{
+  const src=f=>readFileSync(new URL('../prototype/'+f,import.meta.url),'utf8'),REP=new Function(src('rep.js')+';return REP')();new Function(src('grip.js'))();
+  GRIP.names.forEach(n=>assert.ok(REP[n],n));
+  const no=['Back Squat','Front Squat','Smith Machine Squat','Good Morning','Hip Thrust','Glute Bridge','Cable Kickback','Hip Abduction Machine','Back Extension','Leg Press','Hack Squat','Leg Extension'];   // hands only steady the bar or the body
+  assert.deepEqual(Object.keys(REP).filter(n=>!GRIP.for(n)).sort(),no.sort());
+  GRIP.kinds.forEach(k=>assert.ok(!/NaN|undefined/.test(GRIP.svg(k)),k))});

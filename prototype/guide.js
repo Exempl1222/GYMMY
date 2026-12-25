@@ -259,7 +259,7 @@ const GUIDE=[
  },
  {
   "name": "Deadlift",
-  "setup": "Bar over mid-foot, feet hip width, hands just outside your legs, back flat.",
+  "setup": "Bar over mid-foot, feet hip width.",
   "safety": "Start light, keep your back position steady and the bar close, and end the set when your form starts to slip. Hold your breath only briefly, and breathe again each rep. If you are pregnant, have recently given birth, or have high blood pressure or a heart condition, check with your doctor first. If you leak urine or feel heaviness low in your pelvis, lighten the load, end your sets earlier, and see a pelvic floor physio. If you wear a belt, try lighter sets without it.",
   "build": [
    {
@@ -278,7 +278,7 @@ const GUIDE=[
   "phases": [
    {
     "name": "Brace",
-    "do": "Belly breath, then pull gently until the bar feels tight.",
+    "do": "Back flat, belly breath. Pull gently until the bar feels tight.",
     "feel": "Tension in back, lats and hamstrings.",
     "breath": "in",
     "muscles": {
@@ -594,7 +594,7 @@ const GUIDE=[
  },
  {
   "name": "Lat Pulldown",
-  "setup": "Thighs snug under the pads, overhand grip a bit wider than shoulders. Lean back slightly, then keep that lean.",
+  "setup": "Thighs snug under the pads. Lean back slightly, then keep that lean.",
   "safety": "Pull in front of your body, choose a weight you can lower under control, and stop if your shoulders hurt.",
   "build": [
    {
@@ -841,7 +841,7 @@ const GUIDE=[
  },
  {
   "name": "Romanian Deadlift",
-  "setup": "Stand tall holding the bar, hands just outside legs, feet hip width. Soften your knees and keep that bend.",
+  "setup": "Stand tall holding the bar, feet hip width. Soften your knees and keep that bend.",
   "safety": "Start light, keep your back position steady and the bar close, and end the set when form slips. Hold your breath only briefly, and breathe again each rep. If you are pregnant, have recently given birth, or have high blood pressure or a heart condition, check with your doctor first. If you leak urine or feel heaviness low in your pelvis, lighten the load, end your sets earlier, and see a pelvic floor physio. If you wear a belt, try lighter sets without it.",
   "build": [
    {
@@ -1571,7 +1571,7 @@ const GUIDE=[
  },
  {
   "name": "Rack Pull",
-  "setup": "Bar on rack pins or blocks around knee height. Feet hip width, hands just outside legs, shins near the bar.",
+  "setup": "Bar on rack pins or blocks around knee height. Feet hip width, shins near the bar.",
   "safety": "Use solid pins or blocks, lower under control, and add weight slowly since this lift allows very heavy loads. Hold your breath only briefly, and breathe again each rep. If you are pregnant, have recently given birth, or have high blood pressure or a heart condition, check with your doctor first. If you leak urine or feel heaviness low in your pelvis, lighten the load, end your sets earlier, and see a pelvic floor physio. If you wear a belt, try lighter sets without it.",
   "build": [
    {
@@ -3505,7 +3505,7 @@ const GUIDE=[
  },
  {
   "name": "Pull-Up",
-  "setup": "Overhand grip, palms facing away, just wider than shoulders. Hang with straight arms, legs still, ribs down.",
+  "setup": "Hang with straight arms, legs still, ribs down.",
   "safety": "Stop for shoulder or elbow pain. Use a box to get on and off, lower under control and do not drop. Wide grips load the shoulder more.",
   "build": [
    {
@@ -3765,7 +3765,7 @@ const GUIDE=[
  },
  {
   "name": "Chin-Up",
-  "setup": "Underhand grip, palms facing you, about shoulder width. Hang with straight arms, legs still, ribs down.",
+  "setup": "Hang with straight arms, legs still, ribs down.",
   "safety": "Stop for shoulder, elbow or wrist pain; try neutral handles. The underhand grip puts the shoulder in strong rotation at the bottom, so move smoothly. Step down, do not drop.",
   "build": [
    {
@@ -3998,7 +3998,7 @@ const GUIDE=[
  },
  {
   "name": "Close-Grip Lat Pulldown",
-  "setup": "Thighs snug under pads, palms facing each other on the close handle. Lean back slightly and hold.",
+  "setup": "Thighs snug under pads. Lean back slightly and hold.",
   "safety": "Choose a weight you can lower under control, keep the handle in front of you and stop if shoulders or elbows hurt.",
   "build": [
    {
@@ -4209,7 +4209,7 @@ const GUIDE=[
  },
  {
   "name": "Straight-Arm Pulldown",
-  "setup": "Face a high cable, hands shoulder width on the bar. Hinge forward slightly, knees soft, brace.",
+  "setup": "Face a high cable. Hinge forward slightly, knees soft, brace.",
   "safety": "Use a light weight first. Only reach as high as your shoulders allow without pain or back arching.",
   "build": [
    {
@@ -4400,7 +4400,7 @@ const GUIDE=[
  },
  {
   "name": "Dead Hang",
-  "setup": "Box under the bar. Overhand grip about shoulder width, thumbs wrapped. Ease your feet off.",
+  "setup": "Box under the bar. Ease your feet off.",
   "safety": "Skip or ask a physio first if your shoulder has dislocated, feels unstable or is very loose. Stop for pain, numbness or tingling. Start with about 10 seconds.",
   "build": [
    {

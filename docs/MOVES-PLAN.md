@@ -101,3 +101,10 @@ Total: 128. Wave sizes: 1 = 26, 2 = 35, 3 = 37, 4 = 30.
 - Hot spots are a guide to relative effort within a lift, not a measurement, and the app says so.
 - Not medical advice: no injury or rehab claims.
 - Stop and ask if sources conflict on safety, tests cannot be made green, or work would go beyond this file.
+
+## Can a body do this?
+- Run `node tools/check_joints.mjs`: joint limits, reach, and a held bar never passing through a leg, on both bodies, all the way through the rep. `npm test` fails on anything not accepted there with a reason.
+- A draft listed under `DRAFT` in that file must be fixed or explained before it goes in the guide.
+- Hands that work between the legs need `thru:1` (the near leg covers the arm, both hands together). Arms that reach forward need `far:1` so a back view draws them behind the body.
+- Bar pulls from the floor use `pull()`, which rests the bar against the legs and works out the hips.
+- Any lift where the hands hold the load needs a grip in `prototype/grip.js`.

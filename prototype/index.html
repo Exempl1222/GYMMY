@@ -22,7 +22,7 @@ p{margin:0 0 12px;max-width:66ch;color:var(--mut)}
 .ph{display:grid;gap:2px}.ph button{position:relative;text-align:left;border:1px solid transparent;border-radius:12px;background:none;padding:5px 52px 6px 10px;overflow:hidden;min-height:44px;font-size:14px;line-height:1.35}
 .ph b{font-size:14px;margin-right:6px}.ph span{font-size:14px;line-height:1.35;color:var(--mut)}.ph em{display:block;font-style:normal;margin-top:2px}
 .ph .on{background:var(--card2);border-color:var(--line)}.ph .on b{color:var(--acc)}.ph .on span{color:var(--tx)}.ph .on em{color:#ffb27a}.ph .lock{border-color:var(--acc)}
-.ph i{position:absolute;right:8px;top:6px;font-style:normal;font-size:13px;color:var(--mut)}.ph .on i{color:var(--tx)}.su{font-size:14px;line-height:1.35;margin:0 0 6px;padding:0 10px}.su b{color:var(--tx)}
+.ph i{position:absolute;right:8px;top:6px;font-style:normal;font-size:13px;color:var(--mut)}.ph .on i{color:var(--tx)}.su{font-size:14px;line-height:1.35;margin:0 0 6px;padding:0 10px}.su b{color:var(--tx)}.gr{display:flex;align-items:center;gap:10px;margin:-2px 0 4px}.gr svg{width:72px;height:34px;flex:none}
 .ph u{position:absolute;left:0;bottom:0;height:3px;background:var(--acc);width:0}
 details{border-top:1px solid var(--line)}summary{min-height:46px;display:flex;align-items:center;justify-content:space-between;cursor:pointer;font-weight:600;font-size:15px;list-style:none}summary::after{content:"+";color:var(--mut);font-size:20px}details[open] summary::after{content:"\2212"}summary::-webkit-details-marker{display:none}
 details ul{margin:0 0 12px;padding-left:18px;font-size:14px}details li{margin-bottom:7px}details a{color:var(--acc)}
@@ -55,6 +55,7 @@ select{width:100%;max-width:340px;min-height:44px;font:inherit;font-size:16px;co
 <div class="shots" id="shots"></div>
 </main>
 <script src="moves.js"></script><script src="guide.js"></script><script src="rep.js"></script>
+<script src="grip.js"></script>
 <script>{
 const M=MOVES,G=GUIDE,$=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let cur='Back Squat',lay='two',flip=0,lock=-1,on=!matchMedia('(prefers-reduced-motion: reduce)').matches,slow=1,t=0,prev=0,last=-1;
@@ -75,7 +76,7 @@ function sheet(){
   const e=g(),best={},src=Object.fromEntries((e.sources||[]).map(s=>[s.id,s]));e.phases.forEach(p=>Object.entries(p.muscles).forEach(([m,v])=>best[m]=Math.max(best[m]||0,v.level)));
   $('#sheet').innerHTML=`<div class="hd"><div><b>${esc(cur)}</b><span>${mus(cur)}</span></div><button class="ctl" id="spd" aria-label="Speed">${slow===1?'1×':'½×'}</button><button class="ctl" id="pp">${on?'Pause':'Play'}</button></div>
   <div class="figs${lay==='one'?' one':''}" id="figs"></div><div class="now" id="now"></div>
-  <p class="su"><b>Set up</b> ${esc(e.setup)}</p>
+  <p class="su"><b>Set up</b> ${esc(e.setup)}</p>${GRIP.for(cur)?`<p class="su gr">${GRIP.svg(GRIP.for(cur)[0])}<span><b>Grip</b> ${esc(GRIP.for(cur)[1])}</span></p>`:''}
   <div class="ph" id="ph">${e.phases.map((p,i)=>`<button data-p="${i}"><u></u><b>${esc(p.name)}</b><span>${esc(p.do)}<em>${esc(p.feel)}</em></span><i>${{in:"In",out:"Out",hold:"Hold",steady:"Steady"}[p.breath]}</i></button>`).join('')}</div>
   <div style="height:10px"></div>
   <details><summary>Adjust for your build</summary><ul>${e.build.map(x=>`<li>${esc(x.text)}</li>`).join('')}</ul></details>

@@ -2,7 +2,7 @@
  "exercises": [
   {
    "name": "Romanian Deadlift",
-   "setup": "Stand tall holding the bar, hands just outside legs, feet hip width. Soften your knees and keep that bend.",
+   "setup": "Stand tall holding the bar, feet hip width. Soften your knees and keep that bend.",
    "phases": [
     {
      "name": "Brace",
@@ -898,7 +898,7 @@
   },
   {
    "name": "Rack Pull",
-   "setup": "Bar on rack pins or blocks around knee height. Feet hip width, hands just outside legs, shins near the bar.",
+   "setup": "Bar on rack pins or blocks around knee height. Feet hip width, shins near the bar.",
    "phases": [
     {
      "name": "Set up",
