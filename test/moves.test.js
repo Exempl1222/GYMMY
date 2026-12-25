@@ -86,3 +86,11 @@ test('every exercise and every guide view actually draws, on both bodies',()=>{
     for(const e of G){const r=REP[e.name];assert.equal(r.t.length,e.phases.length,e.name);
       for(const[id,view]of r.v){if(id==='map')continue;for(const t of r.t)for(const i of t.slice(1)){assert.ok(M.C[id].f[i],`${e.name}: ${id} has no pose ${i}`);ok(M.figure(M.C[id],M.C[id].f[i],{lv:{quads:3}},view||undefined),`${e.name} ${id} ${view}`)}}}}
   M.setBody('m')});
+test('nothing vanishes between poses: every view draws whole all the way through the rep',()=>{
+  const get=(f,n)=>new Function(readFileSync(new URL('../prototype/'+f,import.meta.url),'utf8')+';return '+n)(),REP=get('rep.js','REP'),bad=new Set(),paths=s=>s.split('<path').length;
+  const look=(n,c,p,v,want)=>{const s=M.figure(c,p,undefined,v);if(/NaN|undefined|Infinity/.test(s)||want&&paths(s)<want)bad.add(n)};
+  for(const b of['m','f']){M.setBody(b);
+    for(const[n,r]of Object.entries(REP))for(const[id,v]of r.v){if(id==='map')continue;const c=M.C[id],want=paths(M.figure(c,c.f[0],undefined,v||undefined));
+      for(const t of r.t)for(let k=0;k<=20;k++)look(`${n} ${v||'main view'}`,c,M.along(c,t.slice(1),k/20),v||undefined,want)}
+    for(const[id,c]of Object.entries(M.C))for(let i=0;i+1<c.f.length;i++)for(let k=1;k<10;k++)look(id,c,M.mix(c.f[i],c.f[i+1],k/10))}
+  M.setBody('m');assert.deepEqual([...bad],[])});

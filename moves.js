@@ -29,7 +29,7 @@ const squat=(top,bot,prop,o)=>clip([{h:[0,48.8],t:4,F:[0,3],...top},{h:[-15,25],
    bal(pose, where the weight is, x) leans the torso until the weight sits at x. */
 const bal=(p,at,x)=>{let a=-30,b=92;for(let i=0;i<30;i++){const t=(a+b)/2;at(side({...p,t}))<x?a=t:b=t}return{...p,t:Math.round(a*10)/10}};
 const onBack=o=>o.s[0]-5*o.f[0]+2*o.u[0],inHand=o=>o.A.w[0],atChest=o=>o.sj[0]+11*o.f[0]-8*o.u[0];   // where the weight sits
-const Z=(a,b)=>k=>({z:mix(a,b,k)});   // front-view widths: knee, foot, elbow, hand
+const Z=(a,b)=>k=>({z:a.map((v,i)=>lerp(v,b[i],k))});   // front-view widths: knee, foot, elbow, hand
 const SPLIT=[0,.25,.5,.75,1];
 /* squat by shin angle and hip height: knees travel forward steadily and never slide back */
 const squatB=(o,at,prop,opt)=>{const fx=o.fx||0,end=Math.acos((o.y-3-SH*Math.cos(o.shin[1]*R))/TH)/R;
