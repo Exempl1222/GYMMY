@@ -179,7 +179,7 @@
    "disagreements": [
     {
      "topic": "Torso angle",
-     "positions": "ExRx allows a horizontal torso for strict reps; one study standardised near horizontal; ACE only says bend at the hips.",
+     "positions": "ExRx allows a horizontal torso for strict reps; one study standardised near horizontal; ACE only says bend at the hips. The study text says \"almost perpendicular to the floor\", which we read as a slip for parallel.",
      "default": "About 60 to 80 degrees from vertical, as low as your back stays flat. Number is coaching judgement.",
      "sources": [
       "exbb",
@@ -393,7 +393,7 @@
    },
    "checks": {
     "men": "Most row studies are men only: 19 men (muscle activity), 7 men (spine load). Cues above are the same for everyone.",
-    "women": "14 women and 14 men rowed with shoulder-width overhand grip: women moved slower at the same share of maximum. Technique was not compared; no technique difference found in 5 row-family searches. Set loads by your own effort.",
+    "women": "14 women and 14 men rowed with shoulder-width overhand grip: women moved slower at the same share of maximum. Technique was not compared; no technique difference found in 5 row-family searches. Set loads by your own effort. The speed difference was only seen below 85% of maximum.",
     "height": "Height or arm length technique: none found in 3 searches. Longer arms mean a longer pull (geometry); change torso angle and knee bend, not the cues."
    }
   },
@@ -955,7 +955,7 @@
    ],
    "build": [
     {
-     "text": "Long arms: use a higher bench or a flat torso so the weight clears the floor.",
+     "text": "Long arms: use a higher bench, or keep your chest slightly higher, so the weight clears the floor.",
      "basis": "geometry"
     },
     {
@@ -2112,11 +2112,11 @@
    ],
    "build": [
     {
-     "text": "Short arms: move the chest pad back so you can straighten your arms with the weight lifted.",
+     "text": "Short arms: move the chest pad towards the handles so your arms can straighten with the weight lifted.",
      "basis": "geometry"
     },
     {
-     "text": "Long arms: move the pad forward or use further grips so elbows can pass your sides.",
+     "text": "Long arms: move the pad away from the handles so your arms straighten before the weight touches down.",
      "basis": "geometry"
     }
    ],

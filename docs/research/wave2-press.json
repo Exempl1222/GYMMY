@@ -23,7 +23,7 @@
        "action": "holding"
       },
       "abs": {
-       "level": 2,
+       "level": 1,
        "action": "holding"
       },
       "glutes": {
@@ -56,7 +56,7 @@
        "action": "shortening"
       },
       "triceps": {
-       "level": 2,
+       "level": 3,
        "action": "shortening"
       },
       "traps": {
@@ -64,7 +64,7 @@
        "action": "shortening"
       },
       "abs": {
-       "level": 2,
+       "level": 1,
        "action": "holding"
       },
       "glutes": {
@@ -98,7 +98,7 @@
        "action": "holding"
       },
       "triceps": {
-       "level": 3,
+       "level": 2,
        "action": "holding"
       },
       "traps": {
@@ -106,7 +106,7 @@
        "action": "holding"
       },
       "abs": {
-       "level": 2,
+       "level": 1,
        "action": "holding"
       },
       "glutes": {
@@ -147,7 +147,7 @@
        "action": "lengthening"
       },
       "abs": {
-       "level": 2,
+       "level": 1,
        "action": "holding"
       },
       "forearms": {
@@ -458,7 +458,7 @@
        "action": "shortening"
       },
       "triceps": {
-       "level": 2,
+       "level": 3,
        "action": "shortening"
       },
       "traps": {
@@ -495,7 +495,7 @@
        "action": "holding"
       },
       "triceps": {
-       "level": 3,
+       "level": 2,
        "action": "holding"
       },
       "traps": {
@@ -786,7 +786,7 @@
        "action": "shortening"
       },
       "triceps": {
-       "level": 2,
+       "level": 3,
        "action": "shortening"
       },
       "traps": {
@@ -823,7 +823,7 @@
        "action": "holding"
       },
       "triceps": {
-       "level": 3,
+       "level": 2,
        "action": "holding"
       },
       "traps": {
@@ -1085,7 +1085,7 @@
        "action": "shortening"
       },
       "triceps": {
-       "level": 2,
+       "level": 3,
        "action": "shortening"
       },
       "traps": {
@@ -1122,7 +1122,7 @@
        "action": "holding"
       },
       "triceps": {
-       "level": 3,
+       "level": 2,
        "action": "holding"
       },
       "traps": {
@@ -1441,7 +1441,7 @@
        "action": "shortening"
       },
       "triceps": {
-       "level": 2,
+       "level": 3,
        "action": "shortening"
       },
       "traps": {
@@ -1479,7 +1479,7 @@
        "action": "holding"
       },
       "triceps": {
-       "level": 3,
+       "level": 2,
        "action": "shortening"
       },
       "traps": {
@@ -1525,11 +1525,11 @@
       },
       "quads": {
        "level": 1,
-       "action": "lengthening"
+       "action": "holding"
       },
       "glutes": {
        "level": 1,
-       "action": "lengthening"
+       "action": "holding"
       },
       "traps": {
        "level": 1,
@@ -1938,7 +1938,7 @@
    "disagreements": [
     {
      "topic": "How high to raise the arms",
-     "positions": "Above 90 deg: in 77 men, lateral raises and upright rows above 90 deg went with signs of impingement (a link, not a cause). A review found the gap under the shoulder roof is often smallest below 70 deg, so the height rule is not proven. ACE and a growth study stop at shoulder height.",
+     "positions": "Above 90 deg: in 77 men, lateral raises and upright rows above 90 deg went with signs of impingement (a link, not a cause). A review found the gap under the shoulder roof is often tightest around 40 to 75 deg, so the height rule is not proven. ACE and a growth study stop at shoulder height.",
      "default": "Stop at shoulder height.",
      "sources": [
       "imping",
@@ -1974,6 +1974,14 @@
      "sources": [
       "ace26",
       "escam"
+     ]
+    },
+    {
+     "topic": "Straight or bent arms",
+     "positions": "ACE tested 16 men and ranked a bent-arm lateral raise among its best for the side shoulder. Coratella measured less side shoulder activity with bent elbows (10 men).",
+     "default": "A soft bend, held still.",
+     "sources": [
+      "corraise"
      ]
     }
    ],
@@ -2044,8 +2052,8 @@
      "title": "Shoulder kinematics impact subacromial proximities: a review of the literature",
      "author": "Lawrence RL, Braman JP, Ludewig PM",
      "year": "2020",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/31377124/",
-     "read": "abstract",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7253874/",
+     "read": "full",
      "sample": "review"
     },
     {
@@ -2324,7 +2332,7 @@
     },
     {
      "topic": "How high to raise the arms",
-     "positions": "Above 90 deg: in 77 men, lateral raises and upright rows above 90 deg went with signs of impingement (a link, not a cause). A review found the gap under the shoulder roof is often smallest below 70 deg, so the height rule is not proven. ACE and a growth study stop at shoulder height.",
+     "positions": "Above 90 deg: in 77 men, lateral raises and upright rows above 90 deg went with signs of impingement (a link, not a cause). A review found the gap under the shoulder roof is often tightest around 40 to 75 deg, so the height rule is not proven. ACE and a growth study stop at shoulder height.",
      "default": "Stop at shoulder height.",
      "sources": [
       "imping",
@@ -2402,8 +2410,8 @@
      "title": "Shoulder kinematics impact subacromial proximities: a review of the literature",
      "author": "Lawrence RL, Braman JP, Ludewig PM",
      "year": "2020",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/31377124/",
-     "read": "abstract",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7253874/",
+     "read": "full",
      "sample": "review"
     },
     {
@@ -2523,7 +2531,7 @@
        "action": "holding"
       },
       "abs": {
-       "level": 2,
+       "level": 1,
        "action": "holding"
       }
      },
@@ -2560,7 +2568,7 @@
        "action": "holding"
       },
       "abs": {
-       "level": 2,
+       "level": 1,
        "action": "holding"
       }
      },
@@ -2965,8 +2973,7 @@
      "fix": "Grip at shoulder width or wider.",
      "why": "Wider grips gave more deltoid and trapezius and less biceps.",
      "sources": [
-      "mcall",
-      "exup"
+      "mcall"
      ]
     },
     {
@@ -2990,7 +2997,7 @@
    "disagreements": [
     {
      "topic": "How high",
-     "positions": "ExRx pulls the bar to the neck. A study of 77 men linked rows above 90 deg with impingement signs. A review found the space under the shoulder roof is often smallest below 70 deg, so height alone is not proven.",
+     "positions": "ExRx pulls the bar to the neck. A study of 77 men linked rows above 90 deg with impingement signs. A review found the space under the shoulder roof is often tightest around 40 to 75 deg, so height alone is not proven.",
      "default": "Elbows just below shoulder height; bar ends around lower chest.",
      "sources": [
       "exup",
@@ -3065,8 +3072,8 @@
      "title": "Shoulder kinematics impact subacromial proximities: a review of the literature",
      "author": "Lawrence RL, Braman JP, Ludewig PM",
      "year": "2020",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/31377124/",
-     "read": "abstract",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7253874/",
+     "read": "full",
      "sample": "review"
     },
     {
@@ -3092,8 +3099,8 @@
    ],
    "build": [
     {
-     "text": "Hands wider than you think: many people need more than shoulder width to feel comfortable.",
-     "basis": "study of 16 men",
+     "text": "If a shoulder-width grip feels cramped, go wider. Wider grips also worked the shoulders and traps more.",
+     "basis": "comfort is coaching judgement; muscle activity from a study of 16 men",
      "sources": [
       "mcall"
      ]

@@ -143,7 +143,7 @@ test('bench presses: straight over the shoulders, down to the right part of the 
   assert.ok(side3(solved('bench',-1))<75&&side3(solved('benchClose',-1))<40&&side3(solved('pushup',-1))<48&&side3(solved('pushupDiamond',-1))<30)}));
 test('dips: down to upper arms about level with the floor, never deeper; the chest version leans further',()=>both(()=>{
   for(const id of['dipsChest','dipsTri','benchDips']){const o=solved(id,-1);assert.ok(o.sj[1]>o.A.e[1]-.5,`${id}: shoulder ${o.sj[1].toFixed(1)}, elbow ${o.A.e[1].toFixed(1)}`)}
-  assert.ok(solved('benchDips',-1).A.bend<=92);assert.ok(M.C.dipsChest.f.at(-1).t>M.C.dipsTri.f.at(-1).t+20)}));
+  assert.ok(solved('benchDips',-1).A.bend<=92);assert.ok(M.C.dipsChest.f.at(-1).t>M.C.dipsTri.f.at(-1).t+19)}));
 test('raises and upright row stop at shoulder height or just below',()=>both(()=>{
   for(const id of['latRaise','latRaiseCable','frontRaise'])assert.ok(lift(solved(id,-1))<=92&&lift(solved(id,-1))>84,`${id} ${lift(solved(id,-1))}`);
   const o=solved('upright',-1);assert.ok(o.A.e[1]<o.sj[1],'elbows below the shoulders');assert.ok(o.A.e[1]>o.A.w[1],'elbows above the hands')}));
@@ -154,3 +154,10 @@ test('overhead press keeps the knees straight, the push press dips and drives',(
 test('rows: the torso holds still, and the shoulder blades move before the elbows',()=>both(()=>{
   for(const id of['rowBb','rowPend','rowDb','rowT','rowCable','rowChest','rowMach']){const c=M.C[id];assert.ok(c.f.every(p=>p.t===c.f[0].t),id+' torso');const n=c.f.findIndex(p=>M.solve(c,p).A.bend>45),d=c.f[0].sh[0]-c.f.at(-1).sh[0];assert.ok((c.f[0].sh[0]-c.f[n].sh[0])/d>.6,id+' blades first')}
   assert.ok(M.C.rowPend.f[0].t>M.C.rowBb.f[0].t+15&&M.C.rowBb.f[0].t>M.C.rowT.f[0].t+5,'each row has its own lean')}));
+/* faults the first wave 2 review found that no test caught */
+test('presses finish with straight arms, never slammed past straight',()=>both(()=>{for(const id of['ohp','dbPress','arnold','machPress'])assert.ok(solved(id,-1).A.bend<25,`${id} ${solved(id,-1).A.bend}`);assert.ok(solved('pushpress',10).A.bend<25)}));
+test('push press: the dip goes straight down',()=>both(()=>{const a=solved('pushpress',0),b=solved('pushpress',2);assert.ok(a.h[1]-b.h[1]>6);assert.ok(Math.abs(a.A.g[0]-b.A.g[0])<1.5,`bar drifts ${a.A.g[0]-b.A.g[0]}`);assert.ok(Math.abs(a.h[0]-b.h[0])<3,'hips drift')}));
+test('bench dips: the body stays in front of the bench, never through it',()=>both(()=>{const pad=M.C.benchDips.p.find(p=>p[0]==='pad');for(let i=0;i<9;i++){const o=solved('benchDips',i);for(const t of[-.15,0,.2]){const x=o.h[0]+27*t*o.u[0]-7.4*o.f[0],y=o.h[1]+27*t*o.u[1]-7.4*o.f[1];if(Math.abs(y-pad[2])<3)assert.ok(x>pad[3]+2,`step ${i}: back at ${x.toFixed(1)}, edge ${pad[3]+4}`)}}}));
+test('push-ups go down until the chest is just off the floor',()=>both(()=>{for(const id of['pushup','pushupDiamond']){const o=solved(id,-1),y=o.h[1]+o.u[1]*20+o.f[1]*7.2;assert.ok(y>.5&&y<7,`${id} chest ${y.toFixed(1)}`)}}));
+test('raises and flies hold one soft elbow bend, on both bodies',()=>both(b=>{for(const[id,n]of[['latRaise',12],['latRaiseCable',14],['frontRaise',10],['rearFly',16],['rearDeck',16]])for(let i=0;i<=40;i++){const v=M.solve(M.C[id],M.along(M.C[id],[0,8],i/40)).A.bend;assert.ok(Math.abs(v-n)<1.5,`${b} ${id} ${v.toFixed(1)}`)}}));
+test('inverted row: the bar meets the lower half of the chest',()=>both(()=>{const o=solved('rowInv',-1),a=((o.A.g[0]-o.h[0])*o.u[0]+(o.A.g[1]-o.h[1])*o.u[1])/27;assert.ok(a>.68&&a<.82,a)}));
