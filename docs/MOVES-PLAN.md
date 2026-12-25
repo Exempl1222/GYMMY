@@ -1,6 +1,6 @@
 # Exercise guide: plan and working rules
 
-Status: wave 1 (26 squat, hinge and vertical pull lifts) is live in the app. Wave 2 (35 bench, overhead press and row lifts) is drawn and reviewed on `claude/wave-2-push-row`, waiting for the owner. Waves 3 and 4 are in progress, each on its own branch. The other lifts show a simple drawing marked as not reviewed, and those in `HOLD` in `moves.js` show only their muscles.
+Status: wave 1 (26 squat, hinge and vertical pull lifts) is live in the app. Wave 2 (35 bench, overhead press and row lifts) and wave 3 (37 single leg, leg curl, calf, fly, triceps and curl lifts) are drawn and reviewed on `claude/wave-2-push-row` and `claude/wave-3-isolation`, waiting for the owner. Wave 4 is in progress on its own branch. The other lifts show a simple drawing marked as not reviewed, and those in `HOLD` in `moves.js` show only their muscles.
 
 Briefs: `docs/WAVE-2.md`, `docs/WAVE-3.md`, `docs/WAVE-4.md`.
 
@@ -78,6 +78,14 @@ Order for each family: researcher, animator, automatic tests, reviewer, then at 
 - `paced(P, props, {even})` makes nine key poses and shares the pace between hand and elbow, so nothing snaps near a straight arm. `even` holds one elbow bend. `lieB`, `rowB`, `push` and `armTo` build presses, rows, push-ups and raises on top of it.
 - Second angles come from the same pose: `front`, `back`, and `chest` or `spine`, which look square on to the body however it leans.
 - Bench presses are seen from above, push-ups from below, hinged rows from above the back. These replace the muscle map for the family.
+
+## Single leg, small ranges and curls (wave 3)
+
+- `legB` places the hip from the shin and thigh angles, so a leg bends evenly. `lead:1` lights only the working leg from the front.
+- The walking lunge is drawn in world places with a camera that travels (`go`). Test a planted foot against the ground, not the picture.
+- `hugB` sweeps the arms at one fixed elbow bend (`bend`, exact on both bodies). Curls and extensions use plain `U` angles, so the upper arm cannot drift.
+- A view can be a close-up: `[clip, view, label, centre, zoom, up]` in `guide/rep.js`. Use it for calves and wrists. List pictures can be cropped the same way.
+- `grip:1` (palm up) or `-1` (palm down) shows the light finger side of the fist, as in the grip pictures. It is what tells a curl from a reverse curl.
 
 ## Order of work
 
