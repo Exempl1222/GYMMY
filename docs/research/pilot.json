@@ -723,6 +723,36 @@
      "year": "2024",
      "url": "https://squatuniversity.com/2024/10/30/how-to-correctly-deadlift-ft-ed-coan-dr-stuart-mcgill/",
      "read": "search extract"
+    },
+    {
+     "id": "kap",
+     "tier": 1,
+     "title": "The Role of Deadlifts in Distal Biceps Brachii Tendon Ruptures",
+     "author": "Kapicioglu M et al.",
+     "year": "2021",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8237209/",
+     "read": "abstract",
+     "sample": "25 deadlift tears found on YouTube, all men; shows which arm, not how often it happens"
+    },
+    {
+     "id": "juk",
+     "tier": 1,
+     "title": "Ergogenic effects of lifting straps during the deadlift exercise",
+     "author": "Jukic I et al.",
+     "year": "2021",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33306977/",
+     "read": "abstract",
+     "sample": "16 men"
+    },
+    {
+     "id": "tra",
+     "tier": 1,
+     "title": "The Effect of Lifting Straps on Deadlift Performance in Females",
+     "author": "Trahey KM et al.",
+     "year": "2023",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37729509/",
+     "read": "abstract",
+     "sample": "10 women"
     }
    ],
    "build": [
@@ -737,6 +767,23 @@
     {
      "text": "If you leak when you lift, compare stances. In one survey of women powerlifters, more leaked with sumo than conventional.",
      "basis": "PMC12976749, survey of 1,072 women; an association, not proof of cause"
+    },
+    {
+     "grip": "mixed",
+     "text": "Mixed grip, for heavy sets if the bar slips: one palm faces back, one forward. Keep both arms straight and never curl the bar, as the biceps tendon on the palm-forward arm can tear. Swap hands between sets.",
+     "basis": "Kapicioglu 2021: all 24 mixed-grip tears were in the palm-forward arm; swapping hands is coaching judgement",
+     "sources": [
+      "kap"
+     ]
+    },
+    {
+     "grip": "straps",
+     "text": "Straps, if your grip tires before your legs and back: wrap them round the bar and pull them snug. Studies found lifters kept more grip strength between sets. Keep lighter sets strap-free so your grip still gets trained.",
+     "basis": "Jukic 2021 and Trahey 2023; strap-free lighter sets is coaching judgement",
+     "sources": [
+      "juk",
+      "tra"
+     ]
     }
    ]
   },

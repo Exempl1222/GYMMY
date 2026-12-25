@@ -117,6 +117,7 @@ test('grips: every lift where the hands hold the load shows how, and each pictur
   GRIP.names.forEach(n=>assert.ok(REP[n],n));
   const no=['Back Squat','Front Squat','Smith Machine Squat','Good Morning','Hip Thrust','Glute Bridge','Cable Kickback','Hip Abduction Machine','Back Extension','Leg Press','Hack Squat','Leg Extension'];   // hands only steady the bar or the body
   assert.deepEqual(Object.keys(REP).filter(n=>!GRIP.for(n)).sort(),no.sort());
+  const G=new Function(src('guide.js')+';return GUIDE')();for(const n of['Deadlift','Sumo Deadlift','Rack Pull','Romanian Deadlift','Stiff-Leg Deadlift']){const e=G.find(x=>x.name===n),b=e.build.filter(x=>x.grip);assert.ok(b.some(x=>x.grip==='straps'),n);b.forEach(x=>{assert.ok(GRIP.kinds.includes(x.grip));x.sources.forEach(id=>assert.ok(e.sources.some(s=>s.id===id),n+' '+id))})}
   GRIP.kinds.forEach(k=>assert.ok(!/NaN|undefined/.test(GRIP.svg(k)),k))});
 test('folded joints: the forearm keeps its own outline over the upper arm, and a straight arm has none',()=>{
   const folds=(id,i,v)=>(M.figure(M.C[id],M.C[id].f[i],undefined,v).match(/data-fold/g)||[]).length;

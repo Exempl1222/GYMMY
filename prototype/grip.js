@@ -10,6 +10,8 @@ const fist=(x,d)=>`<g transform="translate(${x} 0) scale(${d} 1)">${r(3,16,14,9,
 const D={
  over:bar()+over(24,1)+over(56,-1),
  under:bar()+under(24,-1)+under(56,1),
+ mixed:bar()+over(24,1)+under(56,1),
+ straps:bar()+[[19,1],[61,-1]].map(([x,d])=>over(x,d)+[0,1,2].map(i=>r(d>0?x+9+i*3.6:x-12.6-i*3.6,11,3.6,8,1.2,R)).join('')+`<path d="M${x+d*9} 18L${x+d*4} 27" stroke="${K}" stroke-width="5"/><path d="M${x+d*9} 18L${x+d*4} 27" stroke="${R}" stroke-width="2.8"/>`+r(x-5.5,25.5,11,5,1.6,R)).join(''),
  neutral:`<path d="M27 5h26" stroke="${S}" stroke-width="4" stroke-linecap="round"/>`+r(24.5,3,5,29,2.5,S)+r(50.5,3,5,29,2.5,S)+fist(27,-1)+fist(53,1),
  rope:`<path d="M40 2L29 9V34M40 2L51 9V34" fill="none" stroke="${R}" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>`+fist(29,-1)+fist(51,1),
  bell:`<path d="M20 30V18Q20 12.5 26 12.5H54Q60 12.5 60 18V30" fill="none" stroke="${S}" stroke-width="5"/>`+over(32,1)+over(48,-1),

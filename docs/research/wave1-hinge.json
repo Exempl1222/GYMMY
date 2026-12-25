@@ -302,6 +302,36 @@
      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8168984/",
      "read": "full",
      "sample": "23 female handball players"
+    },
+    {
+     "id": "kap",
+     "tier": 1,
+     "title": "The Role of Deadlifts in Distal Biceps Brachii Tendon Ruptures",
+     "author": "Kapicioglu M et al.",
+     "year": "2021",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8237209/",
+     "read": "abstract",
+     "sample": "25 deadlift tears found on YouTube, all men; shows which arm, not how often it happens"
+    },
+    {
+     "id": "juk",
+     "tier": 1,
+     "title": "Ergogenic effects of lifting straps during the deadlift exercise",
+     "author": "Jukic I et al.",
+     "year": "2021",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33306977/",
+     "read": "abstract",
+     "sample": "16 men"
+    },
+    {
+     "id": "tra",
+     "tier": 1,
+     "title": "The Effect of Lifting Straps on Deadlift Performance in Females",
+     "author": "Trahey KM et al.",
+     "year": "2023",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37729509/",
+     "read": "abstract",
+     "sample": "10 women"
     }
    ],
    "build": [
@@ -312,6 +342,16 @@
     {
      "text": "Long arms bring the bar lower for the same hip bend. Do not chase a shin target.",
      "basis": "geometry"
+    },
+    {
+     "grip": "straps",
+     "text": "Straps, if your grip tires before your hamstrings: wrap them round the bar and pull them snug. They suit these longer sets better than a mixed grip, which can strain the biceps tendon on the palm-forward arm. Keep lighter sets strap-free.",
+     "basis": "Straps: Jukic 2021 and Trahey 2023, tested on deadlifts; choosing them over a mixed grip here is coaching judgement",
+     "sources": [
+      "juk",
+      "tra",
+      "kap"
+     ]
     }
    ],
    "motion": [
@@ -595,6 +635,36 @@
      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9528690/",
      "read": "full",
      "sample": "14 men, 10 women"
+    },
+    {
+     "id": "kap",
+     "tier": 1,
+     "title": "The Role of Deadlifts in Distal Biceps Brachii Tendon Ruptures",
+     "author": "Kapicioglu M et al.",
+     "year": "2021",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8237209/",
+     "read": "abstract",
+     "sample": "25 deadlift tears found on YouTube, all men; shows which arm, not how often it happens"
+    },
+    {
+     "id": "juk",
+     "tier": 1,
+     "title": "Ergogenic effects of lifting straps during the deadlift exercise",
+     "author": "Jukic I et al.",
+     "year": "2021",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33306977/",
+     "read": "abstract",
+     "sample": "16 men"
+    },
+    {
+     "id": "tra",
+     "tier": 1,
+     "title": "The Effect of Lifting Straps on Deadlift Performance in Females",
+     "author": "Trahey KM et al.",
+     "year": "2023",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37729509/",
+     "read": "abstract",
+     "sample": "10 women"
     }
    ],
    "build": [
@@ -605,6 +675,16 @@
     {
      "text": "Very flexible, plates touching early: stand on a low step only if your back stays flat.",
      "basis": "coaching judgement"
+    },
+    {
+     "grip": "straps",
+     "text": "Straps, if your grip tires before your hamstrings: wrap them round the bar and pull them snug. They suit these longer sets better than a mixed grip, which can strain the biceps tendon on the palm-forward arm. Keep lighter sets strap-free.",
+     "basis": "Straps: Jukic 2021 and Trahey 2023, tested on deadlifts; choosing them over a mixed grip here is coaching judgement",
+     "sources": [
+      "juk",
+      "tra",
+      "kap"
+     ]
     }
    ],
    "motion": [
@@ -1154,6 +1234,36 @@
      "url": "https://pubmed.ncbi.nlm.nih.gov/36730557/",
      "read": "abstract",
      "sample": "18 college wrestlers (sex not stated in abstract)"
+    },
+    {
+     "id": "kap",
+     "tier": 1,
+     "title": "The Role of Deadlifts in Distal Biceps Brachii Tendon Ruptures",
+     "author": "Kapicioglu M et al.",
+     "year": "2021",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8237209/",
+     "read": "abstract",
+     "sample": "25 deadlift tears found on YouTube, all men; shows which arm, not how often it happens"
+    },
+    {
+     "id": "juk",
+     "tier": 1,
+     "title": "Ergogenic effects of lifting straps during the deadlift exercise",
+     "author": "Jukic I et al.",
+     "year": "2021",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33306977/",
+     "read": "abstract",
+     "sample": "16 men"
+    },
+    {
+     "id": "tra",
+     "tier": 1,
+     "title": "The Effect of Lifting Straps on Deadlift Performance in Females",
+     "author": "Trahey KM et al.",
+     "year": "2023",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37729509/",
+     "read": "abstract",
+     "sample": "10 women"
     }
    ],
    "build": [
@@ -1164,6 +1274,23 @@
     {
      "text": "Long arms or short torso change your start angle at the same pin height; adjust pins, not your back.",
      "basis": "geometry"
+    },
+    {
+     "grip": "mixed",
+     "text": "Mixed grip, for heavy sets if the bar slips: one palm faces back, one forward. Keep both arms straight and never curl the bar, as the biceps tendon on the palm-forward arm can tear. Swap hands between sets.",
+     "basis": "Kapicioglu 2021: all 24 mixed-grip tears were in the palm-forward arm; swapping hands is coaching judgement",
+     "sources": [
+      "kap"
+     ]
+    },
+    {
+     "grip": "straps",
+     "text": "Straps, if your grip tires before your legs and back: wrap them round the bar and pull them snug. Studies found lifters kept more grip strength between sets. Keep lighter sets strap-free so your grip still gets trained.",
+     "basis": "Jukic 2021 and Trahey 2023; strap-free lighter sets is coaching judgement",
+     "sources": [
+      "juk",
+      "tra"
+     ]
     }
    ],
    "motion": [
@@ -1488,6 +1615,36 @@
      "url": "https://www.strongerbyscience.com/how-to-deadlift/",
      "read": "extract",
      "sample": "general deadlift advice for beginners, not sumo-specific"
+    },
+    {
+     "id": "kap",
+     "tier": 1,
+     "title": "The Role of Deadlifts in Distal Biceps Brachii Tendon Ruptures",
+     "author": "Kapicioglu M et al.",
+     "year": "2021",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8237209/",
+     "read": "abstract",
+     "sample": "25 deadlift tears found on YouTube, all men; shows which arm, not how often it happens"
+    },
+    {
+     "id": "juk",
+     "tier": 1,
+     "title": "Ergogenic effects of lifting straps during the deadlift exercise",
+     "author": "Jukic I et al.",
+     "year": "2021",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33306977/",
+     "read": "abstract",
+     "sample": "16 men"
+    },
+    {
+     "id": "tra",
+     "tier": 1,
+     "title": "The Effect of Lifting Straps on Deadlift Performance in Females",
+     "author": "Trahey KM et al.",
+     "year": "2023",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37729509/",
+     "read": "abstract",
+     "sample": "10 women"
     }
    ],
    "build": [
@@ -1498,6 +1655,23 @@
     {
      "text": "Body shape predicts little. Try both styles and keep the one that feels strong.",
      "basis": "Cholewa 2019: one weak link, in beginners"
+    },
+    {
+     "grip": "mixed",
+     "text": "Mixed grip, for heavy sets if the bar slips: one palm faces back, one forward. Keep both arms straight and never curl the bar, as the biceps tendon on the palm-forward arm can tear. Swap hands between sets.",
+     "basis": "Kapicioglu 2021: all 24 mixed-grip tears were in the palm-forward arm; swapping hands is coaching judgement",
+     "sources": [
+      "kap"
+     ]
+    },
+    {
+     "grip": "straps",
+     "text": "Straps, if your grip tires before your legs and back: wrap them round the bar and pull them snug. Studies found lifters kept more grip strength between sets. Keep lighter sets strap-free so your grip still gets trained.",
+     "basis": "Jukic 2021 and Trahey 2023; strap-free lighter sets is coaching judgement",
+     "sources": [
+      "juk",
+      "tra"
+     ]
     }
    ],
    "motion": [

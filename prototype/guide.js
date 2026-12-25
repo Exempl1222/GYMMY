@@ -273,6 +273,23 @@ const GUIDE=[
    {
     "text": "If you leak when you lift, compare stances. In one survey of women powerlifters, more leaked with sumo than conventional.",
     "basis": "PMC12976749, survey of 1,072 women; an association, not proof of cause"
+   },
+   {
+    "grip": "mixed",
+    "text": "Mixed grip, for heavy sets if the bar slips: one palm faces back, one forward. Keep both arms straight and never curl the bar, as the biceps tendon on the palm-forward arm can tear. Swap hands between sets.",
+    "basis": "Kapicioglu 2021: all 24 mixed-grip tears were in the palm-forward arm; swapping hands is coaching judgement",
+    "sources": [
+     "kap"
+    ]
+   },
+   {
+    "grip": "straps",
+    "text": "Straps, if your grip tires before your legs and back: wrap them round the bar and pull them snug. Studies found lifters kept more grip strength between sets. Keep lighter sets strap-free so your grip still gets trained.",
+    "basis": "Jukic 2021 and Trahey 2023; strap-free lighter sets is coaching judgement",
+    "sources": [
+     "juk",
+     "tra"
+    ]
    }
   ],
   "phases": [
@@ -589,6 +606,30 @@ const GUIDE=[
     "year": "2024",
     "url": "https://squatuniversity.com/2024/10/30/how-to-correctly-deadlift-ft-ed-coan-dr-stuart-mcgill/",
     "read": "search extract"
+   },
+   {
+    "id": "kap",
+    "title": "The Role of Deadlifts in Distal Biceps Brachii Tendon Ruptures",
+    "author": "Kapicioglu M et al.",
+    "year": "2021",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8237209/",
+    "read": "abstract"
+   },
+   {
+    "id": "juk",
+    "title": "Ergogenic effects of lifting straps during the deadlift exercise",
+    "author": "Jukic I et al.",
+    "year": "2021",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33306977/",
+    "read": "abstract"
+   },
+   {
+    "id": "tra",
+    "title": "The Effect of Lifting Straps on Deadlift Performance in Females",
+    "author": "Trahey KM et al.",
+    "year": "2023",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37729509/",
+    "read": "abstract"
    }
   ]
  },
@@ -851,6 +892,16 @@ const GUIDE=[
    {
     "text": "Long arms bring the bar lower for the same hip bend. Do not chase a shin target.",
     "basis": "geometry"
+   },
+   {
+    "grip": "straps",
+    "text": "Straps, if your grip tires before your hamstrings: wrap them round the bar and pull them snug. They suit these longer sets better than a mixed grip, which can strain the biceps tendon on the palm-forward arm. Keep lighter sets strap-free.",
+    "basis": "Straps: Jukic 2021 and Trahey 2023, tested on deadlifts; choosing them over a mixed grip here is coaching judgement",
+    "sources": [
+     "juk",
+     "tra",
+     "kap"
+    ]
    }
   ],
   "phases": [
@@ -1097,6 +1148,30 @@ const GUIDE=[
     "year": "2014",
     "url": "https://pubmed.ncbi.nlm.nih.gov/24149748/",
     "read": "abstract"
+   },
+   {
+    "id": "kap",
+    "title": "The Role of Deadlifts in Distal Biceps Brachii Tendon Ruptures",
+    "author": "Kapicioglu M et al.",
+    "year": "2021",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8237209/",
+    "read": "abstract"
+   },
+   {
+    "id": "juk",
+    "title": "Ergogenic effects of lifting straps during the deadlift exercise",
+    "author": "Jukic I et al.",
+    "year": "2021",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33306977/",
+    "read": "abstract"
+   },
+   {
+    "id": "tra",
+    "title": "The Effect of Lifting Straps on Deadlift Performance in Females",
+    "author": "Trahey KM et al.",
+    "year": "2023",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37729509/",
+    "read": "abstract"
    }
   ]
  },
@@ -1112,6 +1187,16 @@ const GUIDE=[
    {
     "text": "Very flexible, plates touching early: stand on a low step only if your back stays flat.",
     "basis": "coaching judgement"
+   },
+   {
+    "grip": "straps",
+    "text": "Straps, if your grip tires before your hamstrings: wrap them round the bar and pull them snug. They suit these longer sets better than a mixed grip, which can strain the biceps tendon on the palm-forward arm. Keep lighter sets strap-free.",
+    "basis": "Straps: Jukic 2021 and Trahey 2023, tested on deadlifts; choosing them over a mixed grip here is coaching judgement",
+    "sources": [
+     "juk",
+     "tra",
+     "kap"
+    ]
    }
   ],
   "phases": [
@@ -1341,6 +1426,30 @@ const GUIDE=[
     "year": "2022",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9528690/",
     "read": "full"
+   },
+   {
+    "id": "kap",
+    "title": "The Role of Deadlifts in Distal Biceps Brachii Tendon Ruptures",
+    "author": "Kapicioglu M et al.",
+    "year": "2021",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8237209/",
+    "read": "abstract"
+   },
+   {
+    "id": "juk",
+    "title": "Ergogenic effects of lifting straps during the deadlift exercise",
+    "author": "Jukic I et al.",
+    "year": "2021",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33306977/",
+    "read": "abstract"
+   },
+   {
+    "id": "tra",
+    "title": "The Effect of Lifting Straps on Deadlift Performance in Females",
+    "author": "Trahey KM et al.",
+    "year": "2023",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37729509/",
+    "read": "abstract"
    }
   ]
  },
@@ -1581,6 +1690,23 @@ const GUIDE=[
    {
     "text": "Long arms or short torso change your start angle at the same pin height; adjust pins, not your back.",
     "basis": "geometry"
+   },
+   {
+    "grip": "mixed",
+    "text": "Mixed grip, for heavy sets if the bar slips: one palm faces back, one forward. Keep both arms straight and never curl the bar, as the biceps tendon on the palm-forward arm can tear. Swap hands between sets.",
+    "basis": "Kapicioglu 2021: all 24 mixed-grip tears were in the palm-forward arm; swapping hands is coaching judgement",
+    "sources": [
+     "kap"
+    ]
+   },
+   {
+    "grip": "straps",
+    "text": "Straps, if your grip tires before your legs and back: wrap them round the bar and pull them snug. Studies found lifters kept more grip strength between sets. Keep lighter sets strap-free so your grip still gets trained.",
+    "basis": "Jukic 2021 and Trahey 2023; strap-free lighter sets is coaching judgement",
+    "sources": [
+     "juk",
+     "tra"
+    ]
    }
   ],
   "phases": [
@@ -1813,6 +1939,30 @@ const GUIDE=[
     "year": "2023",
     "url": "https://pubmed.ncbi.nlm.nih.gov/36730557/",
     "read": "abstract"
+   },
+   {
+    "id": "kap",
+    "title": "The Role of Deadlifts in Distal Biceps Brachii Tendon Ruptures",
+    "author": "Kapicioglu M et al.",
+    "year": "2021",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8237209/",
+    "read": "abstract"
+   },
+   {
+    "id": "juk",
+    "title": "Ergogenic effects of lifting straps during the deadlift exercise",
+    "author": "Jukic I et al.",
+    "year": "2021",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33306977/",
+    "read": "abstract"
+   },
+   {
+    "id": "tra",
+    "title": "The Effect of Lifting Straps on Deadlift Performance in Females",
+    "author": "Trahey KM et al.",
+    "year": "2023",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37729509/",
+    "read": "abstract"
    }
   ]
  },
@@ -1828,6 +1978,23 @@ const GUIDE=[
    {
     "text": "Body shape predicts little. Try both styles and keep the one that feels strong.",
     "basis": "Cholewa 2019: one weak link, in beginners"
+   },
+   {
+    "grip": "mixed",
+    "text": "Mixed grip, for heavy sets if the bar slips: one palm faces back, one forward. Keep both arms straight and never curl the bar, as the biceps tendon on the palm-forward arm can tear. Swap hands between sets.",
+    "basis": "Kapicioglu 2021: all 24 mixed-grip tears were in the palm-forward arm; swapping hands is coaching judgement",
+    "sources": [
+     "kap"
+    ]
+   },
+   {
+    "grip": "straps",
+    "text": "Straps, if your grip tires before your legs and back: wrap them round the bar and pull them snug. Studies found lifters kept more grip strength between sets. Keep lighter sets strap-free so your grip still gets trained.",
+    "basis": "Jukic 2021 and Trahey 2023; strap-free lighter sets is coaching judgement",
+    "sources": [
+     "juk",
+     "tra"
+    ]
    }
   ],
   "phases": [
@@ -2075,6 +2242,30 @@ const GUIDE=[
     "author": "Stronger by Science",
     "url": "https://www.strongerbyscience.com/how-to-deadlift/",
     "read": "extract"
+   },
+   {
+    "id": "kap",
+    "title": "The Role of Deadlifts in Distal Biceps Brachii Tendon Ruptures",
+    "author": "Kapicioglu M et al.",
+    "year": "2021",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8237209/",
+    "read": "abstract"
+   },
+   {
+    "id": "juk",
+    "title": "Ergogenic effects of lifting straps during the deadlift exercise",
+    "author": "Jukic I et al.",
+    "year": "2021",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33306977/",
+    "read": "abstract"
+   },
+   {
+    "id": "tra",
+    "title": "The Effect of Lifting Straps on Deadlift Performance in Females",
+    "author": "Trahey KM et al.",
+    "year": "2023",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37729509/",
+    "read": "abstract"
    }
   ]
  },
