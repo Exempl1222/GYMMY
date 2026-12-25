@@ -226,7 +226,7 @@ const hugB=(P,a,b,bend,prop,o)=>paced(k=>{const p=typeof P==='function'?P(k):P,q
 /* on a block the ball of the foot stays put and the ankle rises round it: f = foot angle, heel low (+) to heel high (-) */
 const heelB=(toe,f)=>[toe[0]-8*Math.cos(f*R),toe[1]-8*Math.sin(f*R)];
 /* knees fixed, one straight line from knee to shoulder tipping forward by a to b. Hands wait at the chest and, with floor set, reach down to catch the body at the end */
-const tipB=(a,b,kx,ky,{floor,...o})=>steps3(8,k=>{const t=lerp(a,b,k),c=floor?part3(k,.45,1):0;return{...swingK(t,kx,ky),...o,U:[lerp(15-t,-10,c),lerp(145-t,88,c)]}});
+const tipB=(a,b,kx,ky,{floor,...o})=>steps3(8,k=>{const t=lerp(a,b,k),c=floor?part3(k,.6,1):0;return{...swingK(t,kx,ky),...o,U:[lerp(15-t,-10,c),lerp(145-t,88,c)]}});
 /* an arm given by where the upper arm u and the forearm f point, each [forward, up, out] */
 const armEW=(p,u,f)=>{const q=side({...p,U:[0,0]}),S=[...q.sj,9],n=v=>V(v,x=>x/len(v)),E=V(S,(v,i)=>v+n(u)[i]*UA),W=V(E,(v,i)=>v+n(f)[i]*FA);return{...p,H:[W[0],W[1]],Hz:W[2],pole:V(E,(v,i)=>v-(S[i]*FA+W[i]*UA)/(UA+FA))}};
 /* one arm works from the shoulder, the other rests: H2, Hz2, pole2 place it */
@@ -235,22 +235,22 @@ Object.assign(C,{
 /* single leg: lead = the near leg does the work, so only that leg lights up from the front */
 bulgarian:clip(steps3(4,k=>({h:legB([12,3],lerp(-13,9,k),lerp(-15,-84,k)),t:lerp(6,14,k),F:[12,3],F2:[-33,24],ft2:180,U:[0,3],z:[7,7,12,13]})),[['pad',-46,18,-28,18],['post',-37,17],['dbn']],{seq:1,lead:1,tiles:[0,4],p2:[['dbe']]}),
 lungeRev:clip(steps3(8,k=>{const s=part3(k,0,.5),x=-37*s;return{h:legB([0,3],lerp(0,4,k),lerp(0,-88,part3(k,.05,1)*.6+k*.4)),t:lerp(2,12,k),F:[0,3],F2:[x,3+7.4*s+5*Math.sin(Math.PI*s)],ft2:-68*s,U:[0,3],z:[7,7,12,13]}}),[['dbn'],['go',-14,-34]],{seq:1,lead:1,tiles:[0,4,8],p2:[['dbe']]}),
-/* one full step in world places, seen by a camera that moves along: k 0 to .5 step out and lower, .5 to 1 drive up and bring the back foot through.
+/* the hips keep travelling forward the whole time. One full step in world places, seen by a camera that moves along: k 0 to .5 step out and lower, .5 to 1 drive up and bring the back foot through.
    go = where the ground is, so a planted foot moves exactly with the ground marks */
-lungeWalk:clip(steps3(24,k=>{const n=38,a=Math.min(1,k*2),b=Math.max(0,k*2-1),s=part3(a,0,.6),u=part3(b,.18,1),d=part3(a,.05,.9),e=part3(b,0,.95),cam=n*k,F=[n*s,3+2.5*Math.sin(Math.PI*s)],F2=[n*u,3+7.4*part3(a,.2,.8)*(1-part3(b,.5,1))+4*Math.sin(Math.PI*u)];
-  const hx=n*(.56*part3(a,0,.8)+.44*e),hy=lerp(lerp(48.8,27.2,d),48.8,e);
-  return{h:[hx-cam,hy],t:lerp(lerp(2,8,d),2,e),F:[F[0]-cam,F[1]],ft:16*Math.sin(Math.PI*s),F2:[F2[0]-cam,F2[1]],ft2:-68*part3(a,.2,.8)*(1-part3(b,.45,1)),go:-cam,U:[0,3],z:[7,7,12,13]}}),[['ground',19],['dbn'],['go',14,34]],{seq:1,lead:1,tiles:[0,12],p2:[['dbe']]}),
+lungeWalk:clip(steps3(24,k=>{const n=42,a=Math.min(1,k*2),b=Math.max(0,k*2-1),s=part3(a,0,.58),u=part3(b,.18,1),d=part3(a,.02,.9),e=part3(b,0,.95),cam=n*k,F=[n*s,3+1.8*Math.sin(Math.PI*s)],F2=[n*u,3+7.4*part3(a,.15,.7)*(1-part3(b,.5,1))+4*Math.sin(Math.PI*u)];
+  const her=(x,p,u,q,v)=>(2*x**3-3*x*x+1)*p+(x**3-2*x*x+x)*u+(3*x*x-2*x**3)*q+(x**3-x*x)*v,hx=n*(k<=.5?her(a,0,1.3,.58,.3):her(b,.58,.3,1,.6)),hy=lerp(lerp(48.8,27.2,d),48.8,e);
+  return{h:[hx-cam,hy],t:lerp(lerp(2,8,d),2,e),F:[F[0]-cam,F[1]],ft:16*Math.sin(Math.PI*s),F2:[F2[0]-cam,F2[1]],ft2:-68*part3(a,.15,.7)*(1-part3(b,.45,1)),go:-cam,U:[0,3],z:[7,7,12,13]}}),[['ground',21],['dbn'],['go',14,34]],{seq:1,lead:1,tiles:[0,12],p2:[['dbe']]}),
 stepup:clip(steps3(8,k=>{const s=part3(k,.12,.95);return{h:legB([18,19],lerp(14,0,k),lerp(-80,0,k)),t:lerp(22,2,k),F:[18,19],F2:[lerp(-4,18,s),lerp(3,19,part3(k,.05,.8))+5*Math.sin(Math.PI*part3(k,0,.9))],ft2:-50*Math.sin(Math.PI*part3(k,0,.9)),U:[0,3],z:[6,6,12,13]}}),[['box',8,36,16],['dbn']],{seq:1,lead:1,tiles:[0,8],p2:[['box',-14,14,16],['dbe']]}),
 /* leg curls */
-curlLying:clip([{h:[0,29],t:86,hd:-8,L:[-94,-88],ft:-90,U:[20,75]},{L:[-94,-200],ft:160}],[['pad',-14,21,40,24],['post',-8,20],['post',30,22],['cam'],['rollB',1]]),
+curlLying:clip([{h:[0,31],t:99,hd:-14,L:[-105,-101],ft:-90,U:[20,75]},{L:[-105,-208],ft:152}],[['pad',-15,19.5,0,23.5],['pad',0,23.5,30,18.5],['post',-9,20],['post',22,19],['cam'],['rollB',1]]),
 curlSeated:clip([{h:[0,28],t:-14,L:[88,78],ft:70,Hs:[4,-24]},{L:[88,-20],ft:-10}],[...seat(-8,16,21),pad([0,28],-14,2,34),['roll',16,36],['cam'],['rollB',1]]),
 nordic:clip(tipB(0,74,0,5,{F:[-22.7,5],ft:185,floor:1,z:[7,7]}),[['pad',-6,1,6,1],['roll',-22,11]],{seq:1,tiles:[0,8],note:'Lower as slowly as you can, catch yourself with your hands'}),
 ghr:clip(tipB(8,88,0,34,{F:[-22.9,36],ft:-80,z:[7,7]}),[['pad',0,26,10,28],['post',5,27],['roll',-21,43],['rod',-31,0,-31,42]],{seq:1,tiles:[0,8]}),
 /* calves */
-calfStand:clip(steps3(4,k=>{const f=lerp(18,-42,k);const a=heelB([9,9],f);return{h:[a[0]+1,a[1]+45.9],t:0,F:a,ft:f,Hs:[7,0]}}),[['box',5,19,6],['padS']],{seq:1,tiles:[0,4]}),
-calfSeat:clip(steps3(4,k=>{const f=lerp(18,-38,k);return{h:[0,28],t:4,F:heelB([30,9],f),ft:f,H:[20,38]}}),[...seat(-10,8,21),['box',26,42,6],['padK']],{seq:1,tiles:[0,4]}),
-calfPress:clip([152,97].map(f=>({h:[0,16],t:-52,F:[32.2,48.5],ft:f,Hs:[8,-22]})),[pad([0,16],-52,-3,36),['post',-14,14],['rod',14,0,70,56],['sledN',45]]),
-calfDonkey:clip(steps3(4,k=>{const f=lerp(18,-42,k);const a=heelB([9,9],f);return{h:[a[0]-1,a[1]+45.9],t:80,F:a,ft:f,H:[36,41]}}),[['box',5,19,6],['pad',28,37,42,37],['post',36,36],['padHip']],{seq:1,tiles:[0,4]}),
+calfStand:clip(steps3(4,k=>{const f=lerp(18,-36,k);const a=heelB([9,9],f);return{h:[a[0]+1,a[1]+45.9],t:0,F:a,ft:f,Hs:[7,0]}}),[['box',5,19,6],['padS']],{seq:1,tiles:[0,4]}),
+calfSeat:clip(steps3(4,k=>{const f=lerp(18,-34,k);return{h:[0,28],t:4,F:heelB([30,9],f),ft:f,H:[20,38]}}),[...seat(-10,8,21),['box',26,42,6],['padK']],{seq:1,tiles:[0,4]}),
+calfPress:clip([154,103].map(f=>({h:[0,16],t:-52,F:[32.2,48.5],ft:f,Hs:[8,-22]})),[pad([0,16],-52,-3,36),['post',-14,14],['rod',14,0,70,56],['sledN',45]]),
+calfDonkey:clip(steps3(4,k=>{const f=lerp(18,-36,k);const a=heelB([9,9],f);return{h:[a[0]-1,a[1]+45.9],t:80,F:a,ft:f,H:[36,41]}}),[['box',5,19,6],['pad',28,37,42,37],['post',36,36],['padHip']],{seq:1,tiles:[0,4]}),
 /* flies */
 fly:hugB(FLAT,[.98,0,-.14],[.1,-.08,.99],25,[...FLATP,['db']],{p2:[PADB,['db',0,0]]}),
 flyIncl:hugB(INCB,[.86,.48,-.14],[.1,.02,.99],25,[...INCP,['db',0,75]],{p2:[PADB,['db',0,0]]}),
@@ -704,7 +704,7 @@ const tileIdx=c=>c.tiles||c.f.map((_,i)=>i);
 const still=(id,i,info,cls='mvs')=>wrap(id,figure(C[id],C[id].f[i],info),cls);
 /* list thumbnail: the pose that shows the exercise best is the second key pose, or the only one */
 /* drawings with a pose a body cannot do: not shown anywhere until fixed, only their muscles are */
-const HOLD=['burpee','row','bike','sled','lungeWalk','lungeRev'];
+const HOLD=['burpee','row','bike','sled'];
 const thumb=x=>{const i=infoFor(x);if(i&&HOLD.includes(i.clip))return framed('stand',C.stand.f[0],i,'front',[0,120,104],'mvt');if(!i||!i.clip)return'<span class="mvt"></span>';const t=tileIdx(C[i.clip]);return still(i.clip,t[Math.min(1,t.length-1)],i,'mvt')};
 
 /* ---------- body map ---------- */

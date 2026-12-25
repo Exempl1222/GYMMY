@@ -181,7 +181,7 @@ test('curls: arm behind the body on incline and Bayesian, hanging straight down 
 test('split squat and lunges: the front foot never moves, the back knee gets close to the floor',()=>{
   for(const id of['bulgarian','lungeRev']){const x=[],k=[];steps(id,o=>{x.push(o.P.a[0]);k.push(o.Q.k[1])});assert.ok(Math.max(...x)-Math.min(...x)<.3,id+' foot slides');assert.ok(Math.min(...k)>2.4&&Math.min(...k)<9,`${id} back knee ${Math.min(...k)}`)}
   const c=M.C.lungeWalk,n=c.f.length-1,all=c.f.map((_,i)=>i);let k=99;
-  for(let i=0;i<=60;i++){const o=M.solve(c,M.along(c,all,i/60)),x=o.P.a[0]-o.go,y=o.Q.a[0]-o.go;k=Math.min(k,o.Q.k[1]);if(i>=20)assert.ok(Math.abs(x-38)<.6,`front foot slides on the ground: ${x.toFixed(1)} at ${i}`);if(i<=30&&i>=0)assert.ok(Math.abs(y)<.6,`back foot slides: ${y.toFixed(1)} at ${i}`)}
+  for(let i=0;i<=60;i++){const o=M.solve(c,M.along(c,all,i/60)),x=o.P.a[0]-o.go,y=o.Q.a[0]-o.go;k=Math.min(k,o.Q.k[1]);if(i>=20)assert.ok(Math.abs(x-42)<.6,`front foot slides on the ground: ${x.toFixed(1)} at ${i}`);if(i<=30&&i>=0)assert.ok(Math.abs(y)<.6,`back foot slides: ${y.toFixed(1)} at ${i}`)}
   assert.ok(k>2.4&&k<9,'back knee '+k)});
 test('step-up: the front foot stays on the box',()=>steps('stepup',o=>assert.ok(Math.hypot(o.P.a[0]-18,o.P.a[1]-19)<.3)));
 test('calf raises: the ball of the foot stays put on a block, the heel goes below it and well above it',()=>{

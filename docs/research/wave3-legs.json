@@ -176,15 +176,17 @@
      "why": "ACE presses the front foot into the floor to stand.",
      "sources": [
       "acebss"
-     ]
+     ],
+     "basis": "coaching judgement"
     },
     {
      "wrong": "Feet on one narrow line",
      "fix": "Keep your feet hip width apart, like two rails.",
-     "why": "ACE starts hip width, which gives you a steadier base.",
+     "why": "ACE starts hip width; the steadier base is coaching judgement.",
      "sources": [
       "acebss"
-     ]
+     ],
+     "basis": "coaching judgement"
     },
     {
      "wrong": "Dropping onto the back knee",
@@ -224,8 +226,8 @@
     "second": "front: hip width stance, front knee tracking over toes, level hips."
    },
    "checks": {
-    "men": "Activation and force data include men (20 students, 26 trained lifters, 8 rugby players), mostly at moderate to heavy loads. No different technique was found.",
-    "women": "Tested in 20 trained women (EMG highest at the bottom). Mausehund tested a mixed or unstated group. No technique change for women was found in 2 searches.",
+    "men": "Studies include men (20 students on a split squat, 26 trained lifters and 8 rugby players on this lift), at moderate to heavy loads. No different technique was found.",
+    "women": "Tested in 20 trained women (EMG highest at the bottom). No technique change for women was found in 2 searches.",
     "height": "No study of height or limb length on this lift; none found in 2 searches. Split squat work set stance from leg length, so scale the stance to your legs."
    },
    "disagreements": [
@@ -306,6 +308,16 @@
      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10667687/",
      "read": "full",
      "sample": "20 male students; split squat, rear foot on the floor"
+    },
+    {
+     "id": "arak",
+     "tier": 1,
+     "title": "Greater Hip Moments in Rear-Foot-Elevated Split Squats Than in Conventional Back Squats With the Same Relative Intensity of Loads",
+     "author": "Arakawa H et al.",
+     "year": "2023",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36542838/",
+     "read": "abstract",
+     "sample": "8 male rugby players"
     }
    ]
   },
@@ -568,7 +580,7 @@
      "title": "Walking Lunges with Twists (exercise library; a walking lunge with a rotation added)",
      "author": "ACE",
      "year": "n.d.",
-     "url": "https://www.acefitness.org/resources/everyone/exercise-library/139/x/",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/139/walking-lunges-with-twists/",
      "read": "full",
      "sample": "coaching page, no sample"
     },
@@ -631,6 +643,16 @@
      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4640053/",
      "read": "full",
      "sample": "14 trained and 14 untrained"
+    },
+    {
+     "id": "dwy",
+     "tier": 1,
+     "title": "Comparison of lower extremity kinematics and hip muscle activation during rehabilitation tasks between sexes",
+     "author": "Dwyer MK et al.",
+     "year": "2010",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/20210622/",
+     "read": "abstract",
+     "sample": "men and women; single-leg squat, lunge, step-up-and-over"
     }
    ]
   },
@@ -867,7 +889,7 @@
      "title": "Reverse Lunge (exercise library, barbell)",
      "author": "ACE",
      "year": "n.d.",
-     "url": "https://www.acefitness.org/resources/everyone/exercise-library/319/x/",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/319/reverse-lunge/",
      "read": "full",
      "sample": "coaching page, no sample"
     },
@@ -880,6 +902,16 @@
      "url": "https://pubmed.ncbi.nlm.nih.gov/26418958/",
      "read": "abstract",
      "sample": "9 men; bodyweight forward and reverse lunge"
+    },
+    {
+     "id": "dwy",
+     "tier": 1,
+     "title": "Comparison of lower extremity kinematics and hip muscle activation during rehabilitation tasks between sexes",
+     "author": "Dwyer MK et al.",
+     "year": "2010",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/20210622/",
+     "read": "abstract",
+     "sample": "men and women; single-leg squat, lunge, step-up-and-over"
     }
    ]
   },
@@ -1032,10 +1064,9 @@
        "action": "holding"
       }
      },
-     "evidence": "ACE cue. Stepping down stressed the kneecap more than stepping up (20 adults).",
+     "evidence": "ACE cue. Levels reasoned.",
      "sources": [
-      "acestep",
-      "chink"
+      "acestep"
      ]
     }
    ],
@@ -1066,7 +1097,7 @@
     {
      "wrong": "Dropping back down",
      "fix": "Lower slowly and land softly.",
-     "why": "Stepping down loaded the kneecap more than stepping up.",
+     "why": "A forward step-down loaded the kneecap more than a step-up at the same height.",
      "sources": [
       "chink"
      ]
@@ -1080,10 +1111,7 @@
     },
     {
      "text": "Sore knees: use a lower step and lower gently.",
-     "basis": "Step-down kneecap stress study; box height itself was fixed at a 45 degree knee",
-     "sources": [
-      "chink"
-     ]
+     "basis": "coaching judgement"
     }
    ],
    "motion": [
@@ -1097,7 +1125,7 @@
     "second": "front: knee over second toe, level pelvis, foot fully on box."
    },
    "checks": {
-    "men": "Modelled muscle forces in 9 adults in a study of men: step-up raised glute and quad forces with load. No different technique found.",
+    "men": "Modelled muscle forces in 9 men: glute and quad forces in the step-up rose with load. No different technique found.",
     "women": "Tested in 15 trained women on an 18 inch box; the plain step-up beat three other versions for glutes and hamstrings. Women used less knee bend than men in a step-up-and-over test.",
     "height": "No study of height or limb length on step-up form; none found in 4 searches. Set the box by your own thigh, not a fixed height."
    },
@@ -1127,7 +1155,7 @@
      "title": "Step-Up (exercise library)",
      "author": "ACE",
      "year": "n.d.",
-     "url": "https://www.acefitness.org/resources/everyone/exercise-library/28/x/",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/28/step-up/",
      "read": "full",
      "sample": "coaching page, no sample"
     },
@@ -1160,6 +1188,16 @@
      "url": "https://pubmed.ncbi.nlm.nih.gov/21289449/",
      "read": "abstract",
      "sample": "20 adults"
+    },
+    {
+     "id": "dwy",
+     "tier": 1,
+     "title": "Comparison of lower extremity kinematics and hip muscle activation during rehabilitation tasks between sexes",
+     "author": "Dwyer MK et al.",
+     "year": "2010",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/20210622/",
+     "read": "abstract",
+     "sample": "men and women; single-leg squat, lunge, step-up-and-over"
     }
    ]
   },
@@ -1345,7 +1383,7 @@
    },
    "checks": {
     "men": "Prone curl data include 15 trained men (isometric). No different technique found.",
-    "women": "The seated against prone training study used adults of both sexes is not stated; women-only EMG (15) included a leg curl. No technique difference found.",
+    "women": "15 trained women did a leg curl in an EMG study. The seated against lying training study does not report the sex mix in its abstract. No technique difference found.",
     "height": "No study of height on leg curl form; none found in 2 searches. Set the machine so pivot and knee line up."
    },
    "disagreements": [
@@ -1407,6 +1445,16 @@
      "url": "https://www.strongerbyscience.com/exercise-selection-hamstrings/",
      "read": "full",
      "sample": "review article, no sample"
+    },
+    {
+     "id": "stev",
+     "tier": 1,
+     "title": "Muscle Activation Patterns of the Proximal Medial and Distal Biceps Femoris and Gluteus Maximus Among 6 Hip Extension and Knee Flexion Exercises in Trained Women",
+     "author": "Stevens BM et al.",
+     "year": "2022",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35989703/",
+     "read": "abstract",
+     "sample": "15 trained women"
     }
    ]
   },
@@ -1768,10 +1816,9 @@
        "action": "holding"
       }
      },
-     "evidence": "A push from the hands to help you up is a common regression (judgement).",
-     "sources": [
-      "aug"
-     ]
+     "evidence": "Coaching judgement: a push from the hands helps you up.",
+     "sources": [],
+     "basis": "coaching judgement"
     }
    ],
    "mistakes": [
@@ -1942,6 +1989,26 @@
      "url": "https://www.strongerbyscience.com/exercise-selection-hamstrings/",
      "read": "full",
      "sample": "review article, no sample"
+    },
+    {
+     "id": "delah",
+     "tier": 1,
+     "title": "Nordic hamstring exercise training alters knee joint kinematics and hamstring activation patterns in young men",
+     "author": "Delahunt E et al.",
+     "year": "2016",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/26754149/",
+     "read": "abstract",
+     "sample": "29 men, 6 weeks"
+    },
+    {
+     "id": "stev",
+     "tier": 1,
+     "title": "Muscle Activation Patterns of the Proximal Medial and Distal Biceps Femoris and Gluteus Maximus Among 6 Hip Extension and Knee Flexion Exercises in Trained Women",
+     "author": "Stevens BM et al.",
+     "year": "2022",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35989703/",
+     "read": "abstract",
+     "sample": "15 trained women"
     }
    ]
   },
@@ -2073,7 +2140,7 @@
        "action": "holding"
       }
      },
-     "evidence": "High hamstring EMG (12 men). Calves measured trained by this lift.",
+     "evidence": "High hamstring EMG (12 men). Calf role reasoned; one study chose this lift to target the calf.",
      "sources": [
       "myer",
       "mcal",
@@ -2107,7 +2174,7 @@
     {
      "wrong": "Dropping to the bottom",
      "fix": "Lower in control; use help if needed.",
-     "why": "A coached progression starts with assistance.",
+     "why": "A coached progression includes partner and band assisted stages.",
      "sources": [
       "myer"
      ]
@@ -2436,7 +2503,7 @@
        "action": "lengthening"
       }
      },
-     "evidence": "Start at the bottom. Study ankle range.",
+     "evidence": "Start at the bottom. Ankle range as modelled in the study.",
      "sources": [
       "kino"
      ]
@@ -2502,7 +2569,7 @@
     {
      "wrong": "Short range",
      "fix": "Let heels drop, then rise high.",
-     "why": "The study worked from 20 degrees flexed to 30 degrees pointed.",
+     "why": "The study models this raise from 20 degrees flexed to 30 degrees pointed.",
      "sources": [
       "kino"
      ]
