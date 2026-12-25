@@ -1149,7 +1149,7 @@
    "phases": [
     {
      "name": "Rack",
-     "do": "Stand tall, bar on shoulders, elbows up, brace.",
+     "do": "Stand tall, elbows up, brace.",
      "feel": "Bar resting on shoulders, trunk tight.",
      "breath": "in",
      "muscles": {
@@ -1285,8 +1285,8 @@
     },
     {
      "name": "Lower",
-     "do": "Bring the bar back to your shoulders, under control.",
-     "feel": "Shoulders and arms brake the bar.",
+     "do": "Bring bar back to your shoulders.",
+     "feel": "Shoulders and arms brake it.",
      "breath": "in",
      "evidence": "Coaching judgement: shown as a step of its own so each part can be read. In a set it runs straight into the next squat.",
      "sources": [
@@ -1508,7 +1508,7 @@
   },
   {
    "name": "Turkish Get-Up",
-   "setup": "Lie on right side, hug kettlebell with both hands, roll onto back. Practise without weight.",
+   "setup": "Lie on your side, hug the bell with both hands, roll onto your back. Learn it without weight.",
    "phases": [
     {
      "name": "Press",
@@ -1545,13 +1545,13 @@
      ]
     },
     {
-     "name": "Elbow",
-     "do": "Roll up onto your left elbow, eyes up.",
-     "feel": "Side of trunk curls you up.",
+     "name": "Roll up",
+     "do": "Roll onto your left elbow, then up onto your left hand.",
+     "feel": "Side of your trunk curls you up.",
      "breath": "out",
      "muscles": {
       "frontdelts": {
-       "level": 2,
+       "level": 3,
        "action": "holding"
       },
       "abs": {
@@ -1571,44 +1571,11 @@
        "action": "holding"
       }
      },
-     "evidence": "Sequence from ACE; shoulder activity measured, other levels are estimates.",
+     "evidence": "Sequence from ACE; shoulder activity measured, other levels are estimates. Two ACE steps, elbow then hand, shown as one so all steps fit a phone screen.",
      "sources": [
-      "acetg",
       "acet",
-      "ston"
-     ]
-    },
-    {
-     "name": "Hand",
-     "do": "Push onto left hand, sit tall.",
-     "feel": "Both shoulders stacked and strong.",
-     "breath": "steady",
-     "muscles": {
-      "frontdelts": {
-       "level": 3,
-       "action": "holding"
-      },
-      "abs": {
-       "level": 2,
-       "action": "shortening"
-      },
-      "obliques": {
-       "level": 2,
-       "action": "holding"
-      },
-      "glutes": {
-       "level": 1,
-       "action": "holding"
-      },
-      "quads": {
-       "level": 2,
-       "action": "holding"
-      }
-     },
-     "evidence": "Sequence from ACE; shoulder activity measured, other levels are estimates.",
-     "sources": [
       "acetg",
-      "acet"
+      "ston"
      ]
     },
     {
@@ -1827,8 +1794,7 @@
    ],
    "motion": [
     "Press: lying face up; right arm vertical, elbow straight; right knee bent with right foot FLOOR; left leg straight, 45 deg out, FLOOR; left arm 45 deg out, FLOOR; head, back, hips FLOOR. Spine still. Shoulder blade down and back.",
-    "Elbow: spine bends and rotates (curl and turn toward left); right foot FLOOR, left leg and left heel FLOOR, left elbow and forearm FLOOR; hips on floor; trunk about 45 to 60 from vertical (reasoned); right arm stays vertical.",
-    "Hand: spine long, rotates little; left hand FLOOR (arm straight), right foot FLOOR, left leg FLOOR, hips FLOOR; trunk about 30 from vertical; right arm vertical.",
+    "Elbow: spine bends and rotates (curl and turn toward left); right foot FLOOR, left leg and left heel FLOOR, left elbow and forearm FLOOR; hips on floor; trunk about 45 to 60 from vertical (reasoned); right arm stays vertical. Then: Hand: spine long, rotates little; left hand FLOOR (arm straight), right foot FLOOR, left leg FLOOR, hips FLOOR; trunk about 30 from vertical; right arm vertical.",
     "Bridge: spine still; hips rise until trunk and left leg near a line; right foot FLOOR, left hand FLOOR, left heel FLOOR; hips off.",
     "Sweep: spine side-bends slightly; left leg goes back; left knee FLOOR under hips, right foot FLOOR, left hand FLOOR; arms make one vertical line from floor hand to bell.",
     "Kneel: spine comes upright, no twist at end; left hand off; left knee FLOOR, right foot FLOOR (half kneel, knees about 90); eyes move forward; arm vertical.",
@@ -1937,7 +1903,7 @@
        "action": "holding"
       }
      },
-     "evidence": "Treadmill and overground sled EMG and angles; levels are estimates.",
+     "evidence": "Treadmill and overground sled EMG and angles; levels are estimates. Leg levels are for the right leg; the left leg does the same half a turn later.",
      "sources": [
       "madd",
       "mart",
@@ -1951,27 +1917,27 @@
      "breath": "steady",
      "muscles": {
       "quads": {
-       "level": 2,
-       "action": "lengthening"
+       "level": 1,
+       "action": "holding"
       },
       "glutes": {
-       "level": 2,
+       "level": 1,
        "action": "holding"
       },
       "calves": {
        "level": 2,
-       "action": "lengthening"
+       "action": "shortening"
       },
       "hamstrings": {
        "level": 1,
-       "action": "holding"
+       "action": "shortening"
       },
       "abs": {
        "level": 2,
        "action": "holding"
       }
      },
-     "evidence": "Treadmill and overground sled EMG and angles; levels are estimates.",
+     "evidence": "Treadmill and overground sled EMG and angles; levels are estimates. Leg levels are for the right leg; the left leg does the same half a turn later.",
      "sources": [
       "mart",
       "acesl"
@@ -1984,27 +1950,27 @@
      "breath": "steady",
      "muscles": {
       "quads": {
-       "level": 3,
-       "action": "shortening"
+       "level": 1,
+       "action": "lengthening"
       },
       "glutes": {
-       "level": 2,
-       "action": "holding"
+       "level": 1,
+       "action": "lengthening"
       },
       "calves": {
-       "level": 3,
-       "action": "shortening"
+       "level": 1,
+       "action": "holding"
       },
       "hamstrings": {
-       "level": 2,
-       "action": "holding"
+       "level": 1,
+       "action": "lengthening"
       },
       "abs": {
        "level": 2,
        "action": "holding"
       }
      },
-     "evidence": "Treadmill and overground sled EMG and angles; levels are estimates.",
+     "evidence": "Treadmill and overground sled EMG and angles; levels are estimates. Leg levels are for the right leg; the left leg does the same half a turn later.",
      "sources": [
       "madd",
       "mart",
@@ -2038,7 +2004,7 @@
        "action": "holding"
       }
      },
-     "evidence": "Treadmill and overground sled EMG and angles; levels are estimates.",
+     "evidence": "Treadmill and overground sled EMG and angles; levels are estimates. Leg levels are for the right leg; the left leg does the same half a turn later.",
      "sources": [
       "mart",
       "acesl"
@@ -2211,7 +2177,7 @@
        "action": "holding"
       }
      },
-     "evidence": "Carry EMG and strongman gait studies; levels are estimates.",
+     "evidence": "Carry EMG and strongman gait studies; levels are estimates. Leg levels are for the right leg; the left leg does the same half a turn later.",
      "sources": [
       "acef",
       "acest",
@@ -2245,7 +2211,7 @@
        "action": "holding"
       }
      },
-     "evidence": "Carry EMG and strongman gait studies; levels are estimates.",
+     "evidence": "Carry EMG and strongman gait studies; levels are estimates. Leg levels are for the right leg; the left leg does the same half a turn later.",
      "sources": [
       "stas",
       "mcg",
@@ -2275,11 +2241,11 @@
        "action": "holding"
       },
       "glutes": {
-       "level": 2,
+       "level": 1,
        "action": "holding"
       }
      },
-     "evidence": "Carry EMG and strongman gait studies; levels are estimates.",
+     "evidence": "Carry EMG and strongman gait studies; levels are estimates. Leg levels are for the right leg; the left leg does the same half a turn later.",
      "sources": [
       "acef",
       "acesl",
@@ -2309,11 +2275,11 @@
        "action": "holding"
       },
       "glutes": {
-       "level": 3,
-       "action": "holding"
+       "level": 1,
+       "action": "lengthening"
       }
      },
-     "evidence": "Carry EMG and strongman gait studies; levels are estimates.",
+     "evidence": "Carry EMG and strongman gait studies; levels are estimates. Leg levels are for the right leg; the left leg does the same half a turn later.",
      "sources": [
       "stas",
       "mcg",

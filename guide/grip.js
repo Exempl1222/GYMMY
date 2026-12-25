@@ -64,6 +64,11 @@ set('over','Overhand, about shoulder width.','Machine Row');
 set('over','Overhand, a little wider than shoulders.','Inverted Row');
 set('ropeover','Overhand. One rope end in each hand, palms down.','Face Pull');
 /* wave 4 */
+set('sides','One rope end in each hand, held still beside your head.','Cable Crunch');
+set('over','Overhand, about shoulder width, thumbs wrapped.','Hanging Leg Raise','Hanging Knee Raise');
+set('over','Overhand, one hand each side of the wheel, wrists straight.','Ab Wheel Rollout');
+set('one','Both hands on one handle, one over the other.','Pallof Press','Cable Woodchop');
+set('floor','Hands flat, about shoulder width, fingers forward.','Mountain Climbers');
 set('over','Overhand, just outside your legs. Hook grip: thumb under your fingers.','Power Clean');
 set('over','Overhand and very wide. Hook grip: thumb under your fingers.','Snatch');
 set('over','Just outside your shoulders, fingertips under the bar.','Thruster');

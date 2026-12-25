@@ -2199,7 +2199,7 @@
        "action": "holding"
       }
      },
-     "evidence": "Both feet planted for the whole cycle. Anterior deltoid, obliques and lower back measured moderate to high.",
+     "evidence": "Both feet planted for the whole cycle. Anterior deltoid, obliques and lower back measured moderate to high. Shoulder levels are for the right arm; the left arm does the same half a turn later.",
      "sources": [
       "ace_wave",
       "cal",
@@ -2214,7 +2214,7 @@
      "muscles": {
       "frontdelts": {
        "level": 2,
-       "action": "holding"
+       "action": "lengthening"
       },
       "obliques": {
        "level": 3,
@@ -2233,7 +2233,7 @@
        "action": "holding"
       }
      },
-     "evidence": "Alternating waves gave more oblique activity than two-arm waves.",
+     "evidence": "Alternating waves gave more oblique activity than two-arm waves. Shoulder levels are for the right arm; the left arm does the same half a turn later.",
      "sources": [
       "cal",
       "ace_wave"
@@ -2246,8 +2246,8 @@
      "breath": "steady",
      "muscles": {
       "frontdelts": {
-       "level": 3,
-       "action": "lengthening"
+       "level": 1,
+       "action": "holding"
       },
       "obliques": {
        "level": 2,
@@ -2266,7 +2266,7 @@
        "action": "holding"
       }
      },
-     "evidence": "Mirror of the first phase.",
+     "evidence": "Mirror of the first phase. Shoulder levels are for the right arm; the left arm does the same half a turn later.",
      "sources": [
       "ace_wave",
       "cal"
@@ -2299,7 +2299,7 @@
        "action": "holding"
       }
      },
-     "evidence": "Mirror of the second phase. Levels for forearms and quads are reasoned.",
+     "evidence": "Mirror of the second phase. Levels for forearms and quads are reasoned. Shoulder levels are for the right arm; the left arm does the same half a turn later.",
      "sources": [
       "cal",
       "ace_wave"

@@ -115,7 +115,7 @@ test('through the legs: both hands stay together, inside the thighs',()=>{
 test('grips: every lift where the hands hold the load shows how, and each picture draws',()=>{
   const src=f=>readFileSync(new URL('../guide/'+f,import.meta.url),'utf8'),REP=new Function(src('rep.js')+';return REP')();new Function(src('grip.js'))();
   GRIP.names.forEach(n=>assert.ok(REP[n],n));
-  const no=['Back Squat','Front Squat','Smith Machine Squat','Good Morning','Hip Thrust','Glute Bridge','Cable Kickback','Hip Abduction Machine','Back Extension','Leg Press','Hack Squat','Leg Extension'];   // hands only steady the bar or the body
+  const no=['Back Squat','Front Squat','Smith Machine Squat','Good Morning','Hip Thrust','Glute Bridge','Cable Kickback','Hip Abduction Machine','Back Extension','Leg Press','Hack Squat','Leg Extension','Treadmill Run','Incline Walk','Swimming','Plank','Side Plank','Crunch','Sit-Up','Bicycle Crunch','Dead Bug','Russian Twist'];   // hands only steady the bar or the body
   assert.deepEqual(Object.keys(REP).filter(n=>!GRIP.for(n)).sort(),no.sort());
   const G=new Function(src('guide.js')+';return GUIDE')();for(const n of['Deadlift','Sumo Deadlift','Rack Pull','Romanian Deadlift','Stiff-Leg Deadlift']){const e=G.find(x=>x.name===n),b=e.build.filter(x=>x.grip);assert.ok(b.some(x=>x.grip==='straps'),n);b.forEach(x=>{assert.ok(GRIP.kinds.includes(x.grip));x.sources.forEach(id=>assert.ok(e.sources.some(s=>s.id===id),n+' '+id))})}
   GRIP.kinds.forEach(k=>assert.ok(!/NaN|undefined/.test(GRIP.svg(k)),k))});
@@ -124,8 +124,9 @@ test('folded joints: the forearm keeps its own outline over the upper arm, and a
   assert.ok(folds('squatBack',0,'front')>=2,'back squat, both arms from the front');assert.ok(folds('squatBack',0)>=2,'back squat, side');
   assert.equal(folds('stand',0),0);assert.equal(folds('deadlift',M.C.deadlift.f.length-1,'back'),0)});
 test('muscle map pumps: a squeezed muscle swells, eases on the way back, and joins up from one rep to the next',()=>{
-  const src=f=>readFileSync(new URL('../guide/'+f,import.meta.url),'utf8'),{REP,pump}=new Function(src('rep.js')+';return{REP,pump}')(),G=new Function(src('guide.js')+';return GUIDE')();
-  for(const e of G){if(!REP[e.name].v.some(v=>v[0]==='map'))continue;const n=e.phases.length;let top=0,low=1;
+  const src=f=>readFileSync(new URL('../guide/'+f,import.meta.url),'utf8'),{REP,pump,litSet}=new Function(src('rep.js')+';return{REP,pump,litSet}')(),G=new Function(src('guide.js')+';return GUIDE')();
+  for(const e of G){if(!REP[e.name].v.some(v=>v[0]==='map'))continue;const n=e.phases.length;let top=0,low=1;if(!e.phases.some(p=>litSet(e).some(m=>p.muscles[m]&&p.muscles[m].action==='shortening')))continue;   // holds, such as the plank, never swell
+    
     for(let i=0;i<n;i++){const a=pump(e,i,1),b=pump(e,(i+1)%n,0);for(const m in a)assert.ok(Math.abs(a[m]-b[m])<1e-9,`${e.name} ${m} jumps after phase ${i}`);for(const k of[0,.5,1]){const v=Object.values(pump(e,i,k));top=Math.max(top,...v);low=Math.min(low,Math.max(...v))}}
     assert.ok(top>.99&&low<.01,`${e.name}: goes ${low} to ${top}`)}
   const b=G.find(e=>e.name==='Glute Bridge');assert.ok(/scale\(1\.1/.test(M.figure(M.C.stand,M.C.stand.f[0],{lv:{glutes:3},pump:pump(b,2,1)},'back')))});
