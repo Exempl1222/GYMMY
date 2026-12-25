@@ -552,8 +552,7 @@
      "fix": "Stop where your back would round, even above floor.",
      "why": "Range comes from your hips, not your spine.",
      "sources": [
-      "exsl",
-      "spine"
+      "exsl"
      ]
     },
     {
@@ -592,6 +591,14 @@
      "sources": [
       "cor",
       "exsl"
+     ]
+    },
+    {
+     "topic": "Flat back",
+     "positions": "The aim is a still spine, but in a study of 24 powerlifters the lower back still moved during regular deadlifts.",
+     "default": "Aim for still; stop or go lighter if you see it round.",
+     "sources": [
+      "spine"
      ]
     }
    ],
@@ -946,7 +953,7 @@
      "author": "Jaeggi JS et al.",
      "year": "2024",
      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11036218/",
-     "read": "extract",
+     "read": "abstract",
      "sample": "8 women"
     }
    ],
@@ -1277,7 +1284,7 @@
     },
     {
      "grip": "mixed",
-     "text": "Mixed grip, for heavy sets if the bar slips: one palm faces back, one forward. The biceps tendon on the palm-forward arm can tear, even with a straight arm. Relax your arms and never pull with them. Straps, or both palms facing back, avoid that position. Swap hands between sets.",
+     "text": "Mixed grip, for heavy sets if the bar slips: one palm faces back, one forward. The biceps tendon on the palm-forward arm can tear, even with a straight arm. Grip hard, but keep your upper arms relaxed and never pull with them. Keeping both palms facing back, with straps if you need them, avoids that position. Swapping hands between sets keeps your sides even.",
      "basis": "Kapicioglu 2021, full text: all 24 mixed-grip tears were in the palm-forward arm with the elbow already straight; only 6 showed the elbow angle change first; both palms back may lower the risk. Stronger by Science: tears are rare, do not pull with the arms, alternate hands each set",
      "sources": [
       "kap",
@@ -1404,7 +1411,7 @@
      },
      "evidence": "EMG: more quad activity than conventional. Levels are estimates.",
      "sources": [
-      "esc",
+      "escemg",
       "han"
      ]
     },
@@ -1484,9 +1491,9 @@
        "action": "holding"
       }
      },
-     "evidence": "EMG was lower lowering than lifting; levels estimated.",
+     "evidence": "For most muscles, EMG was lower lowering than lifting; levels estimated.",
      "sources": [
-      "esc"
+      "escemg"
      ]
     }
    ],
@@ -1646,6 +1653,16 @@
      "url": "https://pubmed.ncbi.nlm.nih.gov/37729509/",
      "read": "abstract",
      "sample": "10 women"
+    },
+    {
+     "id": "escemg",
+     "tier": 1,
+     "title": "An electromyographic analysis of sumo and conventional style deadlifts",
+     "author": "Escamilla RF et al.",
+     "year": "2002",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/11932579/",
+     "read": "abstract",
+     "sample": "13 college football players"
     }
    ],
    "build": [
@@ -1659,7 +1676,7 @@
     },
     {
      "grip": "mixed",
-     "text": "Mixed grip, for heavy sets if the bar slips: one palm faces back, one forward. The biceps tendon on the palm-forward arm can tear, even with a straight arm. Relax your arms and never pull with them. Straps, or both palms facing back, avoid that position. Swap hands between sets.",
+     "text": "Mixed grip, for heavy sets if the bar slips: one palm faces back, one forward. The biceps tendon on the palm-forward arm can tear, even with a straight arm. Grip hard, but keep your upper arms relaxed and never pull with them. Keeping both palms facing back, with straps if you need them, avoids that position. Swapping hands between sets keeps your sides even.",
      "basis": "Kapicioglu 2021, full text: all 24 mixed-grip tears were in the palm-forward arm with the elbow already straight; only 6 showed the elbow angle change first; both palms back may lower the risk. Stronger by Science: tears are rare, do not pull with the arms, alternate hands each set",
      "sources": [
       "kap",
@@ -2119,9 +2136,9 @@
     {
      "wrong": "Leaning back at the top",
      "fix": "Finish upright, abs tight.",
-     "why": "Leaning past vertical loads the lower back.",
+     "why": "Finish vertical, not arched. Extra arch is not more glute work.",
      "sources": [
-      "acekb"
+      "sbs"
      ]
     },
     {
@@ -2204,6 +2221,15 @@
      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11524543/",
      "read": "abstract",
      "sample": "28 men, 25 women"
+    },
+    {
+     "id": "sbs",
+     "tier": 2,
+     "title": "How to Deadlift: The Definitive Guide",
+     "author": "Stronger by Science",
+     "year": "n.d.",
+     "url": "https://www.strongerbyscience.com/how-to-deadlift/",
+     "read": "full"
     }
    ],
    "build": [
@@ -2492,7 +2518,7 @@
      "tier": 1,
      "title": "EMG differences between barbell hip thrust and glute bridge",
      "author": "Kennedy D et al.",
-     "year": "2022",
+     "year": 2024,
      "url": "https://pubmed.ncbi.nlm.nih.gov/35586943/",
      "read": "abstract",
      "sample": "10 men"
@@ -2739,7 +2765,7 @@
      "tier": 1,
      "title": "EMG differences between barbell hip thrust and glute bridge",
      "author": "Kennedy D et al.",
-     "year": "2022",
+     "year": 2024,
      "url": "https://pubmed.ncbi.nlm.nih.gov/35586943/",
      "read": "abstract",
      "sample": "10 men"
@@ -2966,6 +2992,15 @@
       "exk",
       "jeo"
      ]
+    },
+    {
+     "topic": "Upright or leaning",
+     "positions": "ACE keeps the torso upright. ExRx leans forward with support.",
+     "default": "A slight, still lean while holding the frame. Upright is fine too.",
+     "sources": [
+      "acebht",
+      "exk"
+     ]
     }
    ],
    "sources": [
@@ -3012,7 +3047,7 @@
     {
      "id": "acebht",
      "tier": 1,
-     "title": "8 Butt-toning Moves (bench hip thruster)",
+     "title": "8 Butt-toning Moves (single-leg cable extension)",
      "author": "ACE",
      "year": "n.d.",
      "url": "https://www.acefitness.org/resources/pros/expert-articles/6355/8-butt-toning-moves/",

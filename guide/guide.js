@@ -296,7 +296,7 @@ const GUIDE=[
    },
    {
     "grip": "mixed",
-    "text": "Mixed grip, for heavy sets if the bar slips: one palm faces back, one forward. The biceps tendon on the palm-forward arm can tear, even with a straight arm. Relax your arms and never pull with them. Straps, or both palms facing back, avoid that position. Swap hands between sets.",
+    "text": "Mixed grip, for heavy sets if the bar slips: one palm faces back, one forward. The biceps tendon on the palm-forward arm can tear, even with a straight arm. Grip hard, but keep your upper arms relaxed and never pull with them. Keeping both palms facing back, with straps if you need them, avoids that position. Swapping hands between sets keeps your sides even.",
     "basis": "Kapicioglu 2021, full text: all 24 mixed-grip tears were in the palm-forward arm with the elbow already straight; only 6 showed the elbow angle change first; both palms back may lower the risk. Stronger by Science: tears are rare, do not pull with the arms, alternate hands each set",
     "sources": [
      "kap",
@@ -1398,8 +1398,7 @@ const GUIDE=[
     "fix": "Stop where your back would round, even above floor.",
     "why": "Range comes from your hips, not your spine.",
     "sources": [
-     "exsl",
-     "spine"
+     "exsl"
     ]
    },
    {
@@ -1442,14 +1441,6 @@ const GUIDE=[
     "year": "2021",
     "url": "https://pubmed.ncbi.nlm.nih.gov/32032234/",
     "read": "abstract"
-   },
-   {
-    "id": "spine",
-    "title": "Thoracolumbar and lumbopelvic alignment during the deadlift: men and women",
-    "author": "Bengtsson V, Aasa U, Ohberg F",
-    "year": "2022",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9528690/",
-    "read": "full"
    },
    {
     "id": "kap",
@@ -1698,7 +1689,7 @@ const GUIDE=[
     "author": "Jaeggi JS et al.",
     "year": "2024",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11036218/",
-    "read": "extract"
+    "read": "abstract"
    }
   ]
  },
@@ -1717,7 +1708,7 @@ const GUIDE=[
    },
    {
     "grip": "mixed",
-    "text": "Mixed grip, for heavy sets if the bar slips: one palm faces back, one forward. The biceps tendon on the palm-forward arm can tear, even with a straight arm. Relax your arms and never pull with them. Straps, or both palms facing back, avoid that position. Swap hands between sets.",
+    "text": "Mixed grip, for heavy sets if the bar slips: one palm faces back, one forward. The biceps tendon on the palm-forward arm can tear, even with a straight arm. Grip hard, but keep your upper arms relaxed and never pull with them. Keeping both palms facing back, with straps if you need them, avoids that position. Swapping hands between sets keeps your sides even.",
     "basis": "Kapicioglu 2021, full text: all 24 mixed-grip tears were in the palm-forward arm with the elbow already straight; only 6 showed the elbow angle change first; both palms back may lower the risk. Stronger by Science: tears are rare, do not pull with the arms, alternate hands each set",
     "sources": [
      "kap",
@@ -2006,7 +1997,7 @@ const GUIDE=[
    },
    {
     "grip": "mixed",
-    "text": "Mixed grip, for heavy sets if the bar slips: one palm faces back, one forward. The biceps tendon on the palm-forward arm can tear, even with a straight arm. Relax your arms and never pull with them. Straps, or both palms facing back, avoid that position. Swap hands between sets.",
+    "text": "Mixed grip, for heavy sets if the bar slips: one palm faces back, one forward. The biceps tendon on the palm-forward arm can tear, even with a straight arm. Grip hard, but keep your upper arms relaxed and never pull with them. Keeping both palms facing back, with straps if you need them, avoids that position. Swapping hands between sets keeps your sides even.",
     "basis": "Kapicioglu 2021, full text: all 24 mixed-grip tears were in the palm-forward arm with the elbow already straight; only 6 showed the elbow angle change first; both palms back may lower the risk. Stronger by Science: tears are rare, do not pull with the arms, alternate hands each set",
     "sources": [
      "kap",
@@ -2112,7 +2103,7 @@ const GUIDE=[
      }
     },
     "sources": [
-     "esc",
+     "escemg",
      "han"
     ]
    },
@@ -2192,7 +2183,7 @@ const GUIDE=[
      }
     },
     "sources": [
-     "esc"
+     "escemg"
     ]
    }
   ],
@@ -2291,6 +2282,14 @@ const GUIDE=[
     "author": "Trahey KM et al.",
     "year": "2023",
     "url": "https://pubmed.ncbi.nlm.nih.gov/37729509/",
+    "read": "abstract"
+   },
+   {
+    "id": "escemg",
+    "title": "An electromyographic analysis of sumo and conventional style deadlifts",
+    "author": "Escamilla RF et al.",
+    "year": "2002",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11932579/",
     "read": "abstract"
    }
   ]
@@ -2690,9 +2689,9 @@ const GUIDE=[
    {
     "wrong": "Leaning back at the top",
     "fix": "Finish upright, abs tight.",
-    "why": "Leaning past vertical loads the lower back.",
+    "why": "Finish vertical, not arched. Extra arch is not more glute work.",
     "sources": [
-     "acekb"
+     "sbs"
     ]
    },
    {
@@ -2729,6 +2728,13 @@ const GUIDE=[
     "year": "2020",
     "url": "https://pubmed.ncbi.nlm.nih.gov/28930870/",
     "read": "abstract"
+   },
+   {
+    "id": "sbs",
+    "title": "How to Deadlift: The Definitive Guide",
+    "author": "Stronger by Science",
+    "url": "https://www.strongerbyscience.com/how-to-deadlift/",
+    "read": "full"
    }
   ]
  },
@@ -3344,7 +3350,7 @@ const GUIDE=[
    },
    {
     "id": "acebht",
-    "title": "8 Butt-toning Moves (bench hip thruster)",
+    "title": "8 Butt-toning Moves (single-leg cable extension)",
     "author": "ACE",
     "url": "https://www.acefitness.org/resources/pros/expert-articles/6355/8-butt-toning-moves/",
     "read": "full"
@@ -5296,8 +5302,7 @@ const GUIDE=[
     "fix": "Widen stance a little or squat less deep.",
     "why": "Keep weight spread across the whole foot.",
     "sources": [
-     "exg",
-     "aceg"
+     "exg"
     ]
    },
    {
@@ -5528,14 +5533,14 @@ const GUIDE=[
     "sources": [
      "acelp",
      "exlp"
-    ]
+    ],
+    "basis": "ACE: keep heels flat. Moving the feet higher is from ExRx"
    },
    {
     "wrong": "Knees drifting off the toe line",
     "fix": "Point knees where toes point.",
     "why": "Keeps knees and feet lined up.",
     "sources": [
-     "acelp",
      "exlp"
     ]
    }
@@ -5739,7 +5744,7 @@ const GUIDE=[
    {
     "wrong": "Heels lifting",
     "fix": "Move feet higher on the platform or stop higher.",
-    "why": "Push with heel and forefoot. ACE says the same for the leg press.",
+    "why": "Push with heel and forefoot. ACE also says to keep heels flat on the leg press.",
     "sources": [
      "exhs",
      "acelp"
@@ -5759,8 +5764,7 @@ const GUIDE=[
     "fix": "Keep knees pointing the same way as feet.",
     "why": "Keeps knees and feet lined up.",
     "sources": [
-     "exhs",
-     "acelp"
+     "exhs"
     ]
    }
   ],
