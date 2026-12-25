@@ -1,6 +1,6 @@
 # Exercise guide: plan and working rules
 
-Status: wave 1 (26 squat, hinge and vertical pull lifts) is live in the app. The other lifts show a simple drawing marked as not reviewed, and those in `HOLD` in `moves.js` show only their muscles. Waves 2, 3 and 4 are in progress, each on its own branch.
+Status: wave 1 (26 squat, hinge and vertical pull lifts) is live in the app. Wave 2 (35 bench, overhead press and row lifts) is drawn and reviewed on `claude/wave-2-push-row`, waiting for the owner. Waves 3 and 4 are in progress, each on its own branch. The other lifts show a simple drawing marked as not reviewed, and those in `HOLD` in `moves.js` show only their muscles.
 
 Briefs: `docs/WAVE-2.md`, `docs/WAVE-3.md`, `docs/WAVE-4.md`.
 
@@ -71,6 +71,13 @@ Order for each family: researcher, animator, automatic tests, reviewer, then at 
 - **Two bodies, one movement.** Every form test runs on the male and female figure. Each brief also asks whether evidence supports a real difference; if not, the movement stays shared. Fit notes are written by build (long thighs, short arms), not by sex.
 - **Read the paper, not the snippet.** PubMed, PubMed Central, Europe PMC and ANSUR II body data are open in the GYMMY environment. Mark each source "full" or "abstract". Search for women-only studies on every lift, and say so when there are none.
 - **Pregnancy note** on lifts done face down or lying on the back.
+
+## Arms that leave the side plane (wave 2)
+
+- Give the pose `Hz` (how far the hand is from the middle of the body) and `pole` (which way the elbow points). The arm is solved in three dimensions, so the side view and every second angle are the same arm and cannot disagree.
+- `paced(P, props, {even})` makes nine key poses and shares the pace between hand and elbow, so nothing snaps near a straight arm. `even` holds one elbow bend. `lieB`, `rowB`, `push` and `armTo` build presses, rows, push-ups and raises on top of it.
+- Second angles come from the same pose: `front`, `back`, and `chest` or `spine`, which look square on to the body however it leans.
+- Bench presses are seen from above, push-ups from below, hinged rows from above the back. These replace the muscle map for the family.
 
 ## Order of work
 

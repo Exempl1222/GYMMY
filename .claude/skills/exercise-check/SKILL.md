@@ -31,6 +31,11 @@ Never loosen a limit, skip a test or add to an accepted list just to get green. 
 Look at frames **between** the key poses, on **both** bodies. Limbs once vanished only mid-movement.
 
 **Can a body do this?**
+- The body never sinks into or sits on a bench it is meant to clear. The bench dip once passed through the pad with every check green.
+- "Arms straight" is drawn straight: under 25 degrees of elbow bend. Four presses once finished with 38 to 52.
+- What the hands hold is drawn from both angles: a rail, handle or machine arm, not a bare fist.
+- From behind or above, hands, bars and dumbbells on the far side stay hidden by the body.
+- The female figure is measured too. Her elbows once locked straight in flies because her shoulders are a little narrower.
 - Hands stay on the bar, handle or rope, and can really get there. Nothing passes through a thigh, shin, head or the floor.
 - Hands between the legs (pull-through, swing): both together, inside the thighs, covered by the near leg from the side (`thru:1`).
 - Arms reaching forward are drawn behind the body in a back view (`far:1`).
@@ -69,6 +74,8 @@ Look at frames **between** the key poses, on **both** bodies. Limbs once vanishe
 
 - Each phase has "do" (up to 12 words), "feel" (up to 8) and breath, and the picture at that phase shows exactly that.
 - Grip picture and label for every lift where the hands hold the load (`guide/grip.js`). Do not repeat the grip in the set-up line.
+- Never tell people to seek a feeling the safety line says to stop for. If the main source advises against a lift, say so where the user sees it, not only under `disagreements`.
+- Arm length and machine tips: work out which way the pad or bench moves things. Two were backwards.
 - Mistakes, safety, and "adjust for your build" are filled in. Fit notes go by build (long thighs, short arms, machine settings), never by sex or by "tall" and "short" form.
 - Heavy barbell lifts carry the breath-hold, pregnancy and pelvic floor wording. Lying face up or face down needs the pregnancy note.
 - Machines: take the weight before releasing the safeties. Free bars: safeties set.

@@ -1173,11 +1173,9 @@
     {
      "wrong": "Dropping elbows far below the chest",
      "fix": "Stop when the weights reach chest level.",
-     "why": "Deeper adds stretch at the front of the shoulder.",
-     "sources": [
-      "acedb"
-     ],
-     "basis": "coaching judgement for the depth limit"
+     "why": "Keeps your shoulders in a comfortable range.",
+     "sources": [],
+     "basis": "coaching judgement"
     },
     {
      "wrong": "Wrists bent back",
@@ -1256,6 +1254,14 @@
       "acedb",
       "noteboom"
      ]
+    },
+    {
+     "topic": "How low",
+     "positions": "ACE says gently touch the dumbbells to the chest. We stop at chest level.",
+     "default": "Chest level, as far as is comfortable.",
+     "sources": [
+      "acedb"
+     ]
     }
    ],
    "sources": [
@@ -1317,7 +1323,7 @@
      "year": "2012",
      "url": "https://pubmed.ncbi.nlm.nih.gov/22158100/",
      "read": "abstract",
-     "sample": "number not in the part read"
+     "sample": "11 men"
     },
     {
      "id": "preg",
@@ -1462,10 +1468,8 @@
      "wrong": "Swinging the weights up to start",
      "fix": "Kick them up with your thighs or ask for help.",
      "why": "Saves the shoulders at the start.",
-     "sources": [
-      "aceinc"
-     ],
-     "basis": "thigh kick is coaching judgement; ACE describes spotter help"
+     "sources": [],
+     "basis": "coaching judgement; ACE only mentions a spotter"
     }
    ],
    "safety": "Get dumbbells up from your thighs, or take a spotter; never drop them inward. Pregnant: limit time on your back and ask your doctor; also after birth or with blood pressure or heart trouble.",
@@ -1715,11 +1719,11 @@
     {
      "wrong": "Handles going far behind the chest",
      "fix": "Start with handles level with chest front.",
-     "why": "Limits stretch on the front of the shoulder.",
+     "why": "Keeps your shoulders in a comfortable range.",
      "sources": [
       "aceseat"
      ],
-     "basis": "reason is coaching judgement"
+     "basis": "ACE gives the depth rule; the reason is coaching judgement"
     },
     {
      "wrong": "Letting the stack crash",
@@ -1834,7 +1838,7 @@
    "phases": [
     {
      "name": "Unhook",
-     "do": "Turn the bar to unhook, brace over shoulders.",
+     "do": "Turn the bar to unhook, arms straight over your chest.",
      "feel": "Back tight on the bench.",
      "breath": "in",
      "muscles": {
@@ -1937,9 +1941,7 @@
      "wrong": "Bench in the wrong place",
      "fix": "Position so the bar meets mid chest, forearms upright.",
      "why": "The rails fix the path, so you fit yourself to it.",
-     "sources": [
-      "sae11"
-     ],
+     "sources": [],
      "basis": "coaching judgement"
     },
     {
@@ -1949,7 +1951,7 @@
      "sources": [
       "jumb"
      ],
-     "basis": "coaching judgement"
+     "basis": "the paper describes deaths under a bar when lifting alone; that stops catch the bar is coaching judgement"
     },
     {
      "wrong": "Elbows flared wide with a high touch",
@@ -1967,7 +1969,7 @@
      "basis": "coaching judgement"
     }
    ],
-   "safety": "Set the safety stops and re-hook before letting go. Thumbs round the bar, collars on. Pregnant: limit time on your back; ask your doctor, also after birth or with heart or pressure trouble. Leaking or heaviness: lighten.",
+   "safety": "Set the safety stops and re-hook before letting go. Thumbs round the bar, collars on. Hold breath only briefly. Pregnant: limit time on your back; ask your doctor, also after birth or with heart or pressure trouble. Leaking or heaviness: lighten.",
    "build": [
     {
      "text": "Long arms: set safety stops from your own touch point; grip about 1.5 shoulder widths.",
@@ -2056,7 +2058,7 @@
      "year": "2012",
      "url": "https://pubmed.ncbi.nlm.nih.gov/22158100/",
      "read": "abstract",
-     "sample": "number not in the part read"
+     "sample": "11 men"
     },
     {
      "id": "jumb",
@@ -2189,12 +2191,12 @@
     {
      "wrong": "Hands almost touching",
      "fix": "Shoulder width, about.",
-     "why": "Very narrow strains wrists and adds little.",
+     "why": "Shoulder width keeps your wrists straight.",
      "sources": [
       "acecg",
       "sbs"
      ],
-     "basis": "wrist point is coaching judgement"
+     "basis": "ACE and Stronger by Science give the width; the reason is coaching judgement"
     },
     {
      "wrong": "Elbows flaring out",
@@ -3312,7 +3314,7 @@
     {
      "name": "Lower",
      "do": "Bend elbows straight back, chest tall.",
-     "feel": "Triceps and shoulder fronts stretch.",
+     "feel": "Triceps working, shoulders comfortable.",
      "breath": "in",
      "muscles": {
       "triceps": {
@@ -3336,7 +3338,7 @@
     },
     {
      "name": "Bottom",
-     "do": "Stop when upper arms are level with floor.",
+     "do": "Stop just before upper arms are level with floor.",
      "feel": "Triceps loaded, shoulders comfortable.",
      "breath": "hold",
      "muscles": {
@@ -3444,7 +3446,7 @@
     },
     {
      "phase": "Bottom",
-     "line": "Upper arm about level with floor, elbow about 90 to 100 degrees of bend (estimate)."
+     "line": "Trunk about 15 degrees forward. Upper arm just short of level with the floor, elbow about 105 to 110 degrees of bend, about 63 degrees of shoulder extension (15 men in a bar dip study reached 68)."
     },
     {
      "phase": "Press",
@@ -3588,7 +3590,7 @@
     {
      "name": "Lower",
      "do": "Bend elbows back, hips close to the bench.",
-     "feel": "Stretch at front of shoulders.",
+     "feel": "Triceps working, shoulders comfortable.",
      "breath": "in",
      "muscles": {
       "triceps": {
@@ -3693,7 +3695,7 @@
      "basis": "coaching judgement"
     }
    ],
-   "safety": "Keep depth shallow and the bench stable against a wall. Stop for front shoulder pain; skip with a shoulder history. Pregnant or recently had a baby: ask your doctor first.",
+   "safety": "One study advises against this lift in regular training because it pushes the shoulder so far back. Triceps pushdowns are a kinder choice. If you do it, stay shallow, brace the bench, stop for front shoulder pain. Pregnant or recent birth: ask your doctor.",
    "build": [
     {
      "text": "Harder: straighten your legs. Easier: bend knees more, feet closer.",

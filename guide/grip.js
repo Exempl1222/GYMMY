@@ -40,7 +40,7 @@ set('bell','Overhand, both hands side by side on one handle.','Kettlebell Swing'
 set('cup','Cupped. Palms under the top end of the dumbbell.','Goblet Squat');
 set('over','Overhand, about one and a half shoulder widths. Thumbs round the bar.','Barbell Bench Press','Incline Barbell Bench Press','Decline Bench Press','Smith Machine Bench Press');
 set('over','Overhand, about shoulder width. Thumbs round the bar.','Close-Grip Bench Press');
-set('dbs','Palms face your feet, thumbs round the handles, wrists straight.','Dumbbell Bench Press','Incline Dumbbell Press');
+set('dbs','Palms forward, towards your feet. Thumbs round the handles.','Dumbbell Bench Press','Incline Dumbbell Press');
 set('over','Overhand, wrists straight. Palms face away from you.','Chest Press Machine');
 set('floor','Hands flat, about shoulder width, fingers forward.','Push-Up');
 set('diamond','Thumbs and index fingers touching, under your chest.','Diamond Push-Up');

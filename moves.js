@@ -5,7 +5,7 @@
    Hs hand relative to the shoulder [forward, up the spine] or U [upper, fore] angles. Near leg: F ankle point or L [thigh, shank].
    sh = shoulder blade travel [forward, up], c = upper-back arch (+ lifts the chest). w = wrist angle, lk = leg shortening when the legs are turned out, ft = foot angle (0 flat). A trailing 2 (H2, U2, F2, L2, ft2) is the far limb; without it the far limb copies the near one.
    Arms that leave the side plane (presses, rows, raises): add Hz, how far the hand is from the middle of the body, and pole [forward, up, out], the way the
-   elbow points. The arm is then solved in three dimensions, so the side view foreshortens it and every other view is the same arm from another angle.
+   elbow points; bend, if given, is the elbow angle to hold and H only sets the direction. The arm is then solved in three dimensions, so the side view foreshortens it and every other view is the same arm from another angle.
    Bending and turning: b = how far the spine curls forward between hips and shoulders (t is then the lean of the hips), tw = how far the shoulders turn on
    the hips, near shoulder forward. A clip with lr:1 uses its two sides differently: both arms light up and front views put each side where it belongs.
    Loops (cyc:1) run forwards for ever: the last key pose is the first one again. gx = how far the ground or belt has slid back.
@@ -65,11 +65,12 @@ const push=(r0,r1,hx,hz,pole,o)=>{const S=a=>({...line(-48,8,a),ft:-75,hd:-8}),t
 /* vertical pulls: reach, blades, finish. Two poses are added on the way so the elbow bends steadily: near a straight arm a tiny
    body movement is a big change of elbow angle, and an even body speed makes the elbow snap. Used by both views, so they stay together. */
 const vpull=c=>({...c,f:[c.f[0],c.f[1],mix(c.f[1],c.f[2],.14),mix(c.f[1],c.f[2],.52),c.f[2]],tiles:[0,4],at:[0,.2,.45,.72,1],steady:c.v==='side'});
+/* even: hold the elbow bend steady between key poses, on both bodies: a number of degrees, or 1 for whatever each key pose has */
 /* presses, rows and raises: P(k) gives the pose k of the way through the lift, 0 to 1. Near a straight arm the elbow snaps if the hand moves evenly, and
    near a folded one the hand jumps if the elbow does, so the nine key poses share the pace between the two. */
 const paced=(P,prop,o={})=>{const N=240,s=[0],a=[...Array(N+1)].map((_,i)=>side(P(i/N)));let B=0,D=0;const st=a.slice(1).map((q,i)=>{const p=a[i],b=Math.abs(q.A.bend-p.A.bend),d=Math.hypot(q.A.w[0]-p.A.w[0],q.A.w[1]-p.A.w[1],q.A.wz-p.A.wz)+dist(q.sj,p.sj);B+=b;D+=d;return[b,d]}),w=o.elbow===undefined?.6:o.elbow;
   st.forEach(([b,d],i)=>s.push(s[i]+w*b/(B||1)+(1-w)*d/(D||1)));const T=s[N];let j=0;
-  return clip([...Array(9)].map((_,i)=>{while(j<N&&s[j]<T*i/8-1e-9)j++;return P(j/N)}),prop,{seq:1,tiles:[0,8],...o})};
+  return clip([...Array(9)].map((_,i)=>{while(j<N&&s[j]<T*i/8-1e-9)j++;return P(j/N)}).map(p=>o.even?{...p,bend:o.even===1?side(p).A.bend:o.even}:p),prop,{seq:1,tiles:[0,8],...o})};
 /* the same path through poses f, cut into n steps of equal movement */
 const evenly=(f,n)=>{const c={f,seq:1},N=200,g=i=>f.length<3?mix(f[0],f[1],i/N):smooth(c,f.map((_,j)=>j),i/N*(f.length-1)),P=[...Array(N+1)].map((_,i)=>g(i)),a=P.map(side),s=[0];for(let i=1;i<=N;i++)s.push(s[i-1]+Math.max(dist(a[i].s,a[i-1].s),dist(a[i].A.w,a[i-1].A.w),dist(a[i].h,a[i-1].h))+Math.abs(a[i].A.bend-a[i-1].A.bend)*.12);
   let j=0;return[...Array(n+1)].map((_,i)=>{while(j<N&&s[j]<s[N]*i/n-1e-9)j++;return P[j]})};
@@ -81,7 +82,7 @@ const lieB=(b,{a,d=7,x=0,hz,pole},prop,o)=>{const q=side({...b,U:[0,0]}),lo=[q.s
 const FLAT={h:[8,25],t:-90,F:[28,3],sh:[-1.2,-.5],c:1.4,z:[10,12]},FLATP=[['pad',-37,18,11,18],['post',-28,17],['post',4,17]],INCB={h:[4,20],t:-60,F:[27,3],sh:[-1.2,-.5],c:1.4,z:[11,13]},INCP=[pad([4,20],-60,-1,37),['pad',-1,13,14,13],['post',7,12],['post',-19,22]],PADB=['padb',0,36,0,84];
 const BAR2=[PADB,['fbar',38,'plates']];
 /* a long arm held e degrees up from hanging, g degrees forward of straight out to the side, elbow bent by b forwards or by drop towards the floor: gives the hand and which way the elbow points */
-const armTo=(p,e,g,b,drop=0)=>{const q=side({...p,U:[0,0]}),d=(e,g)=>[Math.sin(e*R)*Math.sin(g*R),-Math.cos(e*R),Math.sin(e*R)*Math.cos(g*R)],u=d(e,g),f=d(e-drop*Math.min(1,e/60),g+b),S=[...q.sj,9+(p.sw||0)],E=V(S,(v,i)=>v+u[i]*UA),W=V(E,(v,i)=>v+f[i]*FA);
+const armTo=(p,e,g,b,drop=0)=>{const q=side({...p,U:[0,0]}),d=(e,g)=>[Math.sin(e*R)*Math.sin(g*R),-Math.cos(e*R),Math.sin(e*R)*Math.cos(g*R)],u=d(e,g),f=d(e-drop,g+b),S=[...q.sj,9+(p.sw||0)],E=V(S,(v,i)=>v+u[i]*UA),W=V(E,(v,i)=>v+f[i]*FA);
   return{...p,H:[W[0],W[1]],Hz:W[2],pole:V(E,(v,i)=>v-(S[i]*FA+W[i]*UA)/(UA+FA)+(i===0?-.02:i===1&&drop?.3:0))}};
 /* rows: the shoulder blades pull back with the arm still long (the first fifth), then the elbow bends and takes the hand to the ribs.
    a and d are where the hand ends, below the shoulder and out from the spine. from = hand at the start, or hanging straight down. */
@@ -110,21 +111,21 @@ stand:clip([{...STAND,U:[4,8],z:[7,8,14,17]}]),
 /* chest */
 bench:lieB(FLAT,{a:7,hz:[17.5,17.5],pole:[[.22,-.73,.65],[.22,-.73,.65]]},[...FLATP,['bar']],{p2:BAR2}),
 benchDb:lieB(FLAT,{a:6,d:6.5,hz:[12,20],pole:[[.22,-.73,.65],[.22,-.73,.65]]},[...FLATP,['dbe']],{p2:[PADB,['db']]}),
-benchClose:lieB(FLAT,{a:9.5,hz:[10,10],pole:[[.6,-.66,.45],[.6,-.66,.45]]},[...FLATP,['bar']],{p2:BAR2}),
+benchClose:lieB(FLAT,{a:9.5,hz:[10,10],pole:[[.1,-.8,.55],[.1,-.8,.55],[.42,-.72,.48]]},[...FLATP,['bar']],{p2:BAR2}),
 benchSmith:lieB(FLAT,{a:5,x:4.5,hz:[17.5,17.5],pole:[[.22,-.73,.65],[.22,-.73,.65]]},[...FLATP,['bar'],['rod',-14,0,-14,74]],{p2:BAR2}),
 benchIncl:lieB(INCB,{a:4.5,x:4,hz:[17.5,17.5],pole:[[.1,-.8,.6],[.1,-.8,.6]]},[...INCP,['bar']],{p2:BAR2}),
 benchInclDb:lieB(INCB,{a:4,d:6.5,x:1.5,hz:[12,20],pole:[[.1,-.8,.6],[.1,-.8,.6]]},[...INCP,['dbe']],{p2:[PADB,['db']]}),
-benchDecl:lieB({h:[8,33],t:-105,F:[30,22],ft:20,sh:[-1.2,-.5],c:1.4,z:[7,7]},{a:8.5,hz:[17.5,17.5],pole:[[.22,-.73,.65],[.22,-.73,.65]]},[pad([8,33],-105,0,39),['post',2,24],['post',-26,16],['roll',33,27],['rod',33,0,33,27],['bar']],{p2:BAR2}),
+benchDecl:lieB({h:[8,33],t:-105,F:[30,22],ft:20,sh:[-1.2,-.5],c:1.4,z:[7,7]},{a:10.5,hz:[17.5,17.5],pole:[[.22,-.73,.65],[.22,-.73,.65]]},[pad([8,33],-105,0,39),['post',2,24],['post',-26,16],['roll',33,27],['rod',33,0,33,27],['bar']],{p2:BAR2}),
 fly:front([{h:[0,38],E:[14,76],H:[5,74],K:[9,24],F:[10,3]},{E:[23,60],H:[36,64]}],[['padb',0,34,0,82],['db']],{note:'Lying on a flat bench, seen from above',floor:0}),
 flyIncl:front([{h:[0,26],tl:25,E:[13,64],H:[5,68],K:[12,18],F:[13,3]},{E:[22,46],H:[34,52]}],[['padb',0,22,0,68],['db']],{note:'Lying on an incline bench, seen from the front'}),
 crossover:front([{...FS,E:[23,78],H:[36,84]},{E:[15,64],H:[3,54]}],[['cable',56,96],['handle']]),
 flyLow:front([{...FS,E:[19,64],H:[29,54]},{E:[14,68],H:[3,74]}],[['cable',54,8],['handle']]),
 pecdeck:front([{...FC,E:[23,49],H:[34,56]},{E:[11,42],H:[4,46]}],[...CHAIR,...BACKR,['handle']]),
-pressMach:paced(k=>({h:[0,24],t:-6,F:[20,3],sh:[-1.2,-.5],c:1.2,z:[9,9],H:[at(k,7,23.6),at(k,42,44)],Hz:at(k,18,15),pole:[-.5,-.35,.8]}),[...seat(-7,12,17),pad([0,24],-6,2,38),['lever',22,86],['handle']],{p2:[...CHAIR,...BACKR,['handle']]}),
-pushup:push(28.7,16.5,16,16,[-.75,.35,.55]),
+pressMach:paced(k=>({h:[0,24],t:-6,F:[20,3],sh:[-1.2,-.5],c:1.2,z:[9,9],H:[at(k,7,23.6),at(k,42,44)],Hz:at(k,18,15),pole:[-.5,-.35,.8]}),[...seat(-7,12,17),pad([0,24],-6,2,38),['lever',10,87,32],['handle']],{p2:[...CHAIR,...BACKR,['grips']]}),
+pushup:push(28.7,12.2,16,12,[-.75,.35,.55]),
 pushupDiamond:push(28.7,16,12,3.4,[-.8,.4,.45],{note:'Hands close together under the chest, thumbs and fingers touching'}),
-dipsChest:paced(k=>({s:[at(k,1.2,10),at(k,78.8,65)],t:at(k,20,35),L:[at(k,5,-5),-75],ft:-75,sh:[0,at(k,0,-1)],z:[5,5],H:[0,50.5],Hz:14,pole:[-.8,.1,.6]}),[['bar0',0,48],['post',0,48]],{note:'Lean forward to bias the chest',p2:RAILS}),
-dipsTri:paced(k=>({s:[at(k,0,4.5),at(k,79,65.5)],t:at(k,2,9),L:[8,-80],ft:-75,sh:[0,at(k,0,-1)],z:[5,5],H:[0,50.5],Hz:12,pole:[-1,.1,.15]}),[['bar0',0,48],['post',0,48]],{note:'Stay upright to bias the triceps',p2:RAILS}),
+dipsChest:paced(k=>({s:[at(k,1.2,10),at(k,78.8,65)],t:at(k,20,35),L:[at(k,5,-5),-75],ft:-75,sh:[0,at(k,0,-1)],z:[5,5],H:[0,50.5],Hz:14,pole:[-.8,.1,.6]}),[['rail',-15,15,48]],{note:'Lean forward to bias the chest',p2:RAILS}),
+dipsTri:paced(k=>({s:[at(k,0,7.5),at(k,79,65.6)],t:at(k,2,15),L:[8,-80],ft:-75,sh:[0,at(k,0,-1)],z:[5,5],H:[0,50.5],Hz:12,pole:[-1,.1,.15]}),[['rail',-15,15,48]],{note:'Stay upright to bias the triceps',p2:RAILS}),
 /* back */
 deadlift:clip([pull(12,8,-8,{hd:-20,z:[9,7,12,12]}),pull(17,5,-9,{hd:-18,z:[8.5,7,12,12]}),pull(24,-1,-11,{hd:-15,z:[8,7,12,12]}),pull(33,-1,-6,{hd:-10,z:[8,7,12,12]}),pull(39.5,0,1,{hd:-4,z:[8,7,12,12]}),pull(44.5,0,6,{hd:0,z:[8,7,12,12]})],[['bar',11]],{seq:1,tiles:[0,2,5],p2:[['fbar',38,'plates','front']]}),
 rackpull:clip([pull(44.5,0,6,{hd:0}),pull(39.5,0,1,{hd:-4}),pull(34,-1,-5,{hd:-9}),pull(28,-1,-9,{hd:-13}),pull(22.6,0,-10,{hd:-15})],[['rod',19,0,19,62],['rod',19,21,2,21],['bar']],{seq:1,tiles:[0,4],p2:[['fbar',38,'plates','front']]}),
@@ -138,34 +139,34 @@ pulldown:vpull(back([{...FC,sr:3.5,sw:.6,E:[16,67.3],H:[21,79.7]},{sr:-1.5,sw:-.
 pulldownSide:vpull(clip([{h:[2,24],t:-20,c:-.6,sh:[.8,3.5],F:[20,3],H:[3,79.7]},{c:.4,sh:[-1.6,-1.5],H:[3.4,72.5]},{c:1.8,H:[6,49]}],[...seat(-8,9,17),['roll',17,34],['cable',6,106],['bar',3]],{seq:1,tiles:[0,2],at:[0,.25,1]})),
 pulldownClose:vpull(clip([{h:[2,24],t:-14,c:-.6,sh:[.8,3.5],F:[20,3],H:[5,81]},{c:.4,sh:[-1.6,-1.5],H:[5.2,73.6]},{c:1.6,H:[8,49]}],[...seat(-8,9,17),['roll',17,34],['cable',9,106],['handle']],{seq:1,tiles:[0,2],at:[0,.25,1]})),
 pulldownCloseBack:vpull(back([{...FC,sr:3.5,sw:.6,E:[10,67],H:[2.5,81]},{sr:-1.5,sw:-.8,E:[10,61.5],H:[2.5,73.6]},{E:[12.5,37],H:[2.5,49]}],[...CHAIR,['cable0',0,104]],{seq:1,tiles:[0,2],at:[0,.25,1],armsFar:1})),
-rowBb:rowB({gp:2.5,h:[-15,42.7],t:66,F:[0,3],hd:-18,z:[7,8]},{a:11,hz:[13,14],pole:[[-.8,.3,.7],[-.3,1,.75]]},[['bar']],{p2:[['fbar',38,'plates','front']]}),
-rowPend:rowB({gp:2.5,h:[-17,40.6],t:86,F:[0,3],hd:-18,z:[7,8]},{a:6,x:-3,hz:[15,16],pole:[[-.8,.3,.7],[-.2,1,.9]]},[['bar',11]],{note:'The bar returns to the floor every rep',p2:[['fbar',38,'plates','front']]}),
-rowDb:rowB({h:[-8,46.4],t:80,F:[-13,3],L2:[4,-90],ft2:178,H2:[20,23.6],Hz2:9,pole2:[-1,0,.3],hd:-10,z:[7,8]},{a:15,d:4,hz:[11,12],pole:[[-1,.2,.3],[-.6,1,.25]]},[['pad',-34,18,32,18],['post',-24,17],['post',26,17],['db']],{p2:[['padb',-7,22,-7,78],['db','one',0]]}),
-rowT:rowB({h:[-14,42.5],t:56,F:[0,3],hd:-16,z:[10,11]},{a:10,d:10.5,hz:[4,4],pole:[[-1,.2,.5],[-.6,1,.9]]},[['tbar',-46,2]],{p2:[['tbarB']]}),
-rowCable:rowB(k=>({h:[0,18],t:0,F:[36,14],ft:60,hd:0,z:[7,7]}),{a:14,d:9,from:[1,-.35],hz:[4,4],pole:[[-.2,-1,.3],[-.6,-.8,.35]]},[...seat(-9,12,11),['rod',42,3,42,24],['cable',66,28],['handle']],{p2:[['handle']]}),
-rowChest:rowB({h:[-10,42],t:50,F:[-16,3],z:[8,9]},{a:12,d:5,hz:[11,14],pole:[[-.8,.2,.6],[-.5,1,.6]]},[pad([-10,42],50,-2,28,8),['post',9,43],['db']],{p2:[['db',0,0]]}),
-rowMach:rowB({h:[0,24],t:4,F:[18,3],z:[9,9]},{a:8,d:7,from:[1,-.12],hz:[13,14],pole:[[-.2,-1,.6],[-.6,-.7,.6]]},[...seat(-8,8,17),pad([0,24],4,12,27,8),['lever',38,6],['handle']],{split:1,p2:[...CHAIR,['handle']]}),
+rowBb:rowB({gp:2.5,h:[-14.5,44.6],t:66,F:[0,3],hd:-18,z:[7,8]},{a:11,hz:[13,14],pole:[[-.8,.3,.7],[-.3,1,.75]]},[['bar']],{p2:[['fbar',38,'plates','front']]}),
+rowPend:rowB({gp:2.5,h:[-16.5,41.4],t:86,F:[0,3],hd:-18,z:[7,8]},{a:6,x:-3,hz:[14,14],pole:[[-.8,.3,.7],[-.5,1,.65]]},[['bar',11]],{note:'The bar returns to the floor every rep',p2:[['fbar',38,'plates','front']]}),
+rowDb:rowB({h:[-8,46.4],t:80,F:[-13,3],L2:[4,-90],ft2:178,H2:[20,23.6],Hz2:9,pole2:[-1,0,.3],hd:-10,z:[7,8]},{a:15,d:4,hz:[11,12],pole:[[-1,.2,.3],[-.6,1,.25]]},[['pad',-34,18,32,18],['post',-24,17],['post',26,17],['db']],{p2:[['padb',-7,22,-7,78],['dbB','one',0]]}),
+rowT:rowB({h:[-14,42.5],t:56,F:[0,3],hd:-16,z:[10,11]},{a:12,d:9.5,hz:[4,4],pole:[[-1,.2,.5],[-.6,1,.9]]},[['tbar',-46,2]],{p2:[['tbarB']]}),
+rowCable:rowB(k=>({h:[0,18],t:0,F:[43.6,13],ft:60,hd:0,z:[7,7]}),{a:14,d:9,from:[1,-.35],hz:[4,4],pole:[[-.2,-1,.3],[-.6,-.8,.35]]},[...seat(-9,12,11),['rod',49.5,3,49.5,24],['cable',70,28],['handle']],{p2:[]}),
+rowChest:rowB({h:[-10,42],t:50,F:[-16,3],z:[8,9]},{a:12,d:5,hz:[11,14],pole:[[-.8,.2,.6],[-.5,1,.6]]},[pad([-10,42],50,-2,28,8),['post',9,43],['db']],{p2:[['dbB',0,0]]}),
+rowMach:rowB({h:[0,24],t:4,F:[18,3],z:[9,9]},{a:8,d:7,from:[1,-.12],hz:[13,14],pole:[[-.2,-1,.6],[-.6,-.7,.6]]},[...seat(-8,8,17),pad([0,24],4,12,27,8),['lever',15,86,42],['handle']],{split:1,p2:[...CHAIR,['handleB']]}),
 pulldownStraight:clip([{h:[-5,48],t:20,F:[0,3],sh:[.5,2],U:[128,134],z:[8,9,11,9]},{sh:[-.5,-1.5],c:1,U:[4,10]}],[['cable',46,102],['handle']],{p2:[['fbar',13,0,'front']]}),
 backext:clip([{h:[0,44],t:130,L:[-45,-45],ft:-45,Hs:[7,-8]},{t:45}],[['pad',-7,27,9,36],['post',1,31],['roll',-39,18],['rod',-39,0,-39,18]]),
-rowInv:paced(k=>{const f=a=>({...line(70,5,a,-1),ft:80,sh:[lerp(1.8,-1.8,Math.min(1,k/.45)),0]}),B=[15,50],r=lerp(28.2,10.5,k);let a=5,b=45;for(let i=0;i<40;i++){const m=(a+b)/2,q=side({...f(m),U:[0,0]});dist(q.sj,B)>r?a=m:b=m}return{...f(a),z:[5.5,5.5],y0:52,H:B,Hz:14,pole:[.6,-.8,.75]}},[['bar0',15,50],['post',15,50]],{p2:[['fbar',38,0,'front']]}),
+rowInv:paced(k=>{const f=a=>({...line(70,5,a,-1),ft:80,sh:[lerp(1.8,-1.8,Math.min(1,k/.45)),0]}),B=[18.5,49],r=lerp(28.2,11.2,k);let a=5,b=45;for(let i=0;i<40;i++){const m=(a+b)/2,q=side({...f(m),U:[0,0]});dist(q.sj,B)>r?a=m:b=m}return{...f(a),z:[5.5,5.5],y0:52,H:B,Hz:14,pole:[.6,-.8,.75]}},[['bar0',18.5,49],['post',18.5,49]],{p2:[['fbar',38,0,'front']]}),
 /* shoulders */
-ohp:paced(k=>({...STAND,z:[7,8],gp:2.5,sh:[0,at(k,0,0,2.4)],t:at(k,-3,-6,-4,0),hd:at(k,-6,-14,-6,3),H:[at(k,6.5,6.8,4.5,1),at(k,77.5,103.8)],Hz:13.5,pole:[.35,-1,.35]}),[['bar']],{p2:[['fbar',38,'plates']]}),
-pushpress:(()=>{const top={...STAND,z:[7,8],gp:2.5,t:-2,hd:-6,ft:0,sh:[0,0],H:[6.5,77.5],Hz:13.5,pole:[.35,-1,.35]},low={...top,h:[-5.5,40.8],t:1},A=side(top).sj,B=side(low).sj,dip={...low,H:[6.5+B[0]-A[0],77.5+B[1]-A[1]]},pr=paced(k=>({...top,sh:[0,at(k,0,0,2.4)],t:at(k,-2,-3,-2,0),hd:at(k,-6,-14,-6,3),H:[at(k,6.5,6.8,4.5,1),at(k,77.5,103.8)]}),[]).f;
+ohp:paced(k=>({...STAND,z:[7,8],gp:2.5,sh:[0,at(k,0,0,2.4)],t:at(k,-3,-6,-4,0),hd:at(k,-6,-14,-6,3),H:[at(k,6.5,6.8,4.5,1),at(k,77.5,106.5)],Hz:13.5,pole:[.75,-1,.35]}),[['bar']],{p2:[['fbar',38,'plates']]}),
+pushpress:(()=>{const top={...STAND,z:[7,8],gp:2.5,t:-2,hd:-6,ft:0,sh:[0,0],H:[6.5,77.5],Hz:13.5,pole:[.75,-1,.35]},low={...top,h:[-2.2,40.8],t:2},A=side(top).sj,B=side(low).sj,dip={...low,H:[6.5+B[0]-A[0],77.5+B[1]-A[1]]},pr=paced(k=>({...top,sh:[0,at(k,0,0,2.4)],t:at(k,-2,-3,-2,0),hd:at(k,-6,-14,-6,3),H:[at(k,6.5,6.8,4.5,1),at(k,77.5,106.5)]}),[]).f;
   const heel=(p,n)=>({...p,h:[p.h[0]+1.2*n,p.h[1]+5*n],F:[1.2*n,3+5*n],ft:-24*n,H:[p.H[0]+1.2*n,p.H[1]+5*n]}),mid=mix(dip,{...top,H:[6.5,77.5]},.6);   // legs first: the bar leaves the shoulders only as they straighten
   return clip([...evenly([top,dip],2),...evenly([dip,mid,heel(pr[2],.8),heel(pr[5],.5),pr[8]],7),...evenly([pr[8],pr[5],pr[2],top],7).slice(1)],[['bar']],{seq:1,tiles:[0,2,10],note:'Dip at the knees, then drive the bar up',p2:[['fbar',38,'plates']]})})(),
-dbPress:paced(k=>({h:[0,24],t:-6,F:[20,3],z:[9,9],sh:[0,at(k,0,0,2)],H:[at(k,2.5,-1),at(k,56,80)],Hz:at(k,20,12),pole:[.45,-1,.5]}),[...seat(-7,12,17),pad([0,24],-6,2,38),['dbe']],{p2:[...CHAIR,...BACKR,['db']]}),
-arnold:paced(k=>({h:[0,24],t:-6,F:[20,3],z:[9,9],sh:[0,at(k,0,0,2)],H:[at(k,9,4.5,1.5,-1),at(k,53,57,65,80)],Hz:at(k,7,18,19,12),pole:at(k,[1,-.9,-.1],[.6,-1,.5],[.45,-1,.5],[.45,-1,.5])}),[...seat(-7,12,17),pad([0,24],-6,2,38),['dbe']],{even:1,note:'Start with palms facing you, turn them out as you press',p2:[...CHAIR,...BACKR,['db']]}),
-machPress:paced(k=>({h:[0,24],t:-6,F:[20,3],z:[9,9],sh:[0,at(k,0,0,1.5)],H:[at(k,6,1),at(k,55,79)],Hz:at(k,17,14),pole:[.4,-1,.4]}),[...seat(-7,12,17),pad([0,24],-6,2,38),['lever',40,56],['handle']],{p2:[...CHAIR,...BACKR,['handle']]}),
-latRaise:paced(k=>armTo({...STAND,t:4,z:[7,8],sh:[0,at(k,0,1)]},at(k,8,88),at(k,35,20),10),[['db']],{elbow:0,even:1,p2:[['dbe']]}),
+dbPress:paced(k=>({h:[0,24],t:-6,F:[20,3],z:[9,9],sh:[0,at(k,0,0,2)],H:[at(k,2.5,-1),at(k,56,81.4)],Hz:at(k,20,12),pole:[.45,-1,.5]}),[...seat(-7,12,17),pad([0,24],-6,2,38),['dbe']],{p2:[...CHAIR,...BACKR,['db']]}),
+arnold:paced(k=>({h:[0,24],t:-6,F:[20,3],z:[9,9],sh:[0,at(k,0,0,2)],H:[at(k,9,7,3.5,1,-1),at(k,53,57.5,63.5,72,81.4)],Hz:at(k,8.5,12,17.5,16,12),pole:at(k,[1,-.9,-.05],[.8,-.95,.2],[.5,-1,.5],[.45,-1,.5],[.45,-1,.5])}),[...seat(-7,12,17),pad([0,24],-6,2,38),['dbe']],{even:1,note:'Start with palms facing you, turn them out as you press',p2:[...CHAIR,...BACKR,['db']]}),
+machPress:paced(k=>({h:[0,24],t:-6,F:[20,3],z:[9,9],sh:[0,at(k,0,0,1.5)],H:[at(k,6,1),at(k,55,80.2)],Hz:at(k,17,14),pole:[.4,-1,.4]}),[...seat(-7,12,17),pad([0,24],-6,2,38),['lever',39,75],['handle']],{p2:[...CHAIR,...BACKR,['grips']]}),
+latRaise:paced(k=>armTo({...STAND,t:4,z:[7,8],sh:[0,at(k,0,1)]},at(k,8,88),at(k,35,20),10),[['db']],{elbow:0,even:12,p2:[['dbe']]}),
 latRaiseCable:paced(k=>{const p={...STAND,t:2,z:[7,8],sh:[0,at(k,0,.6)]},q=side({...p,U:[0,0]}),a=[.35,-.932,-.09],b=[.44,-.04,.9],w=Math.acos(dot(a,b)),d=V(a,(v,i)=>(Math.sin((1-k)*w)*v+Math.sin(k*w)*b[i])/Math.sin(w));   // the arm sweeps from across the body out to the side at one steady bend
-  return{...p,H:[q.sj[0]+28.8*d[0],q.sj[1]+28.8*d[1]],Hz:9+28.8*d[2],pole:at(k,[-1,-.2,.5],[-1,.3,.3]),H2:[1,54],Hz2:12.5,pole2:[-1,0,.6]}},[['cable1',2,7],['handle1']],{elbow:0,even:1,note:'One arm at a time, the cable runs across your body',p2:[['cable1',-42,7,1],['handle1']]}),
-frontRaise:paced(k=>armTo({...STAND,z:[7,8]},at(k,12,90),at(k,80,84),8),[['dbe']],{elbow:0,even:1,p2:[['db']]}),
-rearFly:paced(k=>armTo({h:[-16.5,42],t:76,F:[0,3],hd:-10,z:[7,8],sh:[at(k,1,-1),0]},at(k,8,86),at(k,10,2),0,16),[['db']],{elbow:0,even:1,p2:[['db',0,0]]}),
-rearDeck:paced(k=>armTo({h:[0,24],t:4,F:[18,3],z:[9,9],sh:[at(k,1,-1.4),0]},88,at(k,84,-4),12),[...seat(-8,8,17),pad([0,24],4,8,27,8),['handle']],{elbow:0,even:1,note:'Facing the pad',split:1,p2:[...CHAIR,['handle']]}),
-facepull:paced(k=>({h:[-1,48.7],t:at(k,2,-3),F:[2,3],F2:[-7,3],z:[7,8],sh:[at(k,1.4,-1.6),0],H:[at(k,28,13,3.5),at(k,83,84,87)],Hz:at(k,4,8,17),pole:at(k,[-.3,-.3,.9],[-.3,.15,1])}),[['cable',62,98],['handle']],{even:1,p2:[['cable0',0,98],['handle']]}),
-upright:paced(k=>({...STAND,t:at(k,2,0),z:[7,8],sh:[0,at(k,0,1.5)],H:[at(k,5.5,7,8),at(k,48,63.5)],Hz:14,pole:at(k,[-.3,0,1],[.2,.6,.9])}),[['bar',6]],{p2:[['fbar',34]]}),
+  return{...p,H:[q.sj[0]+28.8*d[0],q.sj[1]+28.8*d[1]],Hz:9+28.8*d[2],pole:at(k,[-1,-.2,.5],[-1,.3,.3]),H2:[1,54],Hz2:12.5,pole2:[-1,0,.6]}},[['cable1',2,34],['handle1']],{elbow:0,even:14,note:'One arm at a time, the cable runs across your body',p2:[['cable1',-42,34,1],['handle1']]}),
+frontRaise:paced(k=>armTo({...STAND,z:[7,8]},at(k,12,90),at(k,80,84),8),[['dbe']],{elbow:0,even:10,p2:[['db']]}),
+rearFly:paced(k=>armTo({h:[-16.5,42],t:76,F:[0,3],hd:-10,z:[7,8],sh:[at(k,1,-1),0]},at(k,8,86),at(k,10,2),0,16),[['db']],{elbow:0,even:16,p2:[['dbB',0,0]]}),
+rearDeck:paced(k=>armTo({h:[0,24],t:4,F:[18,3],z:[9,9],sh:[at(k,1,-1.4),0]},88,at(k,84,-4),12),[...seat(-8,8,17),pad([0,24],4,8,27,8),['deck',16,74],['handle']],{elbow:0,even:16,note:'Facing the pad',split:1,p2:[...CHAIR,['deck',0,74],['handle']]}),
+facepull:paced(k=>({h:[-1,48.7],t:at(k,2,-3),F:[2,3],F2:[-7,3],z:[7,8],sh:[at(k,1.4,-1.6),0],H:[at(k,29,13,3.5),at(k,83,84,87)],Hz:at(k,4,8,17),pole:at(k,[-.3,-.3,.9],[-.3,.15,1])}),[['cable',62,98],['handle']],{even:1,p2:[['cable0',0,98],['handleB']],split:1}),
+upright:paced(k=>({...STAND,t:at(k,2,0),z:[7,8],sh:[0,at(k,0,1.5)],H:[at(k,5.5,7,8),at(k,47.85,63.5)],Hz:14,pole:at(k,[-.3,0,1],[.2,.6,.9])}),[['bar',6]],{p2:[['fbar',34]]}),
 shrugBb:paced(k=>({...STAND,t:3,z:[7,8],gp:2.5,sh:[0,at(k,-.6,4.6)],H:[6.4,at(k,46.9,52.1)],Hz:13,pole:[-1,0,.6]}),[['bar']],{elbow:0,p2:[['fbar',38,'plates','front']]}),
-shrugDb:paced(k=>({...STAND,t:3,z:[7,8],sh:[0,at(k,-.6,4.6)],H:[2,at(k,46.9,52.1)],Hz:14,pole:[-1,0,.6]}),[['db']],{elbow:0,p2:[['dbe']]}),
+shrugDb:paced(k=>({...STAND,t:3,z:[7,8],sh:[0,at(k,-.6,4.6)],H:[2,at(k,46.2,51.4)],Hz:14,pole:[-1,0,.6]}),[['db']],{elbow:0,p2:[['dbe']]}),
 /* arms */
 curlBb:curl([['bar']],{U:[8,16]}),curlEz:curl([['bar',6]],{U:[8,16]}),curlDb:curl([['db']]),
 curlHammer:curl([['dbn']],{},{note:'Palms face each other'}),
@@ -181,7 +182,7 @@ pushdownBar:clip([{h:[-3,48],t:10,F:[0,3],U:[4,120]},{U:[2,6]}],[['cable',24,108
 skull:clip([{h:[8,25],t:-90,F:[28,3],U:[180,180]},{U:[190,290]}],[['pad',-37,18,11,18],['post',-28,17],['post',4,17],['bar',6]]),
 ohExtDb:clip([{h:[0,24],t:0,F:[20,3],U:[176,178]},{U:[168,318]}],[...seat(-9,10,17),['dbn']]),
 ohExtCable:clip([{h:[0,46],t:24,F:[14,3],F2:[-14,5],ft2:-30,U:[158,310]},{U:[150,148]}],[['cable',-50,58],['rope']]),
-benchDips:paced(k=>({s:[at(k,-1.5,1.5),at(k,54,45.5)],t:at(k,4,9),F:[31,3],ft:0,sh:[-.5,-1],z:[6,6],H:[-5,25],Hz:12,pole:[-1,.1,.1]}),[['pad',-24,20,-4,20],['post',-14,19]],{p2:[['pad',-24,20,24,20],['post',-18,19],['post',18,19]]}),
+benchDips:paced(k=>({s:[at(k,.6,3.8),at(k,52.7,44.5)],t:at(k,2,10),F:[34,3],ft:0,sh:[-.5,-1],z:[6,6],H:[-9.5,25],Hz:12,pole:[-1,.1,.1]}),[['pad',-32,20,-13,20],['post',-22,19]],{p2:[['padN',-24,20,24,20],['post',-18,19],['post',18,19]]}),
 kickback:clip([{h:[-8,44],t:70,F:[-4,3],U:[-82,0],H2:[20,28]},{U:[-84,-84]}],[['pad',12,24,38,24],['post',25,23],['db',1]]),
 wrist:clip([{h:[0,24],t:42,F:[21,3],U:[-22,88],w:30},{w:150}],[...seat(-12,8,17),['bar',6]],{note:'Palms up, only the wrists move'}),
 wristRev:clip([{h:[0,24],t:42,F:[21,3],U:[-22,88],w:40},{w:135}],[...seat(-12,8,17),['bar',6]],{note:'Palms down, only the wrists move'}),
@@ -338,25 +339,25 @@ Pendlay Row|rowPend|upperback lats|reardelts biceps lowback
 Dumbbell Row|rowDb|lats upperback|reardelts biceps
 T-Bar Row|rowT|upperback lats|reardelts biceps lowback
 Seated Cable Row|rowCable|upperback lats|reardelts biceps
-Chest-Supported Row|rowChest|upperback lats|reardelts biceps
+Chest-Supported Row|rowChest|upperback|lats reardelts biceps
 Machine Row|rowMach|upperback lats|reardelts biceps
 Straight-Arm Pulldown|pulldownStraight|lats|triceps
 Back Extension|backext|lowback|glutes hamstrings
 Inverted Row|rowInv|upperback lats|reardelts biceps
-Overhead Press|ohp|frontdelts|sidedelts triceps traps
+Overhead Press|ohp|frontdelts|sidedelts triceps
 Dumbbell Shoulder Press|dbPress|frontdelts|sidedelts triceps
 Arnold Press|arnold|frontdelts|sidedelts triceps
 Machine Shoulder Press|machPress|frontdelts|sidedelts triceps
 Push Press|pushpress|frontdelts|sidedelts triceps quads glutes
 Lateral Raise|latRaise|sidedelts|frontdelts traps
 Cable Lateral Raise|latRaiseCable|sidedelts|frontdelts traps
-Front Raise|frontRaise|frontdelts|sidedelts chest
+Front Raise|frontRaise|frontdelts|sidedelts chest traps
 Rear Delt Fly|rearFly|reardelts|upperback
 Reverse Pec Deck|rearDeck|reardelts|upperback
 Face Pull|facepull|reardelts|upperback traps
 Upright Row|upright|sidedelts traps|frontdelts biceps
-Barbell Shrug|shrugBb|traps|forearms
-Dumbbell Shrug|shrugDb|traps|forearms
+Barbell Shrug|shrugBb|traps|upperback forearms
+Dumbbell Shrug|shrugDb|traps|upperback forearms
 Barbell Curl|curlBb|biceps|forearms
 EZ-Bar Curl|curlEz|biceps|forearms
 Dumbbell Curl|curlDb|biceps|forearms
@@ -377,7 +378,7 @@ Overhead Cable Extension|ohExtCable|triceps|
 Triceps Dips|dipsTri|triceps|chest frontdelts
 Bench Dips|benchDips|triceps|chest frontdelts
 Triceps Kickback|kickback|triceps|
-Diamond Push-Up|pushupDiamond|triceps chest|frontdelts abs
+Diamond Push-Up|pushupDiamond|triceps|chest frontdelts abs
 Wrist Curl|wrist|forearms|
 Reverse Wrist Curl|wristRev|forearms|
 Reverse Curl|curlRev|forearms biceps|
@@ -477,7 +478,8 @@ function side(p){
   const bn=p.b||0,tt=p.t+bn,u=up(tt),f=fw(tt),sp=bn?arc(p.t,bn):0,sv=sp?sp[SPN]:0,h=p.h&&!p.s?p.h:sp?[p.s[0]-sv[0],p.s[1]-sv[1]]:add(p.s,u,-TO),s=p.s||(sp?[h[0]+sv[0],h[1]+sv[1]]:add(h,u,TO)),sh=p.sh||[0,0],s0=add(add(s,f,sh[0]),u,sh[1]);
   const W=JOINT[BODY][0]+(p.sw||0),tw=(p.tw||0)*R,sj=tw?add(s0,f,W*Math.sin(tw)):s0,sj2=tw?add(s0,f,-W*Math.sin(tw)):s0,o={h,s,sj,sj2,u,f,sp,tw:p.tw||0,r:p.r,gx:p.gx,c:p.c||0,m:0};
   const arm=(H,Hs,U,Hz,pole,sj=o.sj)=>{
-    if(Hz!==undefined){const q=arm3([...sj,W*Math.cos(tw)],[...H,Hz],pole);o.m=Math.max(o.m,q.m);return q}
+    if(Hz!==undefined){const S=[...sj,W*Math.cos(tw)];let G=[...H,Hz];if(p.bend!==undefined&&H===p.H){const v=V(G,(x,i)=>x-S[i]),m=Math.sqrt(UA*UA+FA*FA+2*UA*FA*Math.cos(p.bend*R))/len(v);G=V(v,(x,i)=>S[i]+x*m)}
+      const q=arm3(S,G,pole);o.m=Math.max(o.m,q.m);return q}
     if(U){const e=add(sj,dir(U[0]),UA);return{e,w:add(e,dir(U[1]),FA)}}
     const q=ik(sj,Hs?[s[0]+f[0]*Hs[0]+u[0]*Hs[1],s[1]+f[1]*Hs[0]+u[1]*Hs[1]]:H,UA,FA,p.eb||-1);o.m=Math.max(o.m,q.m);return{e:q.j,w:q.e}};
   const leg=(F,L)=>{if(L){const k=add(h,dir(L[0]),TH);return{k,a:add(k,dir(L[1]),SH)}}const q=ik(h,F,TH*(p.lk||1),SH*(p.lk||1),1);o.m=Math.max(o.m,q.m);return{k:q.j,a:q.e}};
@@ -502,7 +504,7 @@ function mate(p,view,lr){
   if(view==='chest'||view==='spine'){   // square on to the chest or the back, however the body leans
     const y0=p.y0||40,on=a=>(a[0]-q.h[0])*q.u[0]+(a[1]-q.h[1])*q.u[1]+y0,Y=a=>[0,on(a)],mk=(sg,A,P,sj,z)=>{const w=wide(A);return{S:[W*sg,on(sj)-1],E:[w[0]*sg,on(A.e)],H:[w[1]*sg,on(A.w)],g:[w[2]*sg,on(A.g)],I:[JOINT[BODY][1]*sg,y0],K:[z[0]*sg,on(P.k)],F:[z[1]*sg,on(P.a)]}};
     const k=(q.P.k[0]-q.h[0])*q.f[0]+(q.P.k[1]-q.h[1])*q.f[1];Object.assign(o,{h:[0,y0],s:Y(q.s),tl:TO,hd:Y(q.hd),nk:Y(q.nk),lean:0,over:view==='chest'&&k>8});return pair(mk)}
-  const mk=(sg,A,P,sj,z)=>({S:[W*sg,sj[1]-1],E:[wide(A)[0]*sg,A.e[1]],H:[wide(A)[1]*sg,A.f3?A.w[1]:A.g[1]],g:[wide(A)[2]*sg,A.g[1]],I:[JOINT[BODY][1]*sg,q.h[1]],K:[z[0]*sg,P.k[1]],F:[z[1]*sg,P.a[1]]});
+  const mk=(sg,A,P,sj,z)=>({S:[W*sg,sj[1]-1],E:[wide(A)[0]*sg,A.e[1]],H:[wide(A)[1]*sg,A.f3?A.w[1]:A.g[1]],g:[wide(A)[2]*sg,A.g[1]],I:[JOINT[BODY][1]*sg,q.h[1]],K:[z[0]*sg,P.k[1]],F:[z[1]*sg,P.a[1]],toe:(P===q.Q&&p.ft2!==undefined?p.ft2:p.ft)>-50?Math.min(0,P.t[1]-P.a[1]):0});   // toe: heels lifted, toes down
   const k=Math.min(1,Math.max(0,(q.A.w[1]-q.P.k[1])/((q.h[1]-q.P.k[1])||1)));o.rear=q.A.w[0]<lerp(q.P.k[0],q.h[0],k)-2;   // hands have passed behind the thighs
   return pair(mk);
 }
@@ -520,8 +522,6 @@ function smooth(c,at,q){
   if(c.steady){   // vertical pulls: the elbow bend sets the pace. Move the body (hanging) or the bar (pulldown) to match it
     const b=run(f.map(p=>{const a=side(p);return Math.acos(Math.min(1,dist(a.sj,p.H)/(UA+FA)))})),{sj}=side(o),d=(UA+FA)*Math.cos(b),dy=sj[1]+Math.sqrt(Math.max(0,d*d-(o.H[0]-sj[0])**2))-o.H[1];
     if(o.s)o.s=[o.s[0],o.s[1]-dy];else o.H=[o.H[0],o.H[1]+dy]}
-  if(c.even){   // raises and pulls with a long arm: hold the elbow bend the key poses ask for, where straight steps between them would let it wobble
-    const bs=(c.bends=c.bends||{})[BODY]=(c.bends||{})[BODY]||f.map(p=>side(p).A.bend),b=run(bs)*R,{sj}=side(o),S=[...sj,JOINT[BODY][0]+(o.sw||0)],v=[o.H[0]-S[0],o.H[1]-S[1],o.Hz-S[2]],m=Math.sqrt(UA*UA+FA*FA+2*UA*FA*Math.cos(b))/len(v);o.H=[S[0]+v[0]*m,S[1]+v[1]*m];o.Hz=S[2]+v[2]*m}
   return o;
 }
 function along(c,p,k){   // pose at k (0..1) of the way through key poses p, paced by c.at when the clip has it
@@ -591,7 +591,7 @@ const THRU=.55;
 function muscles(v,info,seg,only,thru){   // resting muscles are a quiet shade of the body, working ones are filled and outlined
   let rest='',work='';
   for(const m in MUS[v]){const[k,...rows]=MUS[v][m];if(!seg[k]||!only.includes(k))continue;
-    const d=part(k,rows,seg,k==='ua'?/delts/.test(m)?21:9.5:0),l=info&&info.lv?info.lv[m]||0:0,c=!info?0:info.lv?l>.05&&heat(Math.max(1,l)):info.main.includes(m)?COL.main:info.also.includes(m)?COL.also:0;
+    const d=part(k,rows,seg,k==='ua'&&seg.three?/delts/.test(m)?21:9.5:0),l=info&&info.lv?info.lv[m]||0:0,c=!info?0:info.lv?l>.05&&heat(Math.max(1,l)):info.main.includes(m)?COL.main:info.also.includes(m)?COL.also:0;
     const pu=info&&info.pump?info.pump[m]||0:0;if(c&&pu>.01){   // muscle map only: a tightening muscle swells and glows, colour still means effort
       const z=`style="transform-box:fill-box;transform-origin:center;transform:scale(${(1+.16*pu).toFixed(3)},${(1+.05*pu).toFixed(3)})"`;
       work+=`<path d="${d}" ${z} fill="${c}" stroke="${c}" stroke-width="${(5*pu).toFixed(2)}" opacity=".38"/><path d="${d}" ${z} fill="${c}" stroke="${COL.ink}" stroke-width=".7"/>`;continue}
@@ -619,13 +619,17 @@ function props(c,o,z){   // z: 0 behind the figure, 1 in front of the body and b
       else if(k==='rod')s+=st([a,b],[d,e],2.6);
       else if(k==='box')s+=`<rect x="${a}" y="${-d}" width="${b-a}" height="${d}" rx="1" fill="${COL.pad}" stroke="${COL.ink}" stroke-width="1.2"/>`;
       else if(k==='roll')s+=ball([a,b],3.4,COL.padL);
+      else if(k==='tbarB')s+=L([0,o.h[1]-16],[0,g[1]+9],2.6,COL.steelD);
+      else if(k==='handleB')s+=two(q=>ball(q,2.6,COL.steel)).join('');   // handles on the far side of the body
+      else if(k==='deck')s+=st([a,0],[a,b],3)+st([a,b],[0,b],3)+two(q=>st([0,b],[q[0],b],2.6)+st([q[0],b],q,2.6)).join('');   // machine arms from a pivot over the head
       else if(k==='bar0')s+=ball([a,b],2,COL.steel);
       else if(k==='cable')s+=sd?cab(g,[a,b]):cab(g,[a,b])+cab(g2,[-a,b]);
       else if(k==='cable1'&&!d)s+=cab(g,[a,b]);
       else if(k==='cable0')s+=L([(g[0]+g2[0])/2,(g[1]+g2[1])/2],[a,b],1,'#c3cadb')+ball([a,b],2.4,COL.steel);
       else if(k==='cableA')s+=L(g,[a,b],1,'#c3cadb')+ball([a,b],2.4,COL.steel);
       else if(k==='cableF')s+=cab(o.P.a,[a,b]);
-      else if(k==='lever')s+=st([a,0],[a,b],3)+st([a,b],g,2.6)+ball([a,b],2,COL.steel);
+      else if(k==='dbB')s+=(a==='one'?[g]:two(q=>q)).map(q=>dumb(q,b,1.2)).join('');   // dumbbells on the far side of the body
+      else if(k==='lever')s+=(d?st([d,0],[d,b],3)+st([d,b],[a,b],3):st([a,0],[a,b],3))+st([a,b],g,2.6)+ball([a,b],2,COL.steel);
       else if(k==='tbar'){const d1=[g[0]-a,g[1]-b],l=Math.hypot(...d1),q=add(g,[d1[0]/l,d1[1]/l],9);s+=st([a,b],q,2.6)+plate(q,7)}
       else if(k==='plate'){const f=o.P,d1=[f.t[0]-f.a[0],f.t[1]-f.a[1]],n=[d1[1]/8,-d1[0]/8],m=add(f.t,n,6),v=c.v==='side'&&c.f[0].ft===135?d1.map(x=>x/8):[-.707,.707];s+=st(m,add(m,v,-26))+padL(add(m,v,8),add(m,v,-15),3)}
       else if(k==='padH')s+=`<rect x="-14" y="${n1(-o.s[1]-9)}" width="28" height="${n1(o.s[1]-o.h[1]+8)}" rx="4" fill="${COL.pad}" stroke="${COL.ink}" stroke-width="1.2"/>`;
@@ -657,9 +661,11 @@ function props(c,o,z){   // z: 0 behind the figure, 1 in front of the body and b
       else if(k==='kb')s+=(()=>{const v=a?[0,-1]:[g[0]-o.s[0],g[1]-o.s[1]],l=Math.hypot(...v),q=add(g,[v[0]/l,v[1]/l],7);return O(add(g,[v[0]/l,v[1]/l],2),3.4,'none',` stroke="${COL.steel}" stroke-width="1.8"`)+ball(q,5,COL.steelD)})();
       else if(k==='fbar'&&b!=='fix'&&d!=='front'&&!(d==='back'&&c.v==='front'))s+=fbar(a,b,d==='back'?o.s[1]+1:g[1]);
       else if(k==='handle')s+=two(q=>ball(q,2.6,COL.steel)).join('');
+      else if(k==='grips')s+=two(q=>L([q[0]-6,q[1]],[q[0]+6,q[1]],3.4,COL.steel)).join('');
       else if(k==='handle1')s+=ball(g,2.6,COL.steel);
-      else if(k==='cable1')s+=cab(g,[a,b]);   // d: the cable crosses in front of the body
-      else if(k==='tbarB')s+=L([0,o.h[1]-14],[0,g[1]+9],2.6,COL.steelD);
+      else if(k==='cable1'&&d)s+=cab(g,[a,b]);   // d: the cable crosses in front of the body
+      else if(k==='rail')s+=[a+3,b-3].map(x=>st([x,0],[x,d],3)).join('')+L([a,d],[b,d],3.4,COL.steel);   // a dip bar running front to back
+      else if(k==='padN')s+=padL([a,b],[d,e]);   // a bench between you and the body
       else if(k==='rope')s+=L(g,add(g,[1,-6]),2.4,'#c9a46a')+ball(add(g,[1,-6]),1.8,'#c9a46a');
       else if(k==='rollF'||k==='rollB'){const q=o.P,d1=[(q.a[0]-q.k[0])/SH,(q.a[1]-q.k[1])/SH],n=[-d1[1],d1[0]],m=add(add(q.k,d1,19),n,k==='rollF'?6.5:-6.5);s+=st(q.k,m,2)+ball(m,3.4,COL.padL)}
       else if(k==='padS')s+=padL(add(o.s,[-6,3]),add(o.s,[6,3]),4)+st(add(o.s,[6,3]),[30,o.s[1]+3])+st([30,0],[30,96],3);
@@ -691,7 +697,7 @@ function figure(c,pose,info,view){
   if(v==='side'){
     const arm=(q,col,mu,sj=o.sj)=>{const g={ua:[sj,q.e],fa:[q.e,q.w]},f=[part('fa',B.fa,g),c.palm?placed(q.w,[1,0],[0,1],[[-2,2],[-2.6,-1],[-1,-2.7],[6.2,-2.7],[7,-1.6],[3,-.4],[2,1.8]]):fist(q.g,q.g===q.w||dist(q.g,q.w)<.1?q.e:q.w)];return limb([part('ua',B.ua,g),...f],col)+(mu?muscles(v,info,seg,['ua']):'')+over(fold(sj,q.e,q.w),f,col)+(mu?muscles(v,info,seg,['fa'])+(q.f3?muscles(v,info,seg,['ua'],1):''):'')};
     const leg=(q,col,mu)=>{const g={th:[o.h,q.k],sh:[q.k,q.a]},d=[q.t[0]-q.a[0],q.t[1]-q.a[1]].map(x=>x/8),k=d[0]*(q.k[1]-q.a[1])-d[1]*(q.k[0]-q.a[0])<0?-1:1;return limb([placed(q.a,d,[-d[1]*k,d[0]*k],FOOT),part('sh',B.sh,g),part('th',B.th,g)],col)+(mu?muscles(v,info,seg,['sh']):'')+over(fold(o.h,q.k,q.a),[part('th',B.th,g)],col)+(mu?muscles(v,info,seg,['th']):'')};
-    const seg={ua:[o.sj,o.A.e],fa:[o.A.e,o.A.w],th:[o.h,o.P.k],sh:[o.P.k,o.P.a],to:[o.h,o.s],sg:1,c:o.c,sp:o.sp},hu=[-o.hf[1],o.hf[0]],nk={sh:[o.hd,add(o.s,o.u,-3)],sg:-1,nk:1};
+    const seg={three:pose.Hz!==undefined,ua:[o.sj,o.A.e],fa:[o.A.e,o.A.w],th:[o.h,o.P.k],sh:[o.P.k,o.P.a],to:[o.h,o.s],sg:1,c:o.c,sp:o.sp},hu=[-o.hf[1],o.hf[0]],nk={sh:[o.hd,add(o.s,o.u,-3)],sg:-1,nk:1};
     s+=`<g transform="translate(2.4 -1)">${arm(o.B,COL.dk,0,o.sj2)+leg(o.Q,COL.dk)}</g>`;
     if(BODY==='f'){const b=add(add(o.hd,o.hf,-6),hu,4.6);s+=bun(b[1]<4.5&&c.floor!==0?add(o.hd,hu,9):b)}   // lying down, the bun sits above the head, not in the floor
     s+=limb([part('sh',[[0,2.4,-2.4],[.5,2.6,-2.8],[1,3.4,-3.8]],nk),part('to',B.to,seg),placed(o.hd,o.hf,hu,HEADS)],COL.lt)+(BODY==='f'?limb([placed(o.hd,o.hf,hu,HAIRS)],COL.dk):'');
@@ -707,8 +713,8 @@ function figure(c,pose,info,view){
     const fem=BODY==='f',head=(fem&&!bk?bun(add(o.hd,up2,8)):'')+limb([placed(o.hd,o.r,up2,HEADF)],fem&&bk?COL.dk:COL.lt)+(fem?bk?bun(add(o.hd,up2,4.6)):limb([placed(o.hd,o.r,up2,HAIRF)],COL.dk):'')+(bk?'':[-2.1,2.1].map(x=>O(add(add(o.hd,o.r,x),up2,.4),1,COL.ink)).join('')),neck=limb([part('sh',[[0,2.6,-2.6],[1,3.4,-3.4]],{sh:[o.hd,add(o.s,up2,-1)],nk:1})],COL.lt);
     for(const[q,sg]of[[o.B,-1],[o.A,1]]){const g={th:[q.I,q.K],sh:[q.K,q.F],sg:-sg};g.sg=sg;
       const ft=bk?[[-2,1.6],[-2.6,-1.4],[-1.8,-2.9],[1.8,-2.9],[2.8,-1.4],[2,1.6]]:[[-2,1.8],[-2.6,-1.6],[-2.2,-3],[2.6,-3],[4,-1.8],[2,1.8]];
-      legs+=limb([placed(q.F,[sg,0],[0,1],ft),part('sh',B.sh,g),part('th',B.th,g)],COL.lt)+muscles(v,info,g,['sh'])+over(fold(q.I,q.K,q.F),[part('th',B.th,g)],COL.lt)+muscles(v,info,g,['th'])}
-    const arms=half=>[[o.B,-1],[o.A,1]].map(([q,sg])=>{const info=sg<0&&pose.Hz2!==undefined&&!c.lr?rest:all,g={ua:[q.S,q.E],fa:[q.E,q.H],sg},f=[part('fa',B.fa,g),fist(q.H,q.E)];if(half)return half===1?limb(f,COL.lt)+muscles(v,info,g,['fa']):limb([part('ua',B.ua,g)],COL.lt)+muscles(v,info,g,['ua']);return limb([part('ua',B.ua,g),...f],COL.lt)+muscles(v,info,g,['ua'])+over(fold(q.S,q.E,q.H),f,COL.lt)+muscles(v,info,g,['fa'])}).join('');
+      legs+=limb([placed(q.F,[sg,0],[0,1],q.toe?ft.map(([x,y])=>[x,y<-2?y+q.toe:y]):ft),part('sh',B.sh,g),part('th',B.th,g)],COL.lt)+muscles(v,info,g,['sh'])+over(fold(q.I,q.K,q.F),[part('th',B.th,g)],COL.lt)+muscles(v,info,g,['th'])}
+    const arms=half=>[[o.B,-1],[o.A,1]].map(([q,sg])=>{const info=sg<0&&pose.Hz2!==undefined&&!c.lr?rest:all,g={three:pose.Hz!==undefined,ua:[q.S,q.E],fa:[q.E,q.H],sg},f=[part('fa',B.fa,g),fist(q.H,q.E)];if(half)return half===1?limb(f,COL.lt)+muscles(v,info,g,['fa']):limb([part('ua',B.ua,g)],COL.lt)+muscles(v,info,g,['ua']);return limb([part('ua',B.ua,g),...f],COL.lt)+muscles(v,info,g,['ua'])+over(fold(q.S,q.E,q.H),f,COL.lt)+muscles(v,info,g,['fa'])}).join('');
     const away=c.armsFar||bk&&(c.thru||c.far);if(split)s+=arms(1);else if(away)s+=(o.rear?'':props(c,o,2))+arms();   // seen from behind, pulling arms: forearms beyond the body, upper arms this side of it
     s+=(far?neck+head:'')+(o.over?'':legs)+(far?'':neck)+limb([part('tx',B.tx,{tx,sg:1,tw:o.tw,out:1})],COL.lt);
     const on=sg=>sg<0&&pose.Hz2!==undefined&&!c.lr?rest:info;   // one-arm lifts light only the working side
