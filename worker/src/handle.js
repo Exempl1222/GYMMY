@@ -5,7 +5,7 @@
 // Nobody without a valid key can read or write anything. Each name only ever sees its own rows.
 
 const ID = /^(settings|active|[thc]_[A-Za-z0-9_-]{1,64})$/;
-const MAX_BODY = 900_000, MAX_DOC = 60_000, MAX_OPS = 100, MAX_USERS = 20;
+const MAX_BODY = 900_000, MAX_DOC = 60_000, MAX_OPS = 100, MAX_USERS = 20, MAX_SUGGESTIONS = 200;
 
 const cors = (h = {}) => ({
   'Access-Control-Allow-Origin': '*', // safe: auth is a bearer key, never a cookie
@@ -74,6 +74,21 @@ async function register(request, env, now) {
   return json({ ok: true, name });
 }
 
+// Suggestions from the app's suggestion bar. Write only: they are reviewed in the database (see worker/README.md).
+async function suggest(request, env, user, now) {
+  const text = await request.text();
+  if (text.length > 5000) return json({ error: 'too_big' }, 413);
+  let b;
+  try { b = JSON.parse(text); } catch { return json({ error: 'bad_json' }, 400); }
+  const id = String((b && b.id) || ''), msg = String((b && b.text) || '').trim();
+  if (!/^[A-Za-z0-9_-]{1,64}$/.test(id) || !['exercise', 'general'].includes(b.kind) || !msg || msg.length > 500) return json({ error: 'bad_suggestion' }, 400);
+  const c = await env.DB.prepare('SELECT COUNT(*) AS n FROM suggestions WHERE user = ?').bind(user).first();
+  if (c && c.n >= MAX_SUGGESTIONS) return json({ error: 'full' }, 403);
+  // same id again means the app retried after losing the reply, so keep the first
+  await env.DB.prepare('INSERT OR IGNORE INTO suggestions (user, id, kind, text, created) VALUES (?, ?, ?, ?, ?)').bind(user, id, b.kind, msg, now).run();
+  return json({ ok: true });
+}
+
 export async function handle(request, env, now = Date.now()) {
   if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: cors() });
   const path = new URL(request.url).pathname.replace(/\/+$/, '') || '/';
@@ -84,6 +99,8 @@ export async function handle(request, env, now = Date.now()) {
   if (!user) return json({ error: 'bad_key' }, 401);
 
   if (path === '/me' && request.method === 'GET') return json({ name: user });
+
+  if (path === '/suggest' && request.method === 'POST') return suggest(request, env, user, now);
 
   if (path === '/sync' && request.method === 'GET') {
     const { results } = await env.DB.prepare('SELECT id, data FROM docs WHERE user = ?').bind(user).all();

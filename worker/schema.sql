@@ -14,3 +14,13 @@ CREATE TABLE IF NOT EXISTS users (
   key_hash TEXT    NOT NULL UNIQUE,
   created  INTEGER NOT NULL
 );
+
+-- Ideas sent from the app's suggestion bar, for the owners to review.
+CREATE TABLE IF NOT EXISTS suggestions (
+  user    TEXT    NOT NULL,
+  id      TEXT    NOT NULL,   -- made by the app, so a retry does not store it twice
+  kind    TEXT    NOT NULL,   -- exercise or general
+  text    TEXT    NOT NULL,
+  created INTEGER NOT NULL,   -- ms since 1970
+  PRIMARY KEY (user, id)
+);

@@ -265,6 +265,7 @@ Chest Dips|dipsChest|chest|triceps frontdelts
 Deadlift|deadlift|glutes hamstrings lowback|quads traps upperback lats forearms
 Rack Pull|rackpull|lowback glutes traps|hamstrings upperback forearms
 Pull-Up|pullup|lats|upperback biceps forearms
+Assisted Pull-Up|pullup|lats|upperback biceps forearms
 Chin-Up|chinup|lats|biceps upperback forearms
 Lat Pulldown|pulldown|lats|upperback biceps
 Close-Grip Lat Pulldown|pulldownClose|lats|upperback biceps

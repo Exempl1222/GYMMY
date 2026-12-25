@@ -99,6 +99,8 @@ Order for each family: researcher, animator, automatic tests, reviewer, then at 
 
 Total: 128. Wave sizes: 1 = 26, 2 = 35, 3 = 37, 4 = 30.
 
+Not in a wave yet: Assisted Pull-Up. It borrows the Pull-Up drawing, without the knee pad, and shows the "not reviewed" line.
+
 ## Owner checkpoints
 
 1. Now: layout and the three pilot exercises.
