@@ -18,9 +18,12 @@ Every item below is here because it went wrong once. Automatic checks come first
 | `node tools/check_motion.mjs` | `all good` | the movement at 60 frames a second: no jolts, no dead stop part way through a lift, joints never back up, feet and hands stay planted, both views travel together, lifts finish standing tall |
 | `node tools/check_visible.mjs` | 0 hidden, twice | every named muscle can be seen, every phase, both bodies |
 | `node tools/check_app.mjs [folder]` | `all good` | the real app: every guide opens, fits one phone screen, moves, pauses, repeats a step and returns, workout kept, works from the keyboard, fits a 320 px screen |
+| `python3 tools/check_sources.py` | `no failures` | cited studies exist, match their titles, are not retracted; lists lifts resting on search extracts |
+| `node tools/check_update.mjs` | `all good` | updating from the live version keeps history, templates, weights, custom exercises and an open workout; the guide opens offline. Before anything goes live |
+| `node tools/angles.mjs` | you compare | our squat and deadlift angles beside measured lifters |
 | `node tools/frames.mjs out.png "Name"...` | you look | every phase at 10%, 50% and 95%, both views. Run again with `f` before the names for the female figure |
 
-The last three need Playwright (Node finds it globally in the cloud setup). If words changed in `docs/research`, run `python3 tools/build_guide.py` first.
+`check_visible`, `check_app`, `check_update` and `frames` need Playwright (Node finds it globally in the cloud setup). If words changed in `docs/research`, run `python3 tools/build_guide.py` first.
 Never loosen a limit, skip a test or add to an accepted list just to get green. A new fault that can be measured becomes a new test.
 
 ## 2. Look at the pictures
@@ -72,6 +75,8 @@ Look at frames **between** the key poses, on **both** bodies. Limbs once vanishe
 - Mixed grip: arms straight, never curl the bar, because the biceps tendon on the palm-forward arm is the one that tears.
 
 ## 5. Evidence
+
+**Follow [literature.md](literature.md).** It has the steps, what counts as a source, where to look and what is already established. In short:
 
 - Open the sources and confirm each claim says what the note says. Several first drafts had a finding backwards, and the back squat told people with knees drifting in to widen their stance when its own source said narrow it. Check that notes in different sections of one lift agree with each other.
 - A form rule needs tier 1 (studies, NSCA, ACSM, ACE) or two independent tier 2 coaches. One influencer is never enough. A video counts only if its transcript was read.
