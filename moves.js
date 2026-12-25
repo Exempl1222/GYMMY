@@ -126,6 +126,9 @@ deadlift:clip([pull(12,8,-8,{hd:-20,z:[9,7,12,12]}),pull(17,5,-9,{hd:-18,z:[8.5,
 rackpull:clip([pull(44.5,0,6,{hd:0}),pull(39.5,0,1,{hd:-4}),pull(34,-1,-5,{hd:-9}),pull(28,-1,-9,{hd:-13}),pull(22.6,0,-10,{hd:-15})],[['rod',19,0,19,62],['rod',19,21,2,21],['bar']],{seq:1,tiles:[0,4],p2:[['fbar',38,'plates','front']]}),
 pullup:vpull(back([{h:[0,52.7],sr:3.5,sw:.6,E:[14.5,97.1],H:[20,110],K:[5,30],F:[4,9]},{h:[0,58.05],sr:-1.5,sw:-.6,K:[5,35],F:[4,14]},{h:[0,77.5],E:[21.3,95.6],K:[5,55],F:[4,34]}],[['fbar',30,'fix',0,110]],{seq:1,tiles:[0,2],at:[0,.2,1]})),
 pullupSide:vpull(clip([{s:[-.5,77.6],t:0,sh:[.5,3.5],c:-.4,L:[4,-30],ft:-55,H:[0,110]},{s:[-1,82.95],t:-2,sh:[-1,-1.5],c:.4},{s:[-8,104.5],t:-15,c:1.8}],hangP(110),{seq:1,tiles:[0,2],at:[0,.2,1]})),
+/* assisted: kneeling on a pad that a weight stack pushes up. The thighs are angled so the knees stay on one vertical line, as the pad's rail makes them */
+pullupAsst:vpull(back([{h:[0,52.7],sr:3.5,sw:.6,E:[14.5,97.1],H:[20,110],K:[5.5,30],F:[4.6,29]},{h:[0,58.05],sr:-1.5,sw:-.6,K:[5.5,35.3],F:[4.6,34.3]},{h:[0,77.5],E:[21.3,95.6],K:[5.5,54.8],F:[4.6,53.8]}],[['fbar',30,'fix',0,110],['kneeB']],{seq:1,tiles:[0,2],at:[0,.2,1]})),
+pullupAsstSide:vpull(clip([[[-.5,77.6],0,[.5,3.5],-.4],[[-1,82.95],-2,[-1,-1.5],.4],[[-6.5,104.5],-12,[-1,-1.5],1.8]].map(([s,t,sh,c])=>{const h=[s[0]-27*Math.sin(t*R),0];return{s,t,sh,c,L:[Math.asin((.5-h[0])/TH)/R,-86],ft:-80,H:[0,110]}}),[['bar0',0,110],['rod',0,110,24,110],['post',24,114],['rod',13,8,24,8],['kneeS',24]],{seq:1,tiles:[0,2],at:[0,.2,1]})),
 chinup:vpull(clip([{s:[-.5,77.6],t:0,sh:[.5,3.5],c:-.4,L:[4,-30],ft:-55,H:[0,110]},{s:[-1,82.95],t:-2,sh:[-1,-1.5],c:.4},{s:[-8.5,104.5],t:-15,c:1.8}],hangP(110),{seq:1,tiles:[0,2],at:[0,.2,1],note:'Palms facing you, hands about shoulder width'})),
 chinupFront:vpull(front([{h:[0,50.6],sr:3.5,E:[9.6,96],H:[10,110],K:[5,28],F:[4,8]},{h:[0,55.95],sr:-1.5,K:[5,33],F:[4,13]},{h:[0,77.5],E:[11.5,96],K:[5,55],F:[4,35]}],[['fbar',30,'fix',0,110]],{seq:1,tiles:[0,2],at:[0,.2,1]})),
 deadhang:front([{h:[0,55],sr:2.5,E:[10,99],H:[10,113],K:[7,33],F:[6,11]},{h:[0,54.8],sr:2,K:[5,32.5],F:[4,18]}],[['pad',-9,4,9,4],['fbar',30,'fix',0,113]]),
@@ -369,7 +372,7 @@ Chest Dips|dipsChest|chest|triceps frontdelts
 Deadlift|deadlift|glutes hamstrings lowback|quads traps upperback lats forearms
 Rack Pull|rackpull|lowback glutes traps|hamstrings upperback forearms
 Pull-Up|pullup|lats|upperback biceps forearms
-Assisted Pull-Up|pullup|lats|upperback biceps forearms
+Assisted Pull-Up|pullupAsst|lats|upperback biceps forearms
 Chin-Up|chinup|lats|biceps upperback forearms
 Lat Pulldown|pulldown|lats|upperback biceps
 Close-Grip Lat Pulldown|pulldownClose|lats|upperback biceps
@@ -668,6 +671,7 @@ function props(c,o,z){   // z: 0 behind the figure, 1 in front of the body and b
       else if(k==='tbarB')s+=L([0,o.h[1]-16],[0,g[1]+9],2.6,COL.steelD);
       else if(k==='handleB')s+=two(q=>ball(q,2.6,COL.steel)).join('');   // handles on the far side of the body
       else if(k==='deck')s+=st([a,0],[a,b],3)+st([a,b],[0,b],3)+two(q=>st([0,b],[q[0],b],2.6)+st([q[0],b],q,2.6)).join('');   // machine arms from a pivot over the head
+      else if(k==='kneeS'){const q=o.P.k;s+=st([a,q[1]-8],[q[0]-18,q[1]-8],2.6)+padL([q[0]-19,q[1]-5.6],[q[0]+4,q[1]-5.6],4)+ball([a,q[1]-8],2.6,COL.steel)}   // knee pad on a rail: rises and falls with the knees
       else if(k==='bar0')s+=ball([a,b],2,COL.steel);
       else if(k==='cable')s+=sd?cab(g,[a,b]):cab(g,[a,b])+cab(g2,[-a,b]);
       else if(k==='cable1'&&!d)s+=cab(g,[a,b]);
@@ -733,6 +737,7 @@ function props(c,o,z){   // z: 0 behind the figure, 1 in front of the body and b
       else if(k==='padT3'){const u=[(o.P.k[0]-o.h[0])/TH,(o.P.k[1]-o.h[1])/TH],n=[-u[1],u[0]],at=(l,h)=>add(add(o.P.k,u,-l),n,h);s+=padL(at(4,7.8),at(13,7.8),4)+st(at(8,8),[46,24])}   // seated calf raise: the pad lies on the lower thigh and tilts with it
       else if(k==='padS')s+=padL(add(o.s,[-6,3]),add(o.s,[6,3]),4)+st(add(o.s,[6,3]),[30,o.s[1]+3])+st([30,0],[30,96],3);
       else if(k==='padK')s+=sd?padL(add(o.P.k,[-6,7]),add(o.P.k,[5,7]),4)+st(add(o.P.k,[5,7]),[46,24]):[A,B].map((q,i)=>padL(add(q.K,[i?-6:6,5]),add(q.K,[i?-6:6,-5]),4)).join('');
+      else if(k==='kneeB'){const y=(A.K[1]+B.K[1])/2-6.6;s+=st([0,y],[0,y-6],4)+padL([-11,y],[11,y],5)+[A,B].map(q=>{const x=q.F[0],f=(w,c)=>L([x,y+6.4],[x,y-1],w+.8,c)+L([x,y],[x*1.08,y-7],w,c);return`<g data-foot="1">${f(7,COL.ink)+f(4.8,COL.body)+L([x*1.03,y+1.4],[x*1.07,y-5.6],2.6,COL.lt)}</g>`}).join('')}   // the same pad from behind: shins point at you, so you see the heels and soles hanging over its near edge
       else if(k==='jropeF'&&!o.rp.back)s+=o.rp.d;
       else if(k==='bropeF')s+=[[A,1],[B,-1]].map(([q,d])=>{const w=(q.g[1]-55)*.5,P=[[1.6,0],[2.4,0]].map(([m],i)=>[q.g[0]*m,i?-6:22-w]);return[4.6,3].map((t,i)=>`<path d="M${n1(q.g[0])} ${n1(-q.g[1])}C${n1(q.g[0]*1.1)} ${n1(-q.g[1]+16+w)} ${n1(P[0][0]-d*6)} ${n1(-P[0][1]-8)} ${n1(P[0][0])} ${n1(-P[0][1])}T${n1(P[1][0])} ${n1(-P[1][1])}" fill="none" stroke="${i?'#c9a46a':COL.ink}" stroke-width="${t}"/>`).join('')}).join('');   // the ropes run towards you and out
       else if(k==='wheel')s+=ball(g,8,COL.steelD)+O(g,3,COL.steel);

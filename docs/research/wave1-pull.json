@@ -390,6 +390,397 @@
    }
   },
   {
+   "name": "Assisted Pull-Up",
+   "setup": "Pick the help weight, step on the foot rests, hold the bar, kneel one leg at a time, then lower to straight arms.",
+   "phases": [
+    {
+     "name": "Hang",
+     "do": "Arms straight, both knees on the pad, belly and thighs tight.",
+     "feel": "Stretch down your sides, pad under both knees.",
+     "breath": "in",
+     "muscles": {
+      "lats": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "upperback": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned from mechanics. Not measured separately.",
+     "sources": [
+      "asphalt",
+      "unmc"
+     ]
+    },
+    {
+     "name": "Pull",
+     "do": "Set shoulders down, then drive your elbows toward the floor.",
+     "feel": "Back and arms pulling, not legs pushing.",
+     "breath": "out",
+     "muscles": {
+      "lats": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "biceps": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "upperback": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "chest": {
+       "level": 1,
+       "action": "shortening"
+      },
+      "reardelts": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "One EMG study of this machine (41 people, 20% of body weight taken off): lats and middle back busy, belly busiest in people who can do 10 or more pull-ups. Levels are estimates.",
+     "sources": [
+      "unmc",
+      "asphalt",
+      "acepull",
+      "hewit"
+     ]
+    },
+    {
+     "name": "Top",
+     "do": "Chin at hand height, chest up, brief pause.",
+     "feel": "Lats and arms squeezed tight.",
+     "breath": "hold",
+     "muscles": {
+      "lats": {
+       "level": 3,
+       "action": "holding"
+      },
+      "biceps": {
+       "level": 2,
+       "action": "holding"
+      },
+      "upperback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "reardelts": {
+       "level": 2,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned from the pull-up. Not measured separately.",
+     "sources": [
+      "asphalt",
+      "acepull"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Lower slowly until your arms are straight. Stay on the pad.",
+     "feel": "Slow stretch through your back.",
+     "breath": "in",
+     "muscles": {
+      "lats": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "biceps": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "upperback": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Pull-up EMG: arm and chest muscles work less lowering than lifting. Levels are estimates.",
+     "sources": [
+      "asphalt",
+      "unmc",
+      "dickie"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Too much or too little help",
+     "fix": "Pick help that makes 5 to 10 clean reps hard. More weight on the stack is easier.",
+     "why": "The stack number is taken off your body weight, so it works backwards from other machines.",
+     "sources": [
+      "asphalt",
+      "unmc"
+     ]
+    },
+    {
+     "wrong": "Dropping back down",
+     "fix": "Lower under control until your arms are straight.",
+     "why": "The lowering half and the full range are both part of the rep.",
+     "sources": [
+      "asphalt",
+      "unmc"
+     ]
+    },
+    {
+     "wrong": "Going limp because the pad holds you",
+     "fix": "Keep belly and thighs tight, body in one line.",
+     "why": "Back and arms pull better from a firm trunk.",
+     "sources": [
+      "asphalt",
+      "unmc"
+     ]
+    },
+    {
+     "wrong": "Grip far too wide",
+     "fix": "Hands shoulder width or slightly wider.",
+     "why": "In pull-ups a wide grip loaded the shoulder more and showed more impingement-linked positions.",
+     "sources": [
+      "pouly",
+      "prinold"
+     ]
+    }
+   ],
+   "safety": "Get on and off only with the pad fully raised, using the foot rests. The pad moves as you step off, so keep hold of the handles. Stop for shoulder or elbow pain.",
+   "bestSecondView": "back: shoulder blades moving down and together, grip width and both knees on the pad.",
+   "disagreements": [
+    {
+     "topic": "When to set the shoulders",
+     "positions": "UNMC and ACE set the shoulder blades down and back in the start position. We hang long first, then set them.",
+     "default": "Set them as the first part of the pull, the same as our pull-up.",
+     "sources": [
+      "unmc",
+      "acepull"
+     ]
+    },
+    {
+     "topic": "Grip",
+     "positions": "UNMC uses the wide handles. Asphalt Green starts people on the parallel handles. Pull-up studies found more shoulder load when wide.",
+     "default": "Overhand, just wider than shoulders, as measured in Hewit 2018 (1.5 times shoulder width).",
+     "sources": [
+      "unmc",
+      "asphalt",
+      "pouly",
+      "hewit"
+     ]
+    },
+    {
+     "topic": "Top position",
+     "positions": "UNMC: handles level with the chest. Asphalt Green: chin level with the knuckles. ACE pull-up: chin level with bar or hands.",
+     "default": "Chin at hand height.",
+     "sources": [
+      "unmc",
+      "asphalt",
+      "acepull"
+     ]
+    },
+    {
+     "topic": "How much help",
+     "positions": "UNMC: a weight that allows five in a row. Asphalt Green: 5 to 10 reps, starting near half your body weight.",
+     "default": "Five to ten clean, hard reps.",
+     "sources": [
+      "unmc",
+      "asphalt"
+     ]
+    },
+    {
+     "topic": "Is it the best stand-in for a pull-up?",
+     "positions": "Hewit 2018 rated the kneeling pulldown closest to a pull-up in people under 10 reps; in people with 10 or more, middle back activity matched best on the assisted machine. One small study in a minor journal.",
+     "default": "Useful, not proven best. The app makes no claim either way.",
+     "sources": [
+      "hewit"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "hewit",
+     "tier": 1,
+     "title": "A comparison of muscle activation during the pull-up and three alternative pulling exercises",
+     "author": "Hewit JK, Jaffe DA, Crowder T",
+     "year": "2018",
+     "url": "https://juniperpublishers.com/jpfmts/JPFMTS.MS.ID.555669.php",
+     "read": "full",
+     "sample": "28 men, 13 women"
+    },
+    {
+     "id": "brown",
+     "tier": 1,
+     "title": "Effectiveness of lift-assisted training in developing upper body strength in females",
+     "author": "Brown RM (thesis)",
+     "year": "1999",
+     "url": "https://oasis.library.unlv.edu/rtds/997",
+     "read": "abstract",
+     "sample": "17 women"
+    },
+    {
+     "id": "unmc",
+     "tier": 2,
+     "title": "Assisted pull-ups (video transcript)",
+     "author": "University of Nebraska Medical Center, Center for Healthy Living",
+     "year": "n.d.",
+     "url": "https://www.unmc.edu/cfhl/_documents/assisted_pull-up_video_transcript.txt",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "asphalt",
+     "tier": 2,
+     "title": "The Beginner's Guide to the Assisted Pull-Up Machine",
+     "author": "Asphalt Green",
+     "year": "2022",
+     "url": "https://www.asphaltgreen.org/blog/the-beginners-guide-to-the-assisted-pull-up-machine",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "dickie",
+     "tier": 1,
+     "title": "Electromyographic analysis of muscle activation during pull-up variations",
+     "author": "Dickie JA et al.",
+     "year": "2017",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/28011412/",
+     "read": "abstract",
+     "sample": "19 men"
+    },
+    {
+     "id": "prinold",
+     "tier": 1,
+     "title": "Scapula kinematics of pull-up techniques: avoiding impingement risk",
+     "author": "Prinold JA, Bull AM",
+     "year": "2016",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/26383875/",
+     "read": "full",
+     "sample": "11 regular pull-up performers"
+    },
+    {
+     "id": "pouly",
+     "tier": 1,
+     "title": "Effects of grip width and angle on sEMG, kinematics and moments during pull-ups",
+     "author": "Pouly T et al.",
+     "year": "2026",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42950064/",
+     "read": "abstract",
+     "sample": "21 men"
+    },
+    {
+     "id": "flanagan",
+     "tier": 1,
+     "title": "Training college-age women to perform the pull-up exercise",
+     "author": "Flanagan SP et al.",
+     "year": "2003",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/12659476/",
+     "read": "abstract",
+     "sample": "college-age women, number not in abstract"
+    },
+    {
+     "id": "johnson",
+     "tier": 1,
+     "title": "Relationship of lat-pull repetitions and pull-ups to maximal strength in men and women",
+     "author": "Johnson D et al.",
+     "year": "2009",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/19387371/",
+     "read": "abstract",
+     "sample": "35 men, 23 women"
+    },
+    {
+     "id": "halet",
+     "tier": 1,
+     "title": "Relationship of 1RM lat-pull to pull-up and lat-pull repetitions in women swimmers",
+     "author": "Halet KA et al.",
+     "year": "2009",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/19620915/",
+     "read": "abstract",
+     "sample": "28 women"
+    },
+    {
+     "id": "acepull",
+     "tier": 1,
+     "title": "Pull-ups (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/191/pull-ups/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    }
+   ],
+   "build": [
+    {
+     "text": "Close to your first pull-up: take a little help off as reps get easy, and add slow lowers from a box.",
+     "basis": "coaching judgement"
+    },
+    {
+     "text": "Straight bar bothers your wrists or elbows: use the handles that let your palms face each other.",
+     "basis": "Asphalt Green trainers suggest the parallel handles for beginners; comfort is coaching judgement"
+    },
+    {
+     "text": "Long arms: check you can straighten them fully at the bottom before the stack or pad stops.",
+     "basis": "geometry"
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Hang",
+     "line": "Kneeling on the pad, thighs near vertical, shins level behind. Trunk near vertical, arms straight overhead, blades raised."
+    },
+    {
+     "phase": "Pull",
+     "line": "Body and pad rise together in a straight vertical line. Blades move down first, then elbows bend. Trunk tips back up to about 12 degrees, reasoned. Knees stay on the pad."
+    },
+    {
+     "phase": "Top",
+     "line": "Chin at or just over hand height, elbows down by the ribs, chest up. Knees and hips still."
+    },
+    {
+     "phase": "Lower",
+     "line": "Reverse slowly until elbows are straight. The pad stays under the knees all the way."
+    }
+   ],
+   "views": {
+    "best": "side: the pad rising and falling with the knees, elbow path, body line.",
+    "second": "back: shoulder blades, grip width, evenness."
+   },
+   "checks": {
+    "men": "One EMG study of this machine: 28 men and 13 women, not reported apart. No assisted-machine technique study of men alone found in 7 searches.",
+    "women": "12 weeks of lift-assisted pull-up training raised pull-up numbers in one group of a 17 woman study (thesis, abstract only; the kind of assistance is not described). No technique difference found in 7 searches. Same cues for everyone.",
+    "height": "None found in 2 searches for height, arm span or limb length on this lift. In 28 women swimmers, arm length did not improve the link between pull-ups and lat-pull strength (Halet 2009, not this machine). Longer arms mean a longer pull (geometry), so check the bottom of the range."
+   }
+  },
+  {
    "name": "Chin-Up",
    "setup": "Hang with straight arms, legs still, ribs down.",
    "phases": [

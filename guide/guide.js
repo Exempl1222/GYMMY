@@ -3986,6 +3986,260 @@ const GUIDE=[
   ]
  },
  {
+  "name": "Assisted Pull-Up",
+  "setup": "Pick the help weight, step on the foot rests, hold the bar, kneel one leg at a time, then lower to straight arms.",
+  "safety": "Get on and off only with the pad fully raised, using the foot rests. The pad moves as you step off, so keep hold of the handles. Stop for shoulder or elbow pain.",
+  "build": [
+   {
+    "text": "Close to your first pull-up: take a little help off as reps get easy, and add slow lowers from a box.",
+    "basis": "coaching judgement"
+   },
+   {
+    "text": "Straight bar bothers your wrists or elbows: use the handles that let your palms face each other.",
+    "basis": "Asphalt Green trainers suggest the parallel handles for beginners; comfort is coaching judgement"
+   },
+   {
+    "text": "Long arms: check you can straighten them fully at the bottom before the stack or pad stops.",
+    "basis": "geometry"
+   }
+  ],
+  "phases": [
+   {
+    "name": "Hang",
+    "do": "Arms straight, both knees on the pad, belly and thighs tight.",
+    "feel": "Stretch down your sides, pad under both knees.",
+    "breath": "in",
+    "muscles": {
+     "lats": {
+      "level": 1,
+      "action": "lengthening"
+     },
+     "forearms": {
+      "level": 2,
+      "action": "holding"
+     },
+     "upperback": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "asphalt",
+     "unmc"
+    ]
+   },
+   {
+    "name": "Pull",
+    "do": "Set shoulders down, then drive your elbows toward the floor.",
+    "feel": "Back and arms pulling, not legs pushing.",
+    "breath": "out",
+    "muscles": {
+     "lats": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "biceps": {
+      "level": 2,
+      "action": "shortening"
+     },
+     "upperback": {
+      "level": 2,
+      "action": "shortening"
+     },
+     "chest": {
+      "level": 1,
+      "action": "shortening"
+     },
+     "reardelts": {
+      "level": 2,
+      "action": "shortening"
+     },
+     "forearms": {
+      "level": 2,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 2,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "unmc",
+     "asphalt",
+     "acepull",
+     "hewit"
+    ]
+   },
+   {
+    "name": "Top",
+    "do": "Chin at hand height, chest up, brief pause.",
+    "feel": "Lats and arms squeezed tight.",
+    "breath": "hold",
+    "muscles": {
+     "lats": {
+      "level": 3,
+      "action": "holding"
+     },
+     "biceps": {
+      "level": 2,
+      "action": "holding"
+     },
+     "upperback": {
+      "level": 2,
+      "action": "holding"
+     },
+     "reardelts": {
+      "level": 2,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 2,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "asphalt",
+     "acepull"
+    ]
+   },
+   {
+    "name": "Lower",
+    "do": "Lower slowly until your arms are straight. Stay on the pad.",
+    "feel": "Slow stretch through your back.",
+    "breath": "in",
+    "muscles": {
+     "lats": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "biceps": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "upperback": {
+      "level": 1,
+      "action": "lengthening"
+     },
+     "forearms": {
+      "level": 2,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "asphalt",
+     "unmc",
+     "dickie"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Too much or too little help",
+    "fix": "Pick help that makes 5 to 10 clean reps hard. More weight on the stack is easier.",
+    "why": "The stack number is taken off your body weight, so it works backwards from other machines.",
+    "sources": [
+     "asphalt",
+     "unmc"
+    ]
+   },
+   {
+    "wrong": "Dropping back down",
+    "fix": "Lower under control until your arms are straight.",
+    "why": "The lowering half and the full range are both part of the rep.",
+    "sources": [
+     "asphalt",
+     "unmc"
+    ]
+   },
+   {
+    "wrong": "Going limp because the pad holds you",
+    "fix": "Keep belly and thighs tight, body in one line.",
+    "why": "Back and arms pull better from a firm trunk.",
+    "sources": [
+     "asphalt",
+     "unmc"
+    ]
+   },
+   {
+    "wrong": "Grip far too wide",
+    "fix": "Hands shoulder width or slightly wider.",
+    "why": "In pull-ups a wide grip loaded the shoulder more and showed more impingement-linked positions.",
+    "sources": [
+     "pouly",
+     "prinold"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "hewit",
+    "title": "A comparison of muscle activation during the pull-up and three alternative pulling exercises",
+    "author": "Hewit JK, Jaffe DA, Crowder T",
+    "year": "2018",
+    "url": "https://juniperpublishers.com/jpfmts/JPFMTS.MS.ID.555669.php",
+    "read": "full"
+   },
+   {
+    "id": "unmc",
+    "title": "Assisted pull-ups (video transcript)",
+    "author": "University of Nebraska Medical Center, Center for Healthy Living",
+    "url": "https://www.unmc.edu/cfhl/_documents/assisted_pull-up_video_transcript.txt",
+    "read": "full"
+   },
+   {
+    "id": "asphalt",
+    "title": "The Beginner's Guide to the Assisted Pull-Up Machine",
+    "author": "Asphalt Green",
+    "year": "2022",
+    "url": "https://www.asphaltgreen.org/blog/the-beginners-guide-to-the-assisted-pull-up-machine",
+    "read": "full"
+   },
+   {
+    "id": "dickie",
+    "title": "Electromyographic analysis of muscle activation during pull-up variations",
+    "author": "Dickie JA et al.",
+    "year": "2017",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28011412/",
+    "read": "abstract"
+   },
+   {
+    "id": "prinold",
+    "title": "Scapula kinematics of pull-up techniques: avoiding impingement risk",
+    "author": "Prinold JA, Bull AM",
+    "year": "2016",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26383875/",
+    "read": "full"
+   },
+   {
+    "id": "pouly",
+    "title": "Effects of grip width and angle on sEMG, kinematics and moments during pull-ups",
+    "author": "Pouly T et al.",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42950064/",
+    "read": "abstract"
+   },
+   {
+    "id": "acepull",
+    "title": "Pull-ups (exercise library)",
+    "author": "ACE",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/191/pull-ups/",
+    "read": "full"
+   }
+  ]
+ },
+ {
   "name": "Chin-Up",
   "setup": "Hang with straight arms, legs still, ribs down.",
   "safety": "Stop for shoulder, elbow or wrist pain; try neutral handles. The underhand grip puts the shoulder in strong rotation at the bottom, so move smoothly. Step down, do not drop.",
