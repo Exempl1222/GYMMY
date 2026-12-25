@@ -65,7 +65,7 @@ const at=()=>{const T=REP[cur].t;if(lock>=0)return[lock,(t%(T[lock][0]+500))/T[l
 function paint(){
   const[i,k]=at(),r=REP[cur],l=hot(g(),r,lock>=0?k*r.t[i][0]:r.t.slice(0,i).reduce((s,q)=>s+q[0],0)+k*r.t[i][0],lock),vs=lay==='two'?r.v:[r.v[flip]];
   if(last<0)$('#figs').innerHTML=vs.map(()=>'<button data-flip><span></span><div></div></button>').join('');
-  document.querySelectorAll('#figs button').forEach((b,j)=>{const v=vs[j];b.firstChild.textContent=v[2]+(lay==='one'?' view, tap to flip':'');b.lastChild.innerHTML=v[0]==='map'?M.framed('stand',M.C.stand.f[0],{lv:l},v[1],[0,lay==='two'?88:140,111],''):M.framed(v[0],pose(v[0],r.t[i],k),{lv:l},v[1]||undefined,[v[3],lay==='two'?94:150,r.h+8],'')});
+  document.querySelectorAll('#figs button').forEach((b,j)=>{const v=vs[j];b.firstChild.textContent=v[2]+(lay==='one'?' view, tap to flip':'');b.lastChild.innerHTML=v[0]==='map'?M.framed('stand',M.C.stand.f[0],{lv:l},v[1],[0,lay==='two'?88:140,124],''):M.framed(v[0],pose(v[0],r.t[i],k),{lv:l},v[1]||undefined,[v[3],lay==='two'?94:150,r.h+8],'')});
   document.querySelectorAll('#ph button').forEach((b,j)=>{const u=b.querySelector('u');u.style.width=j===i?k*100+'%':0});
   if(i!==last){last=i;const p=g().phases[i];
     document.querySelectorAll('#ph button').forEach((b,j)=>{b.classList.toggle('on',j===i);b.classList.toggle('lock',j===lock);b.setAttribute('aria-pressed',j===lock)});

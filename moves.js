@@ -521,6 +521,9 @@ function props(c,o,z){   // z: 0 behind the figure, 1 in front of the body and b
 }
 /* parts of one limb share an outline, so joints read as a body and not as separate sticks */
 const limb=(ds,c)=>ds.map(d=>`<path d="${d}" fill="${COL.ink}" stroke="${COL.ink}" stroke-width="2.2" stroke-linejoin="round"/>`).join('')+ds.map(d=>`<path d="${d}" fill="${c}"/>`).join('');
+/* when a joint folds, the two halves lie over each other: the front half (forearm, thigh) gets its own outline, fading in between a 110 and a 75 degree joint */
+const fold=(a,j,b)=>{const u=[a[0]-j[0],a[1]-j[1]],w=[b[0]-j[0],b[1]-j[1]],q=(u[0]*w[0]+u[1]*w[1])/((Math.hypot(...u)*Math.hypot(...w))||1);return Math.min(1,Math.max(0,(q+.34)/.6))};
+const over=(k,ds,c)=>k>.02?`<g data-fold="1"${k<1?` opacity="${n1(k)}"`:''}>${limb(ds,c)}</g>`:'';
 const placed=(o,e,u,pts)=>curve(pts.map(([x,y])=>[o[0]+e[0]*x+u[0]*y,o[1]+e[1]*x+u[1]*y]));
 const FOOT=[[-2.2,1.4],[-3.5,-1],[-2.9,-2.7],[1,-2.8],[6,-2.8],[9.2,-2.7],[9.6,-1.4],[7.4,-.2],[4,1.1],[2,2.6]];
 const HEADS=[[-.6,7.2],[3.6,6.4],[5.4,3.6],[5.5,1.4],[6.5,-.6],[5.4,-1.6],[5.3,-3.6],[4,-6],[1.4,-6.1],[-1.6,-4.2],[-4.6,-3.2],[-6.2,.2],[-5.4,4.6]];
@@ -532,16 +535,16 @@ const fist=(w,e,c)=>{const d=[w[0]-e[0],w[1]-e[1]],l=Math.hypot(...d)||1,q=d.map
 function figure(c,pose,info,view){
   const o=view?mate(pose,view):solve(c,pose);if(view)c={...c,v:view,p:c.p2||[]};let s=props(c,o,0);const v=c.v,B=SHAPE[v];
   if(v==='side'){
-    const arm=(q,col)=>{const g={ua:[o.sj,q.e],fa:[q.e,q.w]};return limb([part('ua',B.ua,g),part('fa',B.fa,g),fist(q.g,q.g===q.w||dist(q.g,q.w)<.1?q.e:q.w)],col)};
-    const leg=(q,col)=>{const g={th:[o.h,q.k],sh:[q.k,q.a]},d=[q.t[0]-q.a[0],q.t[1]-q.a[1]].map(x=>x/8),k=d[0]*(q.k[1]-q.a[1])-d[1]*(q.k[0]-q.a[0])<0?-1:1;return limb([placed(q.a,d,[-d[1]*k,d[0]*k],FOOT),part('sh',B.sh,g),part('th',B.th,g)],col)};
+    const arm=(q,col,mu)=>{const g={ua:[o.sj,q.e],fa:[q.e,q.w]},f=[part('fa',B.fa,g),fist(q.g,q.g===q.w||dist(q.g,q.w)<.1?q.e:q.w)];return limb([part('ua',B.ua,g),...f],col)+(mu?muscles(v,info,seg,['ua']):'')+over(fold(o.sj,q.e,q.w),f,col)+(mu?muscles(v,info,seg,['fa']):'')};
+    const leg=(q,col,mu)=>{const g={th:[o.h,q.k],sh:[q.k,q.a]},d=[q.t[0]-q.a[0],q.t[1]-q.a[1]].map(x=>x/8),k=d[0]*(q.k[1]-q.a[1])-d[1]*(q.k[0]-q.a[0])<0?-1:1;return limb([placed(q.a,d,[-d[1]*k,d[0]*k],FOOT),part('sh',B.sh,g),part('th',B.th,g)],col)+(mu?muscles(v,info,seg,['sh']):'')+over(fold(o.h,q.k,q.a),[part('th',B.th,g)],col)+(mu?muscles(v,info,seg,['th']):'')};
     const seg={ua:[o.sj,o.A.e],fa:[o.A.e,o.A.w],th:[o.h,o.P.k],sh:[o.P.k,o.P.a],to:[o.h,o.s],sg:1,c:o.c},hu=[-o.hf[1],o.hf[0]],nk={sh:[o.hd,add(o.s,o.u,-3)],sg:-1,nk:1};
     s+=`<g transform="translate(2.4 -1)">${arm(o.B,COL.dk)+leg(o.Q,COL.dk)}</g>`;
     if(BODY==='f')s+=bun(add(add(o.hd,o.hf,-6),hu,4.6));
     s+=limb([part('sh',[[0,2.4,-2.4],[.5,2.6,-2.8],[1,3.4,-3.8]],nk),part('to',B.to,seg),placed(o.hd,o.hf,hu,HEADS)],COL.lt)+(BODY==='f'?limb([placed(o.hd,o.hf,hu,HAIRS)],COL.dk):'');
     s+=L(add(add(o.hd,o.hf,4.3),hu,1.5),add(add(o.hd,o.hf,2),hu,1.5),1.7,COL.ink)+muscles(v,info,seg,['to']);
-    const outer=c.p.some(q=>q[0]==='bar'),nearArm=arm(o.A,COL.lt)+muscles(v,info,seg,['ua','fa']);
+    const outer=c.p.some(q=>q[0]==='bar'),nearArm=arm(o.A,COL.lt,1);
     if(c.thru)s+=(outer?'':props(c,o,1))+nearArm;   // hands between the legs: the near leg covers them
-    s+=leg(o.P,COL.lt)+muscles(v,info,seg,['th','sh']);
+    s+=leg(o.P,COL.lt,1);
     /* the seat sits over the top of the thigh */
     const seatM=info&&(info.lv?(info.lv.glutes||0)>.05:info.main.concat(info.also).includes('glutes'));if(seatM){const g=MUS.side.glutes,l=info.lv?info.lv.glutes:0;s+=`<path d="${part('to',g.slice(1),seg)}" fill="${info.lv?heat(Math.max(1,l)):info.main.includes('glutes')?COL.main:COL.also}" stroke="${COL.ink}" stroke-width=".7"${info.lv&&l<1?` opacity="${n1(l)}"`:''}/>`}
     s+=(c.thru?(outer?props(c,o,1):'')+`<g opacity=".4">${nearArm}</g>`:props(c,o,1)+nearArm)+(info?muscles(v,info,seg,['to','th'],1):'');
@@ -550,8 +553,8 @@ function figure(c,pose,info,view){
     const fem=BODY==='f',head=(fem&&!bk?bun(add(o.hd,up2,8)):'')+limb([placed(o.hd,o.r,up2,HEADF)],fem&&bk?COL.dk:COL.lt)+(fem?bk?bun(add(o.hd,up2,4.6)):limb([placed(o.hd,o.r,up2,HAIRF)],COL.dk):'')+(bk?'':[-2.1,2.1].map(x=>O(add(add(o.hd,o.r,x),up2,.4),1,COL.ink)).join('')),neck=limb([part('sh',[[0,2.6,-2.6],[1,3.4,-3.4]],{sh:[o.hd,add(o.s,up2,-1)],nk:1})],COL.lt);
     for(const[q,sg]of[[o.B,-1],[o.A,1]]){const g={th:[q.I,q.K],sh:[q.K,q.F],sg:-sg};g.sg=sg;
       const ft=bk?[[-2,1.6],[-2.6,-1.4],[-1.8,-2.9],[1.8,-2.9],[2.8,-1.4],[2,1.6]]:[[-2,1.8],[-2.6,-1.6],[-2.2,-3],[2.6,-3],[4,-1.8],[2,1.8]];
-      legs+=limb([placed(q.F,[sg,0],[0,1],ft),part('sh',B.sh,g),part('th',B.th,g)],COL.lt)+muscles(v,info,g,['th','sh'])}
-    const arms=()=>[[o.B,-1],[o.A,1]].map(([q,sg])=>{const g={ua:[q.S,q.E],fa:[q.E,q.H],sg};return limb([part('ua',B.ua,g),part('fa',B.fa,g),fist(q.H,q.E)],COL.lt)+muscles(v,info,g,['ua','fa'])}).join('');
+      legs+=limb([placed(q.F,[sg,0],[0,1],ft),part('sh',B.sh,g),part('th',B.th,g)],COL.lt)+muscles(v,info,g,['sh'])+over(fold(q.I,q.K,q.F),[part('th',B.th,g)],COL.lt)+muscles(v,info,g,['th'])}
+    const arms=()=>[[o.B,-1],[o.A,1]].map(([q,sg])=>{const g={ua:[q.S,q.E],fa:[q.E,q.H],sg},f=[part('fa',B.fa,g),fist(q.H,q.E)];return limb([part('ua',B.ua,g),...f],COL.lt)+muscles(v,info,g,['ua'])+over(fold(q.S,q.E,q.H),f,COL.lt)+muscles(v,info,g,['fa'])}).join('');
     const away=c.armsFar||bk&&(c.thru||c.far);if(away)s+=(o.rear?'':props(c,o,2))+arms();
     s+=(far?neck+head:'')+(o.over?'':legs)+(far?'':neck)+limb([part('tx',B.tx,{tx,sg:1})],COL.lt);
     for(const sg of[-1,1])s+=muscles(v,info,{tx,sg},['tx']);

@@ -87,7 +87,7 @@ test('every exercise and every guide view actually draws, on both bodies',()=>{
       for(const[id,view]of r.v){if(id==='map')continue;for(const t of r.t)for(const i of t.slice(1)){assert.ok(M.C[id].f[i],`${e.name}: ${id} has no pose ${i}`);ok(M.figure(M.C[id],M.C[id].f[i],{lv:{quads:3}},view||undefined),`${e.name} ${id} ${view}`)}}}}
   M.setBody('m')});
 test('nothing vanishes between poses: every view draws whole all the way through the rep',()=>{
-  const get=(f,n)=>new Function(readFileSync(new URL('../prototype/'+f,import.meta.url),'utf8')+';return '+n)(),REP=get('rep.js','REP'),bad=new Set(),paths=s=>s.split('<path').length;
+  const get=(f,n)=>new Function(readFileSync(new URL('../prototype/'+f,import.meta.url),'utf8')+';return '+n)(),REP=get('rep.js','REP'),bad=new Set(),paths=s=>s.replace(/<g data-fold.*?<\/g>/g,'').split('<path').length;   // fold outlines come and go on purpose
   const look=(n,c,p,v,want)=>{const s=M.figure(c,p,undefined,v);if(/NaN|undefined|Infinity/.test(s)||want&&paths(s)<want)bad.add(n)};
   for(const b of['m','f']){M.setBody(b);
     for(const[n,r]of Object.entries(REP))for(const[id,v]of r.v){if(id==='map')continue;const c=M.C[id],want=paths(M.figure(c,c.f[0],undefined,v||undefined));
@@ -118,3 +118,7 @@ test('grips: every lift where the hands hold the load shows how, and each pictur
   const no=['Back Squat','Front Squat','Smith Machine Squat','Good Morning','Hip Thrust','Glute Bridge','Cable Kickback','Hip Abduction Machine','Back Extension','Leg Press','Hack Squat','Leg Extension'];   // hands only steady the bar or the body
   assert.deepEqual(Object.keys(REP).filter(n=>!GRIP.for(n)).sort(),no.sort());
   GRIP.kinds.forEach(k=>assert.ok(!/NaN|undefined/.test(GRIP.svg(k)),k))});
+test('folded joints: the forearm keeps its own outline over the upper arm, and a straight arm has none',()=>{
+  const folds=(id,i,v)=>(M.figure(M.C[id],M.C[id].f[i],undefined,v).match(/data-fold/g)||[]).length;
+  assert.ok(folds('squatBack',0,'front')>=2,'back squat, both arms from the front');assert.ok(folds('squatBack',0)>=2,'back squat, side');
+  assert.equal(folds('stand',0),0);assert.equal(folds('deadlift',M.C.deadlift.f.length-1,'back'),0)});
