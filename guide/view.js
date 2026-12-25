@@ -7,8 +7,8 @@ const rec=n=>GUIDE.find(x=>x.name===n),has=n=>!!(rec(n)&&REP[n]);
 const pose=(c,r,i,k,alone)=>{const f=M.C[c].f,p=r.t[i].slice(1);return p.length<2?f[p[0]]:M.along(M.C[c],p,glide(r,i,k,alone))};
 const ACT={shortening:'Squeezing',lengthening:'Stretching',holding:'Holding'},BREATH={in:'Breathe in',out:'Breathe out',hold:'Hold breath',steady:'Breathe steady'};
 /* list picture: the same muscles the animation lights up */
-const thumb=(n,cls='mvt')=>{const e=rec(n),r=REP[n],v=r.v[0],lv={};litSet(e).forEach(m=>lv[m]=Math.max(...e.phases.map(p=>p.muscles[m]?p.muscles[m].level:0)));
-  const[q,...z]=r.thumb||[M.C[v[0]].f.length-1,-7,66,66];return M.framed(v[0],M.C[v[0]].f[q],{lv},undefined,z,cls)};
+const thumb=(n,cls='mvt')=>{const e=rec(n),r=REP[n],v=r.v[(r.thumb||[])[4]||0],lv={};litSet(e).forEach(m=>lv[m]=Math.max(...e.phases.map(p=>p.muscles[m]?p.muscles[m].level:0)));
+  const[q,...z]=(r.thumb||[M.C[v[0]].f.length-1,-7,66,66]).slice(0,4);return M.framed(v[0],M.C[v[0]].f[q],{lv},v[1]||undefined,z,cls)};
 const fold=(t,h)=>`<details><summary>${t}</summary>${h}</details>`,list=(a,f)=>`<ul>${a.map(f).join('')}</ul>`;
 function html(n,o,on){
   const e=rec(n),best={},gr=GRIP.for(n);e.phases.forEach(p=>Object.entries(p.muscles).forEach(([m,v])=>best[m]=Math.max(best[m]||0,v.level)));
@@ -32,7 +32,7 @@ function mount(root,n,o={}){
   const at=()=>{if(lock>=0)return[lock,Math.min(1,(t%(T[lock][0]+500))/T[lock][0])];let x=t%tot,i=0;while(i<T.length-1&&x>=T[i][0])x-=T[i++][0];return[i,x/T[i][0]]};
   const paint=()=>{
     const[i,k]=at(),lv=hot(e,r,from(i)*(lock<0)+k*T[i][0],lock);
-    r.v.forEach((v,j)=>figs[j].innerHTML=v[0]==='map'?M.framed('stand',M.C.stand.f[0],{lv,pump:pump(e,i,k)},v[1],[0,88,124],''):M.framed(v[0],pose(v[0],r,i,k,lock>=0),{lv},v[1]||undefined,[v[3],94,r.h+8],''));
+    r.v.forEach((v,j)=>figs[j].innerHTML=v[0]==='map'?M.framed('stand',M.C.stand.f[0],{lv,pump:pump(e,i,k)},v[1],[0,88,124],''):M.framed(v[0],pose(v[0],r,i,k,lock>=0),{lv},v[1]||undefined,[v[3],r.w||94,r.h+8],''));
     ph.forEach((b,j)=>b.firstChild.style.width=j===i?k*100+'%':0);
     if(i!==last){last=i;ph.forEach((b,j)=>{b.classList.toggle('on',j===i);b.classList.toggle('lock',j===lock);b.setAttribute('aria-pressed',j===lock);j===i?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
       now.innerHTML=litSet(e).map(m=>`<span data-m="${m}"><i></i>${M.NAMES[m]}<small>${ACT[(e.phases[i].muscles[m]||{}).action]||'Low'}</small><u class="sr-only">, ${['resting','light','medium','hard'][(e.phases[i].muscles[m]||{level:0}).level]} effort</u></span>`).join('')}

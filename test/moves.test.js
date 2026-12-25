@@ -131,3 +131,26 @@ test('muscle map pumps: a squeezed muscle swells, eases on the way back, and joi
   const b=G.find(e=>e.name==='Glute Bridge');assert.ok(/scale\(1\.1/.test(M.figure(M.C.stand,M.C.stand.f[0],{lv:{glutes:3},pump:pump(b,2,1)},'back')))});
 test('heads never sink into the floor',()=>{const bad=new Set();for(const b of['m','f']){M.setBody(b);for(const[id,c]of Object.entries(M.C)){if(c.v!=='side'||c.floor===0)continue;for(let i=0;i<=60;i++)if(M.solve(c,M.timeline(c,i/60)).hd[1]<6)bad.add(id)}}M.setBody('m');assert.deepEqual([...bad],[])});
 test('motion: smooth, no dead stops part way, joints never back up, lifts finish standing tall',async()=>{const{check}=await import('../tools/check_motion.mjs');assert.deepEqual(check(),[])});
+
+/* wave 2: arms solved in three dimensions, so these measure real angles whatever the view */
+const solved=(id,i)=>M.solve(M.C[id],M.C[id].f.at(i)),lift=o=>{const d=o.A.d3;return Math.acos(-d[1])*180/Math.PI},side3=o=>{const d=o.A.d3;return Math.acos(Math.max(-1,Math.min(1,-(d[0]*o.u[0]+d[1]*o.u[1]))))*180/Math.PI};
+const both=fn=>{for(const b of['m','f']){M.setBody(b);fn(b)}M.setBody('m')};
+test('arms in three dimensions keep their length from every angle',()=>both(()=>{for(const[id,c]of Object.entries(M.C))for(const p of c.f){if(p.Hz===undefined)continue;const o=M.solve(c,p);for(const[q,z]of[[o.A,9]]){const f=Math.hypot(q.e[0]-q.w[0],q.e[1]-q.w[1],q.ez-q.wz);assert.ok(Math.abs(f-14)<.01,`${id}: forearm ${f}`)}}}));
+test('bench presses: straight over the shoulders, down to the right part of the chest, elbows tucked as the notes say',()=>both(()=>{
+  const at=id=>{const o=solved(id,-1);return(o.s[0]-o.A.g[0])*o.u[0]+(o.s[1]-o.A.g[1])*o.u[1]};   // how far below the shoulders the bar touches
+  assert.ok(at('benchIncl')<at('bench')&&at('bench')<at('benchDecl')&&at('bench')<at('benchClose'));
+  for(const id of['bench','benchIncl','benchDecl','benchDb','benchInclDb','benchSmith','benchClose']){const a=solved(id,0),b=solved(id,-1);assert.ok(a.A.bend<25,`${id} arms ${a.A.bend}`);assert.ok(Math.abs(b.A.f3[0])<.35,`${id} forearms lean ${b.A.f3[0]}`)}
+  assert.ok(side3(solved('bench',-1))<75&&side3(solved('benchClose',-1))<40&&side3(solved('pushup',-1))<48&&side3(solved('pushupDiamond',-1))<30)}));
+test('dips: down to upper arms about level with the floor, never deeper; the chest version leans further',()=>both(()=>{
+  for(const id of['dipsChest','dipsTri','benchDips']){const o=solved(id,-1);assert.ok(o.sj[1]>o.A.e[1]-.5,`${id}: shoulder ${o.sj[1].toFixed(1)}, elbow ${o.A.e[1].toFixed(1)}`)}
+  assert.ok(solved('benchDips',-1).A.bend<=92);assert.ok(M.C.dipsChest.f.at(-1).t>M.C.dipsTri.f.at(-1).t+20)}));
+test('raises and upright row stop at shoulder height or just below',()=>both(()=>{
+  for(const id of['latRaise','latRaiseCable','frontRaise'])assert.ok(lift(solved(id,-1))<=92&&lift(solved(id,-1))>84,`${id} ${lift(solved(id,-1))}`);
+  const o=solved('upright',-1);assert.ok(o.A.e[1]<o.sj[1],'elbows below the shoulders');assert.ok(o.A.e[1]>o.A.w[1],'elbows above the hands')}));
+test('overhead press keeps the knees straight, the push press dips and drives',()=>{
+  const knee=o=>{const a=(p,q)=>Math.atan2(q[0]-p[0],q[1]-p[1])*180/Math.PI;return Math.abs(a(o.P.a,o.P.k)-a(o.P.k,o.h))},max=id=>Math.max(...M.C[id].f.map(p=>knee(M.solve(M.C[id],p))));
+  assert.ok(max('ohp')<13);assert.ok(max('pushpress')>50&&max('pushpress')<75);
+  const c=M.C.pushpress;for(const i of[3,4]){const o=M.solve(c,c.f[i]);assert.ok(o.A.w[1]-o.sj[1]<4,'the bar stays on the shoulders until the legs drive')}});
+test('rows: the torso holds still, and the shoulder blades move before the elbows',()=>both(()=>{
+  for(const id of['rowBb','rowPend','rowDb','rowT','rowCable','rowChest','rowMach']){const c=M.C[id];assert.ok(c.f.every(p=>p.t===c.f[0].t),id+' torso');const n=c.f.findIndex(p=>M.solve(c,p).A.bend>45),d=c.f[0].sh[0]-c.f.at(-1).sh[0];assert.ok((c.f[0].sh[0]-c.f[n].sh[0])/d>.6,id+' blades first')}
+  assert.ok(M.C.rowPend.f[0].t>M.C.rowBb.f[0].t+15&&M.C.rowBb.f[0].t>M.C.rowT.f[0].t+5,'each row has its own lean')}));

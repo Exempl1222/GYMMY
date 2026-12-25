@@ -1,0 +1,3804 @@
+{
+ "exercises": [
+  {
+   "name": "Barbell Bench Press",
+   "setup": "Eyes under the bar, feet planted, shoulder blades pulled back and down. Safeties just below chest height.",
+   "phases": [
+    {
+     "name": "Set",
+     "do": "Take the bar over your shoulders, big breath, brace.",
+     "feel": "Upper back tight, feet planted.",
+     "breath": "in",
+     "muscles": {
+      "chest": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "triceps": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned. The arms hold the bar with little moment at lockout.",
+     "sources": [
+      "sbs",
+      "acebb"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Lower under control to mid or lower chest.",
+     "feel": "Stretch across your chest.",
+     "breath": "hold",
+     "muscles": {
+      "chest": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "triceps": {
+       "level": 1,
+       "action": "lengthening"
+      }
+     },
+     "evidence": "Coaching and mechanics. Levels are estimates.",
+     "sources": [
+      "sbs",
+      "acebb"
+     ]
+    },
+    {
+     "name": "Touch",
+     "do": "Touch lightly, forearms upright, no bounce.",
+     "feel": "Chest loaded, elbows under the bar.",
+     "breath": "hold",
+     "muscles": {
+      "chest": {
+       "level": 3,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "holding"
+      },
+      "triceps": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned: the bar is well forward of the shoulder at and just above the chest (14 men measured).",
+     "sources": [
+      "larsen",
+      "sbs"
+     ]
+    },
+    {
+     "name": "Press",
+     "do": "Press up and back until the bar is over shoulders.",
+     "feel": "Chest drives, then triceps finish.",
+     "breath": "out",
+     "muscles": {
+      "chest": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "triceps": {
+       "level": 3,
+       "action": "shortening"
+      }
+     },
+     "evidence": "EMG and models: chest and front shoulder drive; triceps matter more near the top. Levels are estimates.",
+     "sources": [
+      "larsen",
+      "maus",
+      "sbspath"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Bouncing the bar off your chest",
+     "fix": "Touch gently, then press.",
+     "why": "Control keeps the bar path and load where you mean it.",
+     "sources": [
+      "sbs"
+     ]
+    },
+    {
+     "wrong": "Elbows flared straight out, bar touching high",
+     "fix": "Touch lower, elbows somewhat tucked.",
+     "why": "Flared and high raises shoulder injury risk, a coach warns.",
+     "sources": [
+      "sbs"
+     ]
+    },
+    {
+     "wrong": "Pressing straight up off the chest",
+     "fix": "Press up and back toward your face.",
+     "why": "Keeps the bar nearer the shoulder, so the lift is easier.",
+     "sources": [
+      "sbspath",
+      "sbs"
+     ]
+    },
+    {
+     "wrong": "No safeties and no spotter",
+     "fix": "Bench inside a rack with safeties set.",
+     "why": "A bar dropped on the neck can suffocate; deaths are recorded.",
+     "sources": [
+      "jumb"
+     ]
+    }
+   ],
+   "safety": "Set safeties or use a spotter, thumbs round the bar, collars on. Hold breath only briefly. Pregnant (limit time on your back), recent birth, high blood pressure or heart trouble: ask your doctor. Leaking or pelvic heaviness: lighten, see a pelvic physio.",
+   "build": [
+    {
+     "text": "Long arms: the bar travels further. A slightly wider grip shortens it; keep wrists over elbows at the chest.",
+     "basis": "geometry; 14 men: wide grip 34 cm travel, narrow 40 cm",
+     "sources": [
+      "larsen"
+     ]
+    },
+    {
+     "text": "Feet not reaching flat: put plates or blocks under them so you stay steady.",
+     "basis": "ACE allows a raised platform for feet",
+     "sources": [
+      "acedb"
+     ]
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Set",
+     "line": "Flat bench 0 degrees, lying, knees about 90, feet on floor. Slight natural arch, hips on bench. Blades back and down. Arms straight, upper arm vertical, bar directly over shoulder joint. Grip about 1.5 shoulder widths. Angles are estimates unless a measurement is stated."
+    },
+    {
+     "phase": "Lower",
+     "line": "Elbows bend and move out and down; upper arm 45 to 70 degrees from torso (not 90). Bar descends 34 to 40 cm in a slight curve toward the feet, ending about 13 cm footward of the start. Blades unmoved."
+    },
+    {
+     "phase": "Touch",
+     "line": "Bar touches between nipples and bottom of breastbone. Forearms vertical from the side, elbows just below bench height, elbow about 80 to 90 degrees of inside angle (estimate)."
+    },
+    {
+     "phase": "Press",
+     "line": "Bar goes up and back first (most of the 13 cm toward the shoulders is recovered by mid lift), then nearly straight up. Elbows open and flare a little; finish straight, not snapped, bar over shoulders."
+    }
+   ],
+   "views": {
+    "best": "side: J-shaped bar path, touch point, forearm angle, arch, safeties.",
+    "second": "front muscle map: chest working; a flat bench drawing differs from incline and decline by the bench line."
+   },
+   "checks": {
+    "men": "Mostly men. 14 men: bar travelled 34 to 40 cm down and about 13 cm footward; narrow grips reduced upper arm abduction. 28 and 12 men: grip width changed triceps a little. Use a medium grip.",
+    "women": "Measured: women showed more elbow and less shoulder effort than men (34 lifters); powerlifter women had less room under the shoulder tip in the bench position (12 and 12) and their shoulder range grew more during a set (9 women, 10 men). Same cues; take the pain-free range.",
+    "height": "No study of technique by height or arm length found in 5 searches. Arm length and build relate to strength (13 male powerlifters, 36 men and women). Longer arms mean more bar travel (geometry). Same cues; set grip and safeties to the person."
+   },
+   "bestSecondView": "front muscle map: chest working; a flat bench drawing differs from incline and decline by the bench line.",
+   "disagreements": [
+    {
+     "topic": "Elbow tuck",
+     "positions": "A shoulder model (10 lifters) found abduction of 45 to 90 degrees mattered less than grip width, and 45 gave more upward shear near the top. ACE lets elbows bend out to the side. Coaches tuck at the bottom and flare on the way up.",
+     "default": "Upper arms about 45 to 70 degrees from the side at the chest, opening a little as you press.",
+     "sources": [
+      "noteboom",
+      "acebb",
+      "sbs"
+     ]
+    },
+    {
+     "topic": "Collars when training alone",
+     "positions": "Some lifters leave collars off so plates can be tipped if pinned; the usual guidance is collars on. Coaching judgement, no source opened for either.",
+     "default": "Safeties set just below chest height, collars on. Never bench heavy alone without safeties.",
+     "sources": []
+    },
+    {
+     "topic": "Shoulder blades",
+     "positions": "Model: pulled back blades lowered shoulder shear and rotator cuff effort, but raised sideways hand force.",
+     "default": "Blades back and down, held against the bench.",
+     "sources": [
+      "noteboom"
+     ]
+    },
+    {
+     "topic": "Grip width",
+     "positions": "A model favours under 1.5 shoulder widths for joint load; strength studies find medium or wide lets you lift more.",
+     "default": "About 1.5 shoulder widths, forearms upright at the chest.",
+     "sources": [
+      "noteboom",
+      "larsen",
+      "sae17"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "sbs",
+     "tier": 2,
+     "title": "How to Bench Press: The Definitive Guide",
+     "author": "Stronger by Science",
+     "year": "n.d.",
+     "url": "https://www.strongerbyscience.com/how-to-bench/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "acebb",
+     "tier": 1,
+     "title": "Chest Press (barbell, exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/5/chest-press/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "larsen",
+     "tier": 1,
+     "title": "A Biomechanical Analysis of Wide, Medium, and Narrow Grip Width Effects on Kinematics, Horizontal Kinetics, and Muscle Activity on the Sticking Region in Recreationally Trained Males During 1-RM Bench Pressing",
+     "author": "Larsen S et al.",
+     "year": "2020",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7862765/",
+     "read": "full",
+     "sample": "14 men"
+    },
+    {
+     "id": "maus",
+     "tier": 1,
+     "title": "Understanding Bench Press Biomechanics-Training Expertise and Sex Affect Lifting Technique and Net Joint Moments",
+     "author": "Mausehund L, Krosshaug T",
+     "year": "2023",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35157403/",
+     "read": "abstract",
+     "sample": "15 women, 19 men"
+    },
+    {
+     "id": "sbspath",
+     "tier": 2,
+     "title": "Bench Press Bar Path: How to Fix Your Bar Path for a Bigger Bench",
+     "author": "Stronger by Science",
+     "year": "n.d.",
+     "url": "https://www.strongerbyscience.com/bench-press-bar-path/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "jumb",
+     "tier": 1,
+     "title": "Traumatic asphyxia in weightlifters",
+     "author": "Jumbelic MI",
+     "year": "2007",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/17456099/",
+     "read": "abstract",
+     "sample": "2 deaths"
+    },
+    {
+     "id": "acedb",
+     "tier": 1,
+     "title": "Chest Press (dumbbell, exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/19/chest-press/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "noteboom",
+     "tier": 1,
+     "title": "Effects of bench press technique variations on musculoskeletal shoulder loads and potential injury risk",
+     "author": "Noteboom L et al.",
+     "year": "2024",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11224528/",
+     "read": "full",
+     "sample": "9 men, 1 woman; shoulder model"
+    },
+    {
+     "id": "madsen",
+     "tier": 1,
+     "title": "Kinematic factors influencing performance and injury risk in the bench press exercise",
+     "author": "Madsen N, McLaughlin T",
+     "year": "1984",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/6493018/",
+     "read": "abstract",
+     "sample": "36 lifters (19 expert, 17 novice)"
+    },
+    {
+     "id": "duffey",
+     "tier": 1,
+     "title": "Fatigue effects on bar kinematics during the bench press",
+     "author": "Duffey MJ, Challis JH",
+     "year": "2007",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/17530967/",
+     "read": "abstract",
+     "sample": "10 men, 8 women"
+    },
+    {
+     "id": "motlagh",
+     "tier": 1,
+     "title": "Assessing Shoulder Joint Kinematics During the Bench Press Exercise in Competitive Powerlifters With Markerless Motion Capture",
+     "author": "Motlagh JG, Lipps DB",
+     "year": "2026",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42748970/",
+     "read": "abstract",
+     "sample": "10 men, 9 women"
+    },
+    {
+     "id": "motlaghAHD",
+     "tier": 1,
+     "title": "Impact of muscular fatigue and sex on supraspinatus occupation ratio during bench press in competitive powerlifters",
+     "author": "Motlagh JG, Lipps DB",
+     "year": "2026",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41804856/",
+     "read": "abstract",
+     "sample": "12 men, 12 women"
+    },
+    {
+     "id": "gripsae",
+     "tier": 1,
+     "title": "The Effect of Grip Width on Muscle Strength and Electromyographic Activity in Bench Press among Novice- and Resistance-Trained Men",
+     "author": "Saeterbakken AH et al.",
+     "year": "2021",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34198674/",
+     "read": "abstract",
+     "sample": "28 men"
+    },
+    {
+     "id": "falch",
+     "tier": 1,
+     "title": "Association of Strength Performance in Bench Press and Squat with Anthropometric Variables between Resistance-Trained Males and Females",
+     "author": "Falch HN et al.",
+     "year": "2023",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36810503/",
+     "read": "abstract",
+     "sample": "19 men, 17 women"
+    },
+    {
+     "id": "reya",
+     "tier": 1,
+     "title": "Factors Underlying Bench Press Performance in Elite Competitive Powerlifters",
+     "author": "Reya M et al.",
+     "year": "2021",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30908368/",
+     "read": "abstract",
+     "sample": "13 men"
+    },
+    {
+     "id": "sae17",
+     "tier": 1,
+     "title": "The Effects of Bench Press Variations in Competitive Athletes on Muscle Activity and Performance",
+     "author": "Saeterbakken AH et al.",
+     "year": "2017",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5504579/",
+     "read": "abstract",
+     "sample": "12 bench athletes"
+    },
+    {
+     "id": "preg",
+     "tier": 1,
+     "title": "Rethinking Prenatal and Postpartum Exercise",
+     "author": "Olsen J et al.",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12798931/",
+     "read": "full",
+     "sample": "commentary"
+    },
+    {
+     "id": "moolyk",
+     "tier": 1,
+     "title": "Maternal and fetal responses to acute high-intensity resistance exercise during pregnancy",
+     "author": "Moolyk AN et al.",
+     "year": "2025",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39694629/",
+     "read": "abstract",
+     "sample": "10 pregnant, 10 not"
+    },
+    {
+     "id": "pelvic",
+     "tier": 1,
+     "title": "The effect of powerlifting on urinary incontinence in women",
+     "author": "Heidorn TM et al.",
+     "year": "2026",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12976749/",
+     "read": "abstract",
+     "sample": "1,072 women, survey"
+    },
+    {
+     "id": "hack",
+     "tier": 1,
+     "title": "The Valsalva maneuver: its effect on intra-abdominal pressure and safety issues during resistance exercise",
+     "author": "Hackett DA, Chow CM",
+     "year": "2013",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/23222073/",
+     "read": "abstract",
+     "sample": "review"
+    },
+    {
+     "id": "magone",
+     "tier": 1,
+     "title": "Pectoralis Major Tendon Tear: A Critical Analysis Review",
+     "author": "Magone K et al.",
+     "year": "2021",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34415856/",
+     "read": "abstract",
+     "sample": "review"
+    }
+   ]
+  },
+  {
+   "name": "Incline Barbell Bench Press",
+   "setup": "Bench at about 30 degrees, eyes under the bar, feet flat, shoulder blades back. Safeties just below chest height.",
+   "phases": [
+    {
+     "name": "Set",
+     "do": "Hold the bar over your shoulders, breathe, brace.",
+     "feel": "Upper back firm on the pad.",
+     "breath": "in",
+     "muscles": {
+      "chest": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "triceps": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned.",
+     "sources": [
+      "sbs"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Lower to your upper chest, forearms upright.",
+     "feel": "Upper chest and shoulders stretch.",
+     "breath": "hold",
+     "muscles": {
+      "chest": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "triceps": {
+       "level": 1,
+       "action": "lengthening"
+      }
+     },
+     "evidence": "EMG: upper chest busiest near 30 degrees; levels are estimates.",
+     "sources": [
+      "rodri",
+      "trebs"
+     ]
+    },
+    {
+     "name": "Touch",
+     "do": "Brush the chest below the collarbones.",
+     "feel": "Upper chest loaded.",
+     "breath": "hold",
+     "muscles": {
+      "chest": {
+       "level": 3,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 3,
+       "action": "holding"
+      },
+      "triceps": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned touch point; EMG shows front shoulder rises with incline.",
+     "sources": [
+      "trebs",
+      "rodri"
+     ]
+    },
+    {
+     "name": "Press",
+     "do": "Press straight up over your shoulders.",
+     "feel": "Upper chest and front shoulders drive.",
+     "breath": "out",
+     "muscles": {
+      "chest": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "frontdelts": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "triceps": {
+       "level": 2,
+       "action": "shortening"
+      }
+     },
+     "evidence": "EMG (15 men, 30 adults): front shoulder more than flat, chest still high at 30. Triceps: mixed findings.",
+     "sources": [
+      "rodri",
+      "trebs",
+      "corat"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Bench too steep",
+     "fix": "Set about 30 degrees.",
+     "why": "Above 45 the front shoulders take over and the chest does less.",
+     "sources": [
+      "rodri",
+      "sbs"
+     ]
+    },
+    {
+     "wrong": "Lowering to the neck or face",
+     "fix": "Aim just below the collarbones.",
+     "why": "Keeps the forearms upright under the bar.",
+     "sources": [],
+     "basis": "coaching judgement"
+    },
+    {
+     "wrong": "Lifting hips to flatten the bench",
+     "fix": "Keep hips on the seat.",
+     "why": "It turns the lift into a flatter press.",
+     "sources": [],
+     "basis": "coaching judgement"
+    },
+    {
+     "wrong": "No safeties and no spotter",
+     "fix": "Use a rack with safeties or a spotter.",
+     "why": "A dropped bar can trap the neck.",
+     "sources": [
+      "jumb"
+     ]
+    }
+   ],
+   "safety": "Set safeties or use a spotter, thumbs round the bar, collars on. Hold breath only briefly. Pregnant (limit time on your back), recent birth, high blood pressure or heart trouble: ask your doctor. Leaking or pelvic heaviness: lighten, see a pelvic physio.",
+   "build": [
+    {
+     "text": "Long arms: expect more travel and less load than flat. Set safeties from your own lowest point.",
+     "basis": "geometry; loads 18 to 22% lower inclined in 12 athletes",
+     "sources": [
+      "sae17"
+     ]
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Set",
+     "line": "Bench back 30 degrees from floor, seat flat or slightly tipped, feet flat. Blades back and down. Arms straight and vertical, bar over shoulder joint (above the chin and upper chest). Angles are estimates unless a measurement is stated."
+    },
+    {
+     "phase": "Lower",
+     "line": "Bar descends nearly straight with a small drift toward the feet (smaller than flat). Upper arm about 45 to 60 degrees from torso."
+    },
+    {
+     "phase": "Touch",
+     "line": "Bar touches the upper chest just below the collarbones. Forearms vertical, elbows below the chest line."
+    },
+    {
+     "phase": "Press",
+     "line": "Bar rises nearly straight and slightly back over the shoulders, elbows open to straight. Torso unmoved."
+    }
+   ],
+   "views": {
+    "best": "side: 30 degree bench, higher touch point, near vertical bar path.",
+    "second": "front muscle map: upper chest and front shoulders; 30 degree bench line tells it apart from flat and decline."
+   },
+   "checks": {
+    "men": "Studied mostly in men (14, 15, 10, 12). Upper chest and front shoulder activity rose with incline; loads fell. Use 30 degrees.",
+    "women": "One mixed study (10 women, 10 men) found more front shoulder activity inclined than declined; no technique difference found in 1 further search. Same cues.",
+    "height": "No study of technique by height or arm length found in 5 searches. Arm length and build relate to strength (13 male powerlifters, 36 men and women). Longer arms mean more bar travel (geometry). Same cues; set grip and safeties to the person."
+   },
+   "bestSecondView": "front muscle map: upper chest and front shoulders; 30 degree bench line tells it apart from flat and decline.",
+   "disagreements": [
+    {
+     "topic": "Best angle",
+     "positions": "EMG favours 30 degrees for upper chest (30 adults); another saw upper chest higher only at 44 and 56 (15 men); 14 men saw it only mid-press at 30 and 45. A coach suggests 15 to 30.",
+     "default": "About 30 degrees.",
+     "sources": [
+      "rodri",
+      "trebs",
+      "lauver",
+      "sbs"
+     ]
+    },
+    {
+     "topic": "Collars when training alone",
+     "positions": "Some lifters leave collars off so plates can be tipped if pinned; the usual guidance is collars on. Coaching judgement, no source opened for either.",
+     "default": "Safeties set just below chest height, collars on. Never bench heavy alone without safeties.",
+     "sources": []
+    }
+   ],
+   "sources": [
+    {
+     "id": "sbs",
+     "tier": 2,
+     "title": "How to Bench Press: The Definitive Guide",
+     "author": "Stronger by Science",
+     "year": "n.d.",
+     "url": "https://www.strongerbyscience.com/how-to-bench/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "rodri",
+     "tier": 1,
+     "title": "Effect of Five Bench Inclinations on the Electromyographic Activity of the Pectoralis Major, Anterior Deltoid, and Triceps Brachii during the Bench Press Exercise",
+     "author": "Rodríguez-Ridao D et al.",
+     "year": "2020",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7579505/",
+     "read": "abstract",
+     "sample": "30 trained adults"
+    },
+    {
+     "id": "trebs",
+     "tier": 1,
+     "title": "An electromyography analysis of 3 muscles surrounding the shoulder joint during the performance of a chest press exercise at several angles",
+     "author": "Trebs AA et al.",
+     "year": "2010",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/20512064/",
+     "read": "abstract",
+     "sample": "15 men"
+    },
+    {
+     "id": "corat",
+     "tier": 1,
+     "title": "Specific prime movers' excitation during free-weight bench press variations and chest press machine in competitive bodybuilders",
+     "author": "Coratella G et al.",
+     "year": "2020",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/31397215/",
+     "read": "abstract",
+     "sample": "10 competitive bodybuilders"
+    },
+    {
+     "id": "jumb",
+     "tier": 1,
+     "title": "Traumatic asphyxia in weightlifters",
+     "author": "Jumbelic MI",
+     "year": "2007",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/17456099/",
+     "read": "abstract",
+     "sample": "2 deaths"
+    },
+    {
+     "id": "sae17",
+     "tier": 1,
+     "title": "The Effects of Bench Press Variations in Competitive Athletes on Muscle Activity and Performance",
+     "author": "Saeterbakken AH et al.",
+     "year": "2017",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5504579/",
+     "read": "abstract",
+     "sample": "12 bench athletes"
+    },
+    {
+     "id": "lauver",
+     "tier": 1,
+     "title": "Influence of bench angle on upper extremity muscular activation during bench press exercise",
+     "author": "Lauver JD et al.",
+     "year": "2016",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/25799093/",
+     "read": "abstract",
+     "sample": "14 men"
+    },
+    {
+     "id": "christ",
+     "tier": 1,
+     "title": "Analysis of the Activation of Upper-Extremity Muscles During Various Chest Press Modalities",
+     "author": "Christian JR et al.",
+     "year": "2023",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36026487/",
+     "read": "abstract",
+     "sample": "10 men, 10 women"
+    },
+    {
+     "id": "preg",
+     "tier": 1,
+     "title": "Rethinking Prenatal and Postpartum Exercise",
+     "author": "Olsen J et al.",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12798931/",
+     "read": "full",
+     "sample": "commentary"
+    },
+    {
+     "id": "pelvic",
+     "tier": 1,
+     "title": "The effect of powerlifting on urinary incontinence in women",
+     "author": "Heidorn TM et al.",
+     "year": "2026",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12976749/",
+     "read": "abstract",
+     "sample": "1,072 women, survey"
+    },
+    {
+     "id": "hack",
+     "tier": 1,
+     "title": "The Valsalva maneuver: its effect on intra-abdominal pressure and safety issues during resistance exercise",
+     "author": "Hackett DA, Chow CM",
+     "year": "2013",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/23222073/",
+     "read": "abstract",
+     "sample": "review"
+    },
+    {
+     "id": "moolyk",
+     "tier": 1,
+     "title": "Maternal and fetal responses to acute high-intensity resistance exercise during pregnancy",
+     "author": "Moolyk AN et al.",
+     "year": "2025",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39694629/",
+     "read": "abstract",
+     "sample": "10 pregnant, 10 not"
+    },
+    {
+     "id": "falch",
+     "tier": 1,
+     "title": "Association of Strength Performance in Bench Press and Squat with Anthropometric Variables between Resistance-Trained Males and Females",
+     "author": "Falch HN et al.",
+     "year": "2023",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36810503/",
+     "read": "abstract",
+     "sample": "19 men, 17 women"
+    }
+   ]
+  },
+  {
+   "name": "Decline Bench Press",
+   "setup": "Decline bench about 15 degrees, shins locked under the rollers, shoulder blades back. Safeties set.",
+   "phases": [
+    {
+     "name": "Set",
+     "do": "Unrack with help, bar over shoulders, brace.",
+     "feel": "Legs locked, back tight.",
+     "breath": "in",
+     "muscles": {
+      "chest": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "triceps": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned.",
+     "sources": [
+      "exdecl"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Lower under control to your lower chest.",
+     "feel": "Stretch in the lower chest.",
+     "breath": "hold",
+     "muscles": {
+      "chest": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "triceps": {
+       "level": 1,
+       "action": "lengthening"
+      }
+     },
+     "evidence": "Coaching; levels are estimates.",
+     "sources": [
+      "exdecl",
+      "sbs"
+     ]
+    },
+    {
+     "name": "Touch",
+     "do": "Touch lightly below the nipples.",
+     "feel": "Lower chest loaded.",
+     "breath": "hold",
+     "muscles": {
+      "chest": {
+       "level": 3,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "triceps": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned. Front shoulder was least active declined (10 bodybuilders).",
+     "sources": [
+      "corat",
+      "exdecl"
+     ]
+    },
+    {
+     "name": "Press",
+     "do": "Press up to straight arms over your shoulders.",
+     "feel": "Chest and triceps drive.",
+     "breath": "out",
+     "muscles": {
+      "chest": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "shortening"
+      },
+      "triceps": {
+       "level": 3,
+       "action": "shortening"
+      }
+     },
+     "evidence": "EMG: chest about as flat, front shoulder lower, triceps similar to flat.",
+     "sources": [
+      "corat",
+      "lauver",
+      "sae17"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Touching high, near the neck",
+     "fix": "Touch the lower chest.",
+     "why": "The decline is set up for a low touch point.",
+     "sources": [
+      "exdecl"
+     ]
+    },
+    {
+     "wrong": "Legs not hooked in",
+     "fix": "Lock shins under the rollers first.",
+     "why": "Stops you sliding head first.",
+     "sources": [],
+     "basis": "coaching judgement"
+    },
+    {
+     "wrong": "Benching alone without safeties",
+     "fix": "Use safeties or a spotter.",
+     "why": "Head is low and a dropped bar rolls toward the neck.",
+     "sources": [
+      "jumb"
+     ],
+     "basis": "coaching judgement: the roll direction is reasoned"
+    },
+    {
+     "wrong": "Sitting up fast after a set",
+     "fix": "Rack first, then rise slowly.",
+     "why": "Head-low positions can leave you dizzy.",
+     "sources": [],
+     "basis": "coaching judgement"
+    }
+   ],
+   "safety": "Set safeties or use a spotter, thumbs round bar, collars on. Head is low: skip if pregnant. Recent birth, high blood pressure, heart or eye trouble: ask your doctor. Hold breath briefly. Leaking or heaviness: lighten, see a pelvic physio.",
+   "build": [
+    {
+     "text": "Short or long shins: move the rollers so your lower legs lock in and you cannot slide.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Set",
+     "line": "Bench tipped head-down about 15 degrees, knees bent over the end, shins behind rollers. Blades back. Arms straight, vertical, bar over shoulders. Angles are estimates unless a measurement is stated."
+    },
+    {
+     "phase": "Lower",
+     "line": "Bar lowers to lower chest, slight drift toward feet, shorter travel than flat (reasoned). Upper arm about 45 to 60 degrees from torso."
+    },
+    {
+     "phase": "Touch",
+     "line": "Bar touches just below the nipple line. Forearms vertical."
+    },
+    {
+     "phase": "Press",
+     "line": "Bar rises nearly vertically, slightly back over shoulders. Elbows straighten. Hips and legs unmoved."
+    }
+   ],
+   "views": {
+    "best": "side: head-down bench line, legs hooked, low touch point.",
+    "second": "front muscle map: lower chest; the head-down slope tells it apart."
+   },
+   "checks": {
+    "men": "Studied mainly in men (14, 10, 12) at about minus 15 degrees: chest as flat or similar, front shoulder lower. Same pressing cues, lower touch.",
+    "women": "One mixed study (10 women, 10 men) included declined presses; no technique difference for women found in 2 searches. Pregnancy: skip it.",
+    "height": "No study of technique by height or arm length found in 5 searches. Arm length and build relate to strength (13 male powerlifters, 36 men and women). Longer arms mean more bar travel (geometry). Same cues; set grip and safeties to the person."
+   },
+   "bestSecondView": "front muscle map: lower chest; the head-down slope tells it apart.",
+   "disagreements": [
+    {
+     "topic": "Is decline better for lower chest",
+     "positions": "14 men saw lower chest high flat and declined alike; 10 bodybuilders saw similar sternal chest activity. Little or no extra benefit claimed for decline.",
+     "default": "Offer it as a variation, not as a must.",
+     "sources": [
+      "lauver",
+      "corat",
+      "rodri"
+     ]
+    },
+    {
+     "topic": "Collars when training alone",
+     "positions": "Some lifters leave collars off so plates can be tipped if pinned; the usual guidance is collars on. Coaching judgement, no source opened for either.",
+     "default": "Safeties set just below chest height, collars on. Never bench heavy alone without safeties.",
+     "sources": []
+    }
+   ],
+   "sources": [
+    {
+     "id": "exdecl",
+     "tier": 2,
+     "title": "Smith Decline Bench Press",
+     "author": "ExRx",
+     "year": "n.d.",
+     "url": "https://exrx.net/WeightExercises/PectoralSternal/SMDeclineBenchPress",
+     "read": "extract",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "sbs",
+     "tier": 2,
+     "title": "How to Bench Press: The Definitive Guide",
+     "author": "Stronger by Science",
+     "year": "n.d.",
+     "url": "https://www.strongerbyscience.com/how-to-bench/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "corat",
+     "tier": 1,
+     "title": "Specific prime movers' excitation during free-weight bench press variations and chest press machine in competitive bodybuilders",
+     "author": "Coratella G et al.",
+     "year": "2020",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/31397215/",
+     "read": "abstract",
+     "sample": "10 competitive bodybuilders"
+    },
+    {
+     "id": "lauver",
+     "tier": 1,
+     "title": "Influence of bench angle on upper extremity muscular activation during bench press exercise",
+     "author": "Lauver JD et al.",
+     "year": "2016",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/25799093/",
+     "read": "abstract",
+     "sample": "14 men"
+    },
+    {
+     "id": "sae17",
+     "tier": 1,
+     "title": "The Effects of Bench Press Variations in Competitive Athletes on Muscle Activity and Performance",
+     "author": "Saeterbakken AH et al.",
+     "year": "2017",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5504579/",
+     "read": "abstract",
+     "sample": "12 bench athletes"
+    },
+    {
+     "id": "jumb",
+     "tier": 1,
+     "title": "Traumatic asphyxia in weightlifters",
+     "author": "Jumbelic MI",
+     "year": "2007",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/17456099/",
+     "read": "abstract",
+     "sample": "2 deaths"
+    },
+    {
+     "id": "rodri",
+     "tier": 1,
+     "title": "Effect of Five Bench Inclinations on the Electromyographic Activity of the Pectoralis Major, Anterior Deltoid, and Triceps Brachii during the Bench Press Exercise",
+     "author": "Rodríguez-Ridao D et al.",
+     "year": "2020",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7579505/",
+     "read": "abstract",
+     "sample": "30 trained adults"
+    },
+    {
+     "id": "christ",
+     "tier": 1,
+     "title": "Analysis of the Activation of Upper-Extremity Muscles During Various Chest Press Modalities",
+     "author": "Christian JR et al.",
+     "year": "2023",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36026487/",
+     "read": "abstract",
+     "sample": "10 men, 10 women"
+    },
+    {
+     "id": "preg",
+     "tier": 1,
+     "title": "Rethinking Prenatal and Postpartum Exercise",
+     "author": "Olsen J et al.",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12798931/",
+     "read": "full",
+     "sample": "commentary"
+    },
+    {
+     "id": "pelvic",
+     "tier": 1,
+     "title": "The effect of powerlifting on urinary incontinence in women",
+     "author": "Heidorn TM et al.",
+     "year": "2026",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12976749/",
+     "read": "abstract",
+     "sample": "1,072 women, survey"
+    },
+    {
+     "id": "hack",
+     "tier": 1,
+     "title": "The Valsalva maneuver: its effect on intra-abdominal pressure and safety issues during resistance exercise",
+     "author": "Hackett DA, Chow CM",
+     "year": "2013",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/23222073/",
+     "read": "abstract",
+     "sample": "review"
+    }
+   ]
+  },
+  {
+   "name": "Dumbbell Bench Press",
+   "setup": "Lie flat, feet planted, shoulder blades back and down. Start with the dumbbells above your shoulders.",
+   "phases": [
+    {
+     "name": "Start",
+     "do": "Arms straight over shoulders, weights level, breathe.",
+     "feel": "Shoulders firm on the bench.",
+     "breath": "in",
+     "muscles": {
+      "chest": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "triceps": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned.",
+     "sources": [
+      "acedb"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Lower wider, toward the sides of your chest.",
+     "feel": "Wide stretch across your chest.",
+     "breath": "in",
+     "muscles": {
+      "chest": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "triceps": {
+       "level": 1,
+       "action": "lengthening"
+      }
+     },
+     "evidence": "ACE path; levels estimated.",
+     "sources": [
+      "acedb"
+     ]
+    },
+    {
+     "name": "Bottom",
+     "do": "Dumbbells beside chest, forearms upright.",
+     "feel": "Chest stretched, not the shoulder joint.",
+     "breath": "hold",
+     "muscles": {
+      "chest": {
+       "level": 3,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "holding"
+      },
+      "triceps": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned from mechanics.",
+     "sources": [
+      "acedb"
+     ]
+    },
+    {
+     "name": "Press",
+     "do": "Press up and in without clanking the weights.",
+     "feel": "Chest squeezes, arms finish.",
+     "breath": "out",
+     "muscles": {
+      "chest": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "triceps": {
+       "level": 2,
+       "action": "shortening"
+      }
+     },
+     "evidence": "EMG (12 men): chest and front shoulder like barbell, triceps less. Triceps level reflects that.",
+     "sources": [
+      "sae11",
+      "welsch"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Dropping elbows far below the chest",
+     "fix": "Stop when the weights reach chest level.",
+     "why": "Deeper adds stretch at the front of the shoulder.",
+     "sources": [
+      "acedb"
+     ],
+     "basis": "coaching judgement for the depth limit"
+    },
+    {
+     "wrong": "Wrists bent back",
+     "fix": "Keep wrists straight, thumbs round the handles.",
+     "why": "Keeps the weight over the forearm.",
+     "sources": [
+      "acedb"
+     ]
+    },
+    {
+     "wrong": "Lower back arching hard off the bench",
+     "fix": "Feet down, hips on the bench.",
+     "why": "Keeps the set position.",
+     "sources": [
+      "acedb"
+     ]
+    },
+    {
+     "wrong": "Weights drifting out of line",
+     "fix": "Lower and press both together with control.",
+     "why": "Dumbbells are less stable than a bar.",
+     "sources": [
+      "sae11",
+      "acedb"
+     ]
+    }
+   ],
+   "safety": "Get dumbbells up from your thighs, or take a spotter; never drop them inward. Pregnant: limit time on your back and ask your doctor; also after birth or with blood pressure or heart trouble.",
+   "build": [
+    {
+     "text": "Long arms: stop at chest level even if you could go lower; use a little less weight.",
+     "basis": "coaching judgement"
+    },
+    {
+     "text": "Short legs: rest your feet on plates so you can brace.",
+     "basis": "ACE allows a raised platform",
+     "sources": [
+      "acedb"
+     ]
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Start",
+     "line": "Flat bench, feet on floor, blades back. Arms straight, dumbbells over shoulders (ACE: in line with just below the eyes), palms toward feet. Angles are estimates unless a measurement is stated."
+    },
+    {
+     "phase": "Lower",
+     "line": "Each dumbbell arcs out and down toward mid chest, slightly toward the armpits. Elbows bend; upper arm 45 to 60 degrees from torso."
+    },
+    {
+     "phase": "Bottom",
+     "line": "Dumbbells beside the chest at about chest height, forearms vertical, elbows slightly below the bench line."
+    },
+    {
+     "phase": "Press",
+     "line": "Both travel up and inward to the start, about shoulder width or a touch closer. Elbows straighten without snapping."
+    }
+   ],
+   "views": {
+    "best": "side: depth, forearm angle, separate dumbbells (no bar).",
+    "second": "front muscle map: chest; two separate weights and the wider bottom tell it apart from the barbell lift."
+   },
+   "checks": {
+    "men": "Studied in men (12): 14 to 17% less load than Smith or barbell; chest activity similar, triceps lower.",
+    "women": "Women only study (24) compared dumbbell bench, incline and shoulder press EMG; no technique difference reported. 1 further search found none. Same cues.",
+    "height": "No study of technique by height or arm length found in 5 bench searches. Longer arms mean a longer path (geometry); stop at chest level."
+   },
+   "bestSecondView": "front muscle map: chest; two separate weights and the wider bottom tell it apart from the barbell lift.",
+   "disagreements": [
+    {
+     "topic": "Elbow position",
+     "positions": "ACE: tucked elbows emphasise triceps, flared emphasise chest. Barbell shoulder work suggests moderate angles.",
+     "default": "About 45 to 60 degrees.",
+     "sources": [
+      "acedb",
+      "noteboom"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "acedb",
+     "tier": 1,
+     "title": "Chest Press (dumbbell, exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/19/chest-press/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "sae11",
+     "tier": 1,
+     "title": "A comparison of muscle activity and 1-RM strength of three chest-press exercises with different stability requirements",
+     "author": "Saeterbakken AH et al.",
+     "year": "2011",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/21225489/",
+     "read": "abstract",
+     "sample": "12 men"
+    },
+    {
+     "id": "welsch",
+     "tier": 1,
+     "title": "Electromyographic activity of the pectoralis major and anterior deltoid muscles during three upper-body lifts",
+     "author": "Welsch EA et al.",
+     "year": "2005",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/15903389/",
+     "read": "abstract",
+     "sample": "12 men and women"
+    },
+    {
+     "id": "noteboom",
+     "tier": 1,
+     "title": "Effects of bench press technique variations on musculoskeletal shoulder loads and potential injury risk",
+     "author": "Noteboom L et al.",
+     "year": "2024",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11224528/",
+     "read": "full",
+     "sample": "9 men, 1 woman; shoulder model"
+    },
+    {
+     "id": "luczak",
+     "tier": 1,
+     "title": "Shoulder Muscle Activation of Novice and Resistance Trained Women during Variations of Dumbbell Press Exercises",
+     "author": "Luczak J et al.",
+     "year": "2013",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/26464884/",
+     "read": "abstract",
+     "sample": "24 women"
+    },
+    {
+     "id": "tillaar",
+     "tier": 1,
+     "title": "The sticking region in three chest-press exercises with increasing degrees of freedom",
+     "author": "Tillaar RV, Sæterbakken A",
+     "year": "2012",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/22158100/",
+     "read": "abstract",
+     "sample": "number not in the part read"
+    },
+    {
+     "id": "preg",
+     "tier": 1,
+     "title": "Rethinking Prenatal and Postpartum Exercise",
+     "author": "Olsen J et al.",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12798931/",
+     "read": "full",
+     "sample": "commentary"
+    }
+   ]
+  },
+  {
+   "name": "Incline Dumbbell Press",
+   "setup": "Bench about 30 degrees, feet planted, shoulder blades back. Dumbbells start above your shoulders.",
+   "phases": [
+    {
+     "name": "Start",
+     "do": "Arms straight over shoulders, palms forward.",
+     "feel": "Upper back on the pad.",
+     "breath": "in",
+     "muscles": {
+      "chest": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "triceps": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned.",
+     "sources": [
+      "aceinc"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Lower to the upper chest, moving slightly wider.",
+     "feel": "Upper chest stretches.",
+     "breath": "in",
+     "muscles": {
+      "chest": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "triceps": {
+       "level": 1,
+       "action": "lengthening"
+      }
+     },
+     "evidence": "ACE path; levels estimated.",
+     "sources": [
+      "aceinc"
+     ]
+    },
+    {
+     "name": "Bottom",
+     "do": "Weights beside upper chest, elbows under wrists.",
+     "feel": "Stretch in upper chest and shoulders.",
+     "breath": "hold",
+     "muscles": {
+      "chest": {
+       "level": 3,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "holding"
+      },
+      "triceps": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned.",
+     "sources": [
+      "aceinc"
+     ]
+    },
+    {
+     "name": "Press",
+     "do": "Press up over your shoulders.",
+     "feel": "Upper chest and front shoulders work.",
+     "breath": "out",
+     "muscles": {
+      "chest": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "frontdelts": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "triceps": {
+       "level": 2,
+       "action": "shortening"
+      }
+     },
+     "evidence": "EMG of incline presses (mostly barbell): front shoulder up with incline.",
+     "sources": [
+      "rodri",
+      "luczak"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Bench too steep",
+     "fix": "Set about 30 degrees.",
+     "why": "Above 45 front shoulders do more and chest less (barbell study).",
+     "sources": [
+      "rodri"
+     ]
+    },
+    {
+     "wrong": "Elbows drifting behind or ahead of wrists",
+     "fix": "Keep elbows under wrists.",
+     "why": "Forearms upright carry the weight.",
+     "sources": [
+      "aceinc"
+     ]
+    },
+    {
+     "wrong": "Lower back arching off the pad",
+     "fix": "Keep hips and back on the bench.",
+     "why": "Arching flattens the angle you chose.",
+     "sources": [
+      "aceinc"
+     ]
+    },
+    {
+     "wrong": "Swinging the weights up to start",
+     "fix": "Kick them up with your thighs or ask for help.",
+     "why": "Saves the shoulders at the start.",
+     "sources": [
+      "aceinc"
+     ],
+     "basis": "thigh kick is coaching judgement; ACE describes spotter help"
+    }
+   ],
+   "safety": "Get dumbbells up from your thighs, or take a spotter; never drop them inward. Pregnant: limit time on your back and ask your doctor; also after birth or with blood pressure or heart trouble.",
+   "build": [
+    {
+     "text": "Long arms: stop at upper chest height; do not chase extra depth.",
+     "basis": "coaching judgement"
+    },
+    {
+     "text": "Short legs on a high bench: feet on plates.",
+     "basis": "ACE allows a raised platform",
+     "sources": [
+      "aceinc"
+     ]
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Start",
+     "line": "Back pad 30 degrees from floor, feet flat. Arms straight and vertical over shoulders, dumbbells about shoulder width. Angles are estimates unless a measurement is stated."
+    },
+    {
+     "phase": "Lower",
+     "line": "Dumbbells descend and widen slightly toward the armpits, upper arm 45 to 60 degrees from torso, forearms vertical."
+    },
+    {
+     "phase": "Bottom",
+     "line": "Handles beside the upper chest, elbows below the chest line."
+    },
+    {
+     "phase": "Press",
+     "line": "Path goes up and in, ending over the shoulders, elbows straight. Torso unmoved."
+    }
+   ],
+   "views": {
+    "best": "side: 30 degree pad, vertical press, separate dumbbells.",
+    "second": "front muscle map: upper chest and front shoulders."
+   },
+   "checks": {
+    "men": "Dumbbell incline was compared mostly with other presses in small mixed groups; barbell studies of men support 30 degrees.",
+    "women": "Women only study (24): incline press gave more front shoulder than flat, and chest activity did not clearly beat flat. Same cues.",
+    "height": "No study by height or arm length found in 5 bench searches. Same cues."
+   },
+   "bestSecondView": "front muscle map: upper chest and front shoulders.",
+   "disagreements": [
+    {
+     "topic": "Angle",
+     "positions": "ACE sets 45 to 60 degrees. EMG found upper chest highest at 30 and chest work falling above 45. A coach suggests 15 to 30.",
+     "default": "About 30 degrees.",
+     "sources": [
+      "aceinc",
+      "rodri",
+      "sbs"
+     ]
+    },
+    {
+     "topic": "Incline versus flat for upper chest",
+     "positions": "24 women: upper chest was higher on the lowering with incline, higher on the lifting with flat.",
+     "default": "Keep incline as a variation; make no size promise.",
+     "sources": [
+      "luczak"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "aceinc",
+     "tier": 1,
+     "title": "Incline Chest Press (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/25/incline-chest-press/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "rodri",
+     "tier": 1,
+     "title": "Effect of Five Bench Inclinations on the Electromyographic Activity of the Pectoralis Major, Anterior Deltoid, and Triceps Brachii during the Bench Press Exercise",
+     "author": "Rodríguez-Ridao D et al.",
+     "year": "2020",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7579505/",
+     "read": "abstract",
+     "sample": "30 trained adults"
+    },
+    {
+     "id": "luczak",
+     "tier": 1,
+     "title": "Shoulder Muscle Activation of Novice and Resistance Trained Women during Variations of Dumbbell Press Exercises",
+     "author": "Luczak J et al.",
+     "year": "2013",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/26464884/",
+     "read": "abstract",
+     "sample": "24 women"
+    },
+    {
+     "id": "sbs",
+     "tier": 2,
+     "title": "How to Bench Press: The Definitive Guide",
+     "author": "Stronger by Science",
+     "year": "n.d.",
+     "url": "https://www.strongerbyscience.com/how-to-bench/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "christ",
+     "tier": 1,
+     "title": "Analysis of the Activation of Upper-Extremity Muscles During Various Chest Press Modalities",
+     "author": "Christian JR et al.",
+     "year": "2023",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36026487/",
+     "read": "abstract",
+     "sample": "10 men, 10 women"
+    },
+    {
+     "id": "preg",
+     "tier": 1,
+     "title": "Rethinking Prenatal and Postpartum Exercise",
+     "author": "Olsen J et al.",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12798931/",
+     "read": "full",
+     "sample": "commentary"
+    }
+   ]
+  },
+  {
+   "name": "Chest Press Machine",
+   "setup": "Set the seat so handles are at mid chest, no deeper than chest front. Back and shoulder blades on the pad.",
+   "phases": [
+    {
+     "name": "Start",
+     "do": "Grip handles, wrists straight, feet flat, brace.",
+     "feel": "Back pressed to the pad.",
+     "breath": "in",
+     "muscles": {
+      "chest": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "triceps": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE set-up.",
+     "sources": [
+      "aceseat"
+     ]
+    },
+    {
+     "name": "Press",
+     "do": "Press forward until elbows are straight, not locked.",
+     "feel": "Chest and arms push.",
+     "breath": "out",
+     "muscles": {
+      "chest": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "triceps": {
+       "level": 2,
+       "action": "shortening"
+      }
+     },
+     "evidence": "EMG: machine used less upper chest and triceps than free weights (10 bodybuilders). Levels estimated.",
+     "sources": [
+      "aceseat",
+      "corat"
+     ]
+    },
+    {
+     "name": "Front",
+     "do": "Pause, shoulder blades stay on the pad.",
+     "feel": "Chest squeezed.",
+     "breath": "hold",
+     "muscles": {
+      "chest": {
+       "level": 2,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "triceps": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE cue.",
+     "sources": [
+      "aceseat"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": "Bend elbows slowly back to chest level.",
+     "feel": "Slow stretch across the chest.",
+     "breath": "in",
+     "muscles": {
+      "chest": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "triceps": {
+       "level": 1,
+       "action": "lengthening"
+      }
+     },
+     "evidence": "Reasoned.",
+     "sources": [
+      "aceseat"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Seat too low or high",
+     "fix": "Handles level with mid chest.",
+     "why": "Sets the press path at the chest.",
+     "sources": [
+      "aceseat"
+     ]
+    },
+    {
+     "wrong": "Shoulders rolling forward at the end",
+     "fix": "Keep shoulder blades on the pad.",
+     "why": "ACE: rounding off the pad reduces stability.",
+     "sources": [
+      "aceseat"
+     ]
+    },
+    {
+     "wrong": "Handles going far behind the chest",
+     "fix": "Start with handles level with chest front.",
+     "why": "Limits stretch on the front of the shoulder.",
+     "sources": [
+      "aceseat"
+     ],
+     "basis": "reason is coaching judgement"
+    },
+    {
+     "wrong": "Letting the stack crash",
+     "fix": "Return slowly and stop just short of the stops.",
+     "why": "Keeps tension and control.",
+     "sources": [],
+     "basis": "coaching judgement"
+    }
+   ],
+   "safety": "Stop for shoulder or chest pain. If pregnant, recently had a baby, or have blood pressure or heart trouble, check with your doctor. Breathe each rep.",
+   "build": [
+    {
+     "text": "Short or tall: move the seat until handles meet mid chest; add a foot step if feet dangle.",
+     "basis": "ACE seat rule; feet step is coaching judgement",
+     "sources": [
+      "aceseat"
+     ]
+    },
+    {
+     "text": "Long arms: use the start-depth setting so handles stay level with your chest, not behind.",
+     "basis": "ACE depth rule",
+     "sources": [
+      "aceseat"
+     ]
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Start",
+     "line": "Seated upright, back pad nearly vertical, feet flat. Handles beside mid chest, elbows bent, upper arm 30 to 60 degrees from torso, elbows behind the handles. Angles are estimates unless a measurement is stated."
+    },
+    {
+     "phase": "Press",
+     "line": "Handles move forward horizontally (machine path may arc). Elbows straighten; upper arm swings to about 80 to 90 degrees forward of torso. Back still."
+    },
+    {
+     "phase": "Front",
+     "line": "Arms straight but not locked, blades on pad."
+    },
+    {
+     "phase": "Return",
+     "line": "Reverse to chest level."
+    }
+   ],
+   "views": {
+    "best": "side: seated torso, horizontal push, seat height, pad.",
+    "second": "front muscle map: chest and front shoulders; seated upright tells it apart from all lying presses."
+   },
+   "checks": {
+    "men": "One study of 10 male bodybuilders: less chest (upper part), triceps and side shoulder activity than free-weight presses. Same pressing cues.",
+    "women": "No technique study of women found in 2 searches. Same cues, fit the seat.",
+    "height": "No study by height or arm length found in 2 searches. Fit the machine: seat height and start depth."
+   },
+   "bestSecondView": "front muscle map: chest and front shoulders; seated upright tells it apart from all lying presses.",
+   "disagreements": [
+    {
+     "topic": "Versus free weights",
+     "positions": "10 bodybuilders: machine gave less excitation than bench presses. A survey of 1,387 found machines least linked to pain.",
+     "default": "Fine main press; do not rank it below on safety or growth.",
+     "sources": [
+      "corat",
+      "bern"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "aceseat",
+     "tier": 1,
+     "title": "Seated Chest Press (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/188/seated-chest-press/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "corat",
+     "tier": 1,
+     "title": "Specific prime movers' excitation during free-weight bench press variations and chest press machine in competitive bodybuilders",
+     "author": "Coratella G et al.",
+     "year": "2020",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/31397215/",
+     "read": "abstract",
+     "sample": "10 competitive bodybuilders"
+    },
+    {
+     "id": "preg",
+     "tier": 1,
+     "title": "Rethinking Prenatal and Postpartum Exercise",
+     "author": "Olsen J et al.",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12798931/",
+     "read": "full",
+     "sample": "commentary"
+    },
+    {
+     "id": "bern",
+     "tier": 1,
+     "title": "Popular Gym Fitness Sport: An Analysis of 1387 Recreational Athletes Regarding Prone to Pain Exercises and the Corresponding Localisations",
+     "author": "Bernstorff MA et al.",
+     "year": "2023",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10821116/",
+     "read": "abstract",
+     "sample": "1,387 gym users, survey"
+    }
+   ]
+  },
+  {
+   "name": "Smith Machine Bench Press",
+   "setup": "Slide the bench so the bar meets your mid chest. Set the safety stops just below that.",
+   "phases": [
+    {
+     "name": "Unhook",
+     "do": "Turn the bar to unhook, brace over shoulders.",
+     "feel": "Back tight on the bench.",
+     "breath": "in",
+     "muscles": {
+      "chest": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "triceps": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned.",
+     "sources": [
+      "sae11"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Lower along the rails to mid chest.",
+     "feel": "Stretch across your chest.",
+     "breath": "hold",
+     "muscles": {
+      "chest": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "triceps": {
+       "level": 1,
+       "action": "lengthening"
+      }
+     },
+     "evidence": "Levels estimated.",
+     "sources": [
+      "schick",
+      "sae11"
+     ]
+    },
+    {
+     "name": "Touch",
+     "do": "Touch lightly, forearms upright.",
+     "feel": "Chest loaded.",
+     "breath": "hold",
+     "muscles": {
+      "chest": {
+       "level": 3,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "holding"
+      },
+      "triceps": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned.",
+     "sources": [
+      "sbs"
+     ]
+    },
+    {
+     "name": "Press",
+     "do": "Press straight along the rails to straight arms.",
+     "feel": "Chest and triceps drive.",
+     "breath": "out",
+     "muscles": {
+      "chest": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "triceps": {
+       "level": 3,
+       "action": "shortening"
+      }
+     },
+     "evidence": "EMG (12 men): chest and front shoulder like barbell and dumbbell.",
+     "sources": [
+      "sae11",
+      "schick",
+      "tillaar"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Bench in the wrong place",
+     "fix": "Position so the bar meets mid chest, forearms upright.",
+     "why": "The rails fix the path, so you fit yourself to it.",
+     "sources": [
+      "sae11"
+     ],
+     "basis": "coaching judgement"
+    },
+    {
+     "wrong": "Safety stops left at the bottom",
+     "fix": "Set them just below chest height.",
+     "why": "They catch the bar if you fail.",
+     "sources": [
+      "jumb"
+     ],
+     "basis": "coaching judgement"
+    },
+    {
+     "wrong": "Elbows flared wide with a high touch",
+     "fix": "Lower touch, elbows somewhat tucked.",
+     "why": "Flared and high is harder on the shoulder.",
+     "sources": [
+      "sbs"
+     ]
+    },
+    {
+     "wrong": "Bouncing off the chest",
+     "fix": "Touch gently.",
+     "why": "Control protects the chest.",
+     "sources": [],
+     "basis": "coaching judgement"
+    }
+   ],
+   "safety": "Set the safety stops and re-hook before letting go. Thumbs round the bar, collars on. Pregnant: limit time on your back; ask your doctor, also after birth or with heart or pressure trouble. Leaking or heaviness: lighten.",
+   "build": [
+    {
+     "text": "Long arms: set safety stops from your own touch point; grip about 1.5 shoulder widths.",
+     "basis": "geometry"
+    },
+    {
+     "text": "Feet cannot reach: use plates under them.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Unhook",
+     "line": "Flat bench under vertical rails, bar over mid chest to shoulders. Arms straight. Blades back. Angles are estimates unless a measurement is stated."
+    },
+    {
+     "phase": "Lower",
+     "line": "Bar moves only along the rails (vertical or slightly angled), no drift toward the feet. Upper arm 45 to 70 degrees."
+    },
+    {
+     "phase": "Touch",
+     "line": "Bar touches mid chest, forearms vertical."
+    },
+    {
+     "phase": "Press",
+     "line": "Bar retraces the same straight line. Elbows straighten. Rails stay visible."
+    }
+   ],
+   "views": {
+    "best": "side: straight rails and straight bar path, safety stops.",
+    "second": "front muscle map: chest; the fixed rails and straight line tell it apart from the free bench."
+   },
+   "checks": {
+    "men": "Men (12): barbell 1RM about 3% above Smith; chest and front shoulder activity alike. Another study found less side shoulder activity than free weights.",
+    "women": "Mixed-sex studies compared lifting speed, not technique (16 men, 12 women); no difference in technique found in 1 search. Same cues.",
+    "height": "No study by height or arm length found in 5 bench searches. Move the bench and stops to fit."
+   },
+   "bestSecondView": "front muscle map: chest; the fixed rails and straight line tell it apart from the free bench.",
+   "disagreements": [
+    {
+     "topic": "Smith versus barbell",
+     "positions": "Schick: more side shoulder activity free, so prefers free weights. Saeterbakken: chest and front shoulder the same.",
+     "default": "Either is a fine press.",
+     "sources": [
+      "schick",
+      "sae11"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "sae11",
+     "tier": 1,
+     "title": "A comparison of muscle activity and 1-RM strength of three chest-press exercises with different stability requirements",
+     "author": "Saeterbakken AH et al.",
+     "year": "2011",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/21225489/",
+     "read": "abstract",
+     "sample": "12 men"
+    },
+    {
+     "id": "schick",
+     "tier": 1,
+     "title": "A comparison of muscle activation between a Smith machine and free weight bench press",
+     "author": "Schick EE et al.",
+     "year": "2010",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/20093960/",
+     "read": "abstract",
+     "sample": "experienced and inexperienced lifters, number not in abstract"
+    },
+    {
+     "id": "sbs",
+     "tier": 2,
+     "title": "How to Bench Press: The Definitive Guide",
+     "author": "Stronger by Science",
+     "year": "n.d.",
+     "url": "https://www.strongerbyscience.com/how-to-bench/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "tillaar",
+     "tier": 1,
+     "title": "The sticking region in three chest-press exercises with increasing degrees of freedom",
+     "author": "Tillaar RV, Sæterbakken A",
+     "year": "2012",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/22158100/",
+     "read": "abstract",
+     "sample": "number not in the part read"
+    },
+    {
+     "id": "jumb",
+     "tier": 1,
+     "title": "Traumatic asphyxia in weightlifters",
+     "author": "Jumbelic MI",
+     "year": "2007",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/17456099/",
+     "read": "abstract",
+     "sample": "2 deaths"
+    },
+    {
+     "id": "preg",
+     "tier": 1,
+     "title": "Rethinking Prenatal and Postpartum Exercise",
+     "author": "Olsen J et al.",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12798931/",
+     "read": "full",
+     "sample": "commentary"
+    }
+   ]
+  },
+  {
+   "name": "Close-Grip Bench Press",
+   "setup": "Lie flat, hands about shoulder width, elbows pointing to feet. Blades back, safeties set.",
+   "phases": [
+    {
+     "name": "Set",
+     "do": "Hold bar over shoulders, wrists straight, brace.",
+     "feel": "Triceps already on.",
+     "breath": "in",
+     "muscles": {
+      "triceps": {
+       "level": 2,
+       "action": "holding"
+      },
+      "chest": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned.",
+     "sources": [
+      "acecg"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Lower with elbows close to your ribs.",
+     "feel": "Triceps and chest stretch.",
+     "breath": "hold",
+     "muscles": {
+      "triceps": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "chest": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "lengthening"
+      }
+     },
+     "evidence": "ACE path; levels estimated.",
+     "sources": [
+      "acecg",
+      "sbs"
+     ]
+    },
+    {
+     "name": "Touch",
+     "do": "Touch lower chest, elbows just past your sides.",
+     "feel": "Triceps loaded.",
+     "breath": "hold",
+     "muscles": {
+      "triceps": {
+       "level": 3,
+       "action": "holding"
+      },
+      "chest": {
+       "level": 2,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned: longer elbow moment arm with narrow grip (14 men).",
+     "sources": [
+      "larsen",
+      "sbs"
+     ]
+    },
+    {
+     "name": "Press",
+     "do": "Press up and slightly back to straight arms.",
+     "feel": "Triceps drive the bar.",
+     "breath": "out",
+     "muscles": {
+      "triceps": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "chest": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "shortening"
+      }
+     },
+     "evidence": "EMG: triceps higher narrow than wide (28 and 14 men); some studies found little difference.",
+     "sources": [
+      "gripsae",
+      "lehman",
+      "larsen"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Hands almost touching",
+     "fix": "Shoulder width, about.",
+     "why": "Very narrow strains wrists and adds little.",
+     "sources": [
+      "acecg",
+      "sbs"
+     ],
+     "basis": "wrist point is coaching judgement"
+    },
+    {
+     "wrong": "Elbows flaring out",
+     "fix": "Keep them near your ribs.",
+     "why": "Keeps the triceps doing the work.",
+     "sources": [
+      "acecg"
+     ]
+    },
+    {
+     "wrong": "Wrists bent back",
+     "fix": "Stack wrists over forearms.",
+     "why": "Less wrist strain.",
+     "sources": [],
+     "basis": "coaching judgement"
+    },
+    {
+     "wrong": "No safeties and no spotter",
+     "fix": "Use safeties or a spotter.",
+     "why": "A dropped bar can trap the neck.",
+     "sources": [
+      "jumb"
+     ]
+    }
+   ],
+   "safety": "Set safeties or use a spotter, thumbs round the bar, collars on. Hold breath only briefly. Pregnant (limit time on your back), recent birth, high blood pressure or heart trouble: ask your doctor. Leaking or pelvic heaviness: lighten, see a pelvic physio.",
+   "build": [
+    {
+     "text": "Broad shoulders or sore wrists: widen the grip a little; keep elbows tucked.",
+     "basis": "coaching judgement"
+    },
+    {
+     "text": "Long arms: expect more travel and less load than your wider bench.",
+     "basis": "geometry; 14 men: narrow grip longest travel",
+     "sources": [
+      "larsen"
+     ]
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Set",
+     "line": "Flat bench as for bench press. Hands directly in line with shoulders. Arms straight, bar over shoulders. Angles are estimates unless a measurement is stated."
+    },
+    {
+     "phase": "Lower",
+     "line": "Elbows stay close to ribs; upper arm about 20 to 35 degrees from torso (estimate). Bar travels about 40 cm, drifting toward feet."
+    },
+    {
+     "phase": "Touch",
+     "line": "Bar touches low chest, near the bottom of the breastbone. Elbows bent more than flat bench, slightly in front of or under the bar."
+    },
+    {
+     "phase": "Press",
+     "line": "Bar rises up and back to over shoulders, elbows straighten."
+    }
+   ],
+   "views": {
+    "best": "side: narrow grip elbows close and low touch.",
+    "second": "front muscle map: triceps in the muscle map; the narrow hands and tucked elbows tell it apart, so the list picture should show hands close."
+   },
+   "checks": {
+    "men": "All grip studies opened were men (14, 28, 12, 12 athletes): narrow grip meant less load (6 to 11%), less arm abduction, sometimes more triceps.",
+    "women": "No study of close grip in women found in 1 search. Same cues; mixed-sex bench data show women use more elbow effort.",
+    "height": "No study by height or arm length found in 5 bench searches. Set grip from shoulder width."
+   },
+   "bestSecondView": "front muscle map: triceps in the muscle map; the narrow hands and tucked elbows tell it apart, so the list picture should show hands close.",
+   "disagreements": [
+    {
+     "topic": "How much triceps gain",
+     "positions": "Lehman and Saeterbakken 2021 and Larsen found more triceps with narrow grips; 12 bench athletes found no triceps difference.",
+     "default": "Call it a triceps-leaning press, not triceps only.",
+     "sources": [
+      "lehman",
+      "gripsae",
+      "larsen",
+      "sae17"
+     ]
+    },
+    {
+     "topic": "Collars when training alone",
+     "positions": "Some lifters leave collars off so plates can be tipped if pinned; the usual guidance is collars on. Coaching judgement, no source opened for either.",
+     "default": "Safeties set just below chest height, collars on. Never bench heavy alone without safeties.",
+     "sources": []
+    }
+   ],
+   "sources": [
+    {
+     "id": "acecg",
+     "tier": 1,
+     "title": "Close-grip Bench Press (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/311/close-grip-bench-press/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "sbs",
+     "tier": 2,
+     "title": "How to Bench Press: The Definitive Guide",
+     "author": "Stronger by Science",
+     "year": "n.d.",
+     "url": "https://www.strongerbyscience.com/how-to-bench/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "larsen",
+     "tier": 1,
+     "title": "A Biomechanical Analysis of Wide, Medium, and Narrow Grip Width Effects on Kinematics, Horizontal Kinetics, and Muscle Activity on the Sticking Region in Recreationally Trained Males During 1-RM Bench Pressing",
+     "author": "Larsen S et al.",
+     "year": "2020",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7862765/",
+     "read": "full",
+     "sample": "14 men"
+    },
+    {
+     "id": "gripsae",
+     "tier": 1,
+     "title": "The Effect of Grip Width on Muscle Strength and Electromyographic Activity in Bench Press among Novice- and Resistance-Trained Men",
+     "author": "Saeterbakken AH et al.",
+     "year": "2021",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34198674/",
+     "read": "abstract",
+     "sample": "28 men"
+    },
+    {
+     "id": "lehman",
+     "tier": 1,
+     "title": "The influence of grip width and forearm pronation/supination on upper-body myoelectric activity during the flat bench press",
+     "author": "Lehman GJ",
+     "year": "2005",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/16095407/",
+     "read": "abstract",
+     "sample": "12 men"
+    },
+    {
+     "id": "jumb",
+     "tier": 1,
+     "title": "Traumatic asphyxia in weightlifters",
+     "author": "Jumbelic MI",
+     "year": "2007",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/17456099/",
+     "read": "abstract",
+     "sample": "2 deaths"
+    },
+    {
+     "id": "sae17",
+     "tier": 1,
+     "title": "The Effects of Bench Press Variations in Competitive Athletes on Muscle Activity and Performance",
+     "author": "Saeterbakken AH et al.",
+     "year": "2017",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5504579/",
+     "read": "abstract",
+     "sample": "12 bench athletes"
+    },
+    {
+     "id": "maus",
+     "tier": 1,
+     "title": "Understanding Bench Press Biomechanics-Training Expertise and Sex Affect Lifting Technique and Net Joint Moments",
+     "author": "Mausehund L, Krosshaug T",
+     "year": "2023",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35157403/",
+     "read": "abstract",
+     "sample": "15 women, 19 men"
+    },
+    {
+     "id": "preg",
+     "tier": 1,
+     "title": "Rethinking Prenatal and Postpartum Exercise",
+     "author": "Olsen J et al.",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12798931/",
+     "read": "full",
+     "sample": "commentary"
+    },
+    {
+     "id": "pelvic",
+     "tier": 1,
+     "title": "The effect of powerlifting on urinary incontinence in women",
+     "author": "Heidorn TM et al.",
+     "year": "2026",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12976749/",
+     "read": "abstract",
+     "sample": "1,072 women, survey"
+    },
+    {
+     "id": "hack",
+     "tier": 1,
+     "title": "The Valsalva maneuver: its effect on intra-abdominal pressure and safety issues during resistance exercise",
+     "author": "Hackett DA, Chow CM",
+     "year": "2013",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/23222073/",
+     "read": "abstract",
+     "sample": "review"
+    }
+   ]
+  },
+  {
+   "name": "Push-Up",
+   "setup": "Hands under shoulders, shoulder width, fingers forward. Body in one straight line on your toes.",
+   "phases": [
+    {
+     "name": "Top",
+     "do": "Arms straight, squeeze glutes and brace.",
+     "feel": "Whole front of body tight.",
+     "breath": "in",
+     "muscles": {
+      "chest": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "triceps": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned; abs hold the spine (11 men).",
+     "sources": [
+      "acepu",
+      "howarth"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Bend elbows back and out, body stays straight.",
+     "feel": "Chest and arms take the weight.",
+     "breath": "in",
+     "muscles": {
+      "chest": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "triceps": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Levels estimated.",
+     "sources": [
+      "acepu",
+      "suprak"
+     ]
+    },
+    {
+     "name": "Bottom",
+     "do": "Chest nearly touches the floor, hips level.",
+     "feel": "Stretch across the chest.",
+     "breath": "hold",
+     "muscles": {
+      "chest": {
+       "level": 3,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "holding"
+      },
+      "triceps": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Arms bear more bodyweight at the bottom (28 men).",
+     "sources": [
+      "suprakbm",
+      "acepu"
+     ]
+    },
+    {
+     "name": "Push",
+     "do": "Push the floor away until arms are straight.",
+     "feel": "Chest, arms and middle working.",
+     "breath": "out",
+     "muscles": {
+      "chest": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "triceps": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "EMG: push-up uses muscles much like bench press (12 men).",
+     "sources": [
+      "gott",
+      "youdas",
+      "acepu"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Hips sagging or piking up",
+     "fix": "Squeeze glutes and abs; move as one plank.",
+     "why": "Keeps the spine supported.",
+     "sources": [
+      "acepu",
+      "howarth"
+     ]
+    },
+    {
+     "wrong": "Elbows straight out to the sides",
+     "fix": "Angle them back toward your ribs.",
+     "why": "Elbows at 90 degrees may pinch the shoulder.",
+     "sources": [
+      "suprak"
+     ]
+    },
+    {
+     "wrong": "Short half reps",
+     "fix": "Lower until chest is just off the floor.",
+     "why": "Full range trains the whole press.",
+     "sources": [
+      "acepu"
+     ],
+     "basis": "reason is coaching judgement"
+    },
+    {
+     "wrong": "Head dropping first",
+     "fix": "Keep neck in line with your back.",
+     "why": "Chin poke fakes the depth.",
+     "sources": [
+      "acepu"
+     ],
+     "basis": "fake depth is coaching judgement"
+    }
+   ],
+   "safety": "Stop for wrist or shoulder pain. Pregnant: from the second trimester avoid lying face down, so raise your hands on a bench and check with your doctor. After birth or with heart trouble, ask first.",
+   "build": [
+    {
+     "text": "Too hard: kneel, or put hands on a bench. You lift less bodyweight that way.",
+     "basis": "ACE offers a bent-knee version; less load is mechanics"
+    },
+    {
+     "text": "Long arms or sore wrists: hold dumbbells or handles; stop when chest reaches handle height.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Top",
+     "line": "Prone support on hands and toes, body a straight line about 15 to 20 degrees from the floor (geometry). Arms straight, hands under shoulders, blades apart and flat on ribs. Angles are estimates unless a measurement is stated."
+    },
+    {
+     "phase": "Lower",
+     "line": "Elbows bend back and out, upper arm 30 to 45 degrees from torso; blades draw together. Body lowers as one unit, pivoting at the toes."
+    },
+    {
+     "phase": "Bottom",
+     "line": "Chest a few centimetres off floor between hands, elbows about 90 degrees, above and behind wrists."
+    },
+    {
+     "phase": "Push",
+     "line": "Elbows straighten, blades spread at the end. Hips and knees never move."
+    }
+   ],
+   "views": {
+    "best": "side: straight body line, depth, elbow angle.",
+    "second": "front muscle map: chest; horizontal body on toes, unlike dips."
+   },
+   "checks": {
+    "men": "Muscle use compared in men and mixed groups (12, 40, 20). Narrower hands raised chest and triceps activity.",
+    "women": "Women did fewer reps at the same relative load than men (10 and 10) but no technique difference found in 3 searches. Use knees or raised hands to scale.",
+    "height": "No study of technique by height or arm length found in 2 searches. Long arms mean a longer way down (geometry); same cues."
+   },
+   "bestSecondView": "front muscle map: chest; horizontal body on toes, unlike dips.",
+   "disagreements": [
+    {
+     "topic": "Elbow position",
+     "positions": "ACE says let elbows flare, and gives tucked as an option that may reduce shoulder stress. A 16 person study said elbows out at 90 degrees may pinch the shoulder.",
+     "default": "Elbows about 30 to 45 degrees from the sides.",
+     "sources": [
+      "acepu",
+      "suprak"
+     ]
+    },
+    {
+     "topic": "Pregnancy and push-ups",
+     "positions": "The review says avoid prone exercise from the second trimester; it does not name push-ups. Raising the hands is a judgement, not tested.",
+     "default": "Hands on a bench as pregnancy advances, after medical advice.",
+     "sources": [
+      "preg"
+     ]
+    },
+    {
+     "topic": "Depth",
+     "positions": "ACE: chest or chin to the floor; on handles, level with them.",
+     "default": "Chest just off the floor, as far as is pain free.",
+     "sources": [
+      "acepu"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "acepu",
+     "tier": 1,
+     "title": "Push-Up (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/41/push-up/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "howarth",
+     "tier": 1,
+     "title": "Abdominal muscles dominate contributions to vertebral joint stiffness during the push-up",
+     "author": "Howarth SJ et al.",
+     "year": "2008",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/18579905/",
+     "read": "abstract",
+     "sample": "11 men"
+    },
+    {
+     "id": "suprak",
+     "tier": 1,
+     "title": "Scapular kinematics and shoulder elevation in a traditional push-up",
+     "author": "Suprak DN et al.",
+     "year": "2013",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/23952043/",
+     "read": "abstract",
+     "sample": "16 adults"
+    },
+    {
+     "id": "suprakbm",
+     "tier": 1,
+     "title": "The effect of position on the percentage of body mass supported during traditional and modified push-up variants",
+     "author": "Suprak DN et al.",
+     "year": "2011",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/20179649/",
+     "read": "abstract",
+     "sample": "28 men"
+    },
+    {
+     "id": "gott",
+     "tier": 1,
+     "title": "Muscle Activity Patterns do not Differ Between Push-Up and Bench Press Exercises",
+     "author": "Gottschall JS et al.",
+     "year": "2018",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/29809073/",
+     "read": "abstract",
+     "sample": "12 men"
+    },
+    {
+     "id": "youdas",
+     "tier": 1,
+     "title": "Comparison of muscle-activation patterns during the conventional push-up and perfect· pushup™ exercises",
+     "author": "Youdas JW et al.",
+     "year": "2010",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/20664364/",
+     "read": "abstract",
+     "sample": "11 men, 9 women"
+    },
+    {
+     "id": "preg",
+     "tier": 1,
+     "title": "Rethinking Prenatal and Postpartum Exercise",
+     "author": "Olsen J et al.",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12798931/",
+     "read": "full",
+     "sample": "commentary"
+    },
+    {
+     "id": "aliz",
+     "tier": 1,
+     "title": "Push-Ups vs. Bench Press Differences in Repetitions and Muscle Activation between Sexes",
+     "author": "Alizadeh S et al.",
+     "year": "2020",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32390722/",
+     "read": "abstract",
+     "sample": "10 men, 10 women"
+    },
+    {
+     "id": "cogley",
+     "tier": 1,
+     "title": "Comparison of muscle activation using various hand positions during the push-up exercise",
+     "author": "Cogley RM et al.",
+     "year": "2005",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/16095413/",
+     "read": "abstract",
+     "sample": "11 men, 29 women"
+    }
+   ]
+  },
+  {
+   "name": "Diamond Push-Up",
+   "setup": "Hands together under your chest, thumbs and index fingers touching. Body straight on your toes.",
+   "phases": [
+    {
+     "name": "Top",
+     "do": "Arms straight over your hands, brace.",
+     "feel": "Triceps and middle tight.",
+     "breath": "in",
+     "muscles": {
+      "triceps": {
+       "level": 2,
+       "action": "holding"
+      },
+      "chest": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned.",
+     "sources": [
+      "aceemg"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Bend elbows back, close to your sides.",
+     "feel": "Triceps stretch and work.",
+     "breath": "in",
+     "muscles": {
+      "triceps": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "chest": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Levels estimated.",
+     "sources": [
+      "aceemg",
+      "youdas"
+     ]
+    },
+    {
+     "name": "Bottom",
+     "do": "Lower chest just above your hands.",
+     "feel": "Triceps working hard.",
+     "breath": "hold",
+     "muscles": {
+      "triceps": {
+       "level": 3,
+       "action": "holding"
+      },
+      "chest": {
+       "level": 2,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Elbow effort higher with hands together (9 men).",
+     "sources": [
+      "donkers",
+      "aceemg"
+     ]
+    },
+    {
+     "name": "Push",
+     "do": "Press up to straight arms, body straight.",
+     "feel": "Back of the arms drives.",
+     "breath": "out",
+     "muscles": {
+      "triceps": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "chest": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "EMG: narrow hands raised triceps (20 and 40 adults); triangle push-up topped a triceps test (15 women).",
+     "sources": [
+      "youdas",
+      "cogley",
+      "aceemg"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Elbows flaring wide",
+     "fix": "Keep them brushing your sides.",
+     "why": "Keeps the work on the triceps.",
+     "sources": [
+      "acetri",
+      "youdas"
+     ],
+     "basis": "ACE: closer elbows work triceps more"
+    },
+    {
+     "wrong": "Hands up by your face",
+     "fix": "Place them under the lower chest.",
+     "why": "Hands placed further up raised elbow sideways load.",
+     "sources": [
+      "donkers"
+     ]
+    },
+    {
+     "wrong": "Hips sagging",
+     "fix": "Squeeze glutes and abs.",
+     "why": "Body should move as one.",
+     "sources": [
+      "aceemg"
+     ]
+    },
+    {
+     "wrong": "Forcing through elbow or wrist pain",
+     "fix": "Widen hands a little.",
+     "why": "Hands together loaded the elbow more.",
+     "sources": [
+      "donkers"
+     ]
+    }
+   ],
+   "safety": "Harder on elbows and wrists: stop for pain and widen your hands. Pregnant: from the second trimester avoid face down; raise hands on a bench and ask your doctor, also after birth.",
+   "build": [
+    {
+     "text": "Too hard: kneel or raise your hands on a sturdy bench.",
+     "basis": "coaching judgement"
+    },
+    {
+     "text": "Stiff wrists or long forearms: leave a few centimetres between hands.",
+     "basis": "coaching judgement",
+     "sources": [
+      "donkers"
+     ]
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Top",
+     "line": "Same plank as push-up, hands together under lower chest, fingers angled in. Arms straight. Angles are estimates unless a measurement is stated."
+    },
+    {
+     "phase": "Lower",
+     "line": "Elbows travel straight back close to ribs; upper arm 0 to 25 degrees from torso (estimate)."
+    },
+    {
+     "phase": "Bottom",
+     "line": "Lower chest just above the hands, elbows past 90 degrees of bend, pointing back."
+    },
+    {
+     "phase": "Push",
+     "line": "Elbows straighten fully without snapping."
+    }
+   ],
+   "views": {
+    "best": "side: elbows back along the ribs, hands under chest.",
+    "second": "front muscle map: triceps; a front view of the hands would show the diamond, which tells it apart from Push-Up in the list picture."
+   },
+   "checks": {
+    "men": "Hands together raised elbow torque (9 men); mixed groups (20 and 40) showed more triceps activity with narrow hands.",
+    "women": "Women were the majority in two narrow-hand studies (29 of 40; 15 women) with the same direction of result. No technique difference found in 3 push-up searches.",
+    "height": "No study by height or arm length found in 2 searches. Scale with knees or raised hands."
+   },
+   "bestSecondView": "front muscle map: triceps; a front view of the hands would show the diamond, which tells it apart from Push-Up in the list picture.",
+   "disagreements": [
+    {
+     "topic": "Is narrow best for chest too",
+     "positions": "Cogley found narrow above wide for chest and triceps; a 9 man scapular study favoured shoulder width for shoulder blade muscles.",
+     "default": "Use it for triceps; use normal push-up as the main push-up.",
+     "sources": [
+      "cogley",
+      "youdas"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "aceemg",
+     "tier": 1,
+     "title": "ACE Study Identifies Best Triceps Exercises",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/certifiednewsarticle/3008/ace-study-identifies-best-triceps-exercises/",
+     "read": "full",
+     "sample": "15 women"
+    },
+    {
+     "id": "youdas",
+     "tier": 1,
+     "title": "Comparison of muscle-activation patterns during the conventional push-up and perfect· pushup™ exercises",
+     "author": "Youdas JW et al.",
+     "year": "2010",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/20664364/",
+     "read": "abstract",
+     "sample": "11 men, 9 women"
+    },
+    {
+     "id": "donkers",
+     "tier": 1,
+     "title": "Hand position affects elbow joint load during push-up exercise",
+     "author": "Donkers MJ et al.",
+     "year": "1993",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/8514808/",
+     "read": "abstract",
+     "sample": "9 men"
+    },
+    {
+     "id": "cogley",
+     "tier": 1,
+     "title": "Comparison of muscle activation using various hand positions during the push-up exercise",
+     "author": "Cogley RM et al.",
+     "year": "2005",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/16095413/",
+     "read": "abstract",
+     "sample": "11 men, 29 women"
+    },
+    {
+     "id": "acetri",
+     "tier": 1,
+     "title": "6 Exercises for Stronger Triceps",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/pros/expert-articles/6112/6-exercises-for-stronger-triceps/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "preg",
+     "tier": 1,
+     "title": "Rethinking Prenatal and Postpartum Exercise",
+     "author": "Olsen J et al.",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12798931/",
+     "read": "full",
+     "sample": "commentary"
+    }
+   ]
+  },
+  {
+   "name": "Chest Dips",
+   "setup": "Parallel bars, arms straight. Lean your chest forward, knees bent behind, shoulders down.",
+   "phases": [
+    {
+     "name": "Support",
+     "do": "Hold yourself up, shoulders down, lean forward.",
+     "feel": "Chest and arms bracing.",
+     "breath": "in",
+     "muscles": {
+      "chest": {
+       "level": 1,
+       "action": "holding"
+      },
+      "triceps": {
+       "level": 2,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned.",
+     "sources": [
+      "exchest"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Bend elbows, let them drift slightly out.",
+     "feel": "Stretch across the chest.",
+     "breath": "in",
+     "muscles": {
+      "chest": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "triceps": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "lengthening"
+      }
+     },
+     "evidence": "Measured angles; levels estimated.",
+     "sources": [
+      "mckf",
+      "exchest"
+     ]
+    },
+    {
+     "name": "Bottom",
+     "do": "Stop when upper arms are level with floor.",
+     "feel": "Chest stretched, shoulders comfortable.",
+     "breath": "hold",
+     "muscles": {
+      "chest": {
+       "level": 3,
+       "action": "holding"
+      },
+      "triceps": {
+       "level": 2,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Default depth is cautious; see disagreements.",
+     "sources": [
+      "mck",
+      "exwdip"
+     ]
+    },
+    {
+     "name": "Press",
+     "do": "Press up to straight arms, keep the lean.",
+     "feel": "Chest and triceps push.",
+     "breath": "out",
+     "muscles": {
+      "chest": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "triceps": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "shortening"
+      }
+     },
+     "evidence": "EMG: bar dip worked chest, front shoulder and triceps more than bench dip (13 men). Lean for chest is coaching.",
+     "sources": [
+      "mck",
+      "exchest"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Dropping deep and bouncing",
+     "fix": "Lower slowly to upper arm level.",
+     "why": "Deep end range loads the front of the shoulder.",
+     "sources": [
+      "mck"
+     ]
+    },
+    {
+     "wrong": "Shoulders shrugging up to ears",
+     "fix": "Push shoulders down, keep them there.",
+     "why": "Keeps a steady shoulder position.",
+     "sources": [],
+     "basis": "coaching judgement"
+    },
+    {
+     "wrong": "Elbows flaring wide on a wide bar",
+     "fix": "Slight flare only, grip near shoulder width.",
+     "why": "Wide grips may raise chest injury risk.",
+     "sources": [
+      "mck",
+      "demir"
+     ]
+    },
+    {
+     "wrong": "Adding weight too soon",
+     "fix": "Own slow bodyweight reps first.",
+     "why": "Chest tears and a breastbone stress fracture are reported.",
+     "sources": [
+      "carek",
+      "demir"
+     ]
+    }
+   ],
+   "safety": "Stop for front of shoulder or chest pain. Lower slowly, never drop. Do not add weight until clean. Use assistance or a box. Pregnant, after birth, or shoulder history: ask your doctor first.",
+   "build": [
+    {
+     "text": "Cannot lift yourself yet: use an assisted machine or a band.",
+     "basis": "McKenzie 2022 suggests assisted regressions",
+     "sources": [
+      "mck"
+     ]
+    },
+    {
+     "text": "Long arms: depth by upper arm level, not by how low your body gets.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Support",
+     "line": "Hanging on straight arms, hands by hips, trunk leaning about 20 degrees, knees bent with feet behind. Angles are estimates unless a measurement is stated."
+    },
+    {
+     "phase": "Lower",
+     "line": "Elbows bend and drift out a little (upper arm about 30 degrees from torso), trunk tips to about 35 degrees. Shoulder extends."
+    },
+    {
+     "phase": "Bottom",
+     "line": "Upper arm about level with floor, elbow about 90 to 110 degrees of bend, shoulders just above elbow height. Forearms near vertical."
+    },
+    {
+     "phase": "Press",
+     "line": "Reverse path; finish with straight arms, lean kept. Blades stay down, small natural movement."
+    }
+   ],
+   "views": {
+    "best": "side: forward lean, elbow bend, depth line.",
+    "second": "front muscle map: chest; big forward lean tells it apart from Triceps Dips."
+   },
+   "checks": {
+    "men": "Men only (13, 15): bar dip lean 37 degrees, elbows 115 degrees, shoulder extension 68 degrees, abduction 31, self chosen technique.",
+    "women": "No study of dips in women found in 2 searches. Start assisted; same depth rule.",
+    "height": "No study by height or arm length found in 1 search. Depth is judged by upper arm, so it scales."
+   },
+   "bestSecondView": "front muscle map: chest; big forward lean tells it apart from Triceps Dips.",
+   "disagreements": [
+    {
+     "topic": "How deep",
+     "positions": "Caution: bar dips used 88% of tested shoulder extension (13 men), with a possible front-of-shoulder risk; a fatigued test (15 men) used about 76% and some failed reps went past their limit. ExRx: go until a slight stretch; healthy shoulders adapt to full range.",
+     "default": "Stop when upper arms are about level with the floor (elbows near 90). Go no deeper if anything feels strained.",
+     "sources": [
+      "mck",
+      "mckf",
+      "exwdip",
+      "aceemg"
+     ]
+    },
+    {
+     "topic": "Lean for chest",
+     "positions": "Coaching (ExRx) leans forward for chest; the measured studies gave no cues and saw chest and triceps both high.",
+     "default": "Lean forward about 35 degrees for this version.",
+     "sources": [
+      "exchest",
+      "mck"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "exchest",
+     "tier": 2,
+     "title": "Chest Dip (between benches)",
+     "author": "ExRx",
+     "year": "n.d.",
+     "url": "https://exrx.net/WeightExercises/PectoralSternal/BWChestDipBenches",
+     "read": "extract",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "mckf",
+     "tier": 1,
+     "title": "Fatigue Increases Muscle Activations but Does Not Change Maximal Joint Angles during the Bar Dip",
+     "author": "McKenzie A et al.",
+     "year": "2022",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9659300/",
+     "read": "full",
+     "sample": "15 men"
+    },
+    {
+     "id": "mck",
+     "tier": 1,
+     "title": "Bench, Bar, and Ring Dips: Do Kinematics and Muscle Activity Differ?",
+     "author": "McKenzie A et al.",
+     "year": "2022",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9603242/",
+     "read": "full",
+     "sample": "13 men"
+    },
+    {
+     "id": "exwdip",
+     "tier": 2,
+     "title": "Weighted Triceps Dip",
+     "author": "ExRx",
+     "year": "n.d.",
+     "url": "https://exrx.net/WeightExercises/Triceps/WtTriDip",
+     "read": "extract",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "demir",
+     "tier": 1,
+     "title": "Stress fracture of the manubrium sterni during parallel bar dips",
+     "author": "Demir Benli M",
+     "year": "2023",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36877125/",
+     "read": "abstract",
+     "sample": "1 case"
+    },
+    {
+     "id": "carek",
+     "tier": 1,
+     "title": "Rupture of pectoralis major during parallel bar dips: case report and review",
+     "author": "Carek PJ, Hawkins A",
+     "year": "1998",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/9526877/",
+     "read": "abstract",
+     "sample": "1 case"
+    },
+    {
+     "id": "aceemg",
+     "tier": 1,
+     "title": "ACE Study Identifies Best Triceps Exercises",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/certifiednewsarticle/3008/ace-study-identifies-best-triceps-exercises/",
+     "read": "full",
+     "sample": "15 women"
+    },
+    {
+     "id": "magone",
+     "tier": 1,
+     "title": "Pectoralis Major Tendon Tear: A Critical Analysis Review",
+     "author": "Magone K et al.",
+     "year": "2021",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34415856/",
+     "read": "abstract",
+     "sample": "review"
+    },
+    {
+     "id": "preg",
+     "tier": 1,
+     "title": "Rethinking Prenatal and Postpartum Exercise",
+     "author": "Olsen J et al.",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12798931/",
+     "read": "full",
+     "sample": "commentary"
+    }
+   ]
+  },
+  {
+   "name": "Triceps Dips",
+   "setup": "Parallel bars, arms straight, body upright, legs under you, shoulders down.",
+   "phases": [
+    {
+     "name": "Support",
+     "do": "Stand tall on straight arms, shoulders down.",
+     "feel": "Triceps holding you.",
+     "breath": "in",
+     "muscles": {
+      "triceps": {
+       "level": 2,
+       "action": "holding"
+      },
+      "chest": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned.",
+     "sources": [
+      "extri"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Bend elbows straight back, chest tall.",
+     "feel": "Triceps and shoulder fronts stretch.",
+     "breath": "in",
+     "muscles": {
+      "triceps": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "chest": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "lengthening"
+      }
+     },
+     "evidence": "Levels estimated.",
+     "sources": [
+      "extri",
+      "mckf"
+     ]
+    },
+    {
+     "name": "Bottom",
+     "do": "Stop when upper arms are level with floor.",
+     "feel": "Triceps loaded, shoulders comfortable.",
+     "breath": "hold",
+     "muscles": {
+      "triceps": {
+       "level": 3,
+       "action": "holding"
+      },
+      "chest": {
+       "level": 2,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Cautious depth; see disagreements.",
+     "sources": [
+      "mck",
+      "exwdip"
+     ]
+    },
+    {
+     "name": "Press",
+     "do": "Press up until arms are straight.",
+     "feel": "Back of the arms drives.",
+     "breath": "out",
+     "muscles": {
+      "triceps": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "chest": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "shortening"
+      }
+     },
+     "evidence": "Bar dip triceps activity high (13 and 15 men); upright emphasis is coaching.",
+     "sources": [
+      "mck",
+      "mckf",
+      "aceemg"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Leaning far forward",
+     "fix": "Stay fairly upright.",
+     "why": "Forward lean shifts it toward a chest dip.",
+     "sources": [
+      "extri",
+      "exchest"
+     ]
+    },
+    {
+     "wrong": "Going very deep",
+     "fix": "Stop at upper arm level.",
+     "why": "End-range shoulder extension is the worry.",
+     "sources": [
+      "mck"
+     ]
+    },
+    {
+     "wrong": "Half locking out",
+     "fix": "Straighten arms fully but gently.",
+     "why": "The top is where triceps finish.",
+     "sources": [],
+     "basis": "coaching judgement"
+    },
+    {
+     "wrong": "Shrugging at the top or bottom",
+     "fix": "Keep shoulders down.",
+     "why": "Keeps the shoulders steady.",
+     "sources": [],
+     "basis": "coaching judgement"
+    }
+   ],
+   "safety": "Stop for front of shoulder or chest pain. Lower slowly, never drop. Do not add weight until clean. Use assistance or a box. Pregnant, after birth, or shoulder history: ask your doctor first.",
+   "build": [
+    {
+     "text": "Cannot lift yourself yet: use an assisted machine or a band.",
+     "basis": "McKenzie 2022 suggests assisted regressions",
+     "sources": [
+      "mck"
+     ]
+    },
+    {
+     "text": "Long arms: depth by upper arm level, not by how low your body gets.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Support",
+     "line": "Straight arms on bars, trunk near vertical (0 to 15 degrees), legs straight down or knees bent behind. Angles are estimates unless a measurement is stated."
+    },
+    {
+     "phase": "Lower",
+     "line": "Elbows bend and point back, close to sides; trunk stays upright."
+    },
+    {
+     "phase": "Bottom",
+     "line": "Upper arm about level with floor, elbow about 90 to 100 degrees of bend (estimate)."
+    },
+    {
+     "phase": "Press",
+     "line": "Same line up to straight elbows."
+    }
+   ],
+   "views": {
+    "best": "side: upright trunk, elbows going back, depth.",
+    "second": "back muscle map: triceps; upright trunk tells it apart from Chest Dips."
+   },
+   "checks": {
+    "men": "Bar dips in men (13, 15) were done with about 37 degrees of lean without cues, so the upright style itself was not measured.",
+    "women": "No study of dips in women found in 2 searches; a 15 woman triceps study used bench dips. Start assisted.",
+    "height": "No study by height or arm length found in 1 search. Same cues."
+   },
+   "bestSecondView": "back muscle map: triceps; upright trunk tells it apart from Chest Dips.",
+   "disagreements": [
+    {
+     "topic": "How deep",
+     "positions": "Caution: bar dips used 88% of tested shoulder extension (13 men), with a possible front-of-shoulder risk; a fatigued test (15 men) used about 76% and some failed reps went past their limit. ExRx: go until a slight stretch; healthy shoulders adapt to full range.",
+     "default": "Stop when upper arms are about level with the floor (elbows near 90). Go no deeper if anything feels strained.",
+     "sources": [
+      "mck",
+      "mckf",
+      "exwdip",
+      "aceemg"
+     ]
+    },
+    {
+     "topic": "Upright versus lean",
+     "positions": "The measured men leaned about 37 degrees on their own; coaches ask upright for triceps.",
+     "default": "Upright as far as balance allows.",
+     "sources": [
+      "mckf",
+      "extri"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "extri",
+     "tier": 2,
+     "title": "Self-assisted Triceps Dip",
+     "author": "ExRx",
+     "year": "n.d.",
+     "url": "https://exrx.net/WeightExercises/Triceps/ASTricepsDipSelf",
+     "read": "extract",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "mckf",
+     "tier": 1,
+     "title": "Fatigue Increases Muscle Activations but Does Not Change Maximal Joint Angles during the Bar Dip",
+     "author": "McKenzie A et al.",
+     "year": "2022",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9659300/",
+     "read": "full",
+     "sample": "15 men"
+    },
+    {
+     "id": "mck",
+     "tier": 1,
+     "title": "Bench, Bar, and Ring Dips: Do Kinematics and Muscle Activity Differ?",
+     "author": "McKenzie A et al.",
+     "year": "2022",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9603242/",
+     "read": "full",
+     "sample": "13 men"
+    },
+    {
+     "id": "exwdip",
+     "tier": 2,
+     "title": "Weighted Triceps Dip",
+     "author": "ExRx",
+     "year": "n.d.",
+     "url": "https://exrx.net/WeightExercises/Triceps/WtTriDip",
+     "read": "extract",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "aceemg",
+     "tier": 1,
+     "title": "ACE Study Identifies Best Triceps Exercises",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/certifiednewsarticle/3008/ace-study-identifies-best-triceps-exercises/",
+     "read": "full",
+     "sample": "15 women"
+    },
+    {
+     "id": "exchest",
+     "tier": 2,
+     "title": "Chest Dip (between benches)",
+     "author": "ExRx",
+     "year": "n.d.",
+     "url": "https://exrx.net/WeightExercises/PectoralSternal/BWChestDipBenches",
+     "read": "extract",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "preg",
+     "tier": 1,
+     "title": "Rethinking Prenatal and Postpartum Exercise",
+     "author": "Olsen J et al.",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12798931/",
+     "read": "full",
+     "sample": "commentary"
+    }
+   ]
+  },
+  {
+   "name": "Bench Dips",
+   "setup": "Sit on a sturdy bench edge, hands beside hips, fingers forward, knees bent, feet flat.",
+   "phases": [
+    {
+     "name": "Support",
+     "do": "Slide hips off the bench, arms straight.",
+     "feel": "Triceps holding, chest tall.",
+     "breath": "in",
+     "muscles": {
+      "triceps": {
+       "level": 2,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "chest": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE set-up.",
+     "sources": [
+      "acetri",
+      "aceemg"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Bend elbows back, hips close to the bench.",
+     "feel": "Stretch at front of shoulders.",
+     "breath": "in",
+     "muscles": {
+      "triceps": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "chest": {
+       "level": 1,
+       "action": "lengthening"
+      }
+     },
+     "evidence": "Measured: most shoulder extension of the dips.",
+     "sources": [
+      "mck",
+      "acetri"
+     ]
+    },
+    {
+     "name": "Bottom",
+     "do": "Stop at or before 90 degree elbows.",
+     "feel": "Triceps working, no pinch.",
+     "breath": "hold",
+     "muscles": {
+      "triceps": {
+       "level": 3,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "holding"
+      },
+      "chest": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Self chosen depth passed tested range (13 men), so stop early.",
+     "sources": [
+      "mck",
+      "acetri"
+     ]
+    },
+    {
+     "name": "Press",
+     "do": "Press through palms to straight arms.",
+     "feel": "Back of the arms pushes.",
+     "breath": "out",
+     "muscles": {
+      "triceps": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "shortening"
+      },
+      "chest": {
+       "level": 1,
+       "action": "shortening"
+      }
+     },
+     "evidence": "Triceps active, chest and front shoulder low (13 men).",
+     "sources": [
+      "mck",
+      "aceemg"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Sinking as low as possible",
+     "fix": "Stop by 90 degrees at the elbow.",
+     "why": "Deep bench dips passed the tested shoulder range.",
+     "sources": [
+      "mck"
+     ]
+    },
+    {
+     "wrong": "Hips drifting far from the bench",
+     "fix": "Keep your back close to the edge.",
+     "why": "Less reach for the shoulders.",
+     "sources": [],
+     "basis": "coaching judgement"
+    },
+    {
+     "wrong": "Pushing mostly with the legs",
+     "fix": "Use legs only to steady you.",
+     "why": "Arms should do the pressing.",
+     "sources": [
+      "aceemg"
+     ]
+    },
+    {
+     "wrong": "Shoulders rolling up and forward",
+     "fix": "Keep shoulder blades back and down.",
+     "why": "Protects the shoulder front.",
+     "sources": [],
+     "basis": "coaching judgement"
+    }
+   ],
+   "safety": "Keep depth shallow and the bench stable against a wall. Stop for front shoulder pain; skip with a shoulder history. Pregnant or recently had a baby: ask your doctor first.",
+   "build": [
+    {
+     "text": "Harder: straighten your legs. Easier: bend knees more, feet closer.",
+     "basis": "ACE: easier with bent knees",
+     "sources": [
+      "acetri"
+     ]
+    },
+    {
+     "text": "Long arms or low bench: stop by elbow angle, not by how close hips get to the floor.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Support",
+     "line": "Hands on bench edge behind hips, arms straight, hips just off the edge, trunk near upright, knees bent, feet flat. Angles are estimates unless a measurement is stated."
+    },
+    {
+     "phase": "Lower",
+     "line": "Elbows bend and point straight back, shoulders extend, hips drop straight down close to bench."
+    },
+    {
+     "phase": "Bottom",
+     "line": "Elbow about 90 degrees, upper arm at or short of level with floor, trunk about 10 to 15 degrees from vertical."
+    },
+    {
+     "phase": "Press",
+     "line": "Straight up to straight arms; legs still."
+    }
+   ],
+   "views": {
+    "best": "side: hands behind, bench, elbow angle, hips near bench.",
+    "second": "back muscle map: triceps; hands behind the body on a bench tells it apart from bar dips."
+   },
+   "checks": {
+    "men": "13 men: shoulder extension about 88 degrees, past their tested maximum; lean 13 degrees. Authors advise against regular use.",
+    "women": "15 women tested triceps activity (bench dips high); no technique difference found in 2 searches. Same shallow depth.",
+    "height": "No study by height or arm length found in 1 search. Depth by elbow angle."
+   },
+   "bestSecondView": "back muscle map: triceps; hands behind the body on a bench tells it apart from bar dips.",
+   "disagreements": [
+    {
+     "topic": "Should bench dips be used",
+     "positions": "McKenzie: not part of regular training because of the shoulder range. ACE articles recommend them as a triceps exercise.",
+     "default": "Offer with shallow depth and a warning; suggest other triceps lifts for sore shoulders.",
+     "sources": [
+      "mck",
+      "aceemg",
+      "acetri"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "acetri",
+     "tier": 1,
+     "title": "6 Exercises for Stronger Triceps",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/pros/expert-articles/6112/6-exercises-for-stronger-triceps/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "aceemg",
+     "tier": 1,
+     "title": "ACE Study Identifies Best Triceps Exercises",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/certifiednewsarticle/3008/ace-study-identifies-best-triceps-exercises/",
+     "read": "full",
+     "sample": "15 women"
+    },
+    {
+     "id": "mck",
+     "tier": 1,
+     "title": "Bench, Bar, and Ring Dips: Do Kinematics and Muscle Activity Differ?",
+     "author": "McKenzie A et al.",
+     "year": "2022",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9603242/",
+     "read": "full",
+     "sample": "13 men"
+    },
+    {
+     "id": "exbench",
+     "tier": 2,
+     "title": "Bench Dip (heels on floor)",
+     "author": "ExRx",
+     "year": "n.d.",
+     "url": "https://exrx.net/WeightExercises/Triceps/BWBenchDipFloor",
+     "read": "extract",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "preg",
+     "tier": 1,
+     "title": "Rethinking Prenatal and Postpartum Exercise",
+     "author": "Olsen J et al.",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12798931/",
+     "read": "full",
+     "sample": "commentary"
+    }
+   ]
+  }
+ ]
+}
