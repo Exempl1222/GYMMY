@@ -100,7 +100,7 @@ const REP={
  'Preacher Curl':{fam:'Curls and forearms',h:90,t:A4,v:[['preacher','','Side',4],['preacher','front','Front',0]],thumb:[1,4,100,75]},
  'Concentration Curl':{fam:'Curls and forearms',h:80,t:A4,v:[['concentration','','Side',6],['concentration','front','Front',0]],thumb:[1,8,92,69]},
  'Cable Curl':{fam:'Curls and forearms',h:98,t:A4,v:[['curlCable','','Side',12],['curlCable','front','Front',0]],thumb:[1,10,126,95]},
- 'Spider Curl':{fam:'Curls and forearms',h:88,t:A4,v:[['spider','','Side',2],['map','front','Muscle map',0]],thumb:[1,2,110,83]},
+ // held back (see hold in docs/research/wave3-curls.json): 'Spider Curl':{fam:'Curls and forearms',h:88,t:A4,v:[['spider','','Side',2],['map','front','Muscle map',0]],thumb:[1,2,110,83]},
  'Bayesian Cable Curl':{fam:'Curls and forearms',h:98,t:A4,v:[['bayesian','','Side',-14],['bayesian','front','Front',0]],thumb:[0,-16,126,95]},
  'Rope Hammer Curl':{fam:'Curls and forearms',h:98,t:A4,v:[['curlRope','front','Front',0],['curlRope','','Side',12]],thumb:[1,0,126,95]},
  'Reverse Curl':{fam:'Curls and forearms',h:98,t:A4,v:[['curlRev','front','Front',0],['curlRev','','Side',4]],thumb:[0,0,74,56,0,40]},

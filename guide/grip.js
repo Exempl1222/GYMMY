@@ -78,7 +78,7 @@ set('cup','Both palms flat under the top plate, thumbs round the handle.','Overh
 set('one','Neutral. Palm faces your body.','Triceps Kickback');
 set('under','Underhand, about shoulder width.','Barbell Curl','Cable Curl','Preacher Curl');
 set('ez','Underhand on the angled parts, palms tilted slightly in.','EZ-Bar Curl');
-set('dbu','Palms up, thumbs round the handles.','Dumbbell Curl','Incline Dumbbell Curl','Spider Curl');
+set('dbu','Palms up, thumbs round the handles.','Dumbbell Curl','Incline Dumbbell Curl');
 set('sides','Neutral. Palms face each other the whole way.','Hammer Curl');
 set('oneu','Palm up, one dumbbell.','Concentration Curl');
 set('oneu','Palm up, one cable handle.','Bayesian Cable Curl');

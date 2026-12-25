@@ -1,6 +1,6 @@
 # Exercise guide: plan and working rules
 
-Status: waves 1 and 2 (61 squat, hinge, vertical pull, bench, overhead press and row lifts) are live in the app. Wave 3 (37 single leg, leg curl, calf, fly, triceps and curl lifts) is drawn and reviewed on `claude/wave-3-isolation`, waiting for the owner. Wave 4 is in progress on its own branch. The other lifts show a simple drawing marked as not reviewed, and those in `HOLD` in `moves.js` show only their muscles.
+Status: waves 1 and 2 (61 squat, hinge, vertical pull, bench, overhead press and row lifts) are live in the app. Wave 3 (36 single leg, leg curl, calf, fly, triceps and curl lifts) is live too. Spider Curl is drawn but held back: open a page that describes its form, then remove `hold` from its record, its line in `guide/rep.js` from the comment, and add its name back in `guide/grip.js`. Wave 4 is in progress on its own branch. The other lifts show a simple drawing marked as not reviewed, and those in `HOLD` in `moves.js` show only their muscles.
 
 Briefs: `docs/WAVE-2.md`, `docs/WAVE-3.md`, `docs/WAVE-4.md`.
 
