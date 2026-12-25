@@ -36,6 +36,6 @@ const txt=await p.textContent('#main');for(const t of['25 min (10.5 km/h, 1% inc
 await p.waitForTimeout(1500);ok('synced',db.prepare("SELECT data FROM docs WHERE id LIKE 'h_%'").all().some(r=>r.data.includes('"sp":10.5')));
 await p.click('[data-v=workout]');await p.click('[data-a=startEmpty]');await add();ok('last time is filled in',await card('Treadmill Run').locator('input[data-f=sp]').first().inputValue()==='10.5'&&await card('Assisted Pull-Up').locator('input[data-f=w]').first().inputValue()==='20');
 await p.click('[data-v=exercises]');const open=n=>p.evaluate(n=>[...document.querySelectorAll('#main [data-a=exOpen]')].find(e=>e.querySelector('b').textContent===n).click(),n);
-await open('Assisted Pull-Up');ok('least assistance is the best',(await p.textContent('.sheet .card b'))==='−15kg×8');await shot('assisted-detail');await p.click('.sheet [data-a=close]');
+await open('Assisted Pull-Up');ok('least assistance is the best',(await p.textContent('.gd details summary')).includes('Best −15kg×8'));await shot('assisted-detail');await p.click('.sheet [data-a=close]');
 await open('Ski Erg');await p.selectOption('#ext','asst');ok('tracking can be changed',(await data()).custom[0].type==='asst'&&await p.isVisible('#ext'));
 await b.close();s.closeAllConnections();s.close();bad.forEach(x=>console.log('FAIL '+x));if(!bad.length)console.log('all good');process.exit(bad.length?1:0);

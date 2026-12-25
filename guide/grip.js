@@ -33,7 +33,7 @@ const G={};const set=(k,t,...n)=>n.forEach(x=>G[x]=[k,t]);
 set('over','Overhand, just outside legs.','Deadlift','Romanian Deadlift','Stiff-Leg Deadlift','Rack Pull');
 set('over','Overhand, hands inside knees.','Sumo Deadlift');
 set('over','Overhand, a bit wider than shoulders. Palms face away from you.','Lat Pulldown');
-set('over','Overhand, just wider than shoulders. Palms face away from you.','Pull-Up');
+set('over','Overhand, just wider than shoulders. Palms face away from you.','Pull-Up','Assisted Pull-Up');
 set('over','Overhand, about shoulder width, thumbs wrapped. Palms face away.','Dead Hang');
 set('over','Overhand, shoulder width. Palms face down as the bar comes down.','Straight-Arm Pulldown');
 set('under','Underhand, about shoulder width. Palms face you.','Chin-Up');

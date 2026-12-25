@@ -76,7 +76,7 @@ test('hinges keep the knee bend their notes give, and stay different from each o
   for(const id of['rdl','stiff','goodmorning'])assert.ok(Math.abs(bend(id,2)-bend(id,4))<4,`${id} knees drift ${bend(id,2)} to ${bend(id,4)}`)});
 test('glute bridge: shoulders, hips and knees make one line at the top',()=>{const c=M.C.bridge,o=M.solve(c,c.f[1]),a=(p,q)=>Math.atan2(q[1]-p[1],q[0]-p[0])*180/Math.PI;
   assert.ok(Math.abs(a(o.s,o.h)-a(o.h,o.P.k))<6)});
-test('hangs start with straight arms',()=>{for(const id of['pullupSide','chinup','deadhangSide']){const c=M.C[id],o=M.solve(c,c.f[0]),d=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1]);assert.ok(d(o.sj,o.A.w)/29>.97,id)}});
+test('hangs start with straight arms',()=>{for(const id of['pullupSide','pullupAsstSide','chinup','deadhangSide']){const c=M.C[id],o=M.solve(c,c.f[0]),d=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1]);assert.ok(d(o.sj,o.A.w)/29>.97,id)}});
 test('every exercise and every guide view actually draws, on both bodies',()=>{
   const rep=readFileSync(new URL('../guide/rep.js',import.meta.url),'utf8'),REP=new Function(rep+';return REP')(),guide=readFileSync(new URL('../guide/guide.js',import.meta.url),'utf8'),G=new Function(guide+';return GUIDE')();
   assert.deepEqual(G.map(e=>e.name).sort(),Object.keys(REP).sort());
@@ -202,3 +202,8 @@ test('split squat: the back instep rests on the bench, well past its edge, all t
   const a=o.Q.a,t=o.Q.t,d=[(t[0]-a[0])/8,(t[1]-a[1])/8],at=(x,y)=>[a[0]+d[0]*x-d[1]*y+2.4,a[1]+d[1]*x+d[0]*y-1],toe=at(7.4,-.2),mid=at(4,1.1);
   assert.ok(Math.abs(toe[1]-top)<.7&&Math.abs(mid[1]-top)<.7,`step ${i}: instep ${toe[1].toFixed(1)} to ${mid[1].toFixed(1)}, bench top ${top}`);assert.ok(toe[0]<p[3]-1.5,`step ${i}: only on the edge`)})});
 test('Bayesian curl: from the side, the cable runs in front of the hip all the way to the hand',()=>{const c=M.C.bayesian;for(const b of['m','f']){M.setBody(b);for(let i=0;i<=20;i++){const s=M.figure(c,M.along(c,[0,1],i/20),{lv:{glutes:3}});assert.ok(s.indexOf('#c3cadb')>s.indexOf('rgb(255 45 45)'),`step ${i}`)}}M.setBody('m')});
+test('assisted pull-up: the knees stay on the pad and ride straight up, shins level, chin reaching the hands',()=>steps('pullupAsstSide',(o,_,i)=>{
+  assert.ok(Math.abs(o.P.k[0]-.5)<.6,`step ${i}: knee drifts to ${o.P.k[0].toFixed(1)}`);assert.ok(Math.abs(o.P.a[1]-o.P.k[1])<3,`step ${i}: shin tilts`);
+  if(i===30)assert.ok(o.hd[1]-5>=109,`chin at ${(o.hd[1]-5).toFixed(1)}, bar at 110`)}));
+test('assisted pull-up: both views travel together',()=>{const a=M.C.pullupAsstSide,b=M.C.pullupAsst;for(let i=0;i<5;i++)assert.ok(Math.abs(M.solve(a,a.f[i]).P.k[1]-b.f[i].K[1])<3,`pose ${i}: ${M.solve(a,a.f[i]).P.k[1].toFixed(1)} and ${b.f[i].K[1].toFixed(1)}`)});
+test('assisted pull-up from behind: both feet show over the edge of the pad, in every pose',()=>both(b=>{for(const p of M.C.pullupAsst.f){const s=M.figure(M.C.pullupAsst,p);assert.equal(s.split('data-foot').length-1,2,b)}}));

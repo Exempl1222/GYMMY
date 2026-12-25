@@ -29,6 +29,7 @@ const REP={
  'Back Extension':{fam:'Hinge and glutes',h:92,t:[[900,1],[1900,1,0],[1300,0,1],[900,1]],v:[['backext','','Side',0],['map','back','Muscle map',0]],thumb:[1,0,92,84]},
  'Lat Pulldown':{fam:'Vertical pull',h:114,t:[[900,0],[1300,...D],[1000,4],[2000,...U]],v:[['pulldown','','Back',0],['pulldownSide','','Side',4]],thumb:[4,0,100,94]},
  'Pull-Up':{fam:'Vertical pull',h:127,t:[[900,0],[1500,...D],[1000,4],[2000,...U]],v:[['pullup','','Back',0],['pullupSide','','Side',-3]],thumb:[4,0,98,125]},
+ 'Assisted Pull-Up':{fam:'Vertical pull',h:127,t:[[900,0],[1500,...D],[1000,4],[2000,...U]],v:[['pullupAsstSide','','Side',2],['pullupAsst','','Back',0]],thumb:[4,2,98,125]},
  'Chin-Up':{fam:'Vertical pull',h:127,t:[[900,0],[1500,...D],[1000,4],[2000,...U]],v:[['chinup','','Side',-3],['chinupFront','','Front',0]],thumb:[4,-3,98,125]},
  'Close-Grip Lat Pulldown':{fam:'Vertical pull',h:114,t:[[900,0],[1300,...D],[1000,4],[2000,...U]],v:[['pulldownClose','','Side',4],['pulldownCloseBack','','Back',0]],thumb:[4,4,104,108]},
  'Straight-Arm Pulldown':{fam:'Vertical pull',h:114,t:[[900,0],[1500,0,1],[1000,1],[2000,1,0]],v:[['pulldownStraight','','Side',12],['pulldownStraight','back','Back',0]],thumb:[1,12,104,112]},
