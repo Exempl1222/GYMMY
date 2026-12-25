@@ -1,0 +1,2925 @@
+{
+ "exercises": [
+  {
+   "name": "Dumbbell Fly",
+   "setup": "Lie flat, feet planted, shoulder blades down and back. Dumbbells over shoulders, palms facing, elbows slightly bent.",
+   "phases": [
+    {
+     "name": "Start",
+     "do": "Arms up over shoulders, palms facing, elbows soft.",
+     "feel": "Shoulders firm on the bench.",
+     "breath": "in",
+     "muscles": {
+      "chest": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "biceps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE start position. Levels reasoned.",
+     "sources": [
+      "ace21"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Open wide in an arc. Keep the elbow bend.",
+     "feel": "Stretch across your chest.",
+     "breath": "in",
+     "muscles": {
+      "chest": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "biceps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE path. Levels reasoned.",
+     "sources": [
+      "ace21"
+     ]
+    },
+    {
+     "name": "Bottom",
+     "do": "Stop with hands at chest height.",
+     "feel": "Stretched chest, comfortable shoulders.",
+     "breath": "hold",
+     "muscles": {
+      "chest": {
+       "level": 3,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "holding"
+      },
+      "biceps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE depth: level with chest or shoulders. Levels reasoned.",
+     "sources": [
+      "ace21"
+     ]
+    },
+    {
+     "name": "Raise",
+     "do": "Hug back up the same arc.",
+     "feel": "Chest drawing your arms together.",
+     "breath": "out",
+     "muscles": {
+      "chest": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "biceps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "EMG: chest and front shoulder activity not significantly different from presses, with shorter active time (12 people).",
+     "sources": [
+      "ace21",
+      "welsch"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Bending and straightening the elbows",
+     "fix": "Lock in a soft bend and move only at the shoulders.",
+     "why": "A changing elbow turns it into a press.",
+     "sources": [
+      "ace21",
+      "exfly"
+     ]
+    },
+    {
+     "wrong": "Dropping hands far below the chest",
+     "fix": "Stop level with your chest or shoulders.",
+     "why": "Deeper stretches the front of the shoulder hard for little known gain.",
+     "sources": [
+      "ace21"
+     ],
+     "basis": "coaching judgement for the reason"
+    },
+    {
+     "wrong": "Going too heavy",
+     "fix": "Use clearly less than you press.",
+     "why": "Long arms out to the sides make each kilo hard on the shoulder.",
+     "sources": [],
+     "basis": "coaching judgement from leverage"
+    },
+    {
+     "wrong": "Shoulders lifting off the bench",
+     "fix": "Keep shoulder blades down and back.",
+     "why": "Holds the set position ACE describes.",
+     "sources": [
+      "ace21"
+     ]
+    }
+   ],
+   "safety": "Go slowly and stop short of any shoulder pain. Bring weights in over your chest to finish; a spotter helps. Pregnant: keep time on your back short from the second trimester; ask your doctor.",
+   "build": [
+    {
+     "text": "Long arms: the bottom is a longer lever. Use less weight and stop at chest height.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Start",
+     "line": "Flat bench, feet on floor (or platform), knees about 90 degrees, hips and head on bench, shoulder blades down and back. Upper arms vertical, elbows bent 20 to 30 degrees (estimate), elbows pointing out. Neutral grip, palms facing, dumbbells parallel, a few centimetres apart."
+    },
+    {
+     "phase": "Lower",
+     "line": "Only the shoulders move: upper arms swing out to the sides from vertical to about level with the torso (about 90 degrees of travel). Elbow angle fixed, forearms and dumbbells ride the same arc. Torso, hips, legs still."
+    },
+    {
+     "phase": "Bottom",
+     "line": "Hands level with chest or shoulder height, wide of the body, elbows a little below the hands line, same 20 to 30 degree bend. No bounce."
+    },
+    {
+     "phase": "Raise",
+     "line": "Upper arms sweep back up and in along the same arc to vertical; weights finish over the shoulders, not clanking. Elbows stay bent the same amount."
+    }
+   ],
+   "views": {
+    "best": "front (head or foot end, raised view): the arms opening and closing in a wide arc",
+    "second": "side: chest-height stopping point and unchanged elbow bend"
+   },
+   "checks": {
+    "men": "EMG: fly, barbell and dumbbell press gave similar chest and front shoulder activity (12 men and women, no split by sex reported). Activity is not growth.",
+    "women": "No separate results for women found in 2 searches. Use the same cues.",
+    "height": "None found in 3 searches on arm length, height and these lifts. Longer arms mean a longer path (geometry); keep the same joint angles."
+   },
+   "bestSecondView": "side: chest-height stopping point and unchanged elbow bend",
+   "disagreements": [
+    {
+     "topic": "Fly or press",
+     "positions": "Welsch found similar activity but less active time and suggests flyes as an extra lift.",
+     "default": "Use after a press, moderate weight.",
+     "sources": [
+      "welsch"
+     ]
+    },
+    {
+     "topic": "Elbow bend",
+     "positions": "ACE and ExRx say slightly bent and give no degrees.",
+     "default": "About 20 to 30 degrees, held (estimate).",
+     "sources": [
+      "ace21",
+      "exfly"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "ace21",
+     "tier": 1,
+     "title": "Lying Chest Fly (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/21/lying-chest-fly/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "welsch",
+     "tier": 1,
+     "title": "Electromyographic activity of the pectoralis major and anterior deltoid muscles during three upper-body lifts",
+     "author": "Welsch EA et al.",
+     "year": "2005",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/15903389/",
+     "read": "abstract",
+     "sample": "12 men and women"
+    },
+    {
+     "id": "exfly",
+     "tier": 2,
+     "title": "Dumbbell Incline Fly",
+     "author": "ExRx",
+     "year": "n.d.",
+     "url": "https://exrx.net/WeightExercises/PectoralClavicular/DBInclineFly",
+     "read": "extract",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "preg",
+     "tier": 1,
+     "title": "Rethinking Prenatal and Postpartum Exercise",
+     "author": "Olsen J et al.",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12798931/",
+     "read": "extract",
+     "sample": "commentary; only the passages on lying positions read"
+    }
+   ]
+  },
+  {
+   "name": "Incline Dumbbell Fly",
+   "setup": "Bench at about 30 degrees, feet planted, shoulder blades down and back. Dumbbells over upper chest, palms facing, elbows slightly bent.",
+   "phases": [
+    {
+     "name": "Start",
+     "do": "Arms up over upper chest, palms facing.",
+     "feel": "Back and shoulders firm on bench.",
+     "breath": "in",
+     "muscles": {
+      "chest": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "biceps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ExRx start position. Angle from press studies. Levels reasoned.",
+     "sources": [
+      "exfly",
+      "rodri"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Open out to your sides. Keep the elbow bend.",
+     "feel": "Stretch across your upper chest.",
+     "breath": "in",
+     "muscles": {
+      "chest": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "biceps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Path from ExRx and, for the flat fly, ACE. Levels reasoned.",
+     "sources": [
+      "exfly",
+      "ace21"
+     ]
+    },
+    {
+     "name": "Bottom",
+     "do": "Stop at a comfortable stretch, hands shoulder-high.",
+     "feel": "Upper chest stretched, shoulders comfortable.",
+     "breath": "hold",
+     "muscles": {
+      "chest": {
+       "level": 3,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "holding"
+      },
+      "biceps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ExRx: stop at stretch in chest or shoulders. Levels reasoned.",
+     "sources": [
+      "exfly"
+     ]
+    },
+    {
+     "name": "Raise",
+     "do": "Hug back up over your upper chest.",
+     "feel": "Upper chest working, front of shoulder.",
+     "breath": "out",
+     "muscles": {
+      "chest": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "frontdelts": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "biceps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "A review ranked the incline dumbbell fly highest for front shoulder activity. Upper chest emphasis comes from incline press studies, not flyes.",
+     "sources": [
+      "exfly",
+      "rabello",
+      "rodri"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Bench set very steep",
+     "fix": "Keep it near 30 degrees.",
+     "why": "In incline press studies steeper angles raised front shoulder work and cut chest work past 45.",
+     "sources": [
+      "rodri"
+     ]
+    },
+    {
+     "wrong": "Turning it into a press",
+     "fix": "Keep the elbows at one soft angle.",
+     "why": "The chest moves the arm at the shoulder; the elbow is not the mover.",
+     "sources": [
+      "exfly"
+     ]
+    },
+    {
+     "wrong": "Forcing the hands low",
+     "fix": "Stop where the stretch is comfortable.",
+     "why": "Range is likely smaller than flat, and the shoulder is exposed at the end.",
+     "sources": [
+      "exfly"
+     ],
+     "basis": "coaching judgement for the reason"
+    },
+    {
+     "wrong": "Feet or hips lifting",
+     "fix": "Feet flat, hips on the seat.",
+     "why": "A steady base keeps the set position.",
+     "sources": [
+      "ace25"
+     ]
+    }
+   ],
+   "safety": "Light to moderate weight, slow lowering, stop at any shoulder pain. Bring weights to your thighs to sit up. Pregnant: keep time on your back short from the second trimester; ask your doctor.",
+   "build": [
+    {
+     "text": "Long arms: stop as soon as you feel the stretch, even above shoulder height.",
+     "basis": "coaching judgement"
+    },
+    {
+     "text": "Short legs: rest feet on plates so you can brace.",
+     "basis": "ACE allows a raised platform on the incline press",
+     "sources": [
+      "ace25"
+     ]
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Start",
+     "line": "Bench 30 degrees from horizontal, feet on floor, knees bent, head and hips supported, blades back. Arms vertical to the floor (not to the torso), over upper chest, elbows bent 20 to 30 degrees, neutral grip."
+    },
+    {
+     "phase": "Lower",
+     "line": "Shoulders only: upper arms arc out to the sides in line with the upper chest. Elbow angle fixed. Torso stays on the pad."
+    },
+    {
+     "phase": "Bottom",
+     "line": "Hands out beside the shoulders at about shoulder height. ExRx notes less range here than on a flat bench."
+    },
+    {
+     "phase": "Raise",
+     "line": "Same arc back up to vertical over the upper chest, dumbbells nearly touching. Elbow bend unchanged."
+    }
+   ],
+   "views": {
+    "best": "side: bench angle and arms vertical over the upper chest",
+    "second": "front, raised: arms opening and closing; the incline tells it apart from the flat fly"
+   },
+   "checks": {
+    "men": "Incline fly scored 69% of the barbell bench press for whole chest EMG (14 men).",
+    "women": "No separate results for women found in 2 searches. Use the same cues.",
+    "height": "None found in 3 searches on arm length, height and these lifts. Longer arms mean a longer path (geometry); keep the same joint angles."
+   },
+   "bestSecondView": "front, raised: arms opening and closing; the incline tells it apart from the flat fly",
+   "disagreements": [
+    {
+     "topic": "Is it worth it for chest",
+     "positions": "ACE study: 69% of bench press chest activity. Review: top front shoulder exercise.",
+     "default": "Treat as an extra, not the main chest lift.",
+     "sources": [
+      "acechest",
+      "rabello"
+     ]
+    },
+    {
+     "topic": "Best incline angle",
+     "positions": "Rodríguez-Ridao: upper chest peaked at 30. Trebs: higher at 44 than 28 degrees. Both presses.",
+     "default": "30 degrees.",
+     "sources": [
+      "rodri",
+      "trebs"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "exfly",
+     "tier": 2,
+     "title": "Dumbbell Incline Fly",
+     "author": "ExRx",
+     "year": "n.d.",
+     "url": "https://exrx.net/WeightExercises/PectoralClavicular/DBInclineFly",
+     "read": "extract",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "rodri",
+     "tier": 1,
+     "title": "Effect of Five Bench Inclinations on the Electromyographic Activity of the Pectoralis Major, Anterior Deltoid, and Triceps Brachii during the Bench Press Exercise",
+     "author": "Rodríguez-Ridao D et al.",
+     "year": "2020",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33049982/",
+     "read": "abstract",
+     "sample": "30 trained adults"
+    },
+    {
+     "id": "ace21",
+     "tier": 1,
+     "title": "Lying Chest Fly (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/21/lying-chest-fly/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "rabello",
+     "tier": 1,
+     "title": "Activation of the three deltoid muscle portions during common strengthening exercises: A systematic review",
+     "author": "Rabello R et al.",
+     "year": "2024",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39593452/",
+     "read": "abstract",
+     "sample": "33 studies"
+    },
+    {
+     "id": "ace25",
+     "tier": 1,
+     "title": "Incline Chest Press (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/25/incline-chest-press/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "acechest",
+     "tier": 1,
+     "title": "ACE-Sponsored Research: Top 3 Most Effective Chest Exercises",
+     "author": "Schanke W, Porcari JP et al.",
+     "year": "2012",
+     "url": "https://www.acefitness.org/certifiednewsarticle/2884/ace-sponsored-research-top-3-most-effective-chest-exercises/",
+     "read": "full",
+     "sample": "14 men"
+    },
+    {
+     "id": "trebs",
+     "tier": 1,
+     "title": "An electromyography analysis of 3 muscles surrounding the shoulder joint during the performance of a chest press exercise at several angles",
+     "author": "Trebs AA et al.",
+     "year": "2010",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/20512064/",
+     "read": "abstract",
+     "sample": "15 men"
+    },
+    {
+     "id": "preg",
+     "tier": 1,
+     "title": "Rethinking Prenatal and Postpartum Exercise",
+     "author": "Olsen J et al.",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12798931/",
+     "read": "extract",
+     "sample": "commentary; only the passages on lying positions read"
+    }
+   ]
+  },
+  {
+   "name": "Cable Crossover",
+   "setup": "Pulleys slightly above shoulder height. Step forward, staggered stance, slight forward lean, palms facing forward and down, elbows slightly bent.",
+   "phases": [
+    {
+     "name": "Start",
+     "do": "Arms wide, elbows soft, chest up.",
+     "feel": "Stretch across your chest.",
+     "breath": "in",
+     "muscles": {
+      "chest": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "biceps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE pulley height and start. Levels reasoned.",
+     "sources": [
+      "ace160"
+     ]
+    },
+    {
+     "name": "Sweep in",
+     "do": "Hug hands down and together.",
+     "feel": "Chest pulling your arms in.",
+     "breath": "out",
+     "muscles": {
+      "chest": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "biceps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE: down then inward in a wide arc. EMG near bench press for this lift (14 men).",
+     "sources": [
+      "acechest",
+      "ace160"
+     ]
+    },
+    {
+     "name": "Squeeze",
+     "do": "Hands meet in front. Pause.",
+     "feel": "Chest squeezed.",
+     "breath": "hold",
+     "muscles": {
+      "chest": {
+       "level": 3,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "holding"
+      },
+      "biceps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE pauses with hands together. Levels reasoned.",
+     "sources": [
+      "ace160"
+     ]
+    },
+    {
+     "name": "Open",
+     "do": "Let your arms open slowly.",
+     "feel": "Controlled stretch.",
+     "breath": "in",
+     "muscles": {
+      "chest": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "biceps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE: return slowly. Levels reasoned.",
+     "sources": [
+      "ace160",
+      "acechest"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Pressing instead of hugging",
+     "fix": "Keep one soft elbow angle all rep.",
+     "why": "Bending more turns it into a cable press.",
+     "sources": [
+      "excable"
+     ],
+     "basis": "coaching judgement"
+    },
+    {
+     "wrong": "Leaning further in to move the weight",
+     "fix": "Hold the same lean. Lower the load.",
+     "why": "ACE warns against moving the torso toward the hands.",
+     "sources": [
+      "acechest"
+     ]
+    },
+    {
+     "wrong": "Letting arms fly far back",
+     "fix": "Stop the stretch near your body line.",
+     "why": "ACE warns of shoulder injury risk in hyperextension.",
+     "sources": [
+      "acechest"
+     ]
+    },
+    {
+     "wrong": "Shoulders rolling forward at the finish",
+     "fix": "Chest up, shoulder blades steady.",
+     "why": "Keeps the shoulder in a controlled position.",
+     "sources": [],
+     "basis": "coaching judgement"
+    }
+   ],
+   "safety": "Set both sides alike. Step into position with soft elbows, return the handles with control, and stop for shoulder pain.",
+   "build": [
+    {
+     "text": "Long arms: step a little further forward and keep the stretch comfortable.",
+     "basis": "coaching judgement"
+    },
+    {
+     "text": "Tall: check the pulleys still sit slightly above your shoulders.",
+     "basis": "ACE pulley height",
+     "sources": [
+      "ace160"
+     ]
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Start",
+     "line": "Standing between the stacks, one foot forward, torso leaning about 15 degrees from vertical (estimate). Cables run from high pulleys behind. Arms out to the sides, a little below shoulder height, elbows bent 15 to 30 degrees, palms forward."
+    },
+    {
+     "phase": "Sweep in",
+     "line": "Upper arms sweep forward, down and in, about 90 degrees of travel. Elbow angle fixed. Torso, hips and feet still. Hands move from shoulder height toward the front of the lower chest or waist."
+    },
+    {
+     "phase": "Squeeze",
+     "line": "Hands meet (or nearly) in front of lower chest or upper stomach, arms angled down, same elbow bend."
+    },
+    {
+     "phase": "Open",
+     "line": "Same arc back up and out. Stop when hands are about level with the body, not far behind it."
+    }
+   ],
+   "views": {
+    "best": "front: hands crossing from wide to together, pulley height",
+    "second": "side: forward lean, staggered feet and the downward hand path"
+   },
+   "checks": {
+    "men": "Bent-over crossover reached 93% of bench press chest EMG (14 men). Activity is not growth.",
+    "women": "No separate results for women found in 2 searches. Use the same cues.",
+    "height": "None found in 3 searches on arm length, height and these lifts. Longer arms mean a longer path (geometry); keep the same joint angles."
+   },
+   "bestSecondView": "side: forward lean, staggered feet and the downward hand path",
+   "disagreements": [
+    {
+     "topic": "Torso lean",
+     "positions": "ACE studied a bent-forward version; ACE decline fly page says trunk vertical; ExRx leans at hips to offset the cables.",
+     "default": "Slight fixed lean.",
+     "sources": [
+      "acechest",
+      "ace161",
+      "excable"
+     ]
+    },
+    {
+     "topic": "Pulley height",
+     "positions": "ACE standing fly: slightly above shoulders. ACE decline fly: about head height, hands finish below chest.",
+     "default": "Slightly above shoulders.",
+     "sources": [
+      "ace160",
+      "ace161"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "ace160",
+     "tier": 1,
+     "title": "Standing Chest Fly (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/education-and-resources/lifestyle/exercise-library/160/standing-chest-fly/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "acechest",
+     "tier": 1,
+     "title": "ACE-Sponsored Research: Top 3 Most Effective Chest Exercises",
+     "author": "Schanke W, Porcari JP et al.",
+     "year": "2012",
+     "url": "https://www.acefitness.org/certifiednewsarticle/2884/ace-sponsored-research-top-3-most-effective-chest-exercises/",
+     "read": "full",
+     "sample": "14 men"
+    },
+    {
+     "id": "excable",
+     "tier": 2,
+     "title": "Cable Isolateral Standing Fly",
+     "author": "ExRx",
+     "year": "n.d.",
+     "url": "https://exrx.net/WeightExercises/PectoralSternal/CBStandingFly",
+     "read": "extract",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "ace161",
+     "tier": 1,
+     "title": "Standing Decline Cable Flyes (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/161/standing-decline-cable-flyes/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    }
+   ]
+  },
+  {
+   "name": "Low-to-High Cable Fly",
+   "setup": "Pulleys low, between knee and hip height. Staggered stance, trunk upright, arms down and out, palms forward, elbows slightly bent.",
+   "phases": [
+    {
+     "name": "Start",
+     "do": "Arms low and wide, elbows soft.",
+     "feel": "Ribs down, feet steady.",
+     "breath": "in",
+     "muscles": {
+      "chest": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "biceps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE start. Levels reasoned.",
+     "sources": [
+      "ace163"
+     ]
+    },
+    {
+     "name": "Sweep up",
+     "do": "Scoop hands up and together.",
+     "feel": "Upper chest and front shoulders.",
+     "breath": "out",
+     "muscles": {
+      "chest": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "frontdelts": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "biceps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE path. Upper chest and front shoulder emphasis reasoned from arm direction; not measured for this lift.",
+     "sources": [
+      "ace163"
+     ]
+    },
+    {
+     "name": "Squeeze",
+     "do": "Hands meet at face height. Pause.",
+     "feel": "Upper chest squeezed.",
+     "breath": "hold",
+     "muscles": {
+      "chest": {
+       "level": 3,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 3,
+       "action": "holding"
+      },
+      "biceps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE: hands meet at face level or above, then pause. Levels reasoned.",
+     "sources": [
+      "ace163"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Lower down and out slowly.",
+     "feel": "Stretch returning, controlled.",
+     "breath": "in",
+     "muscles": {
+      "chest": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "biceps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE: return slowly. Levels reasoned.",
+     "sources": [
+      "ace163"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Leaning forward",
+     "fix": "Stay upright and lower the weight.",
+     "why": "ACE says leaning usually means the load is too heavy.",
+     "sources": [
+      "ace163"
+     ]
+    },
+    {
+     "wrong": "Arching the lower back to lift",
+     "fix": "Brace your abs, ribs down.",
+     "why": "ACE cues bracing without arching.",
+     "sources": [
+      "ace163"
+     ]
+    },
+    {
+     "wrong": "Curling the hands up",
+     "fix": "Keep the elbow bend fixed; move from the shoulder.",
+     "why": "Curling shifts work to the biceps.",
+     "sources": [],
+     "basis": "coaching judgement"
+    },
+    {
+     "wrong": "Shrugging at the top",
+     "fix": "Shoulders down as the hands rise.",
+     "why": "Keeps the neck out of it.",
+     "sources": [],
+     "basis": "coaching judgement"
+    }
+   ],
+   "safety": "Use a light load you can hold upright with. Get set with soft elbows, return slowly, and stop for shoulder pain.",
+   "build": [
+    {
+     "text": "Tall: pulleys at the lowest setting may sit nearer knee height; that is fine.",
+     "basis": "ACE: knee to hip height",
+     "sources": [
+      "ace163"
+     ]
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Start",
+     "line": "Staggered stance just ahead of the pulleys, trunk vertical, shoulder blades steady. Cables come from low pulleys behind. Arms down and out, about 30 to 45 degrees from the sides, hands behind or level with hips, elbows bent 15 to 30 degrees, palms forward."
+    },
+    {
+     "phase": "Sweep up",
+     "line": "Upper arms move forward, up and in; elbow angle fixed. Hands travel from hip height to face level. Trunk stays upright."
+    },
+    {
+     "phase": "Squeeze",
+     "line": "Hands together in front of the face (or just above), arms about level with or above the shoulders."
+    },
+    {
+     "phase": "Lower",
+     "line": "Same arc back down and out to the start. No lean, no swing."
+    }
+   ],
+   "views": {
+    "best": "side: low pulley and hands rising to face height",
+    "second": "front: arms closing from a wide low V to hands together"
+   },
+   "checks": {
+    "men": "No study of this lift measured found in 3 searches. Do not borrow crossover numbers.",
+    "women": "None found in 2 searches on women and fly exercises. Use the same cues.",
+    "height": "None found in 3 searches on arm length, height and these lifts. Longer arms mean a longer path (geometry); keep the same joint angles."
+   },
+   "bestSecondView": "front: arms closing from a wide low V to hands together",
+   "disagreements": [
+    {
+     "topic": "How high to finish",
+     "positions": "ACE: face level or above. Other coaches often stop near upper chest or chin.",
+     "default": "Face level, lower if the shoulder complains.",
+     "sources": [
+      "ace163"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "ace163",
+     "tier": 1,
+     "title": "Standing Incline Cable Flyes (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/163/standing-incline-cable-flyes/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    }
+   ]
+  },
+  {
+   "name": "Pec Deck Machine",
+   "setup": "Back against the pad, feet flat. Seat set so upper arms sit at shoulder height, elbows bent 75 to 90 degrees on the pads.",
+   "phases": [
+    {
+     "name": "Start",
+     "do": "Forearms on pads, elbows at shoulder height.",
+     "feel": "Back on the pad, chest open.",
+     "breath": "in",
+     "muscles": {
+      "chest": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE setup. Levels reasoned.",
+     "sources": [
+      "acechest"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": "Press pads together with your elbows.",
+     "feel": "Chest doing the squeeze.",
+     "breath": "out",
+     "muscles": {
+      "chest": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "shortening"
+      }
+     },
+     "evidence": "ACE technique; chest EMG 98% of bench press (14 men). Other levels reasoned.",
+     "sources": [
+      "acechest"
+     ]
+    },
+    {
+     "name": "Squeeze",
+     "do": "Stop just before the pads meet.",
+     "feel": "Chest squeezed.",
+     "breath": "hold",
+     "muscles": {
+      "chest": {
+       "level": 3,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE end point. Levels reasoned.",
+     "sources": [
+      "acechest"
+     ]
+    },
+    {
+     "name": "Open",
+     "do": "Open slowly to the start.",
+     "feel": "Stretch across your chest.",
+     "breath": "in",
+     "muscles": {
+      "chest": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "lengthening"
+      }
+     },
+     "evidence": "ACE: reverse slowly. Levels reasoned.",
+     "sources": [
+      "acechest",
+      "expec"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Seat too low or high",
+     "fix": "Put upper arms level with your shoulders.",
+     "why": "That is the position ACE describes and tested.",
+     "sources": [
+      "acechest"
+     ]
+    },
+    {
+     "wrong": "Pushing with the hands",
+     "fix": "Drive through elbows and forearms on the pads.",
+     "why": "Keeps the force on the pads where the chest moves the arm.",
+     "sources": [
+      "acechest"
+     ],
+     "basis": "coaching judgement for the reason"
+    },
+    {
+     "wrong": "Opening far behind the body",
+     "fix": "Stop in line with your shoulders.",
+     "why": "This position loads the shoulder while turned out and raised.",
+     "sources": [
+      "acechest"
+     ],
+     "basis": "coaching judgement for the stop point"
+    },
+    {
+     "wrong": "Head and back leaving the pad",
+     "fix": "Stay against the back pad.",
+     "why": "ACE says press your back into the pad and warns against changing technique to lift more.",
+     "sources": [
+      "acechest"
+     ]
+    }
+   ],
+   "safety": "This holds your shoulder turned out and raised. Skip or ask a professional if you have had shoulder trouble. Set the start position within a comfortable stretch.",
+   "build": [
+    {
+     "text": "Long arms or tight shoulders: set the arms' start position further forward if the machine allows.",
+     "basis": "coaching judgement"
+    },
+    {
+     "text": "Short: raise the seat so upper arms stay level with shoulders; rest feet on a plate if needed.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Start",
+     "line": "Seated upright, back and head on pad, feet flat shoulder width or wider. Upper arms out to the sides at shoulder height (about 90 degrees from torso), elbows bent 75 to 90 degrees, forearms vertical against the wing pads. Palms face forward, hands relaxed or resting on grips."
+    },
+    {
+     "phase": "Close",
+     "line": "Both arms swing forward in a flat arc about the shoulder, about 90 degrees each. Elbow angle and height unchanged. Torso stays on the pad."
+    },
+    {
+     "phase": "Squeeze",
+     "line": "Pads just short of touching in front of the chest, forearms vertical and parallel."
+    },
+    {
+     "phase": "Open",
+     "line": "Arms open back until in line with the shoulders, not behind them."
+    }
+   ],
+   "views": {
+    "best": "front: arms closing from wide to together, seat height against shoulders",
+    "second": "side: back on pad, elbow level with shoulder"
+   },
+   "checks": {
+    "men": "Pec deck reached 98% of bench press chest EMG (14 men).",
+    "women": "None found in 2 searches on women and fly exercises. Use the same cues.",
+    "height": "No study by height or arm length found in 3 searches. ACE says set elbows at shoulder level; adjust the seat to get there."
+   },
+   "bestSecondView": "side: back on pad, elbow level with shoulder",
+   "disagreements": [
+    {
+     "topic": "Pads or handles",
+     "positions": "ACE describes forearm pads with elbows bent 75 to 90. ExRx describes a slightly bent, nearly straight arm behind padded levers.",
+     "default": "Draw the forearm pad version; on handle machines, keep a soft elbow with hands at shoulder to mid chest height.",
+     "sources": [
+      "acechest",
+      "expec"
+     ]
+    },
+    {
+     "topic": "Shoulder safety",
+     "positions": "ACE cautions against it for people with shoulder trouble.",
+     "default": "Keep the range comfortable.",
+     "sources": [
+      "acechest"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "acechest",
+     "tier": 1,
+     "title": "ACE-Sponsored Research: Top 3 Most Effective Chest Exercises",
+     "author": "Schanke W, Porcari JP et al.",
+     "year": "2012",
+     "url": "https://www.acefitness.org/certifiednewsarticle/2884/ace-sponsored-research-top-3-most-effective-chest-exercises/",
+     "read": "full",
+     "sample": "14 men"
+    },
+    {
+     "id": "expec",
+     "tier": 2,
+     "title": "Lever Seated Fly (gripless)",
+     "author": "ExRx",
+     "year": "n.d.",
+     "url": "https://exrx.net/WeightExercises/PectoralSternal/LVSeatedFlyGripless",
+     "read": "extract",
+     "sample": "guidance, no sample"
+    }
+   ]
+  },
+  {
+   "name": "Triceps Pushdown (Rope)",
+   "setup": "High pulley, rope. Stand tall, knees soft, elbows at your sides, palms facing each other.",
+   "phases": [
+    {
+     "name": "Start",
+     "do": "Elbows at your sides, forearms up.",
+     "feel": "Back tall, elbows heavy.",
+     "breath": "in",
+     "muscles": {
+      "triceps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE start. Levels reasoned.",
+     "sources": [
+      "ace3",
+      "ace185"
+     ]
+    },
+    {
+     "name": "Press",
+     "do": "Straighten elbows. Only forearms move.",
+     "feel": "Back of the upper arm working.",
+     "breath": "out",
+     "muscles": {
+      "triceps": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE technique. Levels reasoned.",
+     "sources": [
+      "ace3",
+      "ace185"
+     ]
+    },
+    {
+     "name": "Lockout",
+     "do": "Straighten; spread the rope ends a little.",
+     "feel": "Triceps tight.",
+     "breath": "hold",
+     "muscles": {
+      "triceps": {
+       "level": 3,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE pauses at the bottom. Levels reasoned.",
+     "sources": [
+      "ace185",
+      "ace3"
+     ],
+     "basis": "coaching judgement for spreading the rope"
+    },
+    {
+     "name": "Return",
+     "do": "Let hands rise slowly. Elbows stay put.",
+     "feel": "Slow stretch in triceps.",
+     "breath": "in",
+     "muscles": {
+      "triceps": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE: return until the elbows would drift forward. Levels reasoned.",
+     "sources": [
+      "ace185"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Elbows drifting forward or flaring",
+     "fix": "Keep them by your ribs.",
+     "why": "ACE says forward drift brings in the lats and takes work from the triceps.",
+     "sources": [
+      "ace185"
+     ]
+    },
+    {
+     "wrong": "Wrists bending back",
+     "fix": "Keep wrists straight.",
+     "why": "ACE cues neutral wrists.",
+     "sources": [
+      "ace185"
+     ]
+    },
+    {
+     "wrong": "Stopping well short of straight",
+     "fix": "Finish by straightening the elbows.",
+     "why": "Cuts off the end of the range.",
+     "sources": [
+      "ace3"
+     ],
+     "basis": "coaching judgement for the reason"
+    },
+    {
+     "wrong": "Leaning your weight onto the handle",
+     "fix": "Stand tall, lower the load.",
+     "why": "Body weight then does the job of the elbows.",
+     "sources": [
+      "ace185"
+     ],
+     "basis": "coaching judgement for the reason"
+    }
+   ],
+   "safety": "Check the clip and attachment before you pull. Keep your face clear of the handle on the way up, and stop for elbow pain.",
+   "build": [
+    {
+     "text": "Long forearms: your hands travel further; step slightly back so the cable clears your body.",
+     "basis": "coaching judgement"
+    },
+    {
+     "text": "Short: if you must reach up to start, step closer or use a slightly lower pulley.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Start",
+     "line": "Standing facing a high pulley (above head), feet hip width or staggered, knees soft, trunk vertical or a very slight lean, shoulder blades back and down. Upper arms vertical beside ribs. Elbows bent about 90 to 110 degrees, hands about lower chest height. Neutral grip, palms facing, hands just below the rope knobs, hands close together."
+    },
+    {
+     "phase": "Press",
+     "line": "Upper arms stay fixed beside the ribs. Forearms arc down about 90 to 110 degrees until the elbows are straight; the rope moves down toward the thighs. Wrists straight, torso still."
+    },
+    {
+     "phase": "Lockout",
+     "line": "Arms straight without snapping, hands just in front of thighs, upper arms still. Rope ends split just outside the hips; palms may turn slightly down (optional)."
+    },
+    {
+     "phase": "Return",
+     "line": "Forearms come back up to about lower or mid chest; stop before elbows drift forward."
+    }
+   ],
+   "views": {
+    "best": "side: fixed upper arm and elbow range",
+    "second": "front: grip and hands relative to the body"
+   },
+   "checks": {
+    "men": "No difference in form by sex tested. The ACE EMG study of pushdowns used 15 women; the Maeo growth study included pushdowns in 21 adults.",
+    "women": "ACE study, 15 women: rope pushdown 74%, bar 67% of triangle push-up triceps EMG; both below that push-up. Same cues.",
+    "height": "No study by height or arm length found in 3 searches. Set the pulley and stance to suit."
+   },
+   "bestSecondView": "front: grip and hands relative to the body",
+   "disagreements": [
+    {
+     "topic": "Lock out or not",
+     "positions": "ACE rope and bar pages: straighten completely. ACE pushdown page: extend without locking.",
+     "default": "Straighten fully, no snap.",
+     "sources": [
+      "ace3",
+      "ace185"
+     ]
+    },
+    {
+     "topic": "Turning palms at the bottom",
+     "positions": "Many coaches spread the rope and turn palms down; no study found. ACE splits the rope in its overhead version.",
+     "default": "Optional small split and turn, coaching judgement.",
+     "sources": [
+      "ace6112"
+     ]
+    },
+    {
+     "topic": "Rope or bar",
+     "positions": "ACE study: rope 74, bar 67; the article does not say that gap is meaningful. Another study compared ball handles, not rope and bar.",
+     "default": "Either; pick what feels good on wrists and elbows.",
+     "sources": [
+      "acetri",
+      "rendos"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "ace3",
+     "tier": 1,
+     "title": "Triceps Pressdown, rope (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/3/triceps-pressdown/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "ace185",
+     "tier": 1,
+     "title": "Triceps Pushdowns (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/185/triceps-pushdowns/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "ace6112",
+     "tier": 1,
+     "title": "6 Exercises for Stronger Triceps",
+     "author": "Kovar E (ACE)",
+     "year": "2023",
+     "url": "https://www.acefitness.org/resources/pros/expert-articles/6112/6-exercises-for-stronger-triceps/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "acetri",
+     "tier": 1,
+     "title": "ACE Study Identifies Best Triceps Exercises",
+     "author": "Boehler B, Porcari JP et al.",
+     "year": "n.d. (2011-2012 issue)",
+     "url": "https://www.acefitness.org/certifiednewsarticle/3008/ace-study-identifies-best-triceps-exercises/",
+     "read": "full",
+     "sample": "15 women"
+    },
+    {
+     "id": "rendos",
+     "tier": 1,
+     "title": "Differences in Muscle Activity During Cable Resistance Training Are Influenced by Variations in Handle Types",
+     "author": "Rendos NK et al.",
+     "year": "2016",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/26694502/",
+     "read": "abstract",
+     "sample": "number not in the abstract"
+    },
+    {
+     "id": "maeo",
+     "tier": 1,
+     "title": "Triceps brachii hypertrophy is substantially greater after elbow extension training performed in the overhead versus neutral arm position",
+     "author": "Maeo S et al.",
+     "year": "2023",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35819335/",
+     "read": "abstract",
+     "sample": "21 adults"
+    },
+    {
+     "id": "sbstri",
+     "tier": 2,
+     "title": "Are overhead triceps extensions better than pushdowns for hypertrophy?",
+     "author": "Nuckols G",
+     "year": "2022",
+     "url": "https://www.strongerbyscience.com/research-spotlight-triceps/",
+     "read": "full",
+     "sample": "article on a 21 person study"
+    }
+   ]
+  },
+  {
+   "name": "Triceps Pushdown (Bar)",
+   "setup": "High pulley, straight bar. Stand tall, knees soft, elbows at your sides, palms down, hands about shoulder width.",
+   "phases": [
+    {
+     "name": "Start",
+     "do": "Elbows at your sides, forearms up.",
+     "feel": "Back tall, elbows heavy.",
+     "breath": "in",
+     "muscles": {
+      "triceps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE start. Levels reasoned.",
+     "sources": [
+      "ace333",
+      "ace185"
+     ]
+    },
+    {
+     "name": "Press",
+     "do": "Straighten elbows. Only forearms move.",
+     "feel": "Back of the upper arm working.",
+     "breath": "out",
+     "muscles": {
+      "triceps": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE technique. Levels reasoned.",
+     "sources": [
+      "ace333",
+      "ace185"
+     ]
+    },
+    {
+     "name": "Lockout",
+     "do": "Straighten fully, bar near thighs.",
+     "feel": "Triceps tight.",
+     "breath": "hold",
+     "muscles": {
+      "triceps": {
+       "level": 3,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE pauses at the bottom. Levels reasoned.",
+     "sources": [
+      "ace185",
+      "ace333"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": "Let hands rise slowly. Elbows stay put.",
+     "feel": "Slow stretch in triceps.",
+     "breath": "in",
+     "muscles": {
+      "triceps": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE: return until the elbows would drift forward. Levels reasoned.",
+     "sources": [
+      "ace185"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Elbows drifting forward or flaring",
+     "fix": "Keep them by your ribs.",
+     "why": "ACE says forward drift brings in the lats and takes work from the triceps.",
+     "sources": [
+      "ace185"
+     ]
+    },
+    {
+     "wrong": "Wrists curling or bending back",
+     "fix": "Keep wrists straight.",
+     "why": "ACE cues neutral wrists.",
+     "sources": [
+      "ace185"
+     ]
+    },
+    {
+     "wrong": "Gripping very wide",
+     "fix": "Hands about shoulder width or narrower.",
+     "why": "Wide hands push the elbows out from the ribs.",
+     "sources": [],
+     "basis": "coaching judgement"
+    },
+    {
+     "wrong": "Leaning your weight onto the handle",
+     "fix": "Stand tall, lower the load.",
+     "why": "Body weight then does the job of the elbows.",
+     "sources": [
+      "ace185"
+     ],
+     "basis": "coaching judgement for the reason"
+    }
+   ],
+   "safety": "Check the clip and attachment before you pull. Keep your face clear of the handle on the way up, and stop for elbow pain.",
+   "build": [
+    {
+     "text": "Long forearms: your hands travel further; step slightly back so the cable clears your body.",
+     "basis": "coaching judgement"
+    },
+    {
+     "text": "Short: if you must reach up to start, step closer or use a slightly lower pulley.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Start",
+     "line": "Standing facing a high pulley (above head), feet hip width or staggered, knees soft, trunk vertical or a very slight lean, shoulder blades back and down. Upper arms vertical beside ribs. Elbows bent about 90 to 110 degrees, hands about lower chest height. Overhand (palms down) on a straight bar, hands shoulder width or slightly narrower."
+    },
+    {
+     "phase": "Press",
+     "line": "Upper arms stay fixed beside the ribs. Forearms arc down about 90 to 110 degrees until the elbows are straight; the bar moves down toward the thighs. Wrists straight, torso still."
+    },
+    {
+     "phase": "Lockout",
+     "line": "Arms straight without snapping, hands just in front of thighs, upper arms still. "
+    },
+    {
+     "phase": "Return",
+     "line": "Forearms come back up to about lower or mid chest; stop before elbows drift forward."
+    }
+   ],
+   "views": {
+    "best": "side: fixed upper arm and elbow range",
+    "second": "front: grip and hands relative to the body"
+   },
+   "checks": {
+    "men": "No difference in form by sex tested. The ACE EMG study of pushdowns used 15 women; the Maeo growth study included pushdowns in 21 adults.",
+    "women": "ACE study, 15 women: rope pushdown 74%, bar 67% of triangle push-up triceps EMG; both below that push-up. Same cues.",
+    "height": "No study by height or arm length found in 3 searches. Set the pulley and stance to suit."
+   },
+   "bestSecondView": "front: grip and hands relative to the body",
+   "disagreements": [
+    {
+     "topic": "Lock out or not",
+     "positions": "ACE bar page: straighten completely. ACE pushdown page: extend without locking.",
+     "default": "Straighten fully, no snap.",
+     "sources": [
+      "ace333",
+      "ace185"
+     ]
+    },
+    {
+     "topic": "Start height",
+     "positions": "ACE article starts at 90 degrees at the elbow. ACE library lets the bar rise to about upper chest.",
+     "default": "Come up as far as elbows stay put.",
+     "sources": [
+      "ace6112",
+      "ace185"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "ace333",
+     "tier": 1,
+     "title": "Tricep Pressdown, bar (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/333/tricep-pressdown/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "ace185",
+     "tier": 1,
+     "title": "Triceps Pushdowns (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/185/triceps-pushdowns/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "ace6112",
+     "tier": 1,
+     "title": "6 Exercises for Stronger Triceps",
+     "author": "Kovar E (ACE)",
+     "year": "2023",
+     "url": "https://www.acefitness.org/resources/pros/expert-articles/6112/6-exercises-for-stronger-triceps/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "acetri",
+     "tier": 1,
+     "title": "ACE Study Identifies Best Triceps Exercises",
+     "author": "Boehler B, Porcari JP et al.",
+     "year": "n.d. (2011-2012 issue)",
+     "url": "https://www.acefitness.org/certifiednewsarticle/3008/ace-study-identifies-best-triceps-exercises/",
+     "read": "full",
+     "sample": "15 women"
+    },
+    {
+     "id": "maeo",
+     "tier": 1,
+     "title": "Triceps brachii hypertrophy is substantially greater after elbow extension training performed in the overhead versus neutral arm position",
+     "author": "Maeo S et al.",
+     "year": "2023",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35819335/",
+     "read": "abstract",
+     "sample": "21 adults"
+    },
+    {
+     "id": "sbstri",
+     "tier": 2,
+     "title": "Are overhead triceps extensions better than pushdowns for hypertrophy?",
+     "author": "Nuckols G",
+     "year": "2022",
+     "url": "https://www.strongerbyscience.com/research-spotlight-triceps/",
+     "read": "full",
+     "sample": "article on a 21 person study"
+    }
+   ]
+  },
+  {
+   "name": "Skull Crusher",
+   "setup": "Lie flat, feet planted. Overhand grip on EZ or straight bar, hands shoulder width, arms straight above your face.",
+   "phases": [
+    {
+     "name": "Start",
+     "do": "Arms straight above face. Elbows shoulder width.",
+     "feel": "Upper arms steady.",
+     "breath": "in",
+     "muscles": {
+      "triceps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE start. Levels reasoned.",
+     "sources": [
+      "ace36"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Bend only elbows. Bar toward forehead.",
+     "feel": "Stretch in the back of arms.",
+     "breath": "in",
+     "muscles": {
+      "triceps": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE and ExRx path. Levels reasoned.",
+     "sources": [
+      "ace36",
+      "exskull"
+     ]
+    },
+    {
+     "name": "Bottom",
+     "do": "Stop just above forehead or behind head.",
+     "feel": "Triceps stretched, elbows comfortable.",
+     "breath": "hold",
+     "muscles": {
+      "triceps": {
+       "level": 3,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE stop point. Levels reasoned.",
+     "sources": [
+      "ace36",
+      "ace6112"
+     ]
+    },
+    {
+     "name": "Extend",
+     "do": "Straighten elbows. Bar back up.",
+     "feel": "Triceps pushing the bar up.",
+     "breath": "out",
+     "muscles": {
+      "triceps": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Lying extension grew triceps, long head more than bench press did (43 men).",
+     "sources": [
+      "ace36",
+      "brandao"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Elbows flaring wide",
+     "fix": "Keep them about shoulder width.",
+     "why": "ACE cue for this lift.",
+     "sources": [
+      "ace36"
+     ]
+    },
+    {
+     "wrong": "Upper arms swinging",
+     "fix": "Hold them still and move at the elbows.",
+     "why": "Swinging turns it into a pullover and press.",
+     "sources": [
+      "ace36"
+     ]
+    },
+    {
+     "wrong": "Too heavy to control near the face",
+     "fix": "Drop the weight; lower slowly.",
+     "why": "The bar passes over your head.",
+     "sources": [],
+     "basis": "coaching judgement"
+    },
+    {
+     "wrong": "Wrists folding back",
+     "fix": "Keep them straight.",
+     "why": "ACE cues neutral wrists.",
+     "sources": [
+      "ace36"
+     ]
+    }
+   ],
+   "safety": "Use a spotter or light dumbbells. Failing: swing elbows forward, bring the bar to your chest, then press it close-grip. Never push out a doubtful rep over your face. Pregnant: keep time on your back short from the second trimester; ask your doctor.",
+   "build": [
+    {
+     "text": "Long forearms: the bar is a longer lever. Use less weight.",
+     "basis": "coaching judgement"
+    },
+    {
+     "text": "Sore elbows or wrists: try an EZ bar or two dumbbells with palms facing.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Start",
+     "line": "Flat bench, feet on floor, head on bench. Bar taken from a spotter or from the chest. Upper arms vertical or a few degrees toward the head, elbows straight, pronated grip (palms toward feet), wrists straight, bar above face."
+    },
+    {
+     "phase": "Lower",
+     "line": "Upper arms fixed. Forearms fold toward the head, about 90 to 120 degrees of elbow flexion. Bar travels toward the forehead or just behind the head."
+    },
+    {
+     "phase": "Bottom",
+     "line": "Bar a little short of the forehead or just past the hairline; elbows point to the ceiling; upper arms have not drifted back far."
+    },
+    {
+     "phase": "Extend",
+     "line": "Elbows extend; forearms arc back to straight. Upper arms stay where they were. Shoulders and back still."
+    }
+   ],
+   "views": {
+    "best": "side: upper arm angle, elbow range, bar path near the head",
+    "second": "front (from the head end): elbow and hand width"
+   },
+   "checks": {
+    "men": "Lying barbell extension trained in 43 men; EMG compared with overhead in 21 men found similar patterns.",
+    "women": "ACE EMG study, 15 women: lying extension 62% of triangle push-up. No difference in technique reported.",
+    "height": "No study by height or arm length found in 3 searches. Longer forearms mean a longer path (geometry)."
+   },
+   "bestSecondView": "front (from the head end): elbow and hand width",
+   "disagreements": [
+    {
+     "topic": "Forehead or behind head",
+     "positions": "ACE: forehead or slightly behind. ExRx: forehead, upper arms vertical; a variant lets elbows drift back.",
+     "default": "Forehead or just behind, whichever spares the elbows.",
+     "sources": [
+      "ace36",
+      "exskull"
+     ]
+    },
+    {
+     "topic": "Upper arm angle",
+     "positions": "ACE: vertical throughout. Some coaches tilt them toward the head to keep tension at the top.",
+     "default": "Vertical or slightly back, fixed.",
+     "sources": [
+      "ace36"
+     ]
+    },
+    {
+     "topic": "Range",
+     "positions": "ACE article stops at 90 degrees. SbS reports more growth from a 45 to 90 degree partial than 0 to 120 (Goto).",
+     "default": "Lower as far as is comfortable, at least 90 degrees.",
+     "sources": [
+      "ace6112",
+      "sbsrom"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "ace36",
+     "tier": 1,
+     "title": "Lying Barbell Triceps Extensions (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/36/lying-barbell-triceps-extensions/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "exskull",
+     "tier": 2,
+     "title": "Barbell Lying Triceps Extension \"Skull Crusher\"",
+     "author": "ExRx",
+     "year": "n.d.",
+     "url": "https://exrx.net/WeightExercises/Triceps/BBLyingTriExtSC",
+     "read": "extract",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "ace6112",
+     "tier": 1,
+     "title": "6 Exercises for Stronger Triceps",
+     "author": "Kovar E (ACE)",
+     "year": "2023",
+     "url": "https://www.acefitness.org/resources/pros/expert-articles/6112/6-exercises-for-stronger-triceps/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "brandao",
+     "tier": 1,
+     "title": "Varying the Order of Combinations of Single- and Multi-Joint Exercises Differentially Affects Resistance Training Adaptations",
+     "author": "Brandão L et al.",
+     "year": "2020",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32149887/",
+     "read": "abstract",
+     "sample": "43 men"
+    },
+    {
+     "id": "sbsrom",
+     "tier": 2,
+     "title": "Longer and Stronger: How Range of Motion and Muscle Lengths Affect Muscle Growth and Strength Gains",
+     "author": "Stronger by Science",
+     "year": "n.d.",
+     "url": "https://www.strongerbyscience.com/rom/",
+     "read": "extract",
+     "sample": "article"
+    },
+    {
+     "id": "preg",
+     "tier": 1,
+     "title": "Rethinking Prenatal and Postpartum Exercise",
+     "author": "Olsen J et al.",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12798931/",
+     "read": "extract",
+     "sample": "commentary; only the passages on lying positions read"
+    },
+    {
+     "id": "acetri",
+     "tier": 1,
+     "title": "ACE Study Identifies Best Triceps Exercises",
+     "author": "Boehler B, Porcari JP et al.",
+     "year": "n.d. (2011-2012 issue)",
+     "url": "https://www.acefitness.org/certifiednewsarticle/3008/ace-study-identifies-best-triceps-exercises/",
+     "read": "full",
+     "sample": "15 women"
+    },
+    {
+     "id": "alves",
+     "tier": 1,
+     "title": "Effect of shoulder position on triceps brachii heads activity in dumbbell elbow extension exercises",
+     "author": "Alves D et al.",
+     "year": "2018",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/28677940/",
+     "read": "abstract",
+     "sample": "21 men"
+    }
+   ]
+  },
+  {
+   "name": "Overhead Dumbbell Extension",
+   "setup": "Split stance. Both hands under the top plate of one dumbbell, thumbs round the handle, arms straight overhead, abs tight.",
+   "phases": [
+    {
+     "name": "Start",
+     "do": "Arms up, dumbbell over your head.",
+     "feel": "Ribs down, abs tight.",
+     "breath": "in",
+     "muscles": {
+      "triceps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE top position; two-hand plate grip from ExRx. Levels reasoned.",
+     "sources": [
+      "ace74",
+      "exdb"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Bend elbows; weight goes behind your head.",
+     "feel": "Long stretch in back of arms.",
+     "breath": "in",
+     "muscles": {
+      "triceps": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE path. Levels reasoned.",
+     "sources": [
+      "ace74"
+     ]
+    },
+    {
+     "name": "Stretch",
+     "do": "Pause with elbows about right angle.",
+     "feel": "Triceps stretched, back not arched.",
+     "breath": "hold",
+     "muscles": {
+      "triceps": {
+       "level": 3,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE stop point. Level reasoned.",
+     "sources": [
+      "ace74"
+     ]
+    },
+    {
+     "name": "Press",
+     "do": "Straighten elbows to lift it overhead.",
+     "feel": "Triceps lifting.",
+     "breath": "out",
+     "muscles": {
+      "triceps": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE technique. Overhead training grew triceps more than arm-by-side (cable, 21 adults).",
+     "sources": [
+      "ace74",
+      "maeo"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Lower back arching",
+     "fix": "Brace abs, ribs down, split stance.",
+     "why": "ACE cues a braced torso.",
+     "sources": [
+      "ace74"
+     ]
+    },
+    {
+     "wrong": "Upper arms tipping back or elbows flaring",
+     "fix": "Point elbows up, about shoulder width.",
+     "why": "ACE says stop if upper arms move back.",
+     "sources": [
+      "ace74"
+     ]
+    },
+    {
+     "wrong": "Knocking the head",
+     "fix": "Lower behind the head with control.",
+     "why": "ACE warns against touching the back of the head.",
+     "sources": [
+      "ace74"
+     ]
+    },
+    {
+     "wrong": "Loose or one-sided grip",
+     "fix": "Both hands under the plate, thumbs round.",
+     "why": "The weight is above your head.",
+     "sources": [
+      "exdb"
+     ],
+     "basis": "coaching judgement for the reason"
+    }
+   ],
+   "safety": "Check the plates are fixed. Lift it to the shoulder with both hands, then overhead. If it gets heavy, stop and bring it down in front.",
+   "build": [
+    {
+     "text": "Stiff shoulders: if arms cannot go straight up without arching, sit with back support or use the cable.",
+     "basis": "coaching judgement"
+    },
+    {
+     "text": "Long forearms: lower only to a right angle and go lighter.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Start",
+     "line": "Standing split stance (or seated upright), trunk vertical, ribs down, shoulders down and back. Upper arms vertical beside the head, elbows about shoulder width, palms up under the inner face of the top plate, dumbbell vertical."
+    },
+    {
+     "phase": "Lower",
+     "line": "Upper arms stay vertical. Forearms fold back; elbows from straight to about 90 degrees or a little more. Dumbbell travels down behind the head without touching it."
+    },
+    {
+     "phase": "Stretch",
+     "line": "Elbows bent about 90 degrees (deeper if comfortable), elbows still pointing up, dumbbell behind head and neck, lower back neutral."
+    },
+    {
+     "phase": "Press",
+     "line": "Elbows extend until forearms are in line with the vertical upper arms, without snapping. Upper arms and trunk do not move."
+    }
+   ],
+   "views": {
+    "best": "side: vertical upper arm, weight path behind head, neutral back",
+    "second": "front: two-hand grip and elbow width"
+   },
+   "checks": {
+    "men": "Overhead against lying extension EMG was similar in 21 men. Maeo measured growth on a cable in 21 adults.",
+    "women": "ACE study, 15 women: overhead extension 76% of triangle push-up triceps EMG (equipment not stated). Same cues.",
+    "height": "No study by height or arm length found in 3 searches. Longer forearms mean a longer path (geometry)."
+   },
+   "bestSecondView": "front: two-hand grip and elbow width",
+   "disagreements": [
+    {
+     "topic": "Depth",
+     "positions": "ACE: stop at 90 degrees. ExRx goes fully down, wrists bending to clear the neck.",
+     "default": "About 90, deeper only if comfortable and controlled.",
+     "sources": [
+      "ace74",
+      "exdb"
+     ]
+    },
+    {
+     "topic": "Overhead against lying",
+     "positions": "Maeo found more growth overhead than arm by side. Alves found similar EMG for overhead and lying dumbbell extensions.",
+     "default": "Keep it for the stretched position.",
+     "sources": [
+      "maeo",
+      "alves"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "ace74",
+     "tier": 1,
+     "title": "Triceps Extension (dumbbell overhead, exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/74/triceps-extension/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "exdb",
+     "tier": 2,
+     "title": "Dumbbell Triceps Extension",
+     "author": "ExRx",
+     "year": "n.d.",
+     "url": "https://exrx.net/WeightExercises/Triceps/DBTriExt",
+     "read": "extract",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "maeo",
+     "tier": 1,
+     "title": "Triceps brachii hypertrophy is substantially greater after elbow extension training performed in the overhead versus neutral arm position",
+     "author": "Maeo S et al.",
+     "year": "2023",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35819335/",
+     "read": "abstract",
+     "sample": "21 adults"
+    },
+    {
+     "id": "alves",
+     "tier": 1,
+     "title": "Effect of shoulder position on triceps brachii heads activity in dumbbell elbow extension exercises",
+     "author": "Alves D et al.",
+     "year": "2018",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/28677940/",
+     "read": "abstract",
+     "sample": "21 men"
+    },
+    {
+     "id": "acetri",
+     "tier": 1,
+     "title": "ACE Study Identifies Best Triceps Exercises",
+     "author": "Boehler B, Porcari JP et al.",
+     "year": "n.d. (2011-2012 issue)",
+     "url": "https://www.acefitness.org/certifiednewsarticle/3008/ace-study-identifies-best-triceps-exercises/",
+     "read": "full",
+     "sample": "15 women"
+    },
+    {
+     "id": "sbstri",
+     "tier": 2,
+     "title": "Are overhead triceps extensions better than pushdowns for hypertrophy?",
+     "author": "Nuckols G",
+     "year": "2022",
+     "url": "https://www.strongerbyscience.com/research-spotlight-triceps/",
+     "read": "full",
+     "sample": "article on a 21 person study"
+    }
+   ]
+  },
+  {
+   "name": "Overhead Cable Extension",
+   "setup": "Rope on a low pulley. Face away, split stance, lean slightly forward, hands behind head, palms facing each other.",
+   "phases": [
+    {
+     "name": "Start",
+     "do": "Elbows up by your ears, forearms back.",
+     "feel": "Long stretch in back of arms.",
+     "breath": "in",
+     "muscles": {
+      "triceps": {
+       "level": 2,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE and ExRx setup. Levels reasoned.",
+     "sources": [
+      "ace6112",
+      "exrope"
+     ]
+    },
+    {
+     "name": "Extend",
+     "do": "Straighten elbows forward and up.",
+     "feel": "Triceps working.",
+     "breath": "out",
+     "muscles": {
+      "triceps": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Cable overhead extension grew all triceps heads more than arm-by-side (21 adults).",
+     "sources": [
+      "ace6112",
+      "maeo"
+     ]
+    },
+    {
+     "name": "Lockout",
+     "do": "Arms straight; split the rope.",
+     "feel": "Triceps tight.",
+     "breath": "hold",
+     "muscles": {
+      "triceps": {
+       "level": 3,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE splits the rope at full extension. Levels reasoned.",
+     "sources": [
+      "ace6112"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": "Bend elbows slowly, keep tension.",
+     "feel": "Deep controlled stretch.",
+     "breath": "in",
+     "muscles": {
+      "triceps": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE: keep tension on the way back. Level reasoned.",
+     "sources": [
+      "ace6112"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Elbows dropping forward as you push",
+     "fix": "Pin the upper arms; move forearms only.",
+     "why": "Turns it into a press or pulldown, losing the overhead stretch.",
+     "sources": [
+      "maeo"
+     ],
+     "basis": "coaching judgement for the reason"
+    },
+    {
+     "wrong": "Arching the lower back",
+     "fix": "Split stance, slight hip hinge, brace.",
+     "why": "ACE cues a slight hinge for a neutral spine.",
+     "sources": [
+      "ace6112"
+     ]
+    },
+    {
+     "wrong": "Elbows flaring wide",
+     "fix": "Point them forward, about shoulder width.",
+     "why": "Keeps the forearms moving in one line.",
+     "sources": [],
+     "basis": "coaching judgement"
+    },
+    {
+     "wrong": "Cutting the stretch short",
+     "fix": "Bend to at least a right angle.",
+     "why": "The study trained from 90 degrees to straight.",
+     "sources": [
+      "maeo"
+     ]
+    }
+   ],
+   "safety": "Get into position with a light load and keep your head clear of the rope and cable. Stop for elbow or shoulder pain.",
+   "build": [
+    {
+     "text": "Stiff shoulders: hinge further forward so arms need less overhead reach.",
+     "basis": "coaching judgement"
+    },
+    {
+     "text": "Tall or long arms: take a longer split stance so the stack does not bottom out.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Start",
+     "line": "Facing away from the stack, split stance, hips hinged so trunk is about 15 to 30 degrees from vertical, neutral spine. Upper arms overhead beside the ears, about in line with the trunk, elbows bent about 90 degrees or more, neutral grip, rope behind head. Cable runs from the low pulley up behind the back."
+    },
+    {
+     "phase": "Extend",
+     "line": "Upper arms stay put. Forearms swing up and forward until the elbows are straight."
+    },
+    {
+     "phase": "Lockout",
+     "line": "Arms straight overhead and slightly forward, rope ends a little apart, ribs down."
+    },
+    {
+     "phase": "Return",
+     "line": "Elbows bend back to about 90 degrees or a little more; upper arms and trunk still."
+    }
+   ],
+   "views": {
+    "best": "side: upper arm overhead, elbow range, cable line from low pulley",
+    "second": "front: elbow width and rope split"
+   },
+   "checks": {
+    "men": "Maeo: 21 adults, cable; overhead grew triceps more, with lighter loads.",
+    "women": "None found on technique for women in 2 searches. Same cues.",
+    "height": "No study by height or arm length found in 3 searches. Change stance and hinge to suit."
+   },
+   "bestSecondView": "front: elbow width and rope split",
+   "disagreements": [
+    {
+     "topic": "How much better overhead is",
+     "positions": "Maeo (MRI, 90 to 0): more growth overhead. SbS notes an earlier ultrasound study found similar long head growth with a deeper range.",
+     "default": "Include it; do not force extra depth.",
+     "sources": [
+      "maeo",
+      "sbstri"
+     ]
+    },
+    {
+     "topic": "Pulley height",
+     "positions": "ExRx starts from a low pulley; ACE only says adjust the height.",
+     "default": "Low, or about hip height; both fine.",
+     "sources": [
+      "exrope",
+      "ace6112"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "ace6112",
+     "tier": 1,
+     "title": "6 Exercises for Stronger Triceps",
+     "author": "Kovar E (ACE)",
+     "year": "2023",
+     "url": "https://www.acefitness.org/resources/pros/expert-articles/6112/6-exercises-for-stronger-triceps/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "exrope",
+     "tier": 2,
+     "title": "Cable Triceps Extension (with rope)",
+     "author": "ExRx",
+     "year": "n.d.",
+     "url": "https://exrx.net/WeightExercises/Triceps/CBStandingTricepsExtensionRope",
+     "read": "extract",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "maeo",
+     "tier": 1,
+     "title": "Triceps brachii hypertrophy is substantially greater after elbow extension training performed in the overhead versus neutral arm position",
+     "author": "Maeo S et al.",
+     "year": "2023",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35819335/",
+     "read": "abstract",
+     "sample": "21 adults"
+    },
+    {
+     "id": "sbstri",
+     "tier": 2,
+     "title": "Are overhead triceps extensions better than pushdowns for hypertrophy?",
+     "author": "Nuckols G",
+     "year": "2022",
+     "url": "https://www.strongerbyscience.com/research-spotlight-triceps/",
+     "read": "full",
+     "sample": "article on a 21 person study"
+    }
+   ]
+  },
+  {
+   "name": "Triceps Kickback",
+   "setup": "Split stance, free hand on front thigh, lean forward. Upper arm beside your torso, elbow at right angle, palm facing in.",
+   "phases": [
+    {
+     "name": "Start",
+     "do": "Upper arm along your side, forearm hanging.",
+     "feel": "Back flat, shoulder set.",
+     "breath": "in",
+     "muscles": {
+      "triceps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "reardelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE position. Levels reasoned.",
+     "sources": [
+      "ace55"
+     ]
+    },
+    {
+     "name": "Extend",
+     "do": "Straighten elbow. Upper arm stays still.",
+     "feel": "Triceps pushing back.",
+     "breath": "out",
+     "muscles": {
+      "triceps": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "reardelts": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE technique. EMG: 87% of triangle push-up (15 women).",
+     "sources": [
+      "ace55",
+      "acetri"
+     ]
+    },
+    {
+     "name": "Squeeze",
+     "do": "Arm straight, pause.",
+     "feel": "Hard triceps squeeze.",
+     "breath": "hold",
+     "muscles": {
+      "triceps": {
+       "level": 3,
+       "action": "holding"
+      },
+      "reardelts": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Level reasoned: gravity pulls hardest with the forearm level.",
+     "sources": [
+      "ace55"
+     ],
+     "basis": "coaching judgement for the pause"
+    },
+    {
+     "name": "Return",
+     "do": "Bend slowly back to a right angle.",
+     "feel": "Slow controlled triceps.",
+     "breath": "in",
+     "muscles": {
+      "triceps": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "reardelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE return. Level reasoned.",
+     "sources": [
+      "ace55"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Upper arm dropping",
+     "fix": "Keep it parallel to your torso.",
+     "why": "ACE says it stays stationary beside you.",
+     "sources": [
+      "acetri",
+      "ace55"
+     ]
+    },
+    {
+     "wrong": "Swinging the weight",
+     "fix": "Go lighter and stop at the bottom.",
+     "why": "Momentum does the work.",
+     "sources": [],
+     "basis": "coaching judgement"
+    },
+    {
+     "wrong": "Back sagging or torso twisting",
+     "fix": "Brace, hand on thigh, hips square.",
+     "why": "ACE names both.",
+     "sources": [
+      "ace55"
+     ]
+    },
+    {
+     "wrong": "Upright torso",
+     "fix": "Lean further forward.",
+     "why": "Upright, gravity barely resists near lockout.",
+     "sources": [],
+     "basis": "coaching judgement from mechanics"
+    }
+   ],
+   "safety": "Support yourself on your thigh or a bench, keep your back neutral, and use a weight you can hold straight without swinging.",
+   "build": [
+    {
+     "text": "Long arms: use a lighter dumbbell; the same weight feels heavier at lockout.",
+     "basis": "coaching judgement"
+    },
+    {
+     "text": "Back tires: kneel one hand and knee on a bench.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Start",
+     "line": "Split stance, opposite leg forward, free hand on that thigh, knees soft. Trunk hinged about 60 to 75 degrees from vertical (geometry estimate), spine neutral, head in line. Working upper arm close and parallel to the torso, elbow 90 degrees, forearm about vertical, neutral grip."
+    },
+    {
+     "phase": "Extend",
+     "line": "Only the forearm moves: it swings back about 90 degrees until the arm is straight, hand passing beside the hip. No torso turn."
+    },
+    {
+     "phase": "Squeeze",
+     "line": "Arm straight and close to the side, hand at or just above hip line, upper arm still."
+    },
+    {
+     "phase": "Return",
+     "line": "Forearm lowers to hanging, no swing past it; trunk and upper arm unchanged."
+    }
+   ],
+   "views": {
+    "best": "side: torso angle, fixed upper arm, elbow range",
+    "second": "front: arm close to the side, hips square"
+   },
+   "checks": {
+    "men": "ACE study used women only; no men-only kickback data found in 3 searches.",
+    "women": "Studied in women: 15 (ACE EMG) and 14 (heavier dumbbell did not raise muscle contraction in a straight line). Same cues.",
+    "height": "No study by height or arm length found in 3 searches."
+   },
+   "bestSecondView": "front: arm close to the side, hips square",
+   "disagreements": [
+    {
+     "topic": "How good is it",
+     "positions": "ACE study ranked it near the top (87%), in one small group. Heavier load did not track activity linearly in 14 women.",
+     "default": "Fine as a light finisher.",
+     "sources": [
+      "acetri",
+      "serbest"
+     ]
+    },
+    {
+     "topic": "Torso angle",
+     "positions": "ACE says lean forward without degrees.",
+     "default": "Far enough that the upper arm is near level.",
+     "sources": [
+      "ace55"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "ace55",
+     "tier": 1,
+     "title": "Triceps Kickback (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/55/triceps-kickback/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "acetri",
+     "tier": 1,
+     "title": "ACE Study Identifies Best Triceps Exercises",
+     "author": "Boehler B, Porcari JP et al.",
+     "year": "n.d. (2011-2012 issue)",
+     "url": "https://www.acefitness.org/certifiednewsarticle/3008/ace-study-identifies-best-triceps-exercises/",
+     "read": "full",
+     "sample": "15 women"
+    },
+    {
+     "id": "serbest",
+     "tier": 1,
+     "title": "Effects of dumbbell weight on the rest-pause triceps kickback exercise in women: kinetic, finite element and EMG analyses",
+     "author": "Serbest K et al.",
+     "year": "2026",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41222890/",
+     "read": "abstract",
+     "sample": "14 women"
+    }
+   ]
+  }
+ ]
+}
