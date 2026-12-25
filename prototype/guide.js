@@ -108,6 +108,10 @@ const GUIDE=[
      "upperback": {
       "level": 2,
       "action": "holding"
+     },
+     "calves": {
+      "level": 1,
+      "action": "holding"
      }
     },
     "sources": [
@@ -195,7 +199,7 @@ const GUIDE=[
     ]
    }
   ],
-  "safety": "Use rack safeties, only go as deep as you can control with a steady back and flat feet, and stop if anything hurts. Hold your breath only briefly, and breathe again each rep. If you are pregnant, have recently given birth, or have high blood pressure or a heart condition, check with your doctor first. If you leak urine or feel heaviness low in your pelvis, lighten the load, try breathing out as you lift, and see a pelvic floor physio.",
+  "safety": "Use rack safeties, only go as deep as you can control with a steady back and flat feet, and stop if anything hurts. Hold your breath only briefly, and breathe again each rep. If you are pregnant, have recently given birth, or have high blood pressure or a heart condition, check with your doctor first. If you leak urine or feel heaviness low in your pelvis, lighten the load, end your sets earlier, and see a pelvic floor physio. If you wear a belt, try lighter sets without it.",
   "bestSecondView": "front: shows knees tracking over toes (or caving in), even weight shift, and stance width.",
   "sources": [
    {
@@ -525,7 +529,7 @@ const GUIDE=[
     ]
    }
   ],
-  "safety": "Start light, keep your back position steady and the bar close, and end the set when your form starts to slip. Hold your breath only briefly, and breathe again each rep. If you are pregnant, have recently given birth, or have high blood pressure or a heart condition, check with your doctor first. If you leak urine or feel heaviness low in your pelvis, lighten the load, try breathing out as you lift, and see a pelvic floor physio.",
+  "safety": "Start light, keep your back position steady and the bar close, and end the set when your form starts to slip. Hold your breath only briefly, and breathe again each rep. If you are pregnant, have recently given birth, or have high blood pressure or a heart condition, check with your doctor first. If you leak urine or feel heaviness low in your pelvis, lighten the load, end your sets earlier, and see a pelvic floor physio. If you wear a belt, try lighter sets without it.",
   "bestSecondView": "back: shows glutes, hamstrings, lower back and lats, plus even grip and hips rising level.",
   "sources": [
    {
@@ -579,6 +583,10 @@ const GUIDE=[
    {
     "text": "Small plates put the bar lower. If you cannot reach it with a flat back, raise it on blocks or a rack, to about mid-shin or a little higher.",
     "basis": "geometry"
+   },
+   {
+    "text": "If you leak when you lift, compare stances. In one survey of women powerlifters, more leaked with sumo than conventional.",
+    "basis": "PMC12976749, survey of 1,072 women; an association, not proof of cause"
    }
   ]
  },

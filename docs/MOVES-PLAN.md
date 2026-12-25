@@ -58,7 +58,8 @@ Order for each family: researcher, animator, automatic tests, reviewer, then at 
 - **Torso rule.** Each brief says which of hips, spine, shoulder blades and limbs move, and by how much, so nothing is stiff or swinging by accident.
 - **Carry over to wave 1:** squat knees slide back about 3 units near the bottom; add a halfway pose to the shared squat.
 - **Two bodies, one movement.** Every form test runs on the male and female figure. Each brief also asks whether evidence supports a real difference; if not, the movement stays shared. Fit notes are written by build (long thighs, short arms), not by sex.
-- **Open source access is limited.** From this environment agents saw search extracts, not full pages. Until journal and coach sites are allowed, every source is marked "extract only".
+- **Read the paper, not the snippet.** PubMed, PubMed Central, Europe PMC and ANSUR II body data are open in the GYMMY environment. Mark each source "full" or "abstract". Search for women-only studies on every lift, and say so when there are none.
+- **Pregnancy note** on lifts done face down or lying on the back.
 
 ## Order of work
 

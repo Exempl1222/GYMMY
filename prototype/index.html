@@ -88,7 +88,7 @@ function sheet(){
   <details><summary>Adjust for your build</summary><ul>${e.build.map(x=>`<li>${esc(x.text)}</li>`).join('')}</ul></details>
   <details><summary>Mistakes and safety</summary><ul>${e.mistakes.map(m=>`<li><b>${esc(m.wrong)}.</b> ${esc(m.fix)}</li>`).join('')}</ul><p class="sm">${esc(e.safety)}</p></details>
   <details><summary>All muscles used</summary><div class="map">${M.body(M.FM,{lv:best},'Front')}${M.body(M.BM,{lv:best},'Back')}</div><p class="sm">Colours are our estimate of relative effort, not a measurement.</p></details>
-  <details><summary>Sources</summary><p class="sm">Read as search extracts so far, not full pages.</p><ul>${e.sources.map(s=>`<li><a href="${esc(/^https:/.test(s.url)?s.url:'#')}" target="_blank" rel="noopener">${esc(s.title)}</a> <span class="sm">${esc([s.author,s.year].filter(Boolean).join(', '))}</span></li>`).join('')}</ul></details>
+  <details><summary>Sources</summary><p class="sm">Most were read as search extracts, not full papers.</p><ul>${e.sources.map(s=>`<li><a href="${esc(/^https:/.test(s.url)?s.url:'#')}" target="_blank" rel="noopener">${esc(s.title)}</a> <span class="sm">${esc([s.author,s.year].filter(Boolean).join(', '))}</span></li>`).join('')}</ul></details>
   <details><summary>Your history</summary><p class="sm">Personal best and recent sets, as the app shows today.</p></details>`;
   last=-1;paint();
 }

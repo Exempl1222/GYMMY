@@ -309,3 +309,107 @@ Tying these to build and not to sex is the right call. The tone is fine.
 - The other round 3 pulldown fixes are in too: the mistake wording, the Squeeze wording, the label fit and a paler "low" colour. The lower back and inner-thigh patches are also larger now.
 
 **Links missing on purpose:** the small deadlift study (14 men, 10 women) and the small pulldown study (8 men, 11 women) came from search summaries that did not say which page each came from. Find the exact page before citing either one.
+
+# Round 5
+
+Checked: the claims in `docs/research/sex-differences.md` against the saved papers, the body survey numbers, the new safety and build lines, and the measured female figure.
+
+| Item | Verdict |
+|---|---|
+| Studies table | **FIX:** one claim is false, two are worded wrongly, one finding is missing |
+| Body survey ratios | **PASS** on arithmetic, **FIX** on what "thigh length" means |
+| "Same cues for women" | **Holds** |
+| Inner thighs at level 3 | **Right call** |
+| Safety line (belt, stop early) | **Supported. FIX the wording** |
+| Female figure | **PASS** |
+
+## Must fix
+
+1. **"No study of pulldown technique or muscle use that reported women separately" is false.** There are at least two, and one is already source s5 in our own pulldown guide.
+   - [Snyder and Leech 2009](https://pubmed.ncbi.nlm.nih.gov/19826307/): "Eight women with little or no background in strength training were asked to perform lat pull-down exercise". After coaching, lat activity rose (p = 0.005). Biceps activity did not change. The load was light, 30% of max.
+   - [Arlotta 2011](https://pubmed.ncbi.nlm.nih.gov/21144767/), 18 people: "the data were analyzed separately for each sex". In women the pulldown worked the lower trapezius less than a prone row did. These were held positions, not full reps.
+   - Change the text to: "Two small studies report women separately. In eight untrained women, coaching raised lat activity at a light load but did not lower biceps activity. We found no study comparing women's and men's pulldown form." Also drop "rests on men, mixed groups and general anatomy".
+   - Effect on the guide: none on the cues. The "blades first" cue now has some support from women.
+   - Sure: high. I read the abstracts only.
+
+2. **"Long thighs ... (more common in women)" depends on which knee landmark you pick.** The 3.6% and 80% figures are correct sums, but they measure from the hip bone to the middle of the kneecap. Measured to the bony outside of the knee, which is closer to where the knee bends, there is no difference.
+
+   | Thigh length divided by height | Women / men | Women above the men's average |
+   |---|---|---|
+   | Hip bone to mid-kneecap (used in the doc) | 1.036 | 80% |
+   | Hip bone to top of shin bone | 1.016 | 64% |
+   | Hip bone to outer knee bone | **1.000** | **50%** |
+   | Back of buttock to front of knee, sitting | 1.031 | 79% |
+
+   - The sitting measure includes buttock and knee soft tissue, so it does not settle it.
+   - Change in `pilot.json`: remove "(more common in women)" and remove ANSUR II from that line's basis. Keep the rest of the line.
+   - Change in the doc: replace the "Correction" bullet with "Thigh length for height is 0 to 4% longer in women, depending on where the knee is measured. We treat it as no clear difference." Drop the "adds about 2 degrees" claim. Label the 1.04 row "to mid-kneecap".
+   - Women did lean more in the squat study, but its authors suggest hip strength as the reason, not thigh length.
+   - Sure: high on the numbers, medium-high that the outer knee bone is the better landmark.
+
+3. **The safety line can be read as "drop the belt and carry on".** Taking a belt off at the same heavy weight is a poor idea.
+   - Change the last sentence, squat and deadlift, to: "If you leak urine or feel heaviness low in your pelvis, lighten the load, end your sets earlier, and see a pelvic floor physio. If you wear a belt, try lighter sets without it."
+   - Sure: high that the wording needs the lighter load attached.
+
+## Is the new advice supported?
+
+- **Stop earlier: yes, by what women reported.** In the [survey of 480](https://pmc.ncbi.nlm.nih.gov/articles/PMC8651931/), of those who leaked in high-rep sets, 79% said only when the sets were heavy and 64.5% said it was worse at the end of the set.
+- **Try without a belt: weakly.** In the [survey of 1,072](https://pmc.ncbi.nlm.nih.gov/articles/PMC12976749/), odds of leaking were 3.4 times higher with a belt in squats and 2.1 times in deadlifts. Leaking also rose with heavier maxes, and belt users may simply lift more. The paper says its design "allows for correlation but not causation". Nobody has tested removing the belt. "Try" is the right strength.
+- **See a physio: yes.** [The heavy session study](https://pmc.ncbi.nlm.nih.gov/articles/PMC11805478/) says women with symptoms "should be referred" to a pelvic floor specialist.
+- **Dropping "breathe out as you lift": fine.** I know of no trial either.
+- **Sumo build line: supported** (1.64 times the odds, same survey). It is correctly worded as one survey.
+
+## Should fix in the doc
+
+4. **Missing finding: knees drift in more in women.** [This squat study](https://pmc.ncbi.nlm.nih.gov/articles/PMC10170533/) (12 men, 11 women) is in the folder but not in the doc: "males showed less MKD ... compared to females in each testing condition". MKD means knees moving inward. Weaker women drifted more. It also cites one study that found the reverse.
+   - Add a squat row, and change "Two things do differ" to "Three things".
+   - No new cue: "knees out" and the build line already cover it. Do not suggest a band round the knees as a fix, because stiffer bands made drift worse.
+   - Sure: high.
+5. **Gundersen 2025 is misread.** The doc says conventional and sumo "load the hips most near lockout". The abstract compares lifts, not points in the lift: "conventional and sumo techniques resulted in larger hip NJMs near the lockout" than the hex bar.
+   - Change to: "Near lockout, conventional and sumo loaded the hips more than the hex bar. The hex bar loaded the knees more."
+6. **Load comparison 2025: wrong body part and load.** It was the "lower thoracic" spine, so say "middle of the back", not "upper back". The top load was a 3-rep max, in 12 women.
+7. **67% needs context.** The authors call it "the highest observed prevalence in the literature to date" and say recruiting through social media may have inflated it. Add: "Other surveys found 23% to 59% in training."
+8. **"Barely changed organ support" leaves out half the result.** The [study of 37 mothers](https://pmc.ncbi.nlm.nih.gov/articles/PMC13844739/) also found lifting "appears to modify some aspects of muscle function", including a weaker pelvic floor lift straight after. It left out anyone with a bulge feeling and anyone under 6 months after birth. Say both. This supports our "recently given birth" line.
+9. **Pregnancy study:** say "sets of 10 at up to 90% of a 10-rep max", not just "heavy". It does not cover single maximal lifts.
+
+## Claims that hold
+
+- Squat lean: "Trunk lean angle in women was significantly higher across all repetition ranges at Vmax1 and Vmin", with no significant overall sex difference at the knee or ankle. Bar position was not controlled, and this was the last rep before failure.
+- Squat and deadlift spine studies: directions, group sizes and "men lost more curve at the start" are right. In the squat, only the men lost lower-back curve at the start.
+- Front and back squat growth, straps, cycle phase and the bench warning for later waves all match their sources.
+
+## Inner thighs at level 3: right call
+
+- Goodman lists the adductors among muscles producing "the largest downward acceleration". That says which way a muscle pushes the body's centre, not how hard it works or whether it grows.
+- The same list includes hamstrings, and the study only went to parallel. So it does not cancel the growth study in men.
+- Change "not settled for women" to: "The model shows direction of push, not effort. No growth study of women's inner thighs found."
+- Small gap: calves are level 1 in Lower and Drive up but missing at Bottom. Add calves level 1, holding. The model puts the soleus among the top three for pushing up, so it should not vanish there.
+- Sure: medium-high on inner thighs, medium on calves.
+- A [companion paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC11305552/) found higher readings in women for the soleus and some front thigh muscles in some sets. That is not enough to change a hot spot by sex.
+
+## Body survey recount
+
+1,986 women and 4,082 men, each measure divided by height, then averaged.
+
+| Measure | Doc | My recount |
+|---|---|---|
+| Shoulder width | 0.95 | 0.948 (bone), 0.951 (with muscle) |
+| Hip width | 1.10 | 1.104 |
+| Waist width | 0.99 | 0.991 |
+| Upper arm | 0.92 | 0.920 |
+| Thigh size | 1.06 | 1.063 |
+| Calf size | 1.03 | 1.026 |
+| Thigh length | 1.04 | 1.036 to mid-kneecap, 1.000 to outer knee bone |
+
+## Female figure: PASS
+
+- The waist now looks natural, the poses and colours match the male figure, and every patch is clear.
+- **Minor:** the survey gives waist width as 85% of hip width in women and 94% in men. Our figures are about 67% and 74%. The gap between the two bodies is right, but both are slimmer than real people. In the doc, write "The female figure uses these ratios relative to the male figure", not "uses these widths".
+
+## Verified / not verified
+
+- **Verified in the saved text:** the ten cited full papers, for the claims above. I also checked four saved papers the doc does not cite. The 8-person squat study is too small to use, and I only skimmed the menstrual cycle squat study.
+- **Abstract only:** Goodman, Gundersen 2025, Trahey, the pregnancy lab study, the cycle review, Snyder, Arlotta.
+- **Recomputed:** every body survey ratio, plus three other ways of measuring the thigh.
+- **Searches:** three for women's pulldown and pull-up studies. More may exist, so avoid "no study" wording.
+- **Not verified:** whether removing a belt reduces leaking, and how many of Arlotta's 18 people were women.
