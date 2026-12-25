@@ -104,11 +104,13 @@
     },
     {
      "name": "Lower",
-     "do": "Set your knees down gently, then rest.",
+     "do": "Lower gently, knees first, then rest.",
      "feel": "In control to the end.",
      "breath": "out",
-     "evidence": "Coaching judgement: how to end the hold.",
-     "sources": [],
+     "evidence": "ACE: gently lower with the trunk held stiff. Knees first is coaching judgement. Levels reasoned.",
+     "sources": [
+      "aplank"
+     ],
      "muscles": {
       "abs": {
        "level": 2,
@@ -354,8 +356,10 @@
      "do": "Lower your hips slowly, then change sides.",
      "feel": "In control to the end.",
      "breath": "in",
-     "evidence": "Coaching judgement: how to end the hold.",
-     "sources": [],
+     "evidence": "ACE: breathe in, gently return to the start, then change sides. Levels reasoned.",
+     "sources": [
+      "asp"
+     ],
      "muscles": {
       "obliques": {
        "level": 2,

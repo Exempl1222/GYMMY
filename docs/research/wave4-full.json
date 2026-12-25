@@ -213,8 +213,10 @@
      "do": "Ease the bar to your thighs, then hinge it down.",
      "feel": "Back tight, bar close.",
      "breath": "in",
-     "evidence": "Coaching judgement: the way down is a deadlift in reverse. Many lifters drop the bar on bumper plates instead.",
-     "sources": [],
+     "evidence": "From the snatch, a neighbour: ACE has you stand, pause, then lower the weight to the floor. How to lower it is coaching judgement; many lifters drop it on bumper plates.",
+     "sources": [
+      "acesn"
+     ],
      "muscles": {
       "quads": {
        "level": 2,
@@ -794,8 +796,10 @@
      "do": "Bend elbows, bring it to your thighs, then hinge down.",
      "feel": "Bar close, back held firm.",
      "breath": "in",
-     "evidence": "Coaching judgement: the way down is a deadlift in reverse. Many lifters drop the bar on bumper plates instead.",
-     "sources": [],
+     "evidence": "ACE: pause standing, then lower the weight to the floor. How to lower it (thighs, then hinge) is coaching judgement; many lifters drop it on bumper plates.",
+     "sources": [
+      "acesn"
+     ],
      "muscles": {
       "quads": {
        "level": 2,

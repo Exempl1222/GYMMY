@@ -28,9 +28,12 @@ for(const body of['m','f']){M.setBody(body);for(const[id,c]of Object.entries(M.C
   if(Math.min(q.w[1],q.e[1])<-1)add(id,'hand under floor',Math.min(q.w[1],q.e[1]));
   // both hands on one fixed thing: feet and hands that should not slide are checked by eye
  }}}}M.setBody('m');
+for(const id in ONLY)if(by[id])for(const k in by[id])if(!ONLY[id].test(k))by[id+' (new fault)']={...by[id+' (new fault)'],[k]:by[id][k]};
 return by}
 // Looked at by eye and accepted, with the reason.
-export const OK={goodmorning:'arms go out to the bar on the back, so the side view foreshortens the elbow',swim:'the arm circles right over',tgu:'lying down, the arm wraps round the measure',snatch:'arms finish slightly behind the head'};
+export const OK={goodmorning:'arms go out to the bar on the back, so the side view foreshortens the elbow',swim:'the arm circles right over, and passes close to the head',tgu:'propped on one hand, the back leg is out behind the hips to the side, which the side view flattens',snatch:'a deep start with a wide grip: the thigh and trunk close to 144 degrees, measured 134 in elite lifters'};
+// ...and only these faults are accepted for them. Anything else still fails.
+const ONLY={swim:/inside the head|too far behind|past overhead/,tgu:/hip extends/,snatch:/hip folds/};
 // Drafts not in the guide yet: must be fixed or explained before they go in.
 export const DRAFT=M.HOLD;   // the app hides these drawings
 if(process.argv[1]&&import.meta.url.endsWith(process.argv[1].split('/').pop())){const by=check();for(const[id,o]of Object.entries(by))console.log((OK[id]?'accepted ':DRAFT.includes(id)?'draft    ':'FAIL     ')+id+': '+Object.entries(o).map(([a,v])=>a+' '+v).join(', '))}

@@ -15367,10 +15367,12 @@ const GUIDE=[
    },
    {
     "name": "Lower",
-    "do": "Set your knees down gently, then rest.",
+    "do": "Lower gently, knees first, then rest.",
     "feel": "In control to the end.",
     "breath": "out",
-    "sources": [],
+    "sources": [
+     "aplank"
+    ],
     "muscles": {
      "abs": {
       "level": 2,
@@ -15571,7 +15573,9 @@ const GUIDE=[
     "do": "Lower your hips slowly, then change sides.",
     "feel": "In control to the end.",
     "breath": "in",
-    "sources": [],
+    "sources": [
+     "asp"
+    ],
     "muscles": {
      "obliques": {
       "level": 2,
@@ -18143,7 +18147,9 @@ const GUIDE=[
     "do": "Ease the bar to your thighs, then hinge it down.",
     "feel": "Back tight, bar close.",
     "breath": "in",
-    "sources": [],
+    "sources": [
+     "acesn"
+    ],
     "muscles": {
      "quads": {
       "level": 2,
@@ -18282,6 +18288,13 @@ const GUIDE=[
     "year": "2025",
     "url": "https://pubmed.ncbi.nlm.nih.gov/40493623/",
     "read": "abstract"
+   },
+   {
+    "id": "acesn",
+    "title": "Snatch (exercise library)",
+    "author": "ACE",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/314/snatch/",
+    "read": "full"
    }
   ]
  },
@@ -18502,7 +18515,9 @@ const GUIDE=[
     "do": "Bend elbows, bring it to your thighs, then hinge down.",
     "feel": "Bar close, back held firm.",
     "breath": "in",
-    "sources": [],
+    "sources": [
+     "acesn"
+    ],
     "muscles": {
      "quads": {
       "level": 2,
