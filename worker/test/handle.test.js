@@ -3,21 +3,24 @@ import assert from 'node:assert/strict';
 import { handle } from '../src/handle.js';
 
 function fakeDB() {
+  const sugs = new Map();
   const rows = new Map(), users = new Map(); // users: name -> key_hash
   const stmt = (sql) => { const bound = (...a) => ({
     async all() { return { results: [...rows.entries()].filter(([k]) => k.startsWith(a[0] + '|')).map(([k, v]) => ({ id: k.split('|')[1], data: v })) }; },
     async first() {
+      if (sql.includes('FROM suggestions')) return { n: [...sugs.keys()].filter((k) => k.startsWith(a[0] + '|')).length };
       if (sql.includes('COUNT(*)')) return { n: users.size };
       if (sql.includes('FROM users')) { const e = [...users.entries()].find(([, h]) => h === a[0]); return e ? { name: e[0] } : null; }
       return null;
     },
     async run() {
       if (sql.startsWith('INSERT INTO docs')) rows.set(a[0] + '|' + a[1], a[2]);
+      else if (sql.startsWith('INSERT OR IGNORE INTO suggestions')) { const k = a[0] + '|' + a[1]; if (!sugs.has(k)) sugs.set(k, a.slice(2)); }
       else if (sql.startsWith('DELETE')) rows.delete(a[0] + '|' + a[1]);
       else if (sql.startsWith('INSERT INTO users')) { if (users.has(a[0])) throw new Error('UNIQUE'); users.set(a[0], a[1]); }
     },
   }); return { bind: bound, first: () => bound().first(), all: () => bound().all(), run: () => bound().run() }; };
-  return { prepare: stmt, async batch(list) { for (const s of list) await s.run(); }, rows, users };
+  return { prepare: stmt, async batch(list) { for (const s of list) await s.run(); }, rows, users, sugs };
 }
 const KEYS = 'eric:aaaaaaaaaaaaaaaa1,sam:bbbbbbbbbbbbbbbb2';
 const env = () => ({ DB: fakeDB(), GYMMY_KEYS: KEYS });
@@ -113,4 +116,18 @@ test('signup stops at the user cap', async () => {
   const e = envI();
   for (let i = 0; i < 20; i++) e.DB.users.set('u' + i, 'h' + i);
   assert.equal((await reg(e, { name: 'jess', key: NEWKEY, invite: INVITE })).status, 403);
+});
+
+test('suggestions: stored once under the sender, refused without a key, when bad, or past the cap', async () => {
+  const e = env(), k = 'aaaaaaaaaaaaaaaa1', s = { id: 's1', kind: 'exercise', text: ' Zercher squat ' };
+  assert.equal((await call(e, 'POST', '/suggest', null, s)).status, 401);
+  assert.equal((await call(e, 'POST', '/suggest', k, s)).status, 200);
+  assert.equal((await call(e, 'POST', '/suggest', k, s)).status, 200); // a retry
+  assert.deepEqual([...e.DB.sugs], [['eric|s1', ['exercise', 'Zercher squat', 1000]]]);
+  for (const bad of [{ ...s, text: ' ' }, { ...s, text: 'x'.repeat(501) }, { ...s, kind: 'spam' }, { ...s, id: '../x' }, null, 7])
+    assert.equal((await handle(new Request('https://x.test/suggest', { method: 'POST', headers: { Authorization: 'Bearer ' + k }, body: JSON.stringify(bad) }), e, 1000)).status, 400);
+  assert.deepEqual((await (await call(e, 'GET', '/sync', k)).json()).docs, {}); // never mixed into workout data
+  for (let i = 0; i < 200; i++) e.DB.sugs.set('eric|x' + i, []);
+  assert.equal((await call(e, 'POST', '/suggest', k, { ...s, id: 's2' })).status, 403);
+  assert.equal((await call(e, 'POST', '/suggest', 'bbbbbbbbbbbbbbbb2', s)).status, 200);
 });

@@ -67,6 +67,7 @@ jobs:
         run: |
           echo "$REMOVE_USER" | grep -Eq '^[a-z0-9_-]{1,32}$' || { echo "Bad name"; exit 1; }
           npx --yes wrangler@4.0.0 d1 execute gymmy --remote --command "DELETE FROM docs WHERE user = '$REMOVE_USER'"
+          npx --yes wrangler@4.0.0 d1 execute gymmy --remote --command "DELETE FROM suggestions WHERE user = '$REMOVE_USER'"
           npx --yes wrangler@4.0.0 d1 execute gymmy --remote --command "DELETE FROM users WHERE name = '$REMOVE_USER'"
       - name: Deploy the Worker
         if: steps.chk.outputs.ok == 'true'

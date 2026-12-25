@@ -14,6 +14,8 @@ Independent review, round 1 (fresh context): 7 of 14 lifts passed, 7 needed a fi
 
 Round 2: 11 of 14 passed. Then fixed: the Bayesian arm is behind the body from the front until the hand passes it, and the incline and preacher evidence names the narrow-grip EZ-bar curl it was compared with.
 
-**Not finished by our own rule: Spider Curl.** No page describing it could be opened (the coaching sites are blocked here), so its form rests on search extracts. Drawing and words passed review.
+Later look by the wave 1 session: from the side, the Bayesian cable stopped at the hip. It now runs outside the hip to the hand, with a test.
+
+**Not finished by our own rule, and held back by the owner: Spider Curl.** No page describing it could be opened (the coaching sites are blocked here), so its form rests on search extracts. Drawing and words passed review.
 
 Other weak spots: wrist curls are described by ACE kneeling with dumbbells; doing them on the thighs with a bar, and the ranges in degrees, are judgement. Whether hammer and reverse grips train the forearm more is disputed, and the records say so.

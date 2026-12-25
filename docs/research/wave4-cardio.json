@@ -502,7 +502,8 @@
      "positions": "One study found glute activity rose by 345 percent at 9 degrees. Another found the glutes quiet in level and uphill walking.",
      "default": "Show them working hard, as an estimate.",
      "sources": [
-      "franz"
+      "franz",
+      "lieb"
      ]
     }
    ],
@@ -566,6 +567,16 @@
      "url": "https://pubmed.ncbi.nlm.nih.gov/24061163/",
      "read": "abstract",
      "sample": "US emergency department records"
+    },
+    {
+     "id": "lieb",
+     "tier": 1,
+     "title": "The human gluteus maximus and its role in running",
+     "author": "Lieberman et al.",
+     "year": "2006",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/16709916/",
+     "read": "abstract",
+     "sample": "adults, number not in abstract"
     }
    ]
   },

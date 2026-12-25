@@ -26,6 +26,16 @@ Add or remove a person later: edit the `GYMMY_KEYS` secret and re-run the workfl
 
 Up to 20 self-signup profiles. To stop new signups, delete the `GYMMY_INVITE` secret and re-run the deploy (people already signed up keep working). To remove someone: Actions > "Deploy sync Worker" > Run workflow, type their name in `remove_user`. That deletes the profile and all its data. Only a hash of each self-signup key is stored, so a lost key cannot be recovered.
 
+## Reviewing suggestions
+
+The app has a suggestion bar (Workout home and Exercises). Each idea lands in the `suggestions` table with the person's name. To read them: Cloudflare dashboard > Storage & Databases > D1 > `gymmy` > Console, then:
+
+```sql
+SELECT datetime(created/1000,'unixepoch') AS sent, user, kind, text FROM suggestions ORDER BY created DESC;
+```
+
+Up to 200 per person, 500 characters each. An idea typed offline, or before cloud sync is connected, waits on that device and sends later.
+
 ## Notes
 - A lost key cannot be recovered, but you can issue a new key for the same name and the data stays.
 - Writes are last-write-wins per item. Two devices for one person can be used freely; the app refreshes when you switch back to it.
