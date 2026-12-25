@@ -177,3 +177,71 @@ The minor points were also handled, except that the pulldown lat patches are onl
 - Squat, Drive up: "Out" shows from the first moment, but the brief says to breathe out past the hardest point. "Out near the top" would match.
 - Deadlift, Brace: list hamstrings before abs so the labels match the feel line.
 - Deadlift, Lock out: the unconfirmed Escamilla claim is still in the brief's evidence note. It is not shown to users. Confirm it or remove it.
+
+# Round 3
+
+| Exercise | Verdict | What is left |
+|---|---|---|
+| Back Squat | **PASS** | Inner-thigh patch is thin (should fix) |
+| Deadlift | **PASS** | Lower back patch is too small (should fix) |
+| Lat Pulldown | **FIX (one key pose)** | The blades do not move first, as the note says |
+
+I checked the new stills, the close-up, the text and the pose data. No new web research. All three round 2 fixes landed: the flat back cue is back, the breath comes before lowering, and the squat now stands tall.
+
+## The owner's question: should the torso move in a pulldown?
+
+**The lead's answer is right: set a small lean and keep it. But "the torso is still" is too simple.** Four things can move:
+
+| Part | Should it move? | Our drawing |
+|---|---|---|
+| Hips and overall lean | No. Set it once. Rocking uses momentum | Right: 20 degrees throughout, inside ACE's limit of 30 |
+| Shoulder blades | Yes. Up at the top, down and together at the bottom | Right range, wrong order (see 1 below) |
+| Chest | A little. It lifts as the blades pull back | Right, and subtle |
+| Arms | Yes. Nearly straight to bar at upper chest | Right, full range in both views |
+
+- **How strong the evidence is:** the lean limit and "blades first" are supported by ACE. "No swinging" is in the brief, from ACE and NASM. The chest lift is coaching judgement: none of the source text I have seen measures it or says how much.
+- **Where I would push back:** a few degrees of drift on a hard set is normal, not a fault. Some coaches also sit more upright for the stretch, then lean back slightly as the pull starts. That is my general knowledge, not checked. A held lean is still the better thing to teach, because it is simpler and harder to turn into swinging.
+
+## Lat Pulldown: FIX
+
+1. **Must fix. Pull and Return: the blades and arms move together.** The notes say "blades down first" and "shoulders rise last". In the pose data, by the time the blades are 30% of the way down, the elbows have already bent from 167 to about 102 degrees. The picture teaches the listed mistake, "curling with your arms first".
+   - Change: add a middle key pose to both views, with the blades fully down and the arms still nearly straight. Side view: same lean, blades (-1.6, -1.5), hand about (3.4, 73.5). Back view: shoulders at the lowered setting, hands also at about 73.5, elbows at about 61.
+   - Pull then runs top, middle, bottom. Return runs bottom, middle, top. Give the first step about a quarter of the Pull time.
+   - Sure: high.
+2. **Should fix. Mistakes: "move only the arms" now contradicts the drawing and the notes.**
+   - Change: "Keep the same lean. Move your arms and shoulder blades, not your hips."
+   - Sure: high.
+3. **Should fix. Squeeze: "Lift your chest to meet the bar" could make people arch the lower back or lean further.**
+   - Change: "Bar to your upper chest. Chest up, same lean, pause."
+   - Sure: medium.
+4. **Minor. Squeeze: the "Rear shoulders" label runs past the right margin on the phone layout.** Let it wrap or use a smaller gap.
+   - Sure: high.
+
+## Deadlift: PASS
+
+Full range is shown: floor, knee, lockout, and back the same way. The bar clears the knees, and the back view no longer blends into one mass. Glutes, hamstrings and lower back are now separate shapes.
+
+- **Should fix. The lower back patch is too small.** It is a red, named muscle in two phases but is the smallest shape on the body. When the figure bends over it shrinks to two small dots.
+  - Change: draw it as two columns either side of the spine, from just above the hips to about halfway up the back, and slightly wider. That is also closer to the real muscle.
+  - Sure: high.
+- **Minor. Brace, back view: the lats show only as small pieces beside the arms.** The side view shows them clearly, so nothing is lost.
+- **Optional. Side view: the upper back looks slightly humped when bent over**, next to a "back flat" note. Flattening that outline a little would help.
+  - Sure: medium-low (partly the arm and shoulder shape).
+
+## Back Squat: PASS
+
+Full range is shown: standing tall to thighs parallel. The brief sets parallel as the minimum, so going deeper is optional.
+
+- **Should fix. Inner thighs are named in three phases but show only as thin slivers in the front view**, and not at all from the side.
+  - Change: make the front patch about twice as wide.
+  - Sure: high.
+- **Minor. The knees travel forward, then slide back about 3 units (roughly 6 cm) near the bottom.** Real knees mostly stay forward once they get there.
+  - Change: add a halfway pose with the knee no further forward than at the bottom.
+  - Sure: medium.
+
+## Muscle patches overall
+
+- **Placement:** good. Lats run from armpit to waist, upper back sits between the blades, rear shoulders, glutes, hamstrings, quads and obliques are where they should be. The lower back is the one to redraw.
+- **Telling them apart:** good. The dark outlines work, even with neighbours in the same red.
+- **Always visible in at least one view:** yes, for every named muscle in every phase. Some depend on one view: biceps and squat glutes need the side, inner thighs need the front, and pulldown upper back needs the back at Squeeze.
+- **Minor: "low" and "medium" are now almost the same amber**, because level 1 is drawn brighter than its value. At Reach the lats look as if they are working hard. Make level 1 clearly paler.

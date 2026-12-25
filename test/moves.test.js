@@ -38,4 +38,11 @@ test('deadlift: the bar never passes through the knees or drifts from mid-foot',
   const b=o.A.g,k=o.P.k;assert.ok(b[0]>1.5&&b[0]<7,`step ${i}: bar at ${b[0].toFixed(1)}`);
   if(Math.abs(b[1]-k[1])<4)assert.ok(k[0]<b[0]+.5,`step ${i}: knee ${k[0].toFixed(1)} is past the bar ${b[0].toFixed(1)}`)}));
 test('lat pulldown: the torso holds still and both views end at the same height',()=>{
-  const[a,b]=M.C.pulldownSide.f,c=M.C.pulldown.f;assert.equal(a.t,b.t);assert.equal(b.H[1],c[1].H[1])});
+  const f=M.C.pulldownSide.f,c=M.C.pulldown.f;assert.ok(f.every(p=>p.t===f[0].t));f.forEach((p,i)=>assert.equal(p.H[1],c[i].H[1]))});
+test('lat pulldown: shoulder blades drop before the elbows bend, then the chest lifts',()=>{
+  const c=M.C.pulldownSide,[a,m,b]=c.f,o=M.solve(c,m),d=(p,q)=>Math.hypot(p[0]-q[0],p[1]-q[1]);
+  assert.ok(a.sh[1]-m.sh[1]>=4,'blades travel down');assert.deepEqual(m.sh,b.sh);
+  assert.ok(d(o.sj,o.A.w)/(d(o.sj,o.A.e)+d(o.A.e,o.A.w))>.95,'arms still long once the blades are down');assert.ok(b.c>a.c,'chest lifts')});
+test('lat pulldown: arms are long at the top, at the same height in both views',()=>{
+  const c=M.C.pulldownSide,o=M.solve(c,c.f[0]),d=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1]);
+  assert.ok(d(o.sj,o.A.w)/(d(o.sj,o.A.e)+d(o.A.e,o.A.w))>.985);assert.equal(c.f[0].H[1],M.C.pulldown.f[0].H[1])});

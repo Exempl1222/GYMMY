@@ -564,7 +564,7 @@ const GUIDE=[
  },
  {
   "name": "Lat Pulldown",
-  "setup": "Thighs snug under the pads, overhand grip a bit wider than shoulders, slight lean back.",
+  "setup": "Thighs snug under the pads, overhand grip a bit wider than shoulders. Lean back slightly, then keep that lean.",
   "phases": [
    {
     "name": "Reach",
@@ -591,7 +591,8 @@ const GUIDE=[
     },
     "sources": [
      "s1",
-     "s7"
+     "s7",
+     "s8"
     ]
    },
    {
@@ -633,7 +634,7 @@ const GUIDE=[
    },
    {
     "name": "Squeeze",
-    "do": "Bar at your upper chest. Pause, chest up.",
+    "do": "Bar to your upper chest. Chest up, same lean, pause.",
     "feel": "Tight lats, shoulder blades together.",
     "breath": "hold",
     "muscles": {
@@ -663,12 +664,13 @@ const GUIDE=[
      }
     },
     "sources": [
-     "s1"
+     "s1",
+     "s8"
     ]
    },
    {
     "name": "Return",
-    "do": "Let the bar rise slowly until your arms are straight.",
+    "do": "Let the bar rise slowly. Arms straight, shoulders rise last.",
     "feel": "Slow stretch through your lats.",
     "breath": "in",
     "muscles": {
@@ -706,7 +708,7 @@ const GUIDE=[
   "mistakes": [
    {
     "wrong": "Swinging and leaning far back",
-    "fix": "Keep a small lean and move only the arms.",
+    "fix": "Keep the same lean. Move your arms and shoulder blades, not your hips.",
     "why": "Momentum and a big lean shift work off the lats.",
     "sources": [
      "s1",
@@ -777,6 +779,13 @@ const GUIDE=[
     "author": "NASM",
     "year": "",
     "url": "https://www.nasm.org/resource-center/blog/training/the-biomechanics-of-the-lat-pulldown-muscles-grip-and-form"
+   },
+   {
+    "id": "s8",
+    "title": "Biomechanics of the lat pulldown",
+    "author": "NASM",
+    "year": "",
+    "url": "https://blog.nasm.org/biomechanics-of-the-lat-pulldown"
    }
   ]
  }
