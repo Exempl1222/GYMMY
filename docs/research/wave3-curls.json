@@ -2280,8 +2280,11 @@
        "action": "holding"
       }
      },
-     "evidence": "Position from an ExRx search summary. Load on the elbow is near zero with a vertical forearm. Reasoned.",
+     "evidence": "Face down on an incline with arms hanging: coaching search extracts. Load on the elbow is near zero with a vertical forearm. Reasoned.",
      "sources": [
+      "slog",
+      "bbend",
+      "cweb",
       "exspider"
      ]
     },
@@ -2300,9 +2303,11 @@
        "action": "holding"
       }
      },
-     "evidence": "Reasoned from gravity and elbow angle. Spider curl activity not measured.",
+     "evidence": "Upper arms staying still and vertical: coaching search extracts. Muscle levels reasoned from gravity; spider curl activity not measured.",
      "sources": [
-      "exspider"
+      "slog",
+      "cweb",
+      "bbend"
      ]
     },
     {
@@ -2320,9 +2325,10 @@
        "action": "holding"
       }
      },
-     "evidence": "Reasoned.",
+     "evidence": "A top squeeze is coached (search extracts). Levels reasoned.",
      "sources": [
-      "exspider"
+      "bbend",
+      "cweb"
      ]
     },
     {
@@ -2340,19 +2346,24 @@
        "action": "holding"
       }
      },
-     "evidence": "Reasoned.",
+     "evidence": "Slow, controlled lowering is coached (search extracts). Levels reasoned.",
      "sources": [
-      "exspider"
+      "bbend",
+      "cweb",
+      "slog"
      ]
     }
    ],
    "mistakes": [
     {
-     "wrong": "Elbows drifting back as you lift",
+     "wrong": "Elbows drifting forward or back",
      "fix": "Keep upper arms hanging straight down.",
-     "why": "Pulling the elbows back turns the curl into a row.",
-     "sources": [],
-     "basis": "coaching judgement"
+     "why": "Coaches teach still upper arms; drifting forward lets the shoulders help.",
+     "sources": [
+      "slog",
+      "bbend",
+      "cweb"
+     ]
     },
     {
      "wrong": "Chest coming off the pad",
@@ -2371,10 +2382,11 @@
     },
     {
      "wrong": "Craning the neck up",
-     "fix": "Look at the floor, neck in line.",
-     "why": "Keeps the neck comfortable.",
-     "sources": [],
-     "basis": "coaching judgement"
+     "fix": "Keep your neck in line with your back.",
+     "why": "A neutral head position is the safe default.",
+     "sources": [
+      "bbend"
+     ]
     }
    ],
    "safety": "Not in pregnancy: nothing face down, do a seated curl instead. Get up only after lowering the dumbbells. Stop if the bench presses your chest painfully or the elbow hurts.",
@@ -2387,6 +2399,24 @@
      "sources": [
       "pedr",
       "sbsrom"
+     ]
+    },
+    {
+     "topic": "Bench angle",
+     "positions": "StrengthLog and Coach give 45 degrees. BarBend gives 30 to 60 degrees, starting at 45, whichever lets the arms hang comfortably.",
+     "default": "About 45 degrees.",
+     "sources": [
+      "slog",
+      "cweb",
+      "bbend"
+     ]
+    },
+    {
+     "topic": "Head and neck",
+     "positions": "BarBend says the head may point any way, suggests neutral and looking forward. The other two extracts gave no spider curl neck cue.",
+     "default": "Neck in line with the back.",
+     "sources": [
+      "bbend"
      ]
     }
    ],
@@ -2420,6 +2450,36 @@
      "url": "https://www.strongerbyscience.com/rom/",
      "read": "full",
      "sample": "guidance, no sample"
+    },
+    {
+     "id": "slog",
+     "tier": 3,
+     "title": "How to Do Spider Curl (coaching site outside our tier 2 list, search extract, page not opened)",
+     "author": "StrengthLog",
+     "year": "n.d.",
+     "url": "https://www.strengthlog.com/spider-curl/",
+     "read": "extract",
+     "sample": "guidance, no sample; used only where coaching sites agree or a difference is recorded"
+    },
+    {
+     "id": "bbend",
+     "tier": 3,
+     "title": "How to Do the Spider Curl for Bigger, Better Arms (coaching site outside our tier 2 list, search extract, page not opened)",
+     "author": "BarBend",
+     "year": "n.d.",
+     "url": "https://barbend.com/spider-curl/",
+     "read": "extract",
+     "sample": "guidance, no sample; used only where coaching sites agree or a difference is recorded"
+    },
+    {
+     "id": "cweb",
+     "tier": 3,
+     "title": "How To Do The Spider Curl (coaching site outside our tier 2 list, search extract, page not opened)",
+     "author": "Coach",
+     "year": "n.d.",
+     "url": "https://www.coachweb.com/biceps-exercises/8357/how-to-do-the-spider-curl",
+     "read": "extract",
+     "sample": "guidance, no sample; used only where coaching sites agree or a difference is recorded"
     }
    ],
    "build": [
