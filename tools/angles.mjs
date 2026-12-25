@@ -14,3 +14,9 @@ for(const[n,id,k]of[['Deadlift','deadlift',[[58.6,92],[25.5,53]]],['Sumo Deadlif
 {const u=1.84,s=(id,i)=>M.solve(M.C[id],M.C[id].f.at(i)),a=s('bench',0),b=s('bench',-1),d=s('dipsChest',-1),up=d.A.d3,behind=-Math.asin(up[0]*d.f[0]+up[1]*d.f[1])*180/Math.PI;   // u: one drawing unit in cm, for a 175 cm lifter
 console.log('Bench press, bar path in cm: 14 men, PMC7862765');row('chest to straight arms',{travel:(a.A.g[1]-b.A.g[1])*u,drift:(b.A.g[0]-a.A.g[0])*u},{travel:['34 to 40'],drift:[13]});
 console.log('Bar dip, lowest point: 15 men, PMC9659300. Ours stops a little higher on purpose');row('bottom, chest version',{lean:a2(d),elbow:d.A.bend,behind},{lean:[37],elbow:[115],behind:[68]})}
+{const c=M.C.snatch,at=i=>pose('snatch',c.f[i]),u=1.84,cm=i=>at(i).y*u;
+console.log('Snatch: 6 top men, PMC6076374. Bend from straight. The clean is drawn on the same pattern: no open study gives its knee angles through the pull');
+row('start',at(0),{knee:[115],hip:[134]});row('bar past the knees',at(4),{knee:[53],hip:[90]});row('scoop, knees back under the bar',at(6),{knee:[65],hip:[62]});row('deepest catch',at(20),{knee:[142],hip:[132]});
+console.log(`bar height in cm: top ${Math.max(...[...Array(21)].map((_,i)=>cm(i))).toFixed(0)} (measured 118), catch ${cm(20).toFixed(0)} (measured 101)`)}
+{const g=(id,k)=>{const c=M.C[id];return pose(id,M.along(c,c.f.map((_,i)=>i),k))};console.log('Loops, knee bend from straight');
+row('run, landing and mid-stance',{a:g('run',0).knee,b:g('run',.15).knee},{a:[17],b:[45]});row('incline walk at 10 percent, stance peak',{a:Math.max(...[0,1,2,3,4,5,6].map(i=>g('incline',i/24).knee))},{a:[34,8]});row('bike, top and bottom',{a:g('bike',.125).knee,b:g('bike',.625).knee},{a:[97],b:[27]});row('rower, catch and finish',{a:g('row',0).knee,b:g('row',.45).knee},{a:[128],b:[16]});row('jump rope, deepest',{a:Math.max(...[...Array(25)].map((_,i)=>g('rope',i/24).knee))},{a:[49]})}

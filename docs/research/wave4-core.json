@@ -1,0 +1,3367 @@
+{
+ "exercises": [
+  {
+   "name": "Plank",
+   "setup": "Prop yourself on your forearms, elbows under shoulders, knees down, feet about hip width.",
+   "phases": [
+    {
+     "name": "Set up",
+     "do": "Elbows under shoulders, knees down, tighten your middle.",
+     "feel": "Forearms pressing the floor.",
+     "breath": "in",
+     "muscles": {
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "obliques": {
+       "level": 1,
+       "action": "holding"
+      },
+      "glutes": {
+       "level": 1,
+       "action": "holding"
+      },
+      "quads": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Set-up from the ACE guide. Levels are estimates. Trains the abs.",
+     "sources": [
+      "aplank"
+     ]
+    },
+    {
+     "name": "Lift",
+     "do": "Lift knees and hips into one straight line.",
+     "feel": "Stomach switches on to stop sagging.",
+     "breath": "out",
+     "muscles": {
+      "abs": {
+       "level": 3,
+       "action": "holding"
+      },
+      "obliques": {
+       "level": 2,
+       "action": "holding"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "holding"
+      },
+      "quads": {
+       "level": 2,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE: lift with a stiff torso and legs. Levels are estimates.",
+     "sources": [
+      "aplank"
+     ]
+    },
+    {
+     "name": "Hold",
+     "do": "Tuck pelvis, squeeze glutes, keep breathing.",
+     "feel": "Abs working hard, back comfortable.",
+     "breath": "steady",
+     "muscles": {
+      "abs": {
+       "level": 3,
+       "action": "holding"
+      },
+      "obliques": {
+       "level": 2,
+       "action": "holding"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "holding"
+      },
+      "quads": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Measured: a tucked pelvis and longer lever raised abdominal activity (19 people). Levels are estimates.",
+     "sources": [
+      "aplank",
+      "sch",
+      "cortell"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Lower gently, knees first, then rest.",
+     "feel": "In control to the end.",
+     "breath": "out",
+     "evidence": "ACE: gently lower with the trunk held stiff. Knees first is coaching judgement. Levels reasoned.",
+     "sources": [
+      "aplank"
+     ],
+     "muscles": {
+      "abs": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "obliques": {
+       "level": 1,
+       "action": "holding"
+      },
+      "glutes": {
+       "level": 1,
+       "action": "holding"
+      },
+      "quads": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      }
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Lower back sags",
+     "fix": "Tuck pelvis and squeeze glutes, or rest.",
+     "why": "The abs have stopped holding the spine still.",
+     "sources": [
+      "aplank",
+      "sch"
+     ]
+    },
+    {
+     "wrong": "Hips hike up",
+     "fix": "Lower hips into line with shoulders and heels.",
+     "why": "The hold gets easier for the middle.",
+     "sources": [
+      "aplank"
+     ]
+    },
+    {
+     "wrong": "Holding your breath",
+     "fix": "Take small steady breaths throughout.",
+     "why": "The guide asks you to keep breathing while holding.",
+     "sources": [
+      "aplank"
+     ]
+    },
+    {
+     "wrong": "Shrugging towards ears",
+     "fix": "Push forearms down, shoulders over elbows.",
+     "why": "Keeps the shoulders stacked and relaxed.",
+     "sources": [
+      "aplank"
+     ]
+    }
+   ],
+   "safety": "Stop if your lower back hurts. Knees down makes it easier. If pregnant, check with your doctor; from the second trimester avoid face-down exercise.",
+   "build": [
+    {
+     "text": "Long body or long legs: the same hold is harder. Start on your knees and hold for less time.",
+     "basis": "reasoned"
+    },
+    {
+     "text": "Long upper arms: keep elbows under shoulders, even if your hips start higher than expected.",
+     "basis": "reasoned"
+    }
+   ],
+   "motion": [
+    "Set up: face down, knees on floor, hips slightly flexed, spine neutral, forearms flat, upper arms vertical, elbows bent 90.",
+    "Lift: knees leave floor, hips and knees straight, torso and legs rise into one line (about 80 to 85 degrees from vertical, estimate). Spine stays still, neutral. Shoulder blades stay spread and level.",
+    "Hold: no movement. Pelvis slightly tucked, spine does not bend or twist. Only breathing."
+   ],
+   "views": {
+    "best": "side: shows the straight line from head to heels, sagging or raised hips, elbows under shoulders.",
+    "second": "front: shows forearm and foot width and level hips, no twisting."
+   },
+   "checks": {
+    "men": "Mixed studies of 19 people and of 15 (10 men) tested pelvis and shoulder position. No separate technique for men.",
+    "women": "15-person study had 5 women; no sex difference in technique reported. No separate technique found.",
+    "height": "No plank study by height or limb length that tests technique found in 2 PubMed searches."
+   },
+   "disagreements": [
+    {
+     "topic": "Shoulder blades: apart or squeezed",
+     "positions": "A 15-person study saw more activity with shoulder blades drawn together and pelvis tucked. Common coaching pushes them apart.",
+     "default": "Keep shoulders over elbows and relaxed; teach the pelvic tuck, not a blade position.",
+     "sources": [
+      "cortell",
+      "aplank"
+     ]
+    },
+    {
+     "topic": "Lowering: knees first or all at once",
+     "positions": "ACE lowers the whole body at once with straight knees. Knees first is easier on the lower back and is coaching judgement.",
+     "default": "Knees first.",
+     "sources": [
+      "aplank"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "aplank",
+     "tier": 1,
+     "title": "Front Plank",
+     "author": "American Council on Exercise",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/32/front-plank/",
+     "read": "full",
+     "sample": "exercise guide, no sample"
+    },
+    {
+     "id": "sch",
+     "tier": 1,
+     "title": "An electromyographic comparison of a modified version of the plank with a long lever and posterior tilt versus the traditional plank exercise",
+     "author": "Schoenfeld BJ et al.",
+     "year": "2014",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/25325773/",
+     "read": "abstract",
+     "sample": "19 people"
+    },
+    {
+     "id": "cortell",
+     "tier": 1,
+     "title": "Influence of Scapular Position on the Core Musculature Activation in the Prone Plank Exercise",
+     "author": "Cortell-Tormo JM et al.",
+     "year": "2017",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/27787465/",
+     "read": "abstract",
+     "sample": "10 men, 5 women"
+    },
+    {
+     "id": "preg",
+     "tier": 1,
+     "title": "Rethinking Prenatal and Postpartum Exercise",
+     "author": "Olsen J et al.",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12798931/",
+     "read": "full",
+     "sample": "review"
+    }
+   ]
+  },
+  {
+   "name": "Side Plank",
+   "setup": "Lie on one side, elbow under shoulder, legs straight, feet stacked.",
+   "phases": [
+    {
+     "name": "Set up",
+     "do": "Elbow under shoulder, hips down, legs straight and stacked.",
+     "feel": "Weight on your forearm.",
+     "breath": "in",
+     "muscles": {
+      "obliques": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abductors": {
+       "level": 1,
+       "action": "holding"
+      },
+      "glutes": {
+       "level": 1,
+       "action": "holding"
+      },
+      "sidedelts": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Set-up from the ACE guide. Trains the obliques. Levels are estimates.",
+     "sources": [
+      "asp"
+     ]
+    },
+    {
+     "name": "Lift",
+     "do": "Breathe out and raise hips into a straight line.",
+     "feel": "Lower side of waist working.",
+     "breath": "out",
+     "muscles": {
+      "obliques": {
+       "level": 3,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abductors": {
+       "level": 3,
+       "action": "holding"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "holding"
+      },
+      "sidedelts": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Measured: side bridge gave high outer oblique and side hip activity (30 people).",
+     "sources": [
+      "asp",
+      "eks"
+     ]
+    },
+    {
+     "name": "Hold",
+     "do": "Stay long, hips forward, keep breathing.",
+     "feel": "Lower waist and side hip burning.",
+     "breath": "steady",
+     "muscles": {
+      "obliques": {
+       "level": 3,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abductors": {
+       "level": 2,
+       "action": "holding"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "holding"
+      },
+      "sidedelts": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Measured in 30 people; other levels are estimates.",
+     "sources": [
+      "asp",
+      "eks"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Lower your hips slowly, then change sides.",
+     "feel": "In control to the end.",
+     "breath": "in",
+     "evidence": "ACE: breathe in, gently return to the start, then change sides. Levels reasoned.",
+     "sources": [
+      "asp"
+     ],
+     "muscles": {
+      "obliques": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abductors": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "glutes": {
+       "level": 1,
+       "action": "holding"
+      },
+      "sidedelts": {
+       "level": 1,
+       "action": "holding"
+      }
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Hips drop",
+     "fix": "Lift hips into line, or bend knees.",
+     "why": "The lower side stops holding the spine straight.",
+     "sources": [
+      "asp",
+      "eks"
+     ]
+    },
+    {
+     "wrong": "Elbow out of line",
+     "fix": "Put the elbow directly under the shoulder.",
+     "why": "That is the position the guide teaches.",
+     "sources": [
+      "asp"
+     ]
+    },
+    {
+     "wrong": "Head drooping",
+     "fix": "Keep head in line with the spine.",
+     "why": "Keeps the neck in its normal position.",
+     "sources": [
+      "asp"
+     ]
+    }
+   ],
+   "safety": "Stop if your shoulder or back hurts. Bend your knees to make it easier.",
+   "build": [
+    {
+     "text": "Heavier or broad-shouldered bodies may tire sooner. Start with knees bent and short holds.",
+     "basis": "study of hold times"
+    },
+    {
+     "text": "Long legs make a longer lever: rest on knees until the straight line holds.",
+     "basis": "reasoned"
+    }
+   ],
+   "motion": [
+    "Set up: on one side, forearm on floor, upper arm vertical, hips on floor, legs straight, spine side-bent towards floor side.",
+    "Lift: hips rise until head, spine, hips and ankles are one line. Spine goes from side-bent to straight; no twist. Body about 70 to 80 degrees from vertical (estimate).",
+    "Hold: no movement. Spine stays still, straight. Top arm rests on hip. Hips do not roll."
+   ],
+   "views": {
+    "best": "front: faces the chest and shows the straight line from head to feet and hips dropping.",
+    "second": "side: seen from the head or feet end, shows shoulders and hips stacked, not rolled."
+   },
+   "checks": {
+    "men": "19 men in a 30-person muscle study; 27 men in a hold-time study, where body mass and width lowered side bridge times. Same cues.",
+    "women": "11 and 18 women in those studies. Side bridge times link to body size, so compare with yourself. No separate technique.",
+    "height": "Hold-time study (45 athletes): in women, relatively longer legs went with shorter side bridge holds. Use knees-bent option."
+   },
+   "disagreements": [],
+   "sources": [
+    {
+     "id": "asp",
+     "tier": 1,
+     "title": "Side Plank with Straight Leg",
+     "author": "American Council on Exercise",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/101/side-plank-with-straight-leg/",
+     "read": "full",
+     "sample": "exercise guide, no sample"
+    },
+    {
+     "id": "eks",
+     "tier": 1,
+     "title": "Electromyographic analysis of core trunk, hip, and thigh muscles during 9 rehabilitation exercises",
+     "author": "Ekstrom RA, Donatelli RA, Carp KC",
+     "year": "2007",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/18560185/",
+     "read": "abstract",
+     "sample": "19 men, 11 women"
+    },
+    {
+     "id": "jua",
+     "tier": 1,
+     "title": "The impact of anthropometric characteristics on isometric trunk muscle endurance tests: A reliability and performance analysis",
+     "author": "Juan-Recio C et al.",
+     "year": "2025",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40460094/",
+     "read": "abstract",
+     "sample": "27 men, 18 women"
+    }
+   ]
+  },
+  {
+   "name": "Crunch",
+   "setup": "Lie on your back, knees bent, feet flat, hands lightly behind head.",
+   "phases": [
+    {
+     "name": "Start",
+     "do": "Elbows wide, chin slightly tucked, lower back resting.",
+     "feel": "Neck relaxed, stomach ready.",
+     "breath": "in",
+     "muscles": {
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "obliques": {
+       "level": 1,
+       "action": "holding"
+      },
+      "hipflexors": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE set-up. Trains the abs. Levels are estimates.",
+     "sources": [
+      "acr"
+     ]
+    },
+    {
+     "name": "Curl up",
+     "do": "Curl ribs towards hips until shoulder blades lift.",
+     "feel": "Front of stomach squeezing.",
+     "breath": "out",
+     "muscles": {
+      "abs": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "obliques": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "hipflexors": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Measured: curl-ups gave high abdominal effort for the spine load (9 people).",
+     "sources": [
+      "acr",
+      "axler"
+     ]
+    },
+    {
+     "name": "Squeeze",
+     "do": "Pause at the top, lower back still down.",
+     "feel": "Abs tight, feet stay quiet.",
+     "breath": "hold",
+     "muscles": {
+      "abs": {
+       "level": 3,
+       "action": "holding"
+      },
+      "obliques": {
+       "level": 2,
+       "action": "holding"
+      },
+      "hipflexors": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE: hold briefly once the upper back is off the mat.",
+     "sources": [
+      "acr"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Uncurl slowly until shoulders touch.",
+     "feel": "Stomach stretching under control.",
+     "breath": "in",
+     "muscles": {
+      "abs": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "obliques": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "hipflexors": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE: lower in control. Levels are estimates.",
+     "sources": [
+      "acr"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Pulling on the head",
+     "fix": "Rest hands lightly and keep elbows wide.",
+     "why": "The neck should follow, not lead.",
+     "sources": [
+      "acr"
+     ]
+    },
+    {
+     "wrong": "Rushing with momentum",
+     "fix": "Curl slowly and pause at the top.",
+     "why": "Speed brings in the hip muscles and tips the pelvis.",
+     "sources": [
+      "acr"
+     ]
+    },
+    {
+     "wrong": "Sitting all the way up",
+     "fix": "Stop once the shoulder blades are off.",
+     "why": "Higher becomes a sit-up with more hip muscle.",
+     "sources": [
+      "acr",
+      "luc"
+     ]
+    }
+   ],
+   "safety": "Stop if your neck or back hurts. If pregnant, check with your doctor; from the second trimester keep time on your back short.",
+   "build": [
+    {
+     "text": "Long arms: arms behind the head make it harder. Cross them on your chest.",
+     "basis": "reasoned"
+    },
+    {
+     "text": "Stiff or rounded upper back: use a smaller curl that stays comfortable.",
+     "basis": "reasoned"
+    }
+   ],
+   "motion": [
+    "Start: on back, knees bent about 90, hips about 45, spine neutral, hands behind head.",
+    "Curl up: spine bends (flexes), upper spine lifting about 30 degrees (from a cable crunch study). Hips and knees still. No twist.",
+    "Squeeze: still, spine flexed about 30 degrees, lower back on floor.",
+    "Lower: spine uncurls back to neutral. No twist."
+   ],
+   "views": {
+    "best": "side: shows how far the shoulders lift, chin position and lower back staying down.",
+    "second": "front: shows elbows wide and an even curl with no twist."
+   },
+   "checks": {
+    "men": "Curl-up studies included men; no technique difference found. Same cues.",
+    "women": "Women were included in mixed studies. None found in 2 PubMed searches.",
+    "height": "None found in 2 PubMed searches."
+   },
+   "disagreements": [
+    {
+     "topic": "Is bending the spine under load safe?",
+     "positions": "McGill's lab favours partial curl-ups and counts spine load as the cost; Stronger by Science accepts crunches, avoiding end range and building up gradually.",
+     "default": "Short, controlled curl. Stop with back pain; choose holds instead if told to avoid bending.",
+     "sources": [
+      "axler",
+      "sbs"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "acr",
+     "tier": 1,
+     "title": "Crunch",
+     "author": "American Council on Exercise",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/52/crunch/",
+     "read": "full",
+     "sample": "exercise guide, no sample"
+    },
+    {
+     "id": "axler",
+     "tier": 1,
+     "title": "Low back loads over a variety of abdominal exercises: searching for the safest abdominal challenge",
+     "author": "Axler CT, McGill SM",
+     "year": "1997",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/9219209/",
+     "read": "abstract",
+     "sample": "9 volunteers"
+    },
+    {
+     "id": "luc",
+     "tier": 1,
+     "title": "Rectus abdominis activity, but not femoris, is similar in different core training exercises: A statistical parametric mapping analysis",
+     "author": "Luciano F et al.",
+     "year": "2020",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32408092/",
+     "read": "abstract",
+     "sample": "8 people"
+    },
+    {
+     "id": "sbs",
+     "tier": 2,
+     "title": "The Comprehensive Core Training Guide",
+     "author": "Cameron Gill",
+     "year": "2023",
+     "url": "https://www.strongerbyscience.com/core-training/",
+     "read": "full",
+     "sample": "coaching guide, no sample"
+    },
+    {
+     "id": "preg",
+     "tier": 1,
+     "title": "Rethinking Prenatal and Postpartum Exercise",
+     "author": "Olsen J et al.",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12798931/",
+     "read": "full",
+     "sample": "review"
+    }
+   ]
+  },
+  {
+   "name": "Cable Crunch",
+   "setup": "Kneel facing a high cable, rope ends held beside your head.",
+   "phases": [
+    {
+     "name": "Start",
+     "do": "Kneel tall, hips slightly bent, rope by your ears.",
+     "feel": "Light stretch down the stomach.",
+     "breath": "in",
+     "muscles": {
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "obliques": {
+       "level": 1,
+       "action": "holding"
+      },
+      "hipflexors": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Kneeling set-up is standard practice, not tested. Trains the abs.",
+     "sources": [
+      "sbs"
+     ]
+    },
+    {
+     "name": "Curl down",
+     "do": "Curl ribs towards hips; keep hips where they are.",
+     "feel": "Abs squeezing, arms just holding.",
+     "breath": "out",
+     "muscles": {
+      "abs": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "obliques": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "hipflexors": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Neighbour study: a lying cable crunch moved from neutral to about 30 degrees of spine bending.",
+     "sources": [
+      "sulk",
+      "sbs"
+     ]
+    },
+    {
+     "name": "Squeeze",
+     "do": "Pause curled, ribs close to your hips.",
+     "feel": "Stomach tight and short.",
+     "breath": "hold",
+     "muscles": {
+      "abs": {
+       "level": 3,
+       "action": "holding"
+      },
+      "obliques": {
+       "level": 2,
+       "action": "holding"
+      },
+      "hipflexors": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned. Levels are estimates.",
+     "sources": [
+      "sulk"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": "Uncurl slowly until tall again.",
+     "feel": "Abs stretching against the cable.",
+     "breath": "in",
+     "muscles": {
+      "abs": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "obliques": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "hipflexors": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned. Levels are estimates.",
+     "sources": [
+      "sulk"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Hips rock back",
+     "fix": "Keep hips still and curl the spine.",
+     "why": "Hip bending works the hip muscles instead.",
+     "sources": [
+      "and"
+     ]
+    },
+    {
+     "wrong": "Pulling with the arms",
+     "fix": "Fix hands by your head and move your ribs.",
+     "why": "Arm pulling takes the job from the abs.",
+     "sources": [],
+     "basis": "reasoned"
+    },
+    {
+     "wrong": "Too much weight",
+     "fix": "Use a load you can curl and return slowly.",
+     "why": "A model of a crunch machine found high spine loading.",
+     "sources": [
+      "nolte"
+     ]
+    }
+   ],
+   "safety": "Start light. Avoid if bending your back hurts or you were told not to. If pregnant, check with your doctor first.",
+   "build": [
+    {
+     "text": "Tall on a low pulley: kneel further back so the cable still pulls upwards.",
+     "basis": "reasoned"
+    },
+    {
+     "text": "Short: kneel closer, so the weight stack stays off its rest at the top.",
+     "basis": "reasoned"
+    }
+   ],
+   "motion": [
+    "Start: kneeling, hips bent about 20 (estimate), torso near vertical leaning slightly to stack, spine neutral, elbows bent, hands by head.",
+    "Curl down: spine bends (flexes) about 30 degrees or a little more (estimate from a lying version), elbows travel towards mid-thigh. Hips and knees still. No twist. Rope moves down with the head.",
+    "Squeeze: still, spine flexed.",
+    "Return: spine uncurls to neutral, rope rises. No twist."
+   ],
+   "views": {
+    "best": "side: shows the spine curling while hips stay still, and the cable path.",
+    "second": "front: shows even rope ends and no twisting."
+   },
+   "checks": {
+    "men": "The cable crunch study was 13 men of 15 and did not compare sexes. Same cues.",
+    "women": "Seated machine crunch study of 24 women and 18 men found sex did not change results. No cable kneeling study.",
+    "height": "A computer model of a crunch machine found small bodies fit poorly. No cable crunch height study found in 2 searches."
+   },
+   "disagreements": [
+    {
+     "topic": "Loaded spine bending",
+     "positions": "A crunch machine model flagged high spine loads; Stronger by Science programmes loaded trunk bending with gradual build-up and no end range.",
+     "default": "Moderate load, controlled, not to the very end of range.",
+     "sources": [
+      "nolte",
+      "sbs"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "sbs",
+     "tier": 2,
+     "title": "The Comprehensive Core Training Guide",
+     "author": "Cameron Gill",
+     "year": "2023",
+     "url": "https://www.strongerbyscience.com/core-training/",
+     "read": "full",
+     "sample": "coaching guide, no sample"
+    },
+    {
+     "id": "sulk",
+     "tier": 1,
+     "title": "Muscle Thickness, Echo-Intensity, Peak Force, Time Under Tension, Total Load Lifted, and Perception of Effort Comparisons Between Two Abdominal Crunch Resistance Training Protocols in Recreationally-Trained Participants",
+     "author": "Sullivan K et al.",
+     "year": "2023",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10446947/",
+     "read": "full",
+     "sample": "13 men, 2 women"
+    },
+    {
+     "id": "and",
+     "tier": 1,
+     "title": "Abdominal and hip flexor muscle activation during various training exercises",
+     "author": "Andersson EA et al.",
+     "year": "1997",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/9118976/",
+     "read": "abstract",
+     "sample": "6 men"
+    },
+    {
+     "id": "nolte",
+     "tier": 1,
+     "title": "Three dimensional musculoskeletal modelling of the abdominal crunch resistance training exercise",
+     "author": "Nolte K et al.",
+     "year": "2013",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/23025339/",
+     "read": "abstract",
+     "sample": "computer model, 3 body sizes"
+    },
+    {
+     "id": "sund",
+     "tier": 1,
+     "title": "Swiss ball abdominal crunch with added elastic resistance is an effective alternative to training machines",
+     "author": "Sundstrup E et al.",
+     "year": "2012",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3414069/",
+     "read": "abstract",
+     "sample": "18 men, 24 women"
+    }
+   ]
+  },
+  {
+   "name": "Hanging Leg Raise",
+   "setup": "Hang from a bar, shoulders active, legs straight and together.",
+   "phases": [
+    {
+     "name": "Hang",
+     "do": "Hang still, shoulders pulled down, stomach tight.",
+     "feel": "Grip and shoulders holding.",
+     "breath": "in",
+     "muscles": {
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      },
+      "obliques": {
+       "level": 2,
+       "action": "holding"
+      },
+      "hipflexors": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned. Trains the abs.",
+     "sources": [
+      "and"
+     ]
+    },
+    {
+     "name": "Raise",
+     "do": "Lift straight legs, then curl your pelvis up.",
+     "feel": "Abs pulling hips towards ribs.",
+     "breath": "out",
+     "muscles": {
+      "abs": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "obliques": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "hipflexors": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Measured: very high abdominal activity (14 men). Hip flexors are high when legs lift (6 men).",
+     "sources": [
+      "mcg15",
+      "and"
+     ]
+    },
+    {
+     "name": "Top",
+     "do": "Pause with hips tucked, no swinging.",
+     "feel": "Lower stomach squeezed hard.",
+     "breath": "hold",
+     "muscles": {
+      "abs": {
+       "level": 3,
+       "action": "holding"
+      },
+      "obliques": {
+       "level": 3,
+       "action": "holding"
+      },
+      "hipflexors": {
+       "level": 2,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned from the raise studies.",
+     "sources": [
+      "mcg15"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Lower legs slowly without arching or swinging.",
+     "feel": "Stomach working as legs fall.",
+     "breath": "in",
+     "muscles": {
+      "abs": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "obliques": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "hipflexors": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned. Levels are estimates.",
+     "sources": [
+      "mcg15",
+      "and"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Swinging",
+     "fix": "Stop, settle the hang, then lift slowly.",
+     "why": "Momentum does the lifting.",
+     "sources": [],
+     "basis": "reasoned"
+    },
+    {
+     "wrong": "Legs lift, pelvis stays",
+     "fix": "Curl hips up towards ribs at the top.",
+     "why": "Without the curl the hip muscles do more.",
+     "sources": [
+      "and",
+      "arev"
+     ]
+    },
+    {
+     "wrong": "Lower back arches down",
+     "fix": "Stop legs lower down before the back arches.",
+     "why": "Leg lifting pulls on the lower back.",
+     "sources": [
+      "and",
+      "esc06"
+     ]
+    }
+   ],
+   "safety": "Loads the spine heavily; try knee raises first. Stop with back or shoulder pain.",
+   "build": [
+    {
+     "text": "Long legs make this much harder. Bend the knees and straighten over time.",
+     "basis": "reasoned"
+    },
+    {
+     "text": "Grip gives out first: use arm straps on the bar.",
+     "basis": "reasoned"
+    }
+   ],
+   "motion": [
+    "Hang: arms overhead straight, hips and knees straight, torso vertical, spine neutral, shoulder blades pulled slightly down.",
+    "Raise: hips flex to about 90, then spine bends (flexes) as the pelvis tilts back; legs finish level or higher (estimate). Knees straight. No twist.",
+    "Top: still, hips about 90 to 110, spine flexed.",
+    "Lower: pelvis uncurls, then hips extend to straight. Spine returns to neutral. Arms unchanged."
+   ],
+   "views": {
+    "best": "side: shows leg height, pelvis curling and swinging.",
+    "second": "front: shows legs together and no side sway or twist."
+   },
+   "checks": {
+    "men": "14 men in the spine load study. Same cues.",
+    "women": "None found in 2 PubMed searches. The main study was men only.",
+    "height": "None found in 2 PubMed searches."
+   },
+   "disagreements": [
+    {
+     "topic": "Is the spine load worth it?",
+     "positions": "McGill measured about 3000 N of spine compression for straight leg raises, the highest of three tasks, with the highest abdominal challenge.",
+     "default": "Offer knee raises as the easier start; no claim that it is unsafe.",
+     "sources": [
+      "mcg15"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "and",
+     "tier": 1,
+     "title": "Abdominal and hip flexor muscle activation during various training exercises",
+     "author": "Andersson EA et al.",
+     "year": "1997",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/9118976/",
+     "read": "abstract",
+     "sample": "6 men"
+    },
+    {
+     "id": "mcg15",
+     "tier": 1,
+     "title": "Muscle activity and spine load during anterior chain whole body linkage exercises: the body saw, hanging leg raise and walkout from a push-up",
+     "author": "McGill S, Andersen J, Cannon J",
+     "year": "2015",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/25111163/",
+     "read": "abstract",
+     "sample": "14 men"
+    },
+    {
+     "id": "arev",
+     "tier": 1,
+     "title": "Reverse Crunch",
+     "author": "American Council on Exercise",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/76/reverse-crunch/",
+     "read": "extract",
+     "sample": "exercise guide, no sample"
+    },
+    {
+     "id": "esc06",
+     "tier": 1,
+     "title": "Electromyographic analysis of traditional and nontraditional abdominal exercises: implications for rehabilitation and training",
+     "author": "Escamilla RF et al.",
+     "year": "2006",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/16649890/",
+     "read": "abstract",
+     "sample": "21 men and women"
+    }
+   ]
+  },
+  {
+   "name": "Hanging Knee Raise",
+   "setup": "Hang from a bar or in arm straps, knees soft, legs together.",
+   "phases": [
+    {
+     "name": "Hang",
+     "do": "Hang still, shoulders pulled down, stomach tight.",
+     "feel": "Grip and shoulders holding.",
+     "breath": "in",
+     "muscles": {
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      },
+      "obliques": {
+       "level": 2,
+       "action": "holding"
+      },
+      "hipflexors": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned. Trains the abs.",
+     "sources": [
+      "esc06"
+     ]
+    },
+    {
+     "name": "Raise",
+     "do": "Bring knees up and curl hips towards ribs.",
+     "feel": "Abs squeezing, not just thighs.",
+     "breath": "out",
+     "muscles": {
+      "abs": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "obliques": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "hipflexors": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Measured: hanging knee-up with straps gave high abdominal and oblique activity (21 people).",
+     "sources": [
+      "esc06",
+      "arev"
+     ]
+    },
+    {
+     "name": "Top",
+     "do": "Pause with knees high and hips tucked.",
+     "feel": "Stomach tight, body still.",
+     "breath": "hold",
+     "muscles": {
+      "abs": {
+       "level": 3,
+       "action": "holding"
+      },
+      "obliques": {
+       "level": 2,
+       "action": "holding"
+      },
+      "hipflexors": {
+       "level": 2,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned.",
+     "sources": [
+      "esc06"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Lower slowly until legs hang, without swinging.",
+     "feel": "Stomach easing out under control.",
+     "breath": "in",
+     "muscles": {
+      "abs": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "obliques": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "hipflexors": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned. Lowering slowly without swinging is coaching judgement.",
+     "sources": [
+      "esc06",
+      "arev"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Swinging",
+     "fix": "Pause at the bottom until still.",
+     "why": "Momentum does the lifting.",
+     "sources": [],
+     "basis": "reasoned"
+    },
+    {
+     "wrong": "Knees rise, pelvis stays",
+     "fix": "Roll hips up at the top.",
+     "why": "The curl is what brings the pelvis to the ribs.",
+     "sources": [
+      "arev",
+      "and"
+     ]
+    },
+    {
+     "wrong": "Shrugging at the hang",
+     "fix": "Keep shoulders gently pulled down.",
+     "why": "A loose hang can strain the shoulders.",
+     "sources": [],
+     "basis": "reasoned"
+    }
+   ],
+   "safety": "Step on and off safely. Stop with shoulder or back pain.",
+   "build": [
+    {
+     "text": "Weak grip or short on strength: use arm straps or a captain's chair.",
+     "basis": "reasoned"
+    },
+    {
+     "text": "Cannot reach the bar: use a box, and step back to it before dropping.",
+     "basis": "reasoned"
+    }
+   ],
+   "motion": [
+    "Hang: arms straight overhead, hips and knees nearly straight, torso vertical, spine neutral.",
+    "Raise: hips flex past 90 and knees bend about 90, then spine bends (flexes) as pelvis curls back. No twist.",
+    "Top: still, spine flexed, knees near chest height (estimate).",
+    "Lower: spine returns to neutral as hips and knees straighten. No twist."
+   ],
+   "views": {
+    "best": "side: shows knee height and the pelvis curling.",
+    "second": "front: shows level knees and no twisting."
+   },
+   "checks": {
+    "men": "Men and women were tested together (21 people); no separate technique reported.",
+    "women": "Same mixed study. No separate technique found.",
+    "height": "None found in 2 PubMed searches."
+   },
+   "disagreements": [],
+   "sources": [
+    {
+     "id": "esc06",
+     "tier": 1,
+     "title": "Electromyographic analysis of traditional and nontraditional abdominal exercises: implications for rehabilitation and training",
+     "author": "Escamilla RF et al.",
+     "year": "2006",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/16649890/",
+     "read": "abstract",
+     "sample": "21 men and women"
+    },
+    {
+     "id": "arev",
+     "tier": 1,
+     "title": "Reverse Crunch",
+     "author": "American Council on Exercise",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/76/reverse-crunch/",
+     "read": "extract",
+     "sample": "exercise guide, no sample"
+    },
+    {
+     "id": "and",
+     "tier": 1,
+     "title": "Abdominal and hip flexor muscle activation during various training exercises",
+     "author": "Andersson EA et al.",
+     "year": "1997",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/9118976/",
+     "read": "abstract",
+     "sample": "6 men"
+    }
+   ]
+  },
+  {
+   "name": "Ab Wheel Rollout",
+   "setup": "Kneel on a pad, wheel just in front of your shoulders, arms straight.",
+   "phases": [
+    {
+     "name": "Start",
+     "do": "Tuck pelvis, tighten stomach, hands on the wheel.",
+     "feel": "Abs braced before moving.",
+     "breath": "in",
+     "muscles": {
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      },
+      "obliques": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 1,
+       "action": "holding"
+      },
+      "triceps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "hipflexors": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE barbell roll-out: hips forward, back straight. Trains the abs.",
+     "sources": [
+      "aroll"
+     ]
+    },
+    {
+     "name": "Roll out",
+     "do": "Roll forward slowly, hips and ribs moving together.",
+     "feel": "Stomach stretching and fighting sag.",
+     "breath": "hold",
+     "muscles": {
+      "abs": {
+       "level": 3,
+       "action": "lengthening"
+      },
+      "obliques": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "lats": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "triceps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "hipflexors": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Measured: power wheel and ball roll-outs gave high abdominal activity (21 and 18 people).",
+     "sources": [
+      "aroll",
+      "esc06",
+      "esc10"
+     ]
+    },
+    {
+     "name": "Far point",
+     "do": "Stop just before your lower back arches.",
+     "feel": "Abs working hardest.",
+     "breath": "hold",
+     "muscles": {
+      "abs": {
+       "level": 3,
+       "action": "holding"
+      },
+      "obliques": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 2,
+       "action": "holding"
+      },
+      "triceps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "hipflexors": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned: longest lever. ACE keeps the trunk position.",
+     "sources": [
+      "aroll",
+      "esc10"
+     ]
+    },
+    {
+     "name": "Pull back",
+     "do": "Pull the wheel back to just in front of your shoulders.",
+     "feel": "Abs and sides of back pulling.",
+     "breath": "out",
+     "muscles": {
+      "abs": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "obliques": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "lats": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "triceps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "hipflexors": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE: pull with the arms keeping the trunk still. Lats active (21 people).",
+     "sources": [
+      "aroll",
+      "esc06"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Lower back sags",
+     "fix": "Shorten the roll and tuck the pelvis.",
+     "why": "The goal is to keep the trunk still.",
+     "sources": [
+      "aroll"
+     ]
+    },
+    {
+     "wrong": "Hips stay back",
+     "fix": "Move hips forward with the wheel.",
+     "why": "Otherwise only the arms move.",
+     "sources": [
+      "aroll"
+     ]
+    },
+    {
+     "wrong": "Rolling too far",
+     "fix": "Roll only as far as you can return.",
+     "why": "The lever gets longer the further you go.",
+     "sources": [],
+     "basis": "reasoned"
+    }
+   ],
+   "safety": "Stop with back or shoulder pain. Roll towards a wall to limit distance. If pregnant, check with your doctor; from the second trimester avoid face-down exercise.",
+   "build": [
+    {
+     "text": "Long arms or long torso: the far point is harder. Use a shorter roll or a wall stop.",
+     "basis": "reasoned"
+    },
+    {
+     "text": "Knees sore: use a thicker pad.",
+     "basis": "reasoned"
+    }
+   ],
+   "motion": [
+    "Start: kneeling, hips bent about 45 to 60 (estimate), spine neutral or slightly rounded and then held still, arms vertical and straight.",
+    "Roll out: hips and shoulders open together, arms swing forward, torso goes towards horizontal. Spine stays still, no twist. Knees stay down.",
+    "Far point: hips near straight, arms reaching forward, spine still neutral.",
+    "Pull back: arms draw wheel back, hips flex to start. Spine stays still."
+   ],
+   "views": {
+    "best": "side: shows the straight trunk, how far the wheel travels and any sag.",
+    "second": "front: shows even arms and the wheel rolling straight."
+   },
+   "checks": {
+    "men": "Studies mixed or did not state sex; no men-only difference in 2 searches. Same cues.",
+    "women": "Mixed studies; no separate technique found in 2 searches.",
+    "height": "None found in 2 PubMed searches."
+   },
+   "disagreements": [],
+   "sources": [
+    {
+     "id": "aroll",
+     "tier": 1,
+     "title": "Roll Out",
+     "author": "American Council on Exercise",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/309/roll-out/",
+     "read": "full",
+     "sample": "exercise guide, no sample"
+    },
+    {
+     "id": "esc06",
+     "tier": 1,
+     "title": "Electromyographic analysis of traditional and nontraditional abdominal exercises: implications for rehabilitation and training",
+     "author": "Escamilla RF et al.",
+     "year": "2006",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/16649890/",
+     "read": "abstract",
+     "sample": "21 men and women"
+    },
+    {
+     "id": "esc10",
+     "tier": 1,
+     "title": "Core muscle activation during Swiss ball and traditional abdominal exercises",
+     "author": "Escamilla RF et al.",
+     "year": "2010",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/20436242/",
+     "read": "abstract",
+     "sample": "18 people"
+    },
+    {
+     "id": "preg",
+     "tier": 1,
+     "title": "Rethinking Prenatal and Postpartum Exercise",
+     "author": "Olsen J et al.",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12798931/",
+     "read": "full",
+     "sample": "review"
+    }
+   ]
+  },
+  {
+   "name": "Russian Twist",
+   "setup": "Sit, knees bent, heels down, lean back a little, hands together.",
+   "phases": [
+    {
+     "name": "Set",
+     "do": "Lean back with a long back, hands at chest.",
+     "feel": "Stomach holding you up.",
+     "breath": "in",
+     "muscles": {
+      "obliques": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      },
+      "hipflexors": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE seated trunk rotations. Trains the obliques.",
+     "sources": [
+      "atwist"
+     ]
+    },
+    {
+     "name": "Turn left",
+     "do": "Turn ribs and shoulders to the left.",
+     "feel": "Sides of waist working.",
+     "breath": "out",
+     "muscles": {
+      "obliques": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      },
+      "hipflexors": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 1,
+       "action": "shortening"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE rotation; obliques turn the trunk (guide).",
+     "sources": [
+      "atwist",
+      "sbs"
+     ]
+    },
+    {
+     "name": "Centre",
+     "do": "Return to the middle, chest tall.",
+     "feel": "Staying tall.",
+     "breath": "in",
+     "muscles": {
+      "obliques": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      },
+      "hipflexors": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned.",
+     "sources": [
+      "atwist"
+     ]
+    },
+    {
+     "name": "Turn right",
+     "do": "Turn to the right, then come back to centre.",
+     "feel": "Other side working.",
+     "breath": "out",
+     "muscles": {
+      "obliques": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      },
+      "hipflexors": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 1,
+       "action": "shortening"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Same movement mirrored. Loop ends back at Centre.",
+     "sources": [
+      "atwist",
+      "sbs"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Arms swing, chest still",
+     "fix": "Turn ribs and shoulders with your hands.",
+     "why": "The obliques turn the trunk; arms alone do not.",
+     "sources": [
+      "atwist",
+      "sbs"
+     ]
+    },
+    {
+     "wrong": "Lower back arches or slumps",
+     "fix": "Sit taller; keep heels down.",
+     "why": "The guide asks for a braced, unarched back.",
+     "sources": [
+      "atwist"
+     ]
+    },
+    {
+     "wrong": "Fast, heavy swinging",
+     "fix": "Use slow turns and a light weight.",
+     "why": "Speed adds spine force; twisting while bending hurt pig discs.",
+     "sources": [
+      "marsh",
+      "sbs"
+     ]
+    }
+   ],
+   "safety": "Stop with back pain; skip if told not to twist. If pregnant, check with your doctor; from the second trimester keep time on your back short.",
+   "build": [
+    {
+     "text": "Long torso or tight hips: sit more upright and keep heels on the floor.",
+     "basis": "reasoned"
+    },
+    {
+     "text": "Long legs: heels down makes balance easier.",
+     "basis": "reasoned"
+    },
+    {
+     "text": "New to this? Sit upright first. Leaning back makes it harder.",
+     "basis": "ACE teaches it upright first"
+    }
+   ],
+   "motion": [
+    "Set: seated, hips flexed about 90 or less, knees bent about 90, torso leaning back about 30 to 45 from vertical (estimate), spine long, hands at chest.",
+    "Turn left: spine twists left (rotation mostly upper back, about 45 degrees, estimate), no bend. Hips and knees still. Hands travel with chest.",
+    "Centre: back to no twist.",
+    "Turn right: twist right about 45, then returns to Centre position. No bend."
+   ],
+   "views": {
+    "best": "front: shows the turn of chest and shoulders against still knees.",
+    "second": "side: shows the lean and whether the back slumps or arches."
+   },
+   "checks": {
+    "men": "No study of this lift by men found; neighbouring sit-up twist used 15 male sprinters.",
+    "women": "None found in 2 PubMed searches.",
+    "height": "None found in 2 PubMed searches."
+   },
+   "disagreements": [
+    {
+     "topic": "Is twisting under load safe?",
+     "positions": "McGill's lab: twisting with repeated bending damaged pig discs, twisting alone did not herniate; in 25 people trunk muscles co-braced heavily while twisting. Stronger by Science allows rotation training, avoiding end range and building gradually. Contreras and Schoenfeld's review was not opened.",
+     "default": "Slow turns, long back, light or no weight, short of full range.",
+     "sources": [
+      "marsh",
+      "mcg91",
+      "sbs"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "atwist",
+     "tier": 1,
+     "title": "Seated Medicine Ball Trunk Rotations",
+     "author": "American Council on Exercise",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/47/seated-medicine-ball-trunk-rotations/",
+     "read": "full",
+     "sample": "exercise guide, no sample"
+    },
+    {
+     "id": "sbs",
+     "tier": 2,
+     "title": "The Comprehensive Core Training Guide",
+     "author": "Cameron Gill",
+     "year": "2023",
+     "url": "https://www.strongerbyscience.com/core-training/",
+     "read": "full",
+     "sample": "coaching guide, no sample"
+    },
+    {
+     "id": "marsh",
+     "tier": 1,
+     "title": "The role of axial torque in disc herniation",
+     "author": "Marshall LW, McGill SM",
+     "year": "2010",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/19815318/",
+     "read": "abstract",
+     "sample": "pig spine segments"
+    },
+    {
+     "id": "mcg91",
+     "tier": 1,
+     "title": "Electromyographic activity of the abdominal and low back musculature during the generation of isometric and dynamic axial trunk torque: implications for lumbar mechanics",
+     "author": "McGill SM",
+     "year": "1991",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/1824571/",
+     "read": "abstract",
+     "sample": "10 men, 15 women"
+    },
+    {
+     "id": "preg",
+     "tier": 1,
+     "title": "Rethinking Prenatal and Postpartum Exercise",
+     "author": "Olsen J et al.",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12798931/",
+     "read": "full",
+     "sample": "review"
+    },
+    {
+     "id": "aball",
+     "tier": 1,
+     "title": "Russian Twist",
+     "author": "American Council on Exercise",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/65/russian-twist/",
+     "read": "full",
+     "sample": "exercise guide, no sample"
+    },
+    {
+     "id": "kaw",
+     "tier": 1,
+     "title": "Side-To-Side Difference in Electromyographic Activity of Abdominal Muscles during Asymmetric Exercises",
+     "author": "Kawama R et al.",
+     "year": "2022",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9741726/",
+     "read": "abstract",
+     "sample": "15 male sprinters"
+    }
+   ]
+  },
+  {
+   "name": "Sit-Up",
+   "setup": "Lie on your back, knees bent, feet flat, arms crossed on chest.",
+   "phases": [
+    {
+     "name": "Start",
+     "do": "Chin tucked, lower back resting, feet unpinned.",
+     "feel": "Ready, neck relaxed.",
+     "breath": "in",
+     "muscles": {
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "obliques": {
+       "level": 1,
+       "action": "holding"
+      },
+      "hipflexors": {
+       "level": 1,
+       "action": "holding"
+      },
+      "quads": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned set-up. Trains the abs.",
+     "sources": [
+      "burden"
+     ]
+    },
+    {
+     "name": "Curl up",
+     "do": "Curl the ribs first, peeling shoulders off.",
+     "feel": "Stomach doing the work.",
+     "breath": "out",
+     "muscles": {
+      "abs": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "obliques": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "hipflexors": {
+       "level": 1,
+       "action": "shortening"
+      },
+      "quads": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Measured: abdominal activity was similar in curl-up and sit-up through shared range (8 people).",
+     "sources": [
+      "luc",
+      "sull"
+     ]
+    },
+    {
+     "name": "Sit up",
+     "do": "Keep rolling up until nearly upright.",
+     "feel": "Hips join in at the top.",
+     "breath": "out",
+     "muscles": {
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      },
+      "obliques": {
+       "level": 2,
+       "action": "holding"
+      },
+      "hipflexors": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "quads": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Measured: going higher raises thigh and hip muscle work (8 and 6 people).",
+     "sources": [
+      "luc",
+      "and"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Uncurl down slowly, one part at a time.",
+     "feel": "Stomach lengthening.",
+     "breath": "in",
+     "muscles": {
+      "abs": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "obliques": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "hipflexors": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "quads": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned. Levels are estimates.",
+     "sources": [
+      "luc"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Feet hooked under something",
+     "fix": "Leave feet free.",
+     "why": "Pinned feet raise hip and thigh muscle work.",
+     "sources": [
+      "burden",
+      "and"
+     ]
+    },
+    {
+     "wrong": "Straight back hinging at hips",
+     "fix": "Curl the spine before the hips.",
+     "why": "A curled style worked the abs more (18 men).",
+     "sources": [
+      "sull"
+     ]
+    },
+    {
+     "wrong": "Yanking the neck",
+     "fix": "Cross arms on chest.",
+     "why": "The guide warns against pulling the head forward.",
+     "sources": [
+      "abike"
+     ]
+    }
+   ],
+   "safety": "Loads the back more than a crunch; stop if it hurts. If pregnant, check with your doctor; from the second trimester keep time on your back short.",
+   "build": [
+    {
+     "text": "Long torso or short, light legs: feet may lift. Do a crunch or anchor lightly and go slower.",
+     "basis": "reasoned"
+    },
+    {
+     "text": "Sore back: choose crunches or planks.",
+     "basis": "study of spine loads"
+    }
+   ],
+   "motion": [
+    "Start: on back, hips about 45, knees about 90, spine neutral.",
+    "Curl up: spine bends (flexes) about 30 degrees; hips barely move. No twist.",
+    "Sit up: spine stays flexed, hips flex until torso is near vertical (estimate, about 60 degrees of added hip flexion).",
+    "Lower: hips open first, then spine uncurls to neutral. No twist."
+   ],
+   "views": {
+    "best": "side: shows the curl before the hip bend, and how high you go.",
+    "second": "front: shows even movement with no twist."
+   },
+   "checks": {
+    "men": "Sit-up style tested in 18 trained men: a more curled style worked the abs more. Same cues.",
+    "women": "Mixed studies; no separate technique found.",
+    "height": "None found in 2 PubMed searches."
+   },
+   "disagreements": [
+    {
+     "topic": "Are sit-ups bad for backs?",
+     "positions": "McGill's lab and army EMG work point to spine load, favouring curl-ups without pinned feet. A 1141-soldier trial found similar injury rates, with slightly more days off after back injuries in the sit-up programme (weak evidence). Stronger by Science allows spine bending, built up gradually. Contreras and Schoenfeld's review was not opened.",
+     "default": "Offer crunch first; sit-up only if comfortable, feet free, controlled.",
+     "sources": [
+      "axler",
+      "burden",
+      "childs",
+      "sbs"
+     ]
+    },
+    {
+     "topic": "Feet held or free",
+     "positions": "One study found the highest abdominal activity with the feet held, but hip and thigh muscle work rose as well.",
+     "default": "Feet free.",
+     "sources": [
+      "burden"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "burden",
+     "tier": 1,
+     "title": "Abdominal and hip flexor muscle activity during 2 minutes of sit-ups and curl-ups",
+     "author": "Burden AM, Redmond CG",
+     "year": "2013",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/23207881/",
+     "read": "abstract",
+     "sample": "23 army personnel"
+    },
+    {
+     "id": "luc",
+     "tier": 1,
+     "title": "Rectus abdominis activity, but not femoris, is similar in different core training exercises: A statistical parametric mapping analysis",
+     "author": "Luciano F et al.",
+     "year": "2020",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32408092/",
+     "read": "abstract",
+     "sample": "8 people"
+    },
+    {
+     "id": "sull",
+     "tier": 1,
+     "title": "Effect of Traditional vs. Modified Bent-Knee Sit-Up on Abdominal and Hip Flexor Muscle Electromyographic Activity",
+     "author": "Sullivan W et al.",
+     "year": "2015",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/25970493/",
+     "read": "abstract",
+     "sample": "18 trained men"
+    },
+    {
+     "id": "and",
+     "tier": 1,
+     "title": "Abdominal and hip flexor muscle activation during various training exercises",
+     "author": "Andersson EA et al.",
+     "year": "1997",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/9118976/",
+     "read": "abstract",
+     "sample": "6 men"
+    },
+    {
+     "id": "abike",
+     "tier": 1,
+     "title": "Supine Bicycle Crunches",
+     "author": "American Council on Exercise",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/241/supine-bicycle-crunches/",
+     "read": "full",
+     "sample": "exercise guide, no sample"
+    },
+    {
+     "id": "axler",
+     "tier": 1,
+     "title": "Low back loads over a variety of abdominal exercises: searching for the safest abdominal challenge",
+     "author": "Axler CT, McGill SM",
+     "year": "1997",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/9219209/",
+     "read": "abstract",
+     "sample": "9 volunteers"
+    },
+    {
+     "id": "childs",
+     "tier": 1,
+     "title": "Effects of traditional sit-up training versus core stabilization exercises on short-term musculoskeletal injuries in US Army soldiers: a cluster randomized trial",
+     "author": "Childs JD et al.",
+     "year": "2010",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/20651013/",
+     "read": "abstract",
+     "sample": "1141 soldiers"
+    },
+    {
+     "id": "sbs",
+     "tier": 2,
+     "title": "The Comprehensive Core Training Guide",
+     "author": "Cameron Gill",
+     "year": "2023",
+     "url": "https://www.strongerbyscience.com/core-training/",
+     "read": "full",
+     "sample": "coaching guide, no sample"
+    },
+    {
+     "id": "preg",
+     "tier": 1,
+     "title": "Rethinking Prenatal and Postpartum Exercise",
+     "author": "Olsen J et al.",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12798931/",
+     "read": "full",
+     "sample": "review"
+    }
+   ]
+  },
+  {
+   "name": "Bicycle Crunch",
+   "setup": "Lie on your back, hands behind head, hips and knees at right angles.",
+   "phases": [
+    {
+     "name": "Lift",
+     "do": "Curl shoulders up, press lower back down.",
+     "feel": "Stomach on, neck easy.",
+     "breath": "in",
+     "muscles": {
+      "obliques": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 3,
+       "action": "holding"
+      },
+      "hipflexors": {
+       "level": 2,
+       "action": "holding"
+      },
+      "quads": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE start position. Trains obliques and abs.",
+     "sources": [
+      "abike"
+     ]
+    },
+    {
+     "name": "Right knee",
+     "do": "Bring right knee in, turn left elbow towards it.",
+     "feel": "Sides of waist working.",
+     "breath": "out",
+     "muscles": {
+      "obliques": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "abs": {
+       "level": 3,
+       "action": "holding"
+      },
+      "hipflexors": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "quads": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE describes this pairing. Measured: criss-cross had the highest trunk activity of three moves (32 people).",
+     "sources": [
+      "abike",
+      "per"
+     ]
+    },
+    {
+     "name": "Switch",
+     "do": "Change legs, turning back through the middle.",
+     "feel": "Stay curled and steady.",
+     "breath": "in",
+     "muscles": {
+      "obliques": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 3,
+       "action": "holding"
+      },
+      "hipflexors": {
+       "level": 2,
+       "action": "holding"
+      },
+      "quads": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned.",
+     "sources": [
+      "abike"
+     ]
+    },
+    {
+     "name": "Left knee",
+     "do": "Left knee in, right elbow towards it, then back to middle.",
+     "feel": "Other side of waist.",
+     "breath": "out",
+     "muscles": {
+      "obliques": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "abs": {
+       "level": 3,
+       "action": "holding"
+      },
+      "hipflexors": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "quads": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Mirror of the first twist; then switch back to Twist left.",
+     "sources": [
+      "abike",
+      "per"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Pulling on the head",
+     "fix": "Support the head; turn the chest.",
+     "why": "The guide warns against pulling the head forward.",
+     "sources": [
+      "abike"
+     ]
+    },
+    {
+     "wrong": "Lower back lifts",
+     "fix": "Press it down; extend legs higher.",
+     "why": "The guide keeps the low back pressed to the floor.",
+     "sources": [
+      "abike"
+     ]
+    },
+    {
+     "wrong": "Racing",
+     "fix": "Move slowly and pause at each side.",
+     "why": "Control matters more than speed.",
+     "sources": [
+      "abike"
+     ]
+    },
+    {
+     "wrong": "Only elbows move",
+     "fix": "Turn your ribs, not just your arm.",
+     "why": "Rotation should come from the trunk.",
+     "sources": [
+      "abike"
+     ]
+    }
+   ],
+   "safety": "Stop with back or neck pain. If pregnant, check with your doctor; from the second trimester keep time on your back short.",
+   "build": [
+    {
+     "text": "Long legs: keep the extending leg higher so the back stays down.",
+     "basis": "reasoned"
+    },
+    {
+     "text": "Tight hips: make a smaller pedal circle.",
+     "basis": "reasoned"
+    }
+   ],
+   "motion": [
+    "Loop: Right knee, Switch, Left knee, Switch, back to Right knee. Lift is entry only.",
+    "Lift: on back, hips 90, knees 90, spine bent (flexed) with shoulder blades just off.",
+    "Right knee: right hip flexes past 90, left leg nearly straight, low; spine flexed and twisted right, left elbow towards right knee (about 30 to 45 degrees, estimate).",
+    "Switch: legs pass at 90, twist returns to zero, spine stays flexed.",
+    "Left knee: mirror of Right knee."
+   ],
+   "views": {
+    "best": "side: shows leg extension height and lower back contact.",
+    "second": "front: from the feet end or above, shows the shoulder turning across."
+   },
+   "checks": {
+    "men": "No men-only study of the lift found in 2 searches.",
+    "women": "A Pilates study of 32 people included the criss-cross; sex not compared.",
+    "height": "None found in 2 PubMed searches."
+   },
+   "disagreements": [
+    {
+     "topic": "Twisting while curled",
+     "positions": "McGill's lab found twisting plus repeated bending damaged pig discs more. ACE and Stronger by Science teach trunk rotation with control. Contreras and Schoenfeld's review was not opened.",
+     "default": "Slow, small turn, stop with pain; dead bug is the gentler choice.",
+     "sources": [
+      "marsh",
+      "abike",
+      "sbs"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "abike",
+     "tier": 1,
+     "title": "Supine Bicycle Crunches",
+     "author": "American Council on Exercise",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/241/supine-bicycle-crunches/",
+     "read": "full",
+     "sample": "exercise guide, no sample"
+    },
+    {
+     "id": "per",
+     "tier": 1,
+     "title": "Trunk Muscle EMG During Intermediate Pilates Mat Exercises in Beginner Healthy and Chronic Low Back Pain Individuals",
+     "author": "Pereira ILR et al.",
+     "year": "2017",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/28413116/",
+     "read": "abstract",
+     "sample": "19 healthy, 13 with back pain"
+    },
+    {
+     "id": "marsh",
+     "tier": 1,
+     "title": "The role of axial torque in disc herniation",
+     "author": "Marshall LW, McGill SM",
+     "year": "2010",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/19815318/",
+     "read": "abstract",
+     "sample": "pig spine segments"
+    },
+    {
+     "id": "sbs",
+     "tier": 2,
+     "title": "The Comprehensive Core Training Guide",
+     "author": "Cameron Gill",
+     "year": "2023",
+     "url": "https://www.strongerbyscience.com/core-training/",
+     "read": "full",
+     "sample": "coaching guide, no sample"
+    },
+    {
+     "id": "preg",
+     "tier": 1,
+     "title": "Rethinking Prenatal and Postpartum Exercise",
+     "author": "Olsen J et al.",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12798931/",
+     "read": "full",
+     "sample": "review"
+    }
+   ]
+  },
+  {
+   "name": "Dead Bug",
+   "setup": "Lie on your back, arms straight up, hips and knees at right angles.",
+   "phases": [
+    {
+     "name": "Set",
+     "do": "Flatten ribs, brace gently, arms and knees up.",
+     "feel": "Stomach tight, back quiet.",
+     "breath": "out",
+     "muscles": {
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      },
+      "obliques": {
+       "level": 2,
+       "action": "holding"
+      },
+      "hipflexors": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "quads": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE position. Trains abs and obliques.",
+     "sources": [
+      "abug"
+     ]
+    },
+    {
+     "name": "Reach left",
+     "do": "Lower left arm and right heel towards floor.",
+     "feel": "Stomach resisting an arch.",
+     "breath": "in",
+     "muscles": {
+      "abs": {
+       "level": 3,
+       "action": "holding"
+      },
+      "obliques": {
+       "level": 3,
+       "action": "holding"
+      },
+      "hipflexors": {
+       "level": 2,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "quads": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE lowers opposite arm and leg. Measured: dead bug worked obliques more than back or front abs (32 people).",
+     "sources": [
+      "abug",
+      "per"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": "Bring both back up above you.",
+     "feel": "Back stays still.",
+     "breath": "out",
+     "muscles": {
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      },
+      "obliques": {
+       "level": 2,
+       "action": "holding"
+      },
+      "hipflexors": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "quads": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE sequence.",
+     "sources": [
+      "abug"
+     ]
+    },
+    {
+     "name": "Reach right",
+     "do": "Lower right arm and left heel, then return.",
+     "feel": "Same, other side.",
+     "breath": "in",
+     "muscles": {
+      "abs": {
+       "level": 3,
+       "action": "holding"
+      },
+      "obliques": {
+       "level": 3,
+       "action": "holding"
+      },
+      "hipflexors": {
+       "level": 2,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "quads": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Mirror of the first side; loop returns to Set.",
+     "sources": [
+      "abug",
+      "per"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Lower back arches",
+     "fix": "Stop the reach before the back moves.",
+     "why": "The guide asks for a stable spine and pelvis.",
+     "sources": [
+      "abug"
+     ]
+    },
+    {
+     "wrong": "Holding breath",
+     "fix": "Keep breathing while braced.",
+     "why": "The guide asks you to keep breathing.",
+     "sources": [
+      "abug"
+     ]
+    },
+    {
+     "wrong": "Too fast",
+     "fix": "Move slowly and touch lightly, no resting.",
+     "why": "The heel and hand only tap the floor.",
+     "sources": [
+      "abug"
+     ]
+    }
+   ],
+   "safety": "Easier: feet stay down, move arms only. If pregnant, check with your doctor; from the second trimester keep time on your back short.",
+   "build": [
+    {
+     "text": "Long legs or arms: keep knees bent and reach less far.",
+     "basis": "reasoned"
+    },
+    {
+     "text": "Stiff shoulders: stop the arm short of the floor.",
+     "basis": "reasoned"
+    }
+   ],
+   "motion": [
+    "Loop: Set, Reach left, Return, Reach right, back to Return/Set.",
+    "Set: on back, shoulders 90, elbows straight, hips 90, knees 90, spine neutral.",
+    "Reach left: left arm goes overhead, right hip opens so heel nears floor, knee stays about 90. Spine stays still, no bend or twist.",
+    "Return: back to Set. Spine still.",
+    "Reach right: mirror. Spine still."
+   ],
+   "views": {
+    "best": "side: shows the arm and leg travel and any lower back arch.",
+    "second": "front: from above, shows opposite limbs and level hips."
+   },
+   "checks": {
+    "men": "No men-only study found in 2 searches.",
+    "women": "Pilates study of 32 people; sex not compared.",
+    "height": "None found in 2 PubMed searches."
+   },
+   "disagreements": [],
+   "sources": [
+    {
+     "id": "abug",
+     "tier": 1,
+     "title": "Supine Dead Bug",
+     "author": "American Council on Exercise",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/147/supine-dead-bug/",
+     "read": "full",
+     "sample": "exercise guide, no sample"
+    },
+    {
+     "id": "per",
+     "tier": 1,
+     "title": "Trunk Muscle EMG During Intermediate Pilates Mat Exercises in Beginner Healthy and Chronic Low Back Pain Individuals",
+     "author": "Pereira ILR et al.",
+     "year": "2017",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/28413116/",
+     "read": "abstract",
+     "sample": "19 healthy, 13 with back pain"
+    },
+    {
+     "id": "preg",
+     "tier": 1,
+     "title": "Rethinking Prenatal and Postpartum Exercise",
+     "author": "Olsen J et al.",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12798931/",
+     "read": "full",
+     "sample": "review"
+    }
+   ]
+  },
+  {
+   "name": "Pallof Press",
+   "setup": "Stand side-on to a chest-height cable, feet hip width, knees soft, hands at chest.",
+   "phases": [
+    {
+     "name": "Set",
+     "do": "Stand tall, hands on chest, take the cable tension.",
+     "feel": "Waist already working.",
+     "breath": "in",
+     "muscles": {
+      "obliques": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "glutes": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "holding"
+      },
+      "triceps": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE set-up. Trains the obliques.",
+     "sources": [
+      "apal"
+     ]
+    },
+    {
+     "name": "Press out",
+     "do": "Press hands straight out; do not turn.",
+     "feel": "Far side pull, waist resists.",
+     "breath": "out",
+     "muscles": {
+      "obliques": {
+       "level": 3,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      },
+      "glutes": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "holding"
+      },
+      "triceps": {
+       "level": 2,
+       "action": "shortening"
+      }
+     },
+     "evidence": "Extending the arms lengthens the lever against the trunk (band study).",
+     "sources": [
+      "apal",
+      "pallof"
+     ]
+    },
+    {
+     "name": "Hold",
+     "do": "Keep hips and chest facing forward.",
+     "feel": "Sides of waist working hard.",
+     "breath": "steady",
+     "muscles": {
+      "obliques": {
+       "level": 3,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      },
+      "glutes": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "holding"
+      },
+      "triceps": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE holds 2 to 3 seconds. Levels are estimates.",
+     "sources": [
+      "apal",
+      "pallof"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": "Draw hands back to chest slowly.",
+     "feel": "Stay square.",
+     "breath": "in",
+     "muscles": {
+      "obliques": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      },
+      "glutes": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "holding"
+      },
+      "triceps": {
+       "level": 1,
+       "action": "lengthening"
+      }
+     },
+     "evidence": "ACE returns elbows to sides.",
+     "sources": [
+      "apal"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Body turns to the cable",
+     "fix": "Use less weight and stay square.",
+     "why": "The point is to resist turning.",
+     "sources": [
+      "pallof",
+      "sbs"
+     ]
+    },
+    {
+     "wrong": "Leaning away",
+     "fix": "Stand upright over your feet.",
+     "why": "Leaning uses body weight instead of the waist.",
+     "sources": [
+      "apal"
+     ]
+    },
+    {
+     "wrong": "Too hard too soon",
+     "fix": "Kneel or use less weight.",
+     "why": "Standing was harder than kneeling to control (12 people).",
+     "sources": [
+      "pallof"
+     ]
+    }
+   ],
+   "safety": "Start light and stop if your back hurts. Turn around to train the other side.",
+   "build": [
+    {
+     "text": "Long arms make the pull harder at full reach. Use less weight.",
+     "basis": "reasoned"
+    },
+    {
+     "text": "Set the pulley to your own chest height.",
+     "basis": "reasoned"
+    }
+   ],
+   "motion": [
+    "Set: standing side-on, knees soft, torso vertical, spine neutral, handle at chest, elbows bent.",
+    "Press out: elbows straighten, shoulders flex to about 90, hands travel forward. Spine, hips, knees stay still; no twist or bend.",
+    "Hold: no movement; arms straight.",
+    "Return: elbows bend, hands back to chest. Spine still."
+   ],
+   "views": {
+    "best": "front: shows chest and hips staying square and hands on the centre line.",
+    "second": "side: shows upright torso and straight press at chest height."
+   },
+   "checks": {
+    "men": "6 men tested; same cues.",
+    "women": "6 women tested; no significant sex difference in pelvis steadiness (small study).",
+    "height": "None found in 2 PubMed searches."
+   },
+   "disagreements": [],
+   "sources": [
+    {
+     "id": "apal",
+     "tier": 1,
+     "title": "Standing Anti-Rotation Press",
+     "author": "American Council on Exercise",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/332/standing-anti-rotation-press/",
+     "read": "full",
+     "sample": "exercise guide, no sample"
+    },
+    {
+     "id": "pallof",
+     "tier": 1,
+     "title": "Effect of Body Position and Support Surface on the Postural Control Challenge During the Pallof Press Exercise: A Smartphone Accelerometer-Based Study",
+     "author": "Juan-Recio C et al.",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11857476/",
+     "read": "full",
+     "sample": "6 men, 6 women"
+    },
+    {
+     "id": "sbs",
+     "tier": 2,
+     "title": "The Comprehensive Core Training Guide",
+     "author": "Cameron Gill",
+     "year": "2023",
+     "url": "https://www.strongerbyscience.com/core-training/",
+     "read": "full",
+     "sample": "coaching guide, no sample"
+    }
+   ]
+  },
+  {
+   "name": "Cable Woodchop",
+   "setup": "Stand side-on to a high cable, feet wide, both hands on the handle. Train both sides.",
+   "phases": [
+    {
+     "name": "Start",
+     "do": "Turn your chest towards the cable, arms long.",
+     "feel": "Stretch across the waist.",
+     "breath": "in",
+     "muscles": {
+      "obliques": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "glutes": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE wood chop progression, done with a ball. Trains the obliques.",
+     "sources": [
+      "achop"
+     ]
+    },
+    {
+     "name": "Chop",
+     "do": "Turn and pull down across your body.",
+     "feel": "Waist turning you.",
+     "breath": "out",
+     "muscles": {
+      "obliques": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "glutes": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE: torso and hips turn, weight shifts. Cable chop can run high to low (guide).",
+     "sources": [
+      "achop",
+      "sbs"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": "Hands beside the far hip, chest turned.",
+     "feel": "Waist squeezed.",
+     "breath": "hold",
+     "muscles": {
+      "obliques": {
+       "level": 3,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 2,
+       "action": "holding"
+      },
+      "glutes": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE end position.",
+     "sources": [
+      "achop"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": "Follow the cable back up slowly.",
+     "feel": "Waist controlling the pull.",
+     "breath": "in",
+     "muscles": {
+      "obliques": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "glutes": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned.",
+     "sources": [
+      "achop"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Only arms move",
+     "fix": "Turn your ribs with your hands.",
+     "why": "The waist does the turning, not the arms.",
+     "sources": [
+      "achop"
+     ]
+    },
+    {
+     "wrong": "Back rounds and twists",
+     "fix": "Keep back long; bend at hips and knees.",
+     "why": "Bending with twisting adds disc load in lab tests.",
+     "sources": [
+      "marsh",
+      "achop"
+     ]
+    },
+    {
+     "wrong": "Too heavy to control",
+     "fix": "Use a load you can return slowly.",
+     "why": "Power fell during a set of 20 reps at the load that gave the most power (23 men).",
+     "sources": [
+      "zem"
+     ]
+    }
+   ],
+   "safety": "Learn it light. Stop with back pain; skip if told not to twist.",
+   "build": [
+    {
+     "text": "Tall or short: set the pulley above your head.",
+     "basis": "reasoned"
+    },
+    {
+     "text": "Stiff hips: let your hips and back foot turn a little with you.",
+     "basis": "ACE guide"
+    }
+   ],
+   "motion": [
+    "Start: side-on, knees soft, hips square-to-slightly turned to cable, torso upright, chest turned about 45 to the cable (estimate), arms nearly straight up and to that side.",
+    "Chop: spine twists away from cable (no more than about 45 past centre, estimate), hips rotate too, knees bend slightly, back stays long with no rounding, back foot pivots.",
+    "Finish: hands by far hip, chest turned away.",
+    "Return: reverse path; spine untwists. No bend."
+   ],
+   "views": {
+    "best": "front: shows the diagonal path and the turn of hips and chest.",
+    "second": "side: shows the back staying long and knee bend."
+   },
+   "checks": {
+    "men": "Cable chop studies used 23 and 22 men.",
+    "women": "None found in 2 PubMed searches. The cable chop studies found were men.",
+    "height": "None found in 2 PubMed searches."
+   },
+   "disagreements": [
+    {
+     "topic": "Twist through the trunk or keep it still?",
+     "positions": "ACE's later stages rotate hips and torso; anti-rotation versions hold the spine neutral. McGill's lab links twisting with bending to disc damage; Stronger by Science allows rotation short of end range. Contreras and Schoenfeld's review was not opened.",
+     "default": "Turn with hips and ribs together, long back, short of end range.",
+     "sources": [
+      "achop",
+      "brk",
+      "marsh",
+      "sbs"
+     ]
+    },
+    {
+     "topic": "Turn the hips or keep them still",
+     "positions": "ACE shifts weight, turns the hips and pivots the back foot. The version drawn keeps the feet planted so the waist does the turning.",
+     "default": "Feet planted, ribs turn. Letting the hips follow a little is fine.",
+     "sources": [
+      "achop"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "achop",
+     "tier": 1,
+     "title": "Standing Wood Chop",
+     "author": "American Council on Exercise",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/108/standing-wood-chop/",
+     "read": "full",
+     "sample": "exercise guide, no sample"
+    },
+    {
+     "id": "sbs",
+     "tier": 2,
+     "title": "The Comprehensive Core Training Guide",
+     "author": "Cameron Gill",
+     "year": "2023",
+     "url": "https://www.strongerbyscience.com/core-training/",
+     "read": "full",
+     "sample": "coaching guide, no sample"
+    },
+    {
+     "id": "marsh",
+     "tier": 1,
+     "title": "The role of axial torque in disc herniation",
+     "author": "Marshall LW, McGill SM",
+     "year": "2010",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/19815318/",
+     "read": "abstract",
+     "sample": "pig spine segments"
+    },
+    {
+     "id": "zem",
+     "tier": 1,
+     "title": "A Novel Method for Assessing Muscle Power During the Standing Cable Wood Chop Exercise",
+     "author": "Zemkova E et al.",
+     "year": "2017",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/27806016/",
+     "read": "abstract",
+     "sample": "23 men"
+    },
+    {
+     "id": "brk",
+     "tier": 1,
+     "title": "A Load-Cell-Based Approach to Assess Maximal Anti-Rotation Break Force During the Cable Woodchop: Test-Retest Reliability and Postural Differences",
+     "author": "De Los Rios-Calonge J et al.",
+     "year": "2026",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13807443/",
+     "read": "full",
+     "sample": "22 men"
+    }
+   ]
+  },
+  {
+   "name": "Mountain Climbers",
+   "setup": "High plank, hands just ahead of shoulders, one knee drawn in.",
+   "phases": [
+    {
+     "name": "Right in",
+     "do": "Right knee forward, left leg straight behind.",
+     "feel": "Stomach steady, shoulders strong.",
+     "breath": "out",
+     "muscles": {
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      },
+      "obliques": {
+       "level": 1,
+       "action": "holding"
+      },
+      "hipflexors": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "holding"
+      },
+      "triceps": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE start (there the left leg leads). Trains the abs. Levels are estimates.",
+     "sources": [
+      "amc"
+     ]
+    },
+    {
+     "name": "Switch",
+     "do": "Hop both feet, legs passing each other.",
+     "feel": "Hips stay level.",
+     "breath": "in",
+     "muscles": {
+      "abs": {
+       "level": 3,
+       "action": "holding"
+      },
+      "obliques": {
+       "level": 2,
+       "action": "holding"
+      },
+      "hipflexors": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "holding"
+      },
+      "triceps": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE: both feet leave the floor.",
+     "sources": [
+      "amc"
+     ]
+    },
+    {
+     "name": "Left in",
+     "do": "Land left knee forward, right leg long.",
+     "feel": "Same, other side.",
+     "breath": "out",
+     "muscles": {
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      },
+      "obliques": {
+       "level": 1,
+       "action": "holding"
+      },
+      "hipflexors": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "holding"
+      },
+      "triceps": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Mirror position.",
+     "sources": [
+      "amc"
+     ]
+    },
+    {
+     "name": "Switch back",
+     "do": "Hop back to the first position.",
+     "feel": "Keep breathing.",
+     "breath": "in",
+     "muscles": {
+      "abs": {
+       "level": 3,
+       "action": "holding"
+      },
+      "obliques": {
+       "level": 2,
+       "action": "holding"
+      },
+      "hipflexors": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "holding"
+      },
+      "triceps": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Closes the loop.",
+     "sources": [
+      "amc"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Weight shifts to front foot",
+     "fix": "Share weight between hands and both feet.",
+     "why": "The guide warns against loading the front foot.",
+     "sources": [
+      "amc"
+     ]
+    },
+    {
+     "wrong": "Lower back sags",
+     "fix": "Brace and slow down.",
+     "why": "The guide braces the trunk to keep the spine still.",
+     "sources": [
+      "amc"
+     ]
+    },
+    {
+     "wrong": "Shoulders creep up",
+     "fix": "Pull shoulders down away from ears.",
+     "why": "The guide sets the shoulder blades down.",
+     "sources": [
+      "amc"
+     ]
+    }
+   ],
+   "safety": "Put hands on a step if hips are tight or wrists complain. If pregnant, check with your doctor; from the second trimester avoid face-down exercise.",
+   "build": [
+    {
+     "text": "Long torso or short arms: hands on a step gives the knee more room.",
+     "basis": "ACE guide"
+    },
+    {
+     "text": "Tight hips: bring the knee only as far as you can flat-backed.",
+     "basis": "reasoned"
+    }
+   ],
+   "motion": [
+    "Loop: Right in, Switch, Left in, Switch back.",
+    "Right in: arms straight and vertical, right hip flexed about 90 or more with foot down, left leg straight back, torso near horizontal, spine neutral and still.",
+    "Switch: both feet off, knees pass; hips level or slightly high; spine still, no twist.",
+    "Left in: mirror of Right in.",
+    "Switch back: mirror of Switch."
+   ],
+   "views": {
+    "best": "side: shows level hips, hands under shoulders and knee travel.",
+    "second": "front: shows hips not rocking or twisting."
+   },
+   "checks": {
+    "men": "None found in 2 PubMed searches.",
+    "women": "None found in 2 PubMed searches.",
+    "height": "None found in 2 PubMed searches."
+   },
+   "disagreements": [],
+   "sources": [
+    {
+     "id": "amc",
+     "tier": 1,
+     "title": "Mountain Climbers",
+     "author": "American Council on Exercise",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/258/mountain-climbers/",
+     "read": "full",
+     "sample": "exercise guide, no sample"
+    },
+    {
+     "id": "preg",
+     "tier": 1,
+     "title": "Rethinking Prenatal and Postpartum Exercise",
+     "author": "Olsen J et al.",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12798931/",
+     "read": "full",
+     "sample": "review"
+    }
+   ]
+  }
+ ]
+}
