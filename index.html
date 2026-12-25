@@ -126,6 +126,22 @@ label.f{display:block;margin:10px 0 4px;color:var(--mut);font-size:13px}
 .trow{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:8px}
 .trow label{font-size:11px;color:var(--mut);display:block;text-transform:uppercase}
 .mv{display:flex;gap:2px}
+/* exercise diagrams (moves.js) */
+.mvt{flex:none;width:72px;height:54px;border-radius:8px;background:var(--card2)}
+.mvp{margin-top:12px}
+.mvfig{background:var(--card2);border:1px solid var(--line);border-radius:12px;overflow:hidden;cursor:pointer}
+.mvbig{display:block;width:100%;max-height:38dvh}
+.mvtiles{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:6px;margin:6px 0}
+.mvtiles div{background:var(--card2);border:1px solid var(--line);border-radius:10px;text-align:center;padding-bottom:4px;min-width:0}
+.mvs{display:block;width:100%;max-height:110px}
+.mvmus{display:flex;align-items:center;gap:14px;margin:12px 0}
+.mvmaps{flex:none;display:flex;gap:4px}
+.mvb{height:210px;width:98px}
+.mvk{display:flex;gap:8px;margin-bottom:10px;font-weight:600;font-size:14px}
+.mvk i{flex:none;width:12px;height:12px;border-radius:4px;margin-top:3px}
+.exn{background:none;border:0;padding:0;text-align:left;font-weight:700;max-width:100%;display:flex;gap:6px;align-items:center}
+.exn b{min-width:0}
+.exn i{flex:none;font-style:normal;font-weight:400;color:var(--acc);font-size:15px}
 </style>
 </head>
 <body>
@@ -143,6 +159,7 @@ label.f{display:block;margin:10px 0 4px;color:var(--mut);font-size:13px}
 <div id="modal"></div>
 <div id="toast"></div>
 
+<script src="moves.js"></script>
 <script>
 (()=>{
 'use strict';
@@ -548,7 +565,7 @@ function vActive(){
   ${a.entries.map((e,i)=>{
     const x=ex(e.ex),t=x.type,g1=(t==='sec'||t==='min'),u=S.settings.unit,prev=S.last[e.ex];
     const wl=t==='reps'?'+'+u:u,rl={wr:'Reps',reps:'Reps',sec:'Secs',min:'Mins'}[t];
-    return`<div class="card"><div class="ex-h"><div class="grow"><b>${esc(x.name)}</b><small>${esc(x.group)}</small></div>${restSel(e.rest||S.settings.rest,'rest',i)}<button class="ico" data-a="rmEx" data-i="${i}" aria-label="Remove exercise">✕</button></div>
+    return`<div class="card"><div class="ex-h"><div class="grow"><button class="exn" data-a="exOpen" data-id="${esc(e.ex)}" aria-label="How to do ${esc(x.name)}"><b>${esc(x.name)}</b><i>ⓘ</i></button><small>${esc(x.group)}</small></div>${restSel(e.rest||S.settings.rest,'rest',i)}<button class="ico" data-a="rmEx" data-i="${i}" aria-label="Remove exercise">✕</button></div>
     <div class="sets${g1?' g1':''}"><div class="sr sh"><span>Set</span><span>Previous</span>${g1?'':`<span>${wl}</span>`}<span>${rl}</span><span></span></div>
     ${e.sets.map((s,j)=>{
       const p=prev&&prev.sets[j],cur=n&&n.i===i&&n.j===j;
@@ -606,7 +623,7 @@ function exListHtml(){
   const q=exQ.trim().toLowerCase();
   const l=LIBX.concat(S.custom).filter(e=>(exG==='All'||e.group===exG)&&(!q||e.name.toLowerCase().includes(q)||e.group.toLowerCase().includes(q)));
   if(!l.length)return'<div class="empty">No exercises match.</div>';
-  return l.map(e=>`<div class="card row" data-a="exOpen" data-id="${e.id}" style="cursor:pointer"><div class="grow"><b>${esc(e.name)}</b><small>${esc(e.group)}${S.last[e.id]?' · '+esc(fset(e.type,S.last[e.id].sets[S.last[e.id].sets.length-1])):''}</small></div><span class="mut">›</span></div>`).join('');
+  return l.map(e=>`<div class="card row" data-a="exOpen" data-id="${e.id}" style="cursor:pointer">${MOVES.thumb(e)}<div class="grow"><b>${esc(e.name)}</b><small>${esc(e.group)}${S.last[e.id]?' · '+esc(fset(e.type,S.last[e.id].sets[S.last[e.id].sets.length-1])):''}</small></div><span class="mut">›</span></div>`).join('');
 }
 function vEx(){
   const gs=['All'].concat(GROUPS,S.custom.some(e=>!GROUPS.includes(e.group))?['Other']:[]);
@@ -684,9 +701,11 @@ function exDetail(id){
   rows.sort((a,b)=>a.date<b.date?1:-1);
   let best=null;rows.forEach(r=>r.sets.forEach(s=>{if(x.type==='wr'||x.type==='reps'){if(!best||num(s.w)>num(best.s.w)||(num(s.w)===num(best.s.w)&&num(s.r)>num(best.s.r)))best={s,date:r.date}}else if(!best||num(s.r)>num(best.s.r))best={s,date:r.date}}));
   openModal(`<h3>${esc(x.name)}</h3><small>${esc(x.group)} · ${TYPE_LABEL[x.type]}</small>
+  ${MOVES.panel(x)}
   ${best?`<div class="card" style="margin-top:12px"><small>Personal best</small><b style="font-size:20px">${esc(fset(x.type,best.s))}</b><small>${fdate(best.date)}</small></div>`:'<div class="empty" style="margin-top:12px">Not logged yet. Finish a workout with this exercise to see your history.</div>'}
   ${rows.slice(0,6).map(r=>`<div class="hx"><b>${fdate(r.date)}</b><span>${esc(r.sets.map(s=>fset(x.type,s)).join(' · '))}</span></div>`).join('')}
   <div class="row2">${x.id.startsWith('c-')?`<button class="btn" id="exdel" style="color:var(--bad)">Delete</button>`:''}<button class="btn primary" data-a="close">Close</button></div>`);
+  MOVES.play($('#modal'),x);
   const d=$('#exdel');if(d)d.onclick=()=>ask(`Delete "${x.name}"? Past workouts keep their records.`,'Delete',()=>{S.custom=S.custom.filter(e=>e.id!==id);S.templates.forEach(t=>t.items=t.items.filter(i=>i.ex!==id));save();render()});
 }
 const genKey=()=>{const a=new Uint8Array(16);crypto.getRandomValues(a);return[...a].map(x=>x.toString(16).padStart(2,'0')).join('')};

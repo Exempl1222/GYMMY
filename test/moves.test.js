@@ -1,0 +1,32 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import '../moves.js';
+const M=globalThis.MOVES;
+const html=readFileSync(new URL('../index.html',import.meta.url),'utf8');
+const names=/const LIB=`([^`]+)`/.exec(html)[1].split('\n').map(l=>l.split('|')[1]);
+
+test('every built-in exercise has a drawing and muscles, and nothing is left over',()=>{
+  assert.deepEqual(Object.keys(M.EX).sort(),[...names].sort());
+  for(const[n,e]of Object.entries(M.EX)){
+    assert.ok(M.C[e.clip],`${n}: no clip ${e.clip}`);assert.ok(e.main.length,n);
+    const all=[...e.main,...e.also];assert.equal(new Set(all).size,all.length,`${n}: muscle listed twice`);
+    all.forEach(m=>{assert.ok(M.NAMES[m],`${n}: ${m}`);assert.ok(M.FM[m]||M.BM[m],`${m} is not on the body map`)});
+  }
+});
+test('limbs keep their length and nothing sinks through the floor, all the way through each move',()=>{
+  const bad=[];
+  for(const[id,c]of Object.entries(M.C)){
+    let miss=0,low=9;
+    for(let i=0;i<=60;i++){const o=M.solve(c,M.timeline(c,i/60));miss=Math.max(miss,o.m);
+      const pts=c.v==='side'?[o.P.a,o.Q.a,o.P.k,o.Q.k,o.A.e,o.B.e,o.A.w,o.B.w,o.h,o.hd,o.P.t,o.Q.t]:[o.A.F,o.B.F,o.A.K,o.B.K,o.A.E,o.B.E,o.A.H,o.B.H,o.h,o.hd];
+      pts.forEach(p=>{assert.ok(p.every(Number.isFinite),id);low=Math.min(low,p[1])})}
+    if(miss>.8)bad.push(`${id}: a hand or foot is ${miss.toFixed(1)} out of reach`);
+    if(low<-.1)bad.push(`${id}: goes ${low.toFixed(1)} below the floor`);
+  }
+  assert.deepEqual(bad,[]);
+});
+test('custom exercises fall back to their muscle group',()=>{
+  assert.deepEqual(M.infoFor({id:'c-1',name:'Deadlift',group:'Chest'}).main,['chest']);
+  assert.equal(M.infoFor({id:'c-2',name:'Yoga',group:'Cardio'}),null);
+});

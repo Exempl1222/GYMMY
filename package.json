@@ -1,1 +1,1 @@
-{"name":"gymmy","private":true,"type":"module","scripts":{"test":"node --test worker/test/handle.test.js"}}
+{"name":"gymmy","private":true,"type":"module","scripts":{"test":"node --test worker/test/handle.test.js test/moves.test.js"}}
