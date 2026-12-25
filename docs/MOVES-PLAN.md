@@ -107,4 +107,5 @@ Total: 128. Wave sizes: 1 = 26, 2 = 35, 3 = 37, 4 = 30.
 - A draft listed under `DRAFT` in that file must be fixed or explained before it goes in the guide.
 - Hands that work between the legs need `thru:1` (the near leg covers the arm, both hands together). Arms that reach forward need `far:1` so a back view draws them behind the body.
 - Bar pulls from the floor use `pull()`, which rests the bar against the legs and works out the hips.
+- On the muscle map, colour is effort and the swell is how far a muscle has shortened. A muscle that only holds stays steady.
 - Any lift where the hands hold the load needs a grip in `prototype/grip.js`.

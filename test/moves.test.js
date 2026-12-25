@@ -123,3 +123,10 @@ test('folded joints: the forearm keeps its own outline over the upper arm, and a
   const folds=(id,i,v)=>(M.figure(M.C[id],M.C[id].f[i],undefined,v).match(/data-fold/g)||[]).length;
   assert.ok(folds('squatBack',0,'front')>=2,'back squat, both arms from the front');assert.ok(folds('squatBack',0)>=2,'back squat, side');
   assert.equal(folds('stand',0),0);assert.equal(folds('deadlift',M.C.deadlift.f.length-1,'back'),0)});
+test('muscle map pumps: a squeezed muscle swells, eases on the way back, and joins up from one rep to the next',()=>{
+  const src=f=>readFileSync(new URL('../prototype/'+f,import.meta.url),'utf8'),{REP,pump}=new Function(src('rep.js')+';return{REP,pump}')(),G=new Function(src('guide.js')+';return GUIDE')();
+  for(const e of G){if(!REP[e.name].v.some(v=>v[0]==='map'))continue;const n=e.phases.length;let top=0,low=1;
+    for(let i=0;i<n;i++){const a=pump(e,i,1),b=pump(e,(i+1)%n,0);for(const m in a)assert.ok(Math.abs(a[m]-b[m])<1e-9,`${e.name} ${m} jumps after phase ${i}`);for(const k of[0,.5,1]){const v=Object.values(pump(e,i,k));top=Math.max(top,...v);low=Math.min(low,Math.max(...v))}}
+    assert.ok(top>.99&&low<.01,`${e.name}: goes ${low} to ${top}`)}
+  const b=G.find(e=>e.name==='Glute Bridge');assert.ok(/scale\(1\.1/.test(M.figure(M.C.stand,M.C.stand.f[0],{lv:{glutes:3},pump:pump(b,2,1)},'back')))});
+test('heads never sink into the floor',()=>{const bad=new Set();for(const b of['m','f']){M.setBody(b);for(const[id,c]of Object.entries(M.C)){if(c.v!=='side'||c.floor===0)continue;for(let i=0;i<=60;i++)if(M.solve(c,M.timeline(c,i/60)).hd[1]<6)bad.add(id)}}M.setBody('m');assert.deepEqual([...bad],[])});

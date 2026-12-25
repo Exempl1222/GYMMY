@@ -23,7 +23,7 @@ p{margin:0 0 12px;max-width:66ch;color:var(--mut)}
 .ph b{font-size:14px;margin-right:6px}.ph span{font-size:14px;line-height:1.35;color:var(--mut)}.ph em{display:block;font-style:normal;margin-top:2px}
 .ph .on{background:var(--card2);border-color:var(--line)}.ph .on b{color:var(--acc)}.ph .on span{color:var(--tx)}.ph .on em{color:#ffb27a}.ph .lock{border-color:var(--acc)}
 .ph i{position:absolute;right:8px;top:6px;font-style:normal;font-size:13px;color:var(--mut)}.ph .on i{color:var(--tx)}.su{font-size:14px;line-height:1.35;margin:0 0 6px;padding:0 10px}.su b{color:var(--tx)}.gi{list-style:none;margin-left:-18px;display:flex;gap:10px;align-items:flex-start}.gi svg{width:88px;height:42px;flex:none}.gr{display:flex;align-items:center;gap:10px;margin:-2px 0 4px}.gr svg{width:72px;height:34px;flex:none}
-.ph u{position:absolute;left:0;bottom:0;height:3px;background:var(--acc);width:0}
+.ph s{display:none;text-decoration:none}.ph .lock s{display:inline-block;margin:6px 0 4px;padding:6px 12px;border-radius:999px;background:var(--acc);color:#10140a;font-size:13px;font-weight:700}.ph u{position:absolute;left:0;bottom:0;height:3px;background:var(--acc);width:0}
 details{border-top:1px solid var(--line)}summary{min-height:46px;display:flex;align-items:center;justify-content:space-between;cursor:pointer;font-weight:600;font-size:15px;list-style:none}summary::after{content:"+";color:var(--mut);font-size:20px}details[open] summary::after{content:"\2212"}summary::-webkit-details-marker{display:none}
 details ul{margin:0 0 12px;padding-left:18px;font-size:14px}details li{margin-bottom:7px}details a{color:var(--acc)}
 .map{display:flex;justify-content:center;gap:14px;padding-bottom:10px}.map svg{height:190px}
@@ -41,7 +41,7 @@ select{width:100%;max-width:340px;min-height:44px;font:inherit;font-size:16px;co
 <p>In the app you would set this once in Settings, so it adds nothing to the exercise screen.</p>
 <p class="lab">Compare layouts</p><div class="seg" id="lay"><button data-l="two" class="on">Both angles</button><button data-l="one">One, tap to flip</button></div>
 <p id="layn"></p>
-<p>Hot spot strength is a guide to which muscles work hardest at that moment within this lift. It is not a measurement of you. A faded colour means the muscle is behind an arm or a weight. From the side, the inner thigh is drawn on the near leg so you can see it.</p>
+<p>Hot spot strength is a guide to which muscles work hardest at that moment within this lift. It is not a measurement of you. A faded colour means the muscle is behind an arm or a weight. From the side, the inner thigh is drawn on the near leg so you can see it. On the muscle map, a muscle swells and glows as it squeezes and settles as it lengthens.</p>
 </div>
 <div class="phone" id="sheet"></div><div class="wy"><h2 class="w">Why it is laid out this way</h2>
 <div class="why">
@@ -65,7 +65,7 @@ const at=()=>{const T=REP[cur].t;if(lock>=0)return[lock,(t%(T[lock][0]+500))/T[l
 function paint(){
   const[i,k]=at(),r=REP[cur],l=hot(g(),r,lock>=0?k*r.t[i][0]:r.t.slice(0,i).reduce((s,q)=>s+q[0],0)+k*r.t[i][0],lock),vs=lay==='two'?r.v:[r.v[flip]];
   if(last<0)$('#figs').innerHTML=vs.map(()=>'<button data-flip><span></span><div></div></button>').join('');
-  document.querySelectorAll('#figs button').forEach((b,j)=>{const v=vs[j];b.firstChild.textContent=v[2]+(lay==='one'?' view, tap to flip':'');b.lastChild.innerHTML=v[0]==='map'?M.framed('stand',M.C.stand.f[0],{lv:l},v[1],[0,lay==='two'?88:140,124],''):M.framed(v[0],pose(v[0],r.t[i],k),{lv:l},v[1]||undefined,[v[3],lay==='two'?94:150,r.h+8],'')});
+  document.querySelectorAll('#figs button').forEach((b,j)=>{const v=vs[j];b.firstChild.textContent=v[2]+(lay==='one'?' view, tap to flip':'');b.lastChild.innerHTML=v[0]==='map'?M.framed('stand',M.C.stand.f[0],{lv:l,pump:pump(g(),i,k)},v[1],[0,lay==='two'?88:140,124],''):M.framed(v[0],pose(v[0],r.t[i],k),{lv:l},v[1]||undefined,[v[3],lay==='two'?94:150,r.h+8],'')});
   document.querySelectorAll('#ph button').forEach((b,j)=>{const u=b.querySelector('u');u.style.width=j===i?k*100+'%':0});
   if(i!==last){last=i;const p=g().phases[i];
     document.querySelectorAll('#ph button').forEach((b,j)=>{b.classList.toggle('on',j===i);b.classList.toggle('lock',j===lock);b.setAttribute('aria-pressed',j===lock)});
@@ -77,7 +77,7 @@ function sheet(){
   $('#sheet').innerHTML=`<div class="hd"><div><b>${esc(cur)}</b><span>${mus(cur)}</span></div><button class="ctl" id="spd" aria-label="Speed">${slow===1?'1×':'½×'}</button><button class="ctl" id="pp">${on?'Pause':'Play'}</button></div>
   <div class="figs${lay==='one'?' one':''}" id="figs"></div><div class="now" id="now"></div>
   <p class="su"><b>Set up</b> ${esc(e.setup)}</p>${GRIP.for(cur)?`<p class="su gr">${GRIP.svg(GRIP.for(cur)[0])}<span><b>Grip</b> ${esc(GRIP.for(cur)[1])}</span></p>`:''}
-  <div class="ph" id="ph">${e.phases.map((p,i)=>`<button data-p="${i}"><u></u><b>${esc(p.name)}</b><span>${esc(p.do)}<em>${esc(p.feel)}</em></span><i>${{in:"In",out:"Out",hold:"Hold",steady:"Steady"}[p.breath]}</i></button>`).join('')}</div>
+  <div class="ph" id="ph">${e.phases.map((p,i)=>`<button data-p="${i}"><u></u><b>${esc(p.name)}</b><span>${esc(p.do)}<em>${esc(p.feel)}</em></span><s>↺ Back to full rep</s><i>${{in:"In",out:"Out",hold:"Hold",steady:"Steady"}[p.breath]}</i></button>`).join('')}</div>
   <div style="height:10px"></div>
   <details><summary>Adjust for your build${e.build.some(x=>x.grip)?' and grip':''}</summary><ul>${e.build.map(x=>`<li${x.grip?' class="gi"':''}>${x.grip?GRIP.svg(x.grip):''}<span>${esc(x.text)}</span></li>`).join('')}</ul></details>
   <details><summary>Mistakes and safety</summary><ul>${e.mistakes.map(m=>`<li><b>${esc(m.wrong)}.</b> ${esc(m.fix)}</li>`).join('')}</ul><p class="sm">${esc(e.safety)}</p></details>

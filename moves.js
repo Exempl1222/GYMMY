@@ -13,7 +13,8 @@ const dir=a=>[Math.sin(a*R),-Math.cos(a*R)],add=(p,d,l=1)=>[p[0]+d[0]*l,p[1]+d[1
 const lerp=(a,b,k)=>a+(b-a)*k,dist=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1]);
 
 /* ---------- clips ---------- */
-const clip=(f,p,o)=>{const k=[];f.forEach((q,i)=>k.push(Object.assign({},k[i-1],q)));return Object.assign({v:'side',f:k,p:p||[]},o)};
+const clip=(f,p,o)=>{const k=[];if(f.some(q=>q.hd!==undefined)&&f[0].hd===undefined)f=[{...f[0],hd:0},...f.slice(1)];   // a head tilt that starts part way needs a zero to blend from
+  f.forEach((q,i)=>k.push(Object.assign({},k[i-1],q)));return Object.assign({v:'side',f:k,p:p||[]},o)};
 const up=(t)=>[Math.sin(t*R),Math.cos(t*R)],fw=t=>[Math.cos(t*R),-Math.sin(t*R)];
 const pad=(h,t,a,b,o=-8)=>{const u=up(t),n=fw(t),q=l=>[h[0]+u[0]*l+n[0]*o,h[1]+u[1]*l+n[1]*o];return['pad',...q(a),...q(b)]};
 const line=(ax,ay,sy,sg=1)=>{const L=TH+SH+TO,dy=sy-ay,dx=Math.sqrt(L*L-dy*dy)*sg,k=(TH+SH-.05)/L;return{h:[ax+dx*k,ay+dy*k],t:Math.atan2(dx,dy)/R,F:[ax,ay]}};   // a straight body from ankle to shoulder
@@ -456,6 +457,9 @@ function muscles(v,info,seg,only,thru){   // resting muscles are a quiet shade o
   let rest='',work='';
   for(const m in MUS[v]){const[k,...rows]=MUS[v][m];if(!seg[k]||!only.includes(k))continue;
     const d=part(k,rows,seg),l=info&&info.lv?info.lv[m]||0:0,c=!info?0:info.lv?l>.05&&heat(Math.max(1,l)):info.main.includes(m)?COL.main:info.also.includes(m)?COL.also:0;
+    const pu=info&&info.pump?info.pump[m]||0:0;if(c&&pu>.01){   // muscle map only: a tightening muscle swells and glows, colour still means effort
+      const z=`style="transform-box:fill-box;transform-origin:center;transform:scale(${(1+.16*pu).toFixed(3)},${(1+.05*pu).toFixed(3)})"`;
+      work+=`<path d="${d}" ${z} fill="${c}" stroke="${c}" stroke-width="${(5*pu).toFixed(2)}" opacity=".38"/><path d="${d}" ${z} fill="${c}" stroke="${COL.ink}" stroke-width=".7"/>`;continue}
     if(c)work+=`<path d="${d}" fill="${c}" stroke="${COL.ink}" stroke-width=".7"${thru||info.lv&&l<1?` opacity="${(info.lv?Math.min(1,l):1)*(thru?THRU:1)}"`:''}/>`;if(!c||(info.lv&&l<1))rest+=`<path d="${d}" fill="${COL.rest}"/>`}
   return thru?work:rest+work;
 }
@@ -539,7 +543,7 @@ function figure(c,pose,info,view){
     const leg=(q,col,mu)=>{const g={th:[o.h,q.k],sh:[q.k,q.a]},d=[q.t[0]-q.a[0],q.t[1]-q.a[1]].map(x=>x/8),k=d[0]*(q.k[1]-q.a[1])-d[1]*(q.k[0]-q.a[0])<0?-1:1;return limb([placed(q.a,d,[-d[1]*k,d[0]*k],FOOT),part('sh',B.sh,g),part('th',B.th,g)],col)+(mu?muscles(v,info,seg,['sh']):'')+over(fold(o.h,q.k,q.a),[part('th',B.th,g)],col)+(mu?muscles(v,info,seg,['th']):'')};
     const seg={ua:[o.sj,o.A.e],fa:[o.A.e,o.A.w],th:[o.h,o.P.k],sh:[o.P.k,o.P.a],to:[o.h,o.s],sg:1,c:o.c},hu=[-o.hf[1],o.hf[0]],nk={sh:[o.hd,add(o.s,o.u,-3)],sg:-1,nk:1};
     s+=`<g transform="translate(2.4 -1)">${arm(o.B,COL.dk)+leg(o.Q,COL.dk)}</g>`;
-    if(BODY==='f')s+=bun(add(add(o.hd,o.hf,-6),hu,4.6));
+    if(BODY==='f'){const b=add(add(o.hd,o.hf,-6),hu,4.6);s+=bun(b[1]<4.5&&c.floor!==0?add(o.hd,hu,9):b)}   // lying down, the bun sits above the head, not in the floor
     s+=limb([part('sh',[[0,2.4,-2.4],[.5,2.6,-2.8],[1,3.4,-3.8]],nk),part('to',B.to,seg),placed(o.hd,o.hf,hu,HEADS)],COL.lt)+(BODY==='f'?limb([placed(o.hd,o.hf,hu,HAIRS)],COL.dk):'');
     s+=L(add(add(o.hd,o.hf,4.3),hu,1.5),add(add(o.hd,o.hf,2),hu,1.5),1.7,COL.ink)+muscles(v,info,seg,['to']);
     const outer=c.p.some(q=>q[0]==='bar'),nearArm=arm(o.A,COL.lt,1);
