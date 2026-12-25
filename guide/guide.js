@@ -11961,7 +11961,7 @@ const GUIDE=[
    },
    {
     "name": "Pull",
-    "do": "Draw shoulder blades back, row handle to lower chest.",
+    "do": "Shoulder blades back first, then row the handle to your belly.",
     "feel": "Middle of your back squeezing.",
     "breath": "out",
     "muscles": {
@@ -11994,7 +11994,7 @@ const GUIDE=[
    },
    {
     "name": "Top",
-    "do": "Elbows past your sides. Hold your torso angle.",
+    "do": "Elbows at or past your sides. Hold your torso angle.",
     "feel": "Lats and mid back tight.",
     "breath": "hold",
     "muscles": {
@@ -12528,7 +12528,7 @@ const GUIDE=[
   "safety": "Set the seat and pad before lifting. Start the weight gently and lower it without slamming. Stop for shoulder or back pain.",
   "build": [
    {
-    "text": "Short arms: move the chest pad towards the handles so your arms can straighten with the weight lifted.",
+    "text": "Short arms: move the chest pad towards the handles so you can reach them with straight arms.",
     "basis": "geometry"
    },
    {

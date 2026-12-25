@@ -47,6 +47,10 @@ How to test the words and the movement against what is known. Do this for every 
 | Height | Changes seat, pads and bar height, not form | `docs/research/body-differences.md` |
 | Mixed grip | All 24 mixed-grip tears on video were in the palm-forward arm, already straight. Rare | [PMC8237209](https://pmc.ncbi.nlm.nih.gov/articles/PMC8237209/) |
 | Sumo against conventional | Sumo starts with knees and hips more bent and a trunk 5 to 10 degrees more upright. Body shape does not tell you which suits you | [10912892](https://pubmed.ncbi.nlm.nih.gov/10912892/), [guide](https://www.strongerbyscience.com/how-to-deadlift/) |
+| Bench press path | Bar travels 34 to 40 cm and touches about 13 cm nearer the feet than it starts (14 men) | [PMC7862765](https://pmc.ncbi.nlm.nih.gov/articles/PMC7862765/) |
+| Dips depth | Stop about level. Lifters measured at 37 degrees of lean, 115 of elbow bend, 68 of shoulder extension (15 men). Bench dips push the shoulder furthest and one study advises against them | [PMC9659300](https://pmc.ncbi.nlm.nih.gov/articles/PMC9659300/), [PMC9603242](https://pmc.ncbi.nlm.nih.gov/articles/PMC9603242/) |
+| Raise and upright row height | Stop at shoulder height, upright row just below. Above it went with pinching signs in 77 men, a link and not a cause. The tendon is closest at 40 to 75 degrees, so height alone is not proven | [24077379](https://pubmed.ncbi.nlm.nih.gov/24077379/), [PMC7253874](https://pmc.ncbi.nlm.nih.gov/articles/PMC7253874/) |
+| Rows | No study with joint angles found. Torso angles are coaching judgement | `docs/research/wave2-row.json` |
 
 ## Known gap in realism
 
