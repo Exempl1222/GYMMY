@@ -604,8 +604,7 @@
      "fix": "Widen stance a little or squat less deep.",
      "why": "Keep weight spread across the whole foot.",
      "sources": [
-      "exg",
-      "aceg"
+      "exg"
      ]
     },
     {
@@ -874,14 +873,14 @@
      "sources": [
       "acelp",
       "exlp"
-     ]
+     ],
+     "basis": "ACE: keep heels flat. Moving the feet higher is from ExRx"
     },
     {
      "wrong": "Knees drifting off the toe line",
      "fix": "Point knees where toes point.",
      "why": "Keeps knees and feet lined up.",
      "sources": [
-      "acelp",
       "exlp"
      ]
     }
@@ -1170,7 +1169,7 @@
     {
      "wrong": "Heels lifting",
      "fix": "Move feet higher on the platform or stop higher.",
-     "why": "Push with heel and forefoot. ACE says the same for the leg press.",
+     "why": "Push with heel and forefoot. ACE also says to keep heels flat on the leg press.",
      "sources": [
       "exhs",
       "acelp"
@@ -1190,8 +1189,7 @@
      "fix": "Keep knees pointing the same way as feet.",
      "why": "Keeps knees and feet lined up.",
      "sources": [
-      "exhs",
-      "acelp"
+      "exhs"
      ]
     }
    ],

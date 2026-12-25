@@ -72,7 +72,7 @@ Look at frames **between** the key poses, on **both** bodies. Limbs once vanishe
 - Mistakes, safety, and "adjust for your build" are filled in. Fit notes go by build (long thighs, short arms, machine settings), never by sex or by "tall" and "short" form.
 - Heavy barbell lifts carry the breath-hold, pregnancy and pelvic floor wording. Lying face up or face down needs the pregnancy note.
 - Machines: take the weight before releasing the safeties. Free bars: safeties set.
-- Mixed grip: the biceps tendon on the palm-forward arm can tear even with a straight arm, so never say straight arms prevent it. Say: relax the arms, never pull with them, and straps or both palms back avoid the position.
+- Mixed grip: the biceps tendon on the palm-forward arm can tear even with a straight arm, so never say straight arms prevent it. Say: grip hard, keep the upper arms relaxed, never pull with them, and keep both palms back (with straps if needed) to avoid the position. Straps alone do not help if the grip is still mixed.
 
 ## 5. Evidence
 
