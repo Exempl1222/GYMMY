@@ -245,3 +245,67 @@ Full range is shown: standing tall to thighs parallel. The brief sets parallel a
 - **Telling them apart:** good. The dark outlines work, even with neighbours in the same red.
 - **Always visible in at least one view:** yes, for every named muscle in every phase. Some depend on one view: biceps and squat glutes need the side, inner thighs need the front, and pulldown upper back needs the back at Squeeze.
 - **Minor: "low" and "medium" are now almost the same amber**, because level 1 is drawn brighter than its value. At Reach the lats look as if they are working hard. Make level 1 clearly paler.
+
+# Round 4
+
+| Item | Verdict |
+|---|---|
+| "Same technique for women" | **Holds, with one gap:** a pelvic floor note is missing |
+| Lat Pulldown key pose | **PASS** |
+| Female figure | **FIX (small):** waist too narrow |
+| Build lines | **FIX (small):** plate height line is incomplete |
+
+I ran five searches and read summaries only. Two attempts to open full papers were blocked by the network.
+
+## Does the movement logic hold for women?
+
+**Yes. I found nothing that supports a different cue, range, stance, grip or set of hot spots.** That is mostly thin evidence, not proof that no difference exists.
+
+| Lift | What I found | Changes our guide? |
+|---|---|---|
+| Squat | In [single-leg squats](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7658215/), women kept a more upright trunk and their knees bowed out less. That is a different exercise | No. "Knees out" already covers it. It also points the opposite way on lean to the study in the working answer, so lean by sex is unsettled |
+| Deadlift | A small study (14 men, 10 women, 70% of max) found men's lower backs changed shape more between standing and the start | No. The flat back cue suits both |
+| Pulldown | A small study (8 men, 11 women) found women did fewer reps. I saw no muscle results by sex | No. That is about load, not form |
+
+### Must fix: add a pelvic floor note
+- **Why:** leaking urine while lifting is common and we say nothing. In a [pilot study of women powerlifters](https://pubmed.ncbi.nlm.nih.gov/30666426/), 37% reported it in training, competition or maximal lifts. A [2025 review](https://pubmed.ncbi.nlm.nih.gov/39918585/) found 41 to 49% prevalence in powerlifters, with no agreement that lifting causes it. These are competitive lifters, so do not quote the numbers to users.
+- **Change:** add to squat and deadlift safety, for everyone: "If you leak urine or feel heaviness low in your pelvis, lighten the load, try breathing out as you lift, and see a pelvic floor physio."
+- **Sure:** high that it is common and worth a note. Medium on breathing out: lifters report using breathing strategies, but I found no trial showing it works.
+
+### Should fix: the working answer overstates two gaps
+In `docs/research/sex-differences.md`:
+- "No direct male and female comparison of the lift found" (deadlift) is wrong. Besides the study above, there is [one on strength and muscle co-activation after ten weeks of deadlift training](https://pubmed.ncbi.nlm.nih.gov/25198235/). I could not read its results.
+- "No sex comparison found" (pulldown) should say "none on technique or muscle use".
+- For pregnancy, add the [survey of 679 women who lifted heavy](https://pubmed.ncbi.nlm.nih.gov/36331580/). Outcomes were similar whether or not they used breath holding. It is self-reported.
+
+## Safety line
+- "If you are pregnant ... check with your doctor first" is fair and not patronising. It sits beside heart conditions and blood pressure.
+- **Should fix:** add recent birth: "If you are pregnant, have recently given birth, or have high blood pressure or a heart condition, check with your doctor first."
+
+## Build lines
+Tying these to build and not to sex is the right call. The tone is fine.
+
+1. **Must fix. Deadlift, plate height.** "Standard plates put the bar at one height for everyone" is only true of full-size plates. Anyone starting light may use small plates, which put the bar lower and make a flat back harder.
+   - Change: "Small plates put the bar lower. If you cannot reach it with a flat back, raise it on blocks or a rack, to about mid-shin or a little higher."
+   - Sure: high (simple geometry).
+2. **Should fix. Squat, long thighs.** "Keep the bar over mid-foot, not your torso upright" is hard to read.
+   - Change: "Long thighs for your height: expect to lean forward more. That is fine if your back stays flat and the bar stays over mid-foot."
+   - I re-worked the lean table and got about the same numbers: 36, 42 and 47 degrees.
+3. **Minor. Squat, knees.** Delete "This goes for any body". It hints at a comparison nobody made.
+4. **Minor. Deadlift, sumo or trap bar.** The source covers only long torsos and sumo. Mark short arms and the trap bar as coaching judgement.
+5. **Minor. Pulldown, feet.** Say "Lower the pad or seat first if it adjusts" before suggesting a step.
+
+## Female figure
+- **Good:** strong, clothed-neutral and not sexualised. It has the same poses, effort and colours as the male figure. Every muscle patch is in the right place and still easy to tell apart.
+- **Should fix: the waist is too narrow for "average".** In the shape data the waist is about 60% of hip width, against 74% for the male figure. That is a stylised hourglass, and the file calls it an average shape.
+  - Change: waist scale from 0.86 to about 0.95, hips from 1.07 to about 1.04. That gives about 68%.
+  - Sure: high on the numbers, medium on the exact target. I did not check body survey data.
+- **Minor:** the female figure uses the same grip width as the male, although we tell people to set the grip from their own shoulders. Bring the hands in slightly on the pulldown.
+- **Minor:** the bun is the main marker of sex. It is clear at small size, but a stereotype. The owner may prefer a neutral short style.
+
+## Lat Pulldown key pose: PASS
+- The blades now drop fully while the arms stay nearly straight, then the elbows bend. Return runs the same path backwards, so the shoulders rise last.
+- The lean stays at 20 degrees throughout, and both views match.
+- The other round 3 pulldown fixes are in too: the mistake wording, the Squeeze wording, the label fit and a paler "low" colour. The lower back and inner-thigh patches are also larger now.
+
+**Links missing on purpose:** the small deadlift study (14 men, 10 women) and the small pulldown study (8 men, 11 women) came from search summaries that did not say which page each came from. Find the exact page before citing either one.

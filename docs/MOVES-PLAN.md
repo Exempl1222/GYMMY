@@ -57,6 +57,7 @@ Order for each family: researcher, animator, automatic tests, reviewer, then at 
 - **Notes set the order of the picture.** If a note says "blades first", the drawing needs a key pose for it.
 - **Torso rule.** Each brief says which of hips, spine, shoulder blades and limbs move, and by how much, so nothing is stiff or swinging by accident.
 - **Carry over to wave 1:** squat knees slide back about 3 units near the bottom; add a halfway pose to the shared squat.
+- **Two bodies, one movement.** Every form test runs on the male and female figure. Each brief also asks whether evidence supports a real difference; if not, the movement stays shared. Fit notes are written by build (long thighs, short arms), not by sex.
 - **Open source access is limited.** From this environment agents saw search extracts, not full pages. Until journal and coach sites are allowed, every source is marked "extract only".
 
 ## Order of work

@@ -16,22 +16,24 @@ test('every built-in exercise has a drawing and muscles, and nothing is left ove
 });
 test('limbs keep their length and nothing sinks through the floor, all the way through each move',()=>{
   const bad=[];
-  for(const[id,c]of Object.entries(M.C)){
+  for(const body of['m','f'])for(const[id,c]of(M.setBody(body),Object.entries(M.C))){
     let miss=0,low=9;
     for(let i=0;i<=60;i++){const o=M.solve(c,M.timeline(c,i/60));miss=Math.max(miss,o.m);
       const pts=c.v==='side'?[o.P.a,o.Q.a,o.P.k,o.Q.k,o.A.e,o.B.e,o.A.w,o.B.w,o.h,o.hd,o.P.t,o.Q.t]:[o.A.F,o.B.F,o.A.K,o.B.K,o.A.E,o.B.E,o.A.H,o.B.H,o.h,o.hd];
       pts.forEach(p=>{assert.ok(p.every(Number.isFinite),id);low=Math.min(low,p[1])})}
-    if(miss>.8)bad.push(`${id}: a hand or foot is ${miss.toFixed(1)} out of reach`);
-    if(low<-.1)bad.push(`${id}: goes ${low.toFixed(1)} below the floor`);
+    if(miss>.8)bad.push(`${body} ${id}: a hand or foot is ${miss.toFixed(1)} out of reach`);
+    if(low<-.1)bad.push(`${body} ${id}: goes ${low.toFixed(1)} below the floor`);
   }
-  assert.deepEqual(bad,[]);
+  M.setBody('m');assert.deepEqual(bad,[]);
 });
 test('custom exercises fall back to their muscle group',()=>{
   assert.deepEqual(M.infoFor({id:'c-1',name:'Deadlift',group:'Chest'}).main,['chest']);
   assert.equal(M.infoFor({id:'c-2',name:'Yoga',group:'Cardio'}),null);
 });
 
-const steps=(id,fn)=>{const c=M.C[id];for(let i=0;i<=60;i++){const p=M.timeline(c,i/60);fn(M.solve(c,p),p,i)}};
+/* form checks run on both bodies */
+const steps=(id,fn)=>{for(const b of['m','f']){M.setBody(b);each(id,fn)}M.setBody('m')};
+const each=(id,fn)=>{const c=M.C[id];for(let i=0;i<=60;i++){const p=M.timeline(c,i/60);fn(M.solve(c,p),p,i)}};
 test('back squat: the bar stays over mid-foot',()=>steps('squatBack',(o,_,i)=>{
   const x=o.s[0]-5*o.f[0]+2*o.u[0];assert.ok(x>2.5&&x<5.8,`step ${i}: bar at ${x.toFixed(1)}, mid-foot is about 4`)}));
 test('deadlift: the bar never passes through the knees or drifts from mid-foot',()=>steps('deadlift',(o,_,i)=>{
@@ -46,3 +48,10 @@ test('lat pulldown: shoulder blades drop before the elbows bend, then the chest 
 test('lat pulldown: arms are long at the top, at the same height in both views',()=>{
   const c=M.C.pulldownSide,o=M.solve(c,c.f[0]),d=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1]);
   assert.ok(d(o.sj,o.A.w)/(d(o.sj,o.A.e)+d(o.A.e,o.A.w))>.985);assert.equal(c.f[0].H[1],M.C.pulldown.f[0].H[1])});
+
+test('both bodies follow the same bar path, and grips stay outside the shoulders and legs',()=>{
+  const at=b=>{M.setBody(b);return{dl:M.C.deadlift.f.map(p=>M.mate(p,'back')),sq:M.C.squatBack.f.map(p=>M.mate(p,'front')),pd:M.C.pulldown.f.map(p=>M.solve(M.C.pulldown,p))}},m=at('m'),f=at('f');M.setBody('m');
+  for(const k of['dl','sq','pd'])m[k].forEach((o,i)=>assert.deepEqual(o.A.H,f[k][i].A.H,k));
+  assert.notEqual(m.dl[0].A.S[0],f.dl[0].A.S[0]);
+  for(const x of[m,f]){x.dl.forEach(o=>assert.ok(o.A.H[0]>o.A.K[0]+2,'deadlift hands clear the knees'));x.sq.forEach(o=>assert.ok(o.A.K[0]>=o.A.F[0]-1.2,'squat knees do not cave in'));x.pd.forEach(o=>assert.ok(o.A.H[0]>o.A.S[0]+5,'pulldown grip is wider than the shoulders'))}
+});

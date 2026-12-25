@@ -37,6 +37,8 @@ details ul{margin:0 0 12px;padding-left:18px;font-size:14px}details li{margin-bo
 <h1>One tap from any exercise, and the rep explains itself</h1>
 <p>This is a working wireframe. Both angles run in time. The hot spots change as the work moves between muscles, and the matching form note lights up. In, Hold and Out are your breathing. Tap a phase to loop just that part, and tap it again for the full rep.</p>
 <p class="lab">Exercise</p><div class="seg" id="ex"></div>
+<p class="lab">Body</p><div class="seg" id="bod"><button data-b="m" class="on">Male</button><button data-b="f">Female</button></div>
+<p>In the app you would set this once in Settings, so it adds nothing to the exercise screen.</p>
 <p class="lab">Compare layouts</p><div class="seg" id="lay"><button data-l="two" class="on">Both angles</button><button data-l="one">One, tap to flip</button></div>
 <p id="layn"></p>
 <p>Hot spot strength is a guide to which muscles work hardest at that moment within this lift. It is not a measurement of you.</p>
@@ -83,6 +85,7 @@ function sheet(){
   <p class="su"><b>Set up</b> ${esc(e.setup)}</p>
   <div class="ph" id="ph">${e.phases.map((p,i)=>`<button data-p="${i}"><u></u><b>${esc(p.name)}</b><span>${esc(p.do)}<em>${esc(p.feel)}</em></span><i>${{in:"In",out:"Out",hold:"Hold"}[p.breath]}</i></button>`).join('')}</div>
   <div style="height:10px"></div>
+  <details><summary>Adjust for your build</summary><ul>${e.build.map(x=>`<li>${esc(x.text)}</li>`).join('')}</ul></details>
   <details><summary>Mistakes and safety</summary><ul>${e.mistakes.map(m=>`<li><b>${esc(m.wrong)}.</b> ${esc(m.fix)}</li>`).join('')}</ul><p class="sm">${esc(e.safety)}</p></details>
   <details><summary>All muscles used</summary><div class="map">${M.body(M.FM,{lv:best},'Front')}${M.body(M.BM,{lv:best},'Back')}</div><p class="sm">Colours are our estimate of relative effort, not a measurement.</p></details>
   <details><summary>Sources</summary><p class="sm">Read as search extracts so far, not full pages.</p><ul>${e.sources.map(s=>`<li><a href="${esc(/^https:/.test(s.url)?s.url:'#')}" target="_blank" rel="noopener">${esc(s.title)}</a> <span class="sm">${esc([s.author,s.year].filter(Boolean).join(', '))}</span></li>`).join('')}</ul></details>
@@ -91,17 +94,18 @@ function sheet(){
 }
 const th=n=>{const e=G.find(x=>x.name===n);if(!e){const x={id:'x',name:n};return M.thumb(x)}const v=REP[n].v[0],b={};e.phases.forEach(p=>Object.entries(p.muscles).forEach(([m,q])=>b[m]=Math.max(b[m]||0,q.level)));return M.framed(v[0],M.C[v[0]].f[{'Deadlift':0,'Lat Pulldown':2}[n]??1],{lv:b},undefined,[n==='Lat Pulldown'?0:n==='Deadlift'?-2:-7,n==='Lat Pulldown'?100:66,n==='Lat Pulldown'?94:66],'')};
 const row=(n,x='',c='')=>`<button class="row ${c}" data-o="${n}">${x}${th(n)}<div><b>${n}</b><span class="sm">${mus(n)}</span></div></button>`;
-$('#shots').innerHTML=[
+const shots=()=>$('#shots').innerHTML=[
  ['Exercises list',`${row('Back Squat')}${row('Deadlift')}${row('Lat Pulldown')}`,'The picture replaces the plain row. The line under the name shows the main muscles instead of repeating the group you already filtered by.'],
  ['Adding to a workout',`${row('Back Squat','<span class="tick">✓</span>','sel')}${row('Deadlift','<span class="tick"></span>')}${row('Lat Pulldown','<span class="tick"></span>')}`,'Tap the row to tick it, tap the picture to check the move first. Useful when two names sound alike.'],
  ['During a workout',`${row('Back Squat')}<div class="sets"><small></small><small>kg</small><small>Reps</small><small></small><small>1</small><span class="d">80</span><span class="d">8</span><span class="d">✓</span><small>2</small><span>80</span><span>8</span><span>✓</span><small>3</small><span>80</span><span>8</span><span>✓</span></div>`,'Only the small picture is added. Sets, weights and the rest timer stay where they are, and closing the guide brings you back to the same set. Weights here are samples.']
-].map(([h,b,p])=>`<div><div class="phone"><h3 style="margin-bottom:10px">${h}</h3>${b}</div><p>${p}</p></div>`).join('');
+].map(([h,b,p])=>`<div><div class="phone"><h3 style="margin-bottom:10px">${h}</h3>${b}</div><p>${p}</p></div>`).join('');shots();
 $('#ex').innerHTML=G.map(e=>`<button data-e="${e.name}">${e.name}</button>`).join('');
 const NOTE={two:'Recommended. You see the movement and the muscles at the same moment, with nothing to press.',one:'Bigger figure, but you have to remember one angle while looking at the other.'};
 function marks(){document.querySelectorAll('#ex button').forEach(b=>b.classList.toggle('on',b.dataset.e===cur));document.querySelectorAll('#lay button').forEach(b=>b.classList.toggle('on',b.dataset.l===lay));$('#layn').textContent=NOTE[lay]}
 const pick=n=>{cur=n;lock=-1;t=0;flip=0;marks();sheet()};
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
   if(d.e)pick(d.e);else if(d.o){pick(d.o);$('#sheet').scrollIntoView({block:'start'})}
+  else if(d.b){M.setBody(d.b);document.querySelectorAll('#bod button').forEach(x=>x.classList.toggle('on',x===b));shots();last=-1;paint()}
   else if(d.l){lay=d.l;marks();sheet()}
   else if('flip'in d){if(lay==='one'){flip=1-flip;paint()}}
   else if(d.p!==undefined){lock=lock===+d.p?-1:+d.p;t=lock<0?REP[cur].t.slice(0,+d.p).reduce((s,q)=>s+q[0],0):0;last=-1;paint()}

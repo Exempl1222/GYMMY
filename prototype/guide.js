@@ -195,7 +195,7 @@ const GUIDE=[
     ]
    }
   ],
-  "safety": "Use rack safeties, only go as deep as you can control with a steady back and flat feet, and stop if anything hurts. Hold your breath only briefly, and breathe again each rep. If you have high blood pressure or a heart condition, check with your doctor first.",
+  "safety": "Use rack safeties, only go as deep as you can control with a steady back and flat feet, and stop if anything hurts. Hold your breath only briefly, and breathe again each rep. If you are pregnant, have recently given birth, or have high blood pressure or a heart condition, check with your doctor first. If you leak urine or feel heaviness low in your pelvis, lighten the load, try breathing out as you lift, and see a pelvic floor physio.",
   "bestSecondView": "front: shows knees tracking over toes (or caving in), even weight shift, and stance width.",
   "sources": [
    {
@@ -239,6 +239,16 @@ const GUIDE=[
     "author": "Stronger by Science",
     "year": "",
     "url": "https://www.strongerbyscience.com/how-to-squat/"
+   }
+  ],
+  "build": [
+   {
+    "text": "Long thighs for your height: expect to lean forward more. That is fine if your back stays flat and the bar stays over mid-foot.",
+    "basis": "geometry"
+   },
+   {
+    "text": "Knees drifting in: a slightly wider stance with toes turned out often helps.",
+    "basis": "coaching judgement"
    }
   ]
  },
@@ -515,7 +525,7 @@ const GUIDE=[
     ]
    }
   ],
-  "safety": "Start light, keep your back position steady and the bar close, and end the set when your form starts to slip. Hold your breath only briefly, and breathe again each rep. If you have high blood pressure or a heart condition, check with your doctor first.",
+  "safety": "Start light, keep your back position steady and the bar close, and end the set when your form starts to slip. Hold your breath only briefly, and breathe again each rep. If you are pregnant, have recently given birth, or have high blood pressure or a heart condition, check with your doctor first. If you leak urine or feel heaviness low in your pelvis, lighten the load, try breathing out as you lift, and see a pelvic floor physio.",
   "bestSecondView": "back: shows glutes, hamstrings, lower back and lats, plus even grip and hips rising level.",
   "sources": [
    {
@@ -559,6 +569,16 @@ const GUIDE=[
     "author": "Squat University",
     "year": "2024",
     "url": "https://squatuniversity.com/2024/10/30/how-to-correctly-deadlift-ft-ed-coan-dr-stuart-mcgill/"
+   }
+  ],
+  "build": [
+   {
+    "text": "Long torso or short arms: a sumo or trap bar deadlift may suit you better.",
+    "basis": "extract: new lifters with longer torsos may do slightly better with sumo; short arms and trap bar are coaching judgement"
+   },
+   {
+    "text": "Small plates put the bar lower. If you cannot reach it with a flat back, raise it on blocks or a rack, to about mid-shin or a little higher.",
+    "basis": "geometry"
    }
   ]
  },
@@ -786,6 +806,16 @@ const GUIDE=[
     "author": "NASM",
     "year": "",
     "url": "https://blog.nasm.org/biomechanics-of-the-lat-pulldown"
+   }
+  ],
+  "build": [
+   {
+    "text": "Set your grip from your own shoulder width, not the marks on the bar.",
+    "basis": "geometry"
+   },
+   {
+    "text": "Feet not flat on the floor: lower the seat or pad first if it adjusts, or put a step under your feet.",
+    "basis": "coaching judgement"
    }
   ]
  }

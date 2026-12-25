@@ -316,6 +316,15 @@ const infoFor=x=>EX[x.name]&&!String(x.id).startsWith('c-')?EX[x.name]:GROUP[x.g
 /* ---------- pose solving ---------- */
 const angd=(a,b)=>((b-a+540)%360+360)%360-180;
 const ANG={U:1,U2:1,L:1,L2:1};
+/* Two bodies on one skeleton. Bone lengths stay the same (trunk and leg shares of height are within about 1% between
+   the sexes), so every pose, prop and bar path is shared. Shoulder and hip width and the outline change. */
+let BODY='m';
+const JOINT={m:[9,5],f:[8.4,5.4]};   // half width of the shoulder and hip joints
+const GIRTH={ua:[[0,.84],[1,.86]],fa:[[0,.86],[1,.86]],sh:[[0,.94],[.4,.92],[1,.86]],th:[[0,1.06],[.35,1.03],[1,.92]],
+  tx:[[-.12,1.04],[.05,1.04],[.32,.95],[.5,.93],[.75,.91],[.95,.91],[1.1,.84]],
+  toF:[[0,.94],[.32,.9],[.55,.98],[.7,1.17],[.82,1.02],[1,.88]],toB:[[-.1,1.06],[.06,1.07],[.32,.92],[.6,.9],[1,.86]]};
+const girth=(k,t,out)=>{if(BODY!=='f')return 1;const g=GIRTH[k==='to'?(out>0?'toF':'toB'):k];if(t<=g[0][0])return g[0][1];
+  for(let i=1;i<g.length;i++)if(t<=g[i][0])return lerp(g[i-1][1],g[i][1],(t-g[i-1][0])/(g[i][0]-g[i-1][0]));return g[g.length-1][1]};
 function mix(a,b,k){
   if(k<=0)return a;if(k>=1)return b;const o={};
   for(const q in b){const y=b[q],x=a[q]===undefined&&typeof y==='number'?(q==='tl'?TO:0):a[q];
@@ -345,14 +354,14 @@ function side(p){
 function frontal(p){
   const t=p.t||0,u=up(t),r=[u[1],-u[0]],tl=p.tl||TO,s=add(p.h,u,tl),at=(q,x,y=0)=>[q[0]+r[0]*x+u[0]*y,q[1]+r[1]*x+u[1]*y],mir=q=>p.free?q:[2*p.h[0]-q[0],q[1]];
   const sr=p.sr||0,o={h:p.h,s,u,r,tl,hd:at(s,0,11.5),nk:at(s,0,4),m:0};
-  const mk=(sg,E,H,K,F)=>{const S=at(s,(9+(p.sw||0))*sg,sr-1),I=at(p.h,5*sg);
+  const mk=(sg,E,H,K,F)=>{const S=at(s,(JOINT[BODY][0]+(p.sw||0))*sg,sr-1),I=at(p.h,JOINT[BODY][1]*sg);
     o.m=Math.max(o.m,dist(S,E)-UA-1.5,dist(E,H)-FA-1.5,dist(I,K)-TH-1.5,dist(K,F)-SH-1.5);return{S,E,H,g:H,I,K,F}};
   o.A=mk(1,p.E,p.H,p.K,p.F);o.B=mk(-1,p.E2||mir(p.E),p.H2||mir(p.H),p.K2||mir(p.K),p.F2||mir(p.F));return o;
 }
 /* second angle: the same side pose seen from the front or back. Heights come from the side view, widths from z:[knee, foot, elbow, hand] */
 function mate(p,view){
   const q=side(p),z=p.z||[8,8,11,11],y=a=>[0,a[1]],o={h:y(q.h),s:y(q.s),u:[0,1],r:[1,0],tl:Math.max(6,q.s[1]-q.h[1]),hd:y(q.hd),nk:y(q.nk),m:0,lean:p.t,over:view==='front'&&q.P.k[0]-q.h[0]>8};
-  const mk=(sg,A,P)=>({S:[9*sg,q.sj[1]-1],E:[z[2]*sg,A.e[1]],H:[z[3]*sg,A.w[1]],g:[z[3]*sg,A.w[1]],I:[5*sg,q.h[1]],K:[z[0]*sg,P.k[1]],F:[z[1]*sg,P.a[1]]});
+  const mk=(sg,A,P)=>({S:[JOINT[BODY][0]*sg,q.sj[1]-1],E:[z[2]*sg,A.e[1]],H:[z[3]*sg,A.w[1]],g:[z[3]*sg,A.w[1]],I:[JOINT[BODY][1]*sg,q.h[1]],K:[z[0]*sg,P.k[1]],F:[z[1]*sg,P.a[1]]});
   o.A=mk(1,q.A,q.P);o.B=mk(-1,q.B,q.Q);return o;
 }
 function along(c,p,k){   // pose at k (0..1) of the way through key poses p, paced by c.at when the clip has it
@@ -405,7 +414,7 @@ const curve=p=>{const n=p.length,g=i=>p[(i+n)%n];let d=`M${n1(p[0][0])} ${n1(-p[
 /* seg: {bone:[from, to], sg: which side is outward, c: upper-back arch} */
 function part(k,rows,seg){
   const[a,b]=seg[k],d=[b[0]-a[0],b[1]-a[1]],l=Math.hypot(...d)||.01,e=d.map(v=>v/l),m=k==='to'?-1:k==='tx'?-(seg.sg||1):seg.sg||1,n=[-e[1]*m,e[0]*m],arch=t=>k==='to'&&seg.c?seg.c*Math.sin(Math.PI*Math.min(1,Math.max(0,t-.1))):0;
-  const at=(t,o)=>{const q=(t<0?t*STD[k]:t>1?l+(t-1)*STD[k]:t*l),w=o+arch(t);return[a[0]+e[0]*q+n[0]*w,a[1]+e[1]*q+n[1]*w]};
+  const at=(t,o)=>{const q=(t<0?t*STD[k]:t>1?l+(t-1)*STD[k]:t*l),w=o*girth(k,t,o)+arch(t);return[a[0]+e[0]*q+n[0]*w,a[1]+e[1]*q+n[1]*w]};
   return curve([...rows.map(x=>at(x[0],x[1])),...rows.slice().reverse().map(x=>at(x[0],x[2]))]);
 }
 /* info.lv = {muscle: 0..3} colours by how hard a muscle works right now; without it, main and also-working colours */
@@ -477,6 +486,9 @@ const placed=(o,e,u,pts)=>curve(pts.map(([x,y])=>[o[0]+e[0]*x+u[0]*y,o[1]+e[1]*x
 const FOOT=[[-2.2,1.4],[-3.5,-1],[-2.9,-2.7],[1,-2.8],[6,-2.8],[9.2,-2.7],[9.6,-1.4],[7.4,-.2],[4,1.1],[2,2.6]];
 const HEADS=[[-.6,7.2],[3.6,6.4],[5.4,3.6],[5.5,1.4],[6.5,-.6],[5.4,-1.6],[5.3,-3.6],[4,-6],[1.4,-6.1],[-1.6,-4.2],[-4.6,-3.2],[-6.2,.2],[-5.4,4.6]];
 const HEADF=[[0,7.3],[3.8,6],[5.4,2.4],[5.1,-1.6],[3.2,-5.4],[0,-6.8],[-3.2,-5.4],[-5.1,-1.6],[-5.4,2.4],[-3.8,6]];
+const HAIRS=[[-.6,7.4],[3.6,6.6],[4.6,4.4],[1.6,3.6],[-1.4,1.2],[-2.6,-2.6],[-4.8,-3.2],[-6.3,.2],[-5.5,4.7]];
+const HAIRF=[[0,7.5],[3.9,6.2],[5.4,2.2],[3.4,3.9],[0,4.6],[-3.4,3.9],[-5.4,2.2],[-3.9,6.2]];
+const bun=p=>ball(p,3,COL.dk);
 const fist=(w,e,c)=>{const d=[w[0]-e[0],w[1]-e[1]],l=Math.hypot(...d)||1,q=d.map(v=>v/l);return placed(w,q,[-q[1],q[0]],[[-1.4,1.8],[1,2.8],[3.4,2.4],[4,0],[3.4,-2.4],[1,-2.8],[-1.4,-1.8]])};
 function figure(c,pose,info,view){
   const o=view?mate(pose,view):solve(c,pose);if(view)c={...c,v:view,p:c.p2||[]};let s=props(c,o,0);const v=c.v,B=SHAPE[v];
@@ -485,7 +497,8 @@ function figure(c,pose,info,view){
     const leg=(q,col)=>{const g={th:[o.h,q.k],sh:[q.k,q.a]},d=[q.t[0]-q.a[0],q.t[1]-q.a[1]].map(x=>x/8),k=d[0]*(q.k[1]-q.a[1])-d[1]*(q.k[0]-q.a[0])<0?-1:1;return limb([placed(q.a,d,[-d[1]*k,d[0]*k],FOOT),part('sh',B.sh,g),part('th',B.th,g)],col)};
     const seg={ua:[o.sj,o.A.e],fa:[o.A.e,o.A.w],th:[o.h,o.P.k],sh:[o.P.k,o.P.a],to:[o.h,o.s],sg:1,c:o.c},hu=[-o.hf[1],o.hf[0]],nk={sh:[o.hd,add(o.s,o.u,-3)],sg:-1};
     s+=`<g transform="translate(2.4 -1)">${arm(o.B,COL.dk)+leg(o.Q,COL.dk)}</g>`;
-    s+=limb([part('sh',[[0,2.4,-2.4],[.5,2.6,-2.8],[1,3.4,-3.8]],nk),part('to',B.to,seg),placed(o.hd,o.hf,hu,HEADS)],COL.lt);
+    if(BODY==='f')s+=bun(add(add(o.hd,o.hf,-6),hu,4.6));
+    s+=limb([part('sh',[[0,2.4,-2.4],[.5,2.6,-2.8],[1,3.4,-3.8]],nk),part('to',B.to,seg),placed(o.hd,o.hf,hu,HEADS)],COL.lt)+(BODY==='f'?limb([placed(o.hd,o.hf,hu,HAIRS)],COL.dk):'');
     s+=L(add(add(o.hd,o.hf,4.3),hu,1.5),add(add(o.hd,o.hf,2),hu,1.5),1.7,COL.ink)+muscles(v,info,seg,['to']);
     s+=leg(o.P,COL.lt)+muscles(v,info,seg,['th','sh']);
     /* the seat sits over the top of the thigh */
@@ -493,7 +506,7 @@ function figure(c,pose,info,view){
     s+=props(c,o,1)+arm(o.A,COL.lt)+muscles(v,info,seg,['ua','fa']);
   }else{
     const bk=v==='back',tx=[o.h,o.s],up2=o.u,far=bk&&o.lean>25;let legs='';
-    const head=limb([placed(o.hd,o.r,up2,HEADF)],COL.lt)+(bk?'':[-2.1,2.1].map(x=>O(add(add(o.hd,o.r,x),up2,.4),1,COL.ink)).join('')),neck=limb([part('sh',[[0,2.6,-2.6],[1,3.4,-3.4]],{sh:[o.hd,add(o.s,up2,-1)]})],COL.lt);
+    const fem=BODY==='f',head=(fem&&!bk?bun(add(o.hd,up2,8)):'')+limb([placed(o.hd,o.r,up2,HEADF)],fem&&bk?COL.dk:COL.lt)+(fem?bk?bun(add(o.hd,up2,4.6)):limb([placed(o.hd,o.r,up2,HAIRF)],COL.dk):'')+(bk?'':[-2.1,2.1].map(x=>O(add(add(o.hd,o.r,x),up2,.4),1,COL.ink)).join('')),neck=limb([part('sh',[[0,2.6,-2.6],[1,3.4,-3.4]],{sh:[o.hd,add(o.s,up2,-1)]})],COL.lt);
     for(const[q,sg]of[[o.B,-1],[o.A,1]]){const g={th:[q.I,q.K],sh:[q.K,q.F],sg:-sg};g.sg=sg;
       const ft=bk?[[-2,1.6],[-2.6,-1.4],[-1.8,-2.9],[1.8,-2.9],[2.8,-1.4],[2,1.6]]:[[-2,1.8],[-2.6,-1.6],[-2.2,-3],[2.6,-3],[4,-1.8],[2,1.8]];
       legs+=limb([placed(q.F,[sg,0],[0,1],ft),part('sh',B.sh,g),part('th',B.th,g)],COL.lt)+muscles(v,info,g,['th','sh'])}
@@ -557,5 +570,6 @@ function play(root,x){   // animates the big figure until the panel leaves the p
 }
 /* a figure in a frame of our choosing: w and h in rig units, centred on cx, floor near the bottom */
 const framed=(id,pose,info,view,[cx,w,h],cls)=>`<svg class="${cls}" viewBox="${cx-w/2} ${7-h} ${w} ${h}" fill="none" stroke-linecap="round" aria-hidden="true"><path d="M${cx-w/2} .6h${w}" stroke="#39404f" stroke-width="1.2"/>${figure(C[id],pose,info,view)}</svg>`;
-globalThis.MOVES={mix,along,mate,heat,framed,body,C,EX,NAMES,FM,BM,infoFor,solve,timeline,panel,play,thumb,still,figure,wrap,tileIdx};
+const setBody=b=>{BODY=b==='f'?'f':'m'};
+globalThis.MOVES={setBody,mix,along,mate,heat,framed,body,C,EX,NAMES,FM,BM,infoFor,solve,timeline,panel,play,thumb,still,figure,wrap,tileIdx};
 })();
