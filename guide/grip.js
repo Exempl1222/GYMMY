@@ -7,7 +7,16 @@ const arm=x=>r(x-4.5,21,9,17,3,B),bar=(a=1,b=79)=>r(a,12.5,b-a,5,2.5,S);
 const over=(x,d)=>arm(x)+r(d>0?x+4:x-10,18,6,4.4,2.2,B)+r(x-7.5,9,15,16,5,B)+[-3.7,0,3.7].map(k=>`<path d="M${x+k} 10v5" stroke="${K}" stroke-width="1.1"/>`).join('');
 const under=(x,d)=>arm(x)+r(x-7.5,14,15,12,5,B)+[0,1,2,3].map(i=>r(x-7.6+i*3.8,8.5,3.8,11,1.9,P)).join('')+r(d>0?x+5:x-11,11,6,4.4,2.2,P);
 const fist=(x,d)=>`<g transform="translate(${x} 0) scale(${d} 1)">${r(3,16,14,9,3,B)}${r(-5.5,10,12,17,4.5,B)}${[0,1,2,3].map(i=>r(-6.5,10.4+i*4,8.5,4,2,P)).join('')}${r(-3,6.5,9,4.6,2.3,B)}</g>`;   // palms facing each other: thumbs on top, fingers wrapped
+// flat on the floor or a bench, fingers pointing away from you, thumb towards the middle (d: +1 when the thumb points right)
+const flat=(x,d,turn=0)=>`<g transform="translate(${x} 0) rotate(${turn} 0 24)">${r(-4,24,8,14,3,B)}${[0,1,2,3].map(i=>r(-7.2+i*3.7,[7,4.5,5,8][d>0?i:3-i],3.6,14,1.8,B)).join('')}${r(-7.4,15,14.8,11,4,B)}<g transform="rotate(${d*48} ${d*5} 21)">${r(d*7-2,11.5,4,10,2,B)}</g></g>`;
+const bell=x=>r(x-15,9,5,12,1.5,S)+r(x+10,9,5,12,1.5,S)+r(x-12,12.8,24,4.4,1.5,S);
 const D={
+ floor:flat(23,1)+flat(57,-1),
+ diamond:flat(25,1,24)+flat(55,-1,-24),
+ dbs:bell(20)+over(20,1)+bell(60)+over(60,-1),
+ one:r(37.5,3,5,31,2.5,S)+fist(40,1),
+ ropeover:`<path d="M40 1L20 15M40 1L60 15" fill="none" stroke="${R}" stroke-width="4" stroke-linecap="round"/>`+over(20,1)+over(60,-1),
+ sides:r(15.5,3,5,31,2.5,S)+r(59.5,3,5,31,2.5,S)+fist(18,-1)+fist(62,1),
  over:bar()+over(24,1)+over(56,-1),
  under:bar()+under(24,-1)+under(56,1),
  mixed:bar()+over(24,1)+under(56,1),
@@ -29,5 +38,30 @@ set('neutral','Neutral. Palms face each other on the close handle.','Close-Grip 
 set('rope','Neutral. One rope end in each hand, palms face each other.','Cable Pull-Through');
 set('bell','Overhand, both hands side by side on one handle.','Kettlebell Swing');
 set('cup','Cupped. Palms under the top end of the dumbbell.','Goblet Squat');
+set('over','Overhand, about one and a half shoulder widths. Thumbs round the bar.','Barbell Bench Press','Incline Barbell Bench Press','Decline Bench Press','Smith Machine Bench Press');
+set('over','Overhand, about shoulder width. Thumbs round the bar.','Close-Grip Bench Press');
+set('dbs','Palms face your feet, thumbs round the handles, wrists straight.','Dumbbell Bench Press','Incline Dumbbell Press');
+set('over','Overhand, wrists straight. Palms face away from you.','Chest Press Machine');
+set('floor','Hands flat, about shoulder width, fingers forward.','Push-Up');
+set('diamond','Thumbs and index fingers touching, under your chest.','Diamond Push-Up');
+set('sides','Neutral. Palms face each other, one bar in each hand.','Chest Dips','Triceps Dips');
+set('floor','Palms on the bench edge beside your hips, fingers forward.','Bench Dips');
+set('over','Overhand, just outside your shoulders. Thumbs round the bar.','Overhead Press','Push Press');
+set('dbs','Palms face forward, thumbs round the handles.','Dumbbell Shoulder Press');
+set('sides','Start with palms facing you, finish with palms facing forward.','Arnold Press');
+set('over','Overhand, wrists straight, thumbs wrapped.','Machine Shoulder Press');
+set('sides','Palms face your thighs, thumbs level or slightly up.','Lateral Raise');
+set('one','One handle, far hand. Thumb level or slightly up.','Cable Lateral Raise');
+set('dbs','Palms face your thighs, then the floor.','Front Raise');
+set('over','Overhand, shoulder width or a little wider.','Upright Row');
+set('over','Overhand, just outside your thighs.','Barbell Shrug','Barbell Row');
+set('sides','Neutral. Palms face your sides.','Dumbbell Shrug');
+set('over','Overhand, just wider than shoulders.','Pendlay Row');
+set('one','Neutral. Palm faces your body.','Dumbbell Row');
+set('neutral','Neutral. Palms face each other on the close handle.','T-Bar Row','Seated Cable Row');
+set('sides','Neutral. Palms face each other.','Chest-Supported Row','Rear Delt Fly','Reverse Pec Deck');
+set('over','Overhand, about shoulder width.','Machine Row');
+set('over','Overhand, a little wider than shoulders.','Inverted Row');
+set('ropeover','Overhand. One rope end in each hand, palms down.','Face Pull');
 globalThis.GRIP={for:n=>G[n],svg:k=>`<svg viewBox="0 0 80 38" aria-hidden="true">${D[k]}</svg>`,kinds:Object.keys(D),names:Object.keys(G)};
 })();

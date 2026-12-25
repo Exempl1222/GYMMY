@@ -1,0 +1,3188 @@
+{
+ "sourceAccess": {
+  "motionBasis": "Angles and distances in motion lines are drawing estimates and coaching judgement. No row study opened gave joint angles to copy.",
+  "journals": "PubMed abstracts and PMC full text by curl. Fenwick and Fischer: abstract only (publisher copy not reachable).",
+  "coachArticles": "ACE and Stronger by Science pages opened (ace48 and ace168 through the web reader, which summarises). ExRx, NSCA and BarBend hosts not allowed: web search extracts only. Squat University, Jeff Nippard, Renaissance Periodization: not reached."
+ },
+ "exercises": [
+  {
+   "name": "Barbell Row",
+   "setup": "Feet hip width, knees soft. Hinge until your chest faces the floor, back flat, bar hanging at arm length.",
+   "phases": [
+    {
+     "name": "Hinge",
+     "do": "Brace, hips back, let the bar hang under your shoulders.",
+     "feel": "Back and hamstrings holding firm.",
+     "breath": "in",
+     "muscles": {
+      "upperback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "biceps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "reardelts": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned from mechanics. The standing bent-over row loaded the lower back most of three rows (7 men, abstract).",
+     "sources": [
+      "ace12",
+      "fenwick"
+     ]
+    },
+    {
+     "name": "Pull",
+     "do": "Draw shoulder blades back, then row to your upper belly.",
+     "feel": "Upper back and lats squeezing.",
+     "breath": "out",
+     "muscles": {
+      "upperback": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "lats": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "reardelts": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "biceps": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "lowback": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Measured activity in 19 men: bent-over row best for lower back, strong for mid and lower traps, lats good. Levels are estimates.",
+     "sources": [
+      "aceback",
+      "ace12",
+      "scap"
+     ]
+    },
+    {
+     "name": "Touch",
+     "do": "Bar touches, elbows just past your back. Torso still.",
+     "feel": "Shoulder blades squeezed together.",
+     "breath": "hold",
+     "muscles": {
+      "upperback": {
+       "level": 3,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 3,
+       "action": "holding"
+      },
+      "reardelts": {
+       "level": 2,
+       "action": "holding"
+      },
+      "biceps": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned.",
+     "sources": [
+      "nieto",
+      "aceback"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Lower until arms are straight, letting shoulder blades reach.",
+     "feel": "A stretch across your upper back.",
+     "breath": "in",
+     "muscles": {
+      "upperback": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "lats": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "reardelts": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "biceps": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "lowback": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned. Full reach is coaching advice from one article.",
+     "sources": [
+      "ace12",
+      "sbs"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Torso heaves up with each rep",
+     "fix": "Hold your torso angle still and use less weight.",
+     "why": "Extra momentum takes work from the target muscles, and ExRx says lighten the load if you rise.",
+     "sources": [
+      "extb",
+      "tech"
+     ]
+    },
+    {
+     "wrong": "Lower back rounds",
+     "fix": "Bend your knees more or do not hinge as low. Keep your back flat.",
+     "why": "Coaching asks for a flat back, and this row loads the lower back heavily.",
+     "sources": [
+      "ace12",
+      "exbb",
+      "fenwick"
+     ]
+    },
+    {
+     "wrong": "Cutting the reach and pull short",
+     "fix": "Straighten your arms at the bottom and touch the bar at the top.",
+     "why": "Full range lets the upper back work from stretched to squeezed.",
+     "sources": [
+      "nieto",
+      "sbs",
+      "ace12"
+     ]
+    }
+   ],
+   "safety": "Hold your breath only briefly, and breathe again each rep. If you are pregnant, have recently given birth, or have high blood pressure or a heart condition, check with your doctor first. If you leak urine or feel heaviness low in your pelvis, lighten the load, end your sets earlier, and see a pelvic floor physio. If you wear a belt, try lighter sets without it.",
+   "bestSecondView": "front: grip width, elbow flare and whether the bar stays level.",
+   "disagreements": [
+    {
+     "topic": "Torso angle",
+     "positions": "ExRx allows a horizontal torso for strict reps; one study standardised near horizontal; ACE only says bend at the hips.",
+     "default": "About 60 to 80 degrees from vertical, as low as your back stays flat. Number is coaching judgement.",
+     "sources": [
+      "exbb",
+      "nieto",
+      "ace12"
+     ]
+    },
+    {
+     "topic": "Bar target",
+     "positions": "ACE library: toward the belly button. ACE study: toward the sternum. Study protocol: lower chest or abdomen.",
+     "default": "Upper belly to lower ribs.",
+     "sources": [
+      "ace12",
+      "aceback",
+      "nieto"
+     ]
+    },
+    {
+     "topic": "Grip width",
+     "positions": "A wider grip raised lat activity in one barbell row study reported by a review (20 men); in seated rows a narrow grip favoured the lats (14 men).",
+     "default": "Just outside hip to shoulder width, overhand.",
+     "sources": [
+      "latrev",
+      "grip",
+      "nieto"
+     ]
+    },
+    {
+     "topic": "Body English",
+     "positions": "A review says moderate momentum may let you load more and excess reduces the work; ExRx says lighten the load if the torso rises.",
+     "default": "Strict: torso does not move.",
+     "sources": [
+      "tech",
+      "extb"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "ace12",
+     "tier": 1,
+     "title": "Bent-Over Row (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/12/bent-over-row/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "aceback",
+     "tier": 1,
+     "title": "ACE-SPONSORED RESEARCH: What Is the Best Back Exercise?",
+     "author": "Edelburg H, Porcari JP et al.",
+     "year": "2018",
+     "url": "https://www.acefitness.org/education-and-resources/professional/certified/april-2018/6959/ace-sponsored-research-what-is-the-best-back-exercise/",
+     "read": "full",
+     "sample": "19 men"
+    },
+    {
+     "id": "fenwick",
+     "tier": 1,
+     "title": "Comparison of different rowing exercises: trunk muscle activation and lumbar spine motion, load, and stiffness",
+     "author": "Fenwick CM, Brown SH, McGill SM",
+     "year": "2009",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/19620925/",
+     "read": "abstract",
+     "sample": "7 men"
+    },
+    {
+     "id": "nieto",
+     "tier": 1,
+     "title": "Sex Differences in the Load-Velocity Profiles of Three Different Row Exercises",
+     "author": "Nieto-Acevedo R et al.",
+     "year": "2023",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10675667/",
+     "read": "full",
+     "sample": "14 men, 14 women"
+    },
+    {
+     "id": "scap",
+     "tier": 1,
+     "title": "High-Density Surface Electromyography Excitation of Prime Movers Across Scapular Positions in the Seated Row",
+     "author": "Padovan R et al.",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12821611/",
+     "read": "full",
+     "sample": "14 men"
+    },
+    {
+     "id": "sbs",
+     "tier": 2,
+     "title": "Does Your Rowing Grip Actually Affect Back Development?",
+     "author": "Gill C, Stronger by Science",
+     "year": "n.d.",
+     "url": "https://www.strongerbyscience.com/rowing/",
+     "read": "full",
+     "sample": "review article"
+    },
+    {
+     "id": "exbb",
+     "tier": 2,
+     "title": "Barbell Bent-over Row",
+     "author": "ExRx",
+     "year": "n.d.",
+     "url": "https://exrx.net/WeightExercises/BackGeneral/BBBentOverRow",
+     "read": "extract",
+     "sample": "guidance"
+    },
+    {
+     "id": "extb",
+     "tier": 2,
+     "title": "Lever T-bar Row (plate loaded)",
+     "author": "ExRx",
+     "year": "n.d.",
+     "url": "https://exrx.net/WeightExercises/BackGeneral/LVTBarRow",
+     "read": "extract",
+     "sample": "guidance"
+    },
+    {
+     "id": "tech",
+     "tier": 1,
+     "title": "Optimizing Resistance Training Technique to Maximize Muscle Hypertrophy: A Narrative Review",
+     "author": "Androulakis Korakakis P, Wolf M et al.",
+     "year": "2023",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10801605/",
+     "read": "full",
+     "sample": "narrative review"
+    },
+    {
+     "id": "grip",
+     "tier": 1,
+     "title": "High-Density Surface Electromyography Excitation of Prime Movers in the Narrow vs. Wide Grip Seated Row Exercise",
+     "author": "Padovan R et al.",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13795292/",
+     "read": "full",
+     "sample": "14 men"
+    },
+    {
+     "id": "latrev",
+     "tier": 1,
+     "title": "Electromyographic Analysis of Latissimus Dorsi Activation During Common Resistance Training Exercises: A Narrative Review",
+     "author": "Di Fonza D et al.",
+     "year": "2026",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13510307/",
+     "read": "full",
+     "sample": "narrative review"
+    },
+    {
+     "id": "vals",
+     "tier": 1,
+     "title": "The Valsalva maneuver: its effect on intra-abdominal pressure and safety issues during resistance exercise",
+     "author": "Hackett DA, Chow CM",
+     "year": "2013",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/23222073/",
+     "read": "abstract",
+     "sample": "review"
+    },
+    {
+     "id": "preg",
+     "tier": 1,
+     "title": "Rethinking Prenatal and Postpartum Exercise",
+     "author": "Olsen J",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12798931/",
+     "read": "full",
+     "sample": "review"
+    },
+    {
+     "id": "pfloor",
+     "tier": 1,
+     "title": "The effect of powerlifting on urinary incontinence in women",
+     "author": "Heidorn TM et al.",
+     "year": "2026",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12976749/",
+     "read": "full",
+     "sample": "survey of women powerlifters"
+    }
+   ],
+   "build": [
+    {
+     "text": "Long thighs or tight hamstrings: bend your knees more so your back can stay flat.",
+     "basis": "ExRx extract; geometry"
+    },
+    {
+     "text": "Long arms: the bar travels further and may reach the floor. Stand a little more upright.",
+     "basis": "geometry"
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Hinge",
+     "line": "Knees bent about 25 degrees, hips back, torso 65 to 75 degrees from vertical, spine neutral, head in line. Arms straight and vertical, overhand just outside legs, bar just below knees, off the floor. Blades forward."
+    },
+    {
+     "phase": "Pull",
+     "line": "Hips, knees, torso still. Blades move back first (about 4 cm drawn), then elbows bend and travel up and back about 30 to 60 degrees from the ribs. Bar rises close to the thighs to the upper belly."
+    },
+    {
+     "phase": "Touch",
+     "line": "Bar at upper belly or lower ribs, elbows bent about 100 degrees and just above the back line, forearms near vertical, blades together. Torso unchanged."
+    },
+    {
+     "phase": "Lower",
+     "line": "Same path back, elbows straighten fully, blades reach forward last. Bar stops above the floor."
+    }
+   ],
+   "views": {
+    "best": "side",
+    "second": "front"
+   },
+   "checks": {
+    "men": "Most row studies are men only: 19 men (muscle activity), 7 men (spine load). Cues above are the same for everyone.",
+    "women": "14 women and 14 men rowed with shoulder-width overhand grip: women moved slower at the same share of maximum. Technique was not compared; no technique difference found in 5 row-family searches. Set loads by your own effort.",
+    "height": "Height or arm length technique: none found in 3 searches. Longer arms mean a longer pull (geometry); change torso angle and knee bend, not the cues."
+   }
+  },
+  {
+   "name": "Pendlay Row",
+   "setup": "Bar on floor over mid-foot. Hinge with a flat back, torso level with floor, knees bent, grip overhand.",
+   "phases": [
+    {
+     "name": "Set",
+     "do": "Brace with the bar still on the floor. Flat back.",
+     "feel": "Back tight, arms long.",
+     "breath": "in",
+     "muscles": {
+      "upperback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Coaching definition of the lift; mechanics reasoned.",
+     "sources": [
+      "bbend",
+      "exbb"
+     ]
+    },
+    {
+     "name": "Pull",
+     "do": "Row fast from the floor to your lower chest.",
+     "feel": "Upper back and lats drive hard.",
+     "breath": "hold",
+     "muscles": {
+      "upperback": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "lats": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "reardelts": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "biceps": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "lowback": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned from barbell row studies; no Pendlay study found.",
+     "sources": [
+      "aceback",
+      "bbend"
+     ]
+    },
+    {
+     "name": "Touch",
+     "do": "Bar meets lower chest. Keep your chest down.",
+     "feel": "Shoulder blades squeezed together.",
+     "breath": "out",
+     "muscles": {
+      "upperback": {
+       "level": 3,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 3,
+       "action": "holding"
+      },
+      "reardelts": {
+       "level": 2,
+       "action": "holding"
+      },
+      "biceps": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned.",
+     "sources": [
+      "nieto",
+      "bbend"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": "Lower under control, set the bar down, reset.",
+     "feel": "Upper back stretches, then relaxes slightly.",
+     "breath": "in",
+     "muscles": {
+      "upperback": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "lats": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "reardelts": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "biceps": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "lowback": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Coaching definition: the bar rests on the floor each rep.",
+     "sources": [
+      "bbend"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Chest rises to meet the bar",
+     "fix": "Keep torso level and take weight off.",
+     "why": "A rising torso shortens the pull and turns it into a heave.",
+     "sources": [
+      "exbb",
+      "extb"
+     ]
+    },
+    {
+     "wrong": "Back rounds reaching the floor",
+     "fix": "Bend your knees more, or raise the plates on blocks.",
+     "why": "A flat back matters more than how low you start.",
+     "sources": [
+      "exbb",
+      "ace12"
+     ]
+    },
+    {
+     "wrong": "Bouncing the plates off the floor",
+     "fix": "Let the bar stop, brace again, then pull.",
+     "why": "The dead stop is what defines this row.",
+     "sources": [
+      "bbend",
+      "exbb"
+     ]
+    }
+   ],
+   "safety": "Hold your breath only briefly, and breathe again each rep. If you are pregnant, have recently given birth, or have high blood pressure or a heart condition, check with your doctor first. If you leak urine or feel heaviness low in your pelvis, lighten the load, end your sets earlier, and see a pelvic floor physio. If you wear a belt, try lighter sets without it.",
+   "bestSecondView": "front: grip width, even bar and elbow flare.",
+   "disagreements": [
+    {
+     "topic": "What counts as a Pendlay row",
+     "positions": "BarBend: from the floor each rep, torso level. ExRx lists it under the bent-over row and does not require the floor.",
+     "default": "Bar rests on the floor each rep, torso level. Coaching judgement.",
+     "sources": [
+      "bbend",
+      "exbb"
+     ]
+    },
+    {
+     "topic": "Bar target",
+     "positions": "Coaching pages say lower chest, ribs or upper belly.",
+     "default": "Lower chest to upper belly.",
+     "sources": [
+      "bbend",
+      "exbb"
+     ]
+    },
+    {
+     "topic": "Elbows",
+     "positions": "No Pendlay measurement found. Wide elbows shift work to the rear shoulders; tucked elbows to the lats.",
+     "default": "About 45 to 60 degrees from the ribs.",
+     "sources": [
+      "sbs"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "bbend",
+     "tier": 3,
+     "title": "How to Do the Pendlay Row for Back Size and Stronger Lifts",
+     "author": "BarBend",
+     "year": "n.d.",
+     "url": "https://barbend.com/pendlay-row/",
+     "read": "extract",
+     "sample": "guidance; not a tier 2 source"
+    },
+    {
+     "id": "exbb",
+     "tier": 2,
+     "title": "Barbell Bent-over Row",
+     "author": "ExRx",
+     "year": "n.d.",
+     "url": "https://exrx.net/WeightExercises/BackGeneral/BBBentOverRow",
+     "read": "extract",
+     "sample": "guidance"
+    },
+    {
+     "id": "extb",
+     "tier": 2,
+     "title": "Lever T-bar Row (plate loaded)",
+     "author": "ExRx",
+     "year": "n.d.",
+     "url": "https://exrx.net/WeightExercises/BackGeneral/LVTBarRow",
+     "read": "extract",
+     "sample": "guidance"
+    },
+    {
+     "id": "ace12",
+     "tier": 1,
+     "title": "Bent-Over Row (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/12/bent-over-row/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "aceback",
+     "tier": 1,
+     "title": "ACE-SPONSORED RESEARCH: What Is the Best Back Exercise?",
+     "author": "Edelburg H, Porcari JP et al.",
+     "year": "2018",
+     "url": "https://www.acefitness.org/education-and-resources/professional/certified/april-2018/6959/ace-sponsored-research-what-is-the-best-back-exercise/",
+     "read": "full",
+     "sample": "19 men"
+    },
+    {
+     "id": "nieto",
+     "tier": 1,
+     "title": "Sex Differences in the Load-Velocity Profiles of Three Different Row Exercises",
+     "author": "Nieto-Acevedo R et al.",
+     "year": "2023",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10675667/",
+     "read": "full",
+     "sample": "14 men, 14 women"
+    },
+    {
+     "id": "sbs",
+     "tier": 2,
+     "title": "Does Your Rowing Grip Actually Affect Back Development?",
+     "author": "Gill C, Stronger by Science",
+     "year": "n.d.",
+     "url": "https://www.strongerbyscience.com/rowing/",
+     "read": "full",
+     "sample": "review article"
+    },
+    {
+     "id": "vals",
+     "tier": 1,
+     "title": "The Valsalva maneuver: its effect on intra-abdominal pressure and safety issues during resistance exercise",
+     "author": "Hackett DA, Chow CM",
+     "year": "2013",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/23222073/",
+     "read": "abstract",
+     "sample": "review"
+    },
+    {
+     "id": "preg",
+     "tier": 1,
+     "title": "Rethinking Prenatal and Postpartum Exercise",
+     "author": "Olsen J",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12798931/",
+     "read": "full",
+     "sample": "review"
+    },
+    {
+     "id": "pfloor",
+     "tier": 1,
+     "title": "The effect of powerlifting on urinary incontinence in women",
+     "author": "Heidorn TM et al.",
+     "year": "2026",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12976749/",
+     "read": "full",
+     "sample": "survey of women powerlifters"
+    }
+   ],
+   "build": [
+    {
+     "text": "Long thighs or short arms: bend knees more, or set plates on low blocks to keep your back flat.",
+     "basis": "geometry"
+    },
+    {
+     "text": "Small plates sit the bar low. Raise them to the height of full-size plates.",
+     "basis": "geometry"
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Set",
+     "line": "Torso 85 to 90 degrees from vertical, knees bent about 35 to 45 degrees, shins near vertical, spine neutral. Bar on floor, arms straight and vertical, blades forward."
+    },
+    {
+     "phase": "Pull",
+     "line": "Legs and torso still. Blades back first, elbows drive up and slightly out. Bar travels straight up to the lower chest, further than in the Barbell Row."
+    },
+    {
+     "phase": "Touch",
+     "line": "Bar touches lower chest, elbows above the back, bent about 90 degrees, forearms near vertical. Torso still level."
+    },
+    {
+     "phase": "Return",
+     "line": "Bar goes straight down to the floor and stops; arms straight; brief pause before the next rep."
+    }
+   ],
+   "views": {
+    "best": "side",
+    "second": "front"
+   },
+   "checks": {
+    "men": "None found for this lift in 5 row-family searches; muscle notes borrow from barbell row work in men.",
+    "women": "None found in 5 row-family searches for this lift. A barbell row study in 14 women and 14 men compared speed, not technique. Same cues.",
+    "height": "Height or arm length technique: none found in 3 searches. Plate height is fixed, so long thighs or short arms may need more knee bend or blocks (geometry)."
+   }
+  },
+  {
+   "name": "Dumbbell Row",
+   "setup": "One knee and same-side hand on the bench, other foot on floor. Back flat, dumbbell hanging.",
+   "phases": [
+    {
+     "name": "Set",
+     "do": "Brace, shoulders level, let the dumbbell hang.",
+     "feel": "Trunk steady, lat slightly stretched.",
+     "breath": "in",
+     "muscles": {
+      "lats": {
+       "level": 1,
+       "action": "holding"
+      },
+      "upperback": {
+       "level": 1,
+       "action": "holding"
+      },
+      "biceps": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned.",
+     "sources": [
+      "ace126",
+      "exdb"
+     ]
+    },
+    {
+     "name": "Pull",
+     "do": "Draw shoulder blade back, then elbow up past your side.",
+     "feel": "Lat on the working side.",
+     "breath": "out",
+     "muscles": {
+      "lats": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "upperback": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "reardelts": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "biceps": {
+       "level": 2,
+       "action": "shortening"
+      }
+     },
+     "evidence": "Reasoned: elbow-close rows work shoulder extension, favouring lats.",
+     "sources": [
+      "ace126",
+      "sbs",
+      "exdb"
+     ]
+    },
+    {
+     "name": "Top",
+     "do": "Stop before your body turns. Elbow just past your back.",
+     "feel": "Lat and mid back squeezed.",
+     "breath": "hold",
+     "muscles": {
+      "lats": {
+       "level": 3,
+       "action": "holding"
+      },
+      "upperback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "reardelts": {
+       "level": 2,
+       "action": "holding"
+      },
+      "biceps": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned.",
+     "sources": [
+      "ace126",
+      "exdb"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Lower until your arm is straight, without twisting.",
+     "feel": "Long stretch down your side.",
+     "breath": "in",
+     "muscles": {
+      "lats": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "upperback": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "reardelts": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "biceps": {
+       "level": 1,
+       "action": "lengthening"
+      }
+     },
+     "evidence": "Reasoned.",
+     "sources": [
+      "ace126",
+      "exdb"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Twisting the body to lift higher",
+     "fix": "Keep shoulders and hips square to the floor. Stop earlier.",
+     "why": "Rotation adds height without more work for the back.",
+     "sources": [
+      "ace126"
+     ]
+    },
+    {
+     "wrong": "Rounding the back",
+     "fix": "Set your hand under your shoulder and keep your back flat.",
+     "why": "A flat, braced trunk is the base for the pull.",
+     "sources": [
+      "ace126",
+      "exdb"
+     ]
+    },
+    {
+     "wrong": "Curling the weight",
+     "fix": "Lead with the elbow and keep the forearm hanging down.",
+     "why": "ACE cues bending the elbow while pulling the upper arm back.",
+     "sources": [
+      "ace126"
+     ]
+    }
+   ],
+   "safety": "Keep the bench stable and your grip firm. Stop for back or shoulder pain. Pregnant or recently gave birth: check with your doctor first.",
+   "bestSecondView": "front: shoulders stay level and the elbow stays close.",
+   "disagreements": [
+    {
+     "topic": "Shoulder blade",
+     "positions": "ACE holds it back and down throughout; ExRx lets the shoulder stretch downward; Stronger by Science advises full reach and squeeze.",
+     "default": "Small controlled reach at the bottom, draw back to start each pull, no torso turn.",
+     "sources": [
+      "ace126",
+      "exdb",
+      "sbs"
+     ]
+    },
+    {
+     "topic": "Pull target",
+     "positions": "ExRx: to the ribs, or upper arm just past horizontal. ACE: as high as possible without rotating.",
+     "default": "Elbow just past the back, dumbbell by the lower ribs.",
+     "sources": [
+      "exdb",
+      "ace126"
+     ]
+    },
+    {
+     "topic": "Elbow flare",
+     "positions": "Close elbows favour lats; flared elbows favour rear shoulders.",
+     "default": "Close to the side.",
+     "sources": [
+      "sbs",
+      "ace126"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "ace126",
+     "tier": 1,
+     "title": "Single Arm Row (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/126/single-arm-row/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "exdb",
+     "tier": 2,
+     "title": "Dumbbell Bent-over Row",
+     "author": "ExRx",
+     "year": "n.d.",
+     "url": "https://exrx.net/WeightExercises/BackGeneral/DBBentOverRow",
+     "read": "extract",
+     "sample": "guidance"
+    },
+    {
+     "id": "sbs",
+     "tier": 2,
+     "title": "Does Your Rowing Grip Actually Affect Back Development?",
+     "author": "Gill C, Stronger by Science",
+     "year": "n.d.",
+     "url": "https://www.strongerbyscience.com/rowing/",
+     "read": "full",
+     "sample": "review article"
+    },
+    {
+     "id": "saeter",
+     "tier": 1,
+     "title": "The Effect of Performing Bi- and Unilateral Row Exercises on Core Muscle Activation",
+     "author": "Saeterbakken A et al.",
+     "year": "2015",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/26134664/",
+     "read": "abstract",
+     "sample": "15 men"
+    },
+    {
+     "id": "preg",
+     "tier": 1,
+     "title": "Rethinking Prenatal and Postpartum Exercise",
+     "author": "Olsen J",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12798931/",
+     "read": "full",
+     "sample": "review"
+    }
+   ],
+   "build": [
+    {
+     "text": "Long arms: use a higher bench or a flat torso so the weight clears the floor.",
+     "basis": "geometry"
+    },
+    {
+     "text": "Short legs and a high bench: stand in a split stance with a hand on the bench.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Set",
+     "line": "Bench-side knee under hip and hand under shoulder, standing leg slightly bent. Torso 80 to 90 degrees from vertical, spine flat, shoulders and hips square. Working arm vertical and straight, palm facing the body."
+    },
+    {
+     "phase": "Pull",
+     "line": "Only the working side moves: blade back first, then elbow travels up and back close to the ribs. Dumbbell curves slightly toward the hip. No torso rotation."
+    },
+    {
+     "phase": "Top",
+     "line": "Elbow just above the back line, bent 90 to 110 degrees, forearm vertical, dumbbell beside lower ribs."
+    },
+    {
+     "phase": "Lower",
+     "line": "Reverse; arm straight, blade reaches a little toward the floor, torso unchanged."
+    }
+   ],
+   "views": {
+    "best": "side",
+    "second": "front"
+   },
+   "checks": {
+    "men": "15 men: rowing one arm at a time raised side-ab activity over two arms. No technique change.",
+    "women": "None found in 5 row-family searches for technique. Same cues; pick the load by effort.",
+    "height": "Height or arm length technique: none found in 3 searches. Bench height and foot placement are the things to adjust (geometry)."
+   }
+  },
+  {
+   "name": "T-Bar Row",
+   "setup": "Straddle the bar, bend knees, hinge until chest angles halfway to the floor, arms straight.",
+   "phases": [
+    {
+     "name": "Set",
+     "do": "Brace, lift the plates just off the floor.",
+     "feel": "Back and legs holding.",
+     "breath": "in",
+     "muscles": {
+      "upperback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "biceps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "reardelts": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned.",
+     "sources": [
+      "extb",
+      "ace12"
+     ]
+    },
+    {
+     "name": "Pull",
+     "do": "Draw shoulder blades back, row handle to lower chest.",
+     "feel": "Middle of your back squeezing.",
+     "breath": "out",
+     "muscles": {
+      "upperback": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "lats": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "reardelts": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "biceps": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "lowback": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned from barbell row and narrow-grip row studies; no T-bar study found.",
+     "sources": [
+      "extb",
+      "grip",
+      "aceback"
+     ]
+    },
+    {
+     "name": "Top",
+     "do": "Elbows past your sides. Hold your torso angle.",
+     "feel": "Lats and mid back tight.",
+     "breath": "hold",
+     "muscles": {
+      "upperback": {
+       "level": 3,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 3,
+       "action": "holding"
+      },
+      "reardelts": {
+       "level": 2,
+       "action": "holding"
+      },
+      "biceps": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned.",
+     "sources": [
+      "extb",
+      "sbs"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Lower until arms are straight and shoulders reach.",
+     "feel": "Stretch across your back.",
+     "breath": "in",
+     "muscles": {
+      "upperback": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "lats": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "reardelts": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "biceps": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "lowback": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned.",
+     "sources": [
+      "extb",
+      "sbs"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Standing up to finish the rep",
+     "fix": "Lighten the load and hold your torso angle.",
+     "why": "ExRx says to lighten if the torso rises past 45 degrees to finish a rep.",
+     "sources": [
+      "extb"
+     ]
+    },
+    {
+     "wrong": "Lower back rounds",
+     "fix": "Bend knees, set a flat back, raise your chest.",
+     "why": "The hinge loads the lower back, so keep it flat.",
+     "sources": [
+      "extb",
+      "ace12",
+      "fenwick"
+     ]
+    },
+    {
+     "wrong": "Short, bouncing reps",
+     "fix": "Straighten arms fully and pull to your chest or belly.",
+     "why": "Small plates give the handle more room if large ones hit first.",
+     "sources": [
+      "extb",
+      "sbs"
+     ]
+    }
+   ],
+   "safety": "Hold your breath only briefly, and breathe again each rep. If you are pregnant, have recently given birth, or have high blood pressure or a heart condition, check with your doctor first. If you leak urine or feel heaviness low in your pelvis, lighten the load, end your sets earlier, and see a pelvic floor physio. If you wear a belt, try lighter sets without it.",
+   "bestSecondView": "front: feet either side of the bar, close grip and elbows.",
+   "disagreements": [
+    {
+     "topic": "Torso angle",
+     "positions": "ExRx marks 45 degrees as the limit of rising; unlisted coaching pages give 30 to 45 degrees above level or about 45.",
+     "default": "45 to 60 degrees from vertical.",
+     "sources": [
+      "extb"
+     ]
+    },
+    {
+     "topic": "Grip",
+     "positions": "Narrow handles favour lats, wide handles the upper back and traps (measured in seated rows, not T-bar).",
+     "default": "Close neutral handle, as drawn.",
+     "sources": [
+      "grip",
+      "sbs"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "extb",
+     "tier": 2,
+     "title": "Lever T-bar Row (plate loaded)",
+     "author": "ExRx",
+     "year": "n.d.",
+     "url": "https://exrx.net/WeightExercises/BackGeneral/LVTBarRow",
+     "read": "extract",
+     "sample": "guidance"
+    },
+    {
+     "id": "ace12",
+     "tier": 1,
+     "title": "Bent-Over Row (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/12/bent-over-row/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "aceback",
+     "tier": 1,
+     "title": "ACE-SPONSORED RESEARCH: What Is the Best Back Exercise?",
+     "author": "Edelburg H, Porcari JP et al.",
+     "year": "2018",
+     "url": "https://www.acefitness.org/education-and-resources/professional/certified/april-2018/6959/ace-sponsored-research-what-is-the-best-back-exercise/",
+     "read": "full",
+     "sample": "19 men"
+    },
+    {
+     "id": "fenwick",
+     "tier": 1,
+     "title": "Comparison of different rowing exercises: trunk muscle activation and lumbar spine motion, load, and stiffness",
+     "author": "Fenwick CM, Brown SH, McGill SM",
+     "year": "2009",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/19620925/",
+     "read": "abstract",
+     "sample": "7 men"
+    },
+    {
+     "id": "grip",
+     "tier": 1,
+     "title": "High-Density Surface Electromyography Excitation of Prime Movers in the Narrow vs. Wide Grip Seated Row Exercise",
+     "author": "Padovan R et al.",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13795292/",
+     "read": "full",
+     "sample": "14 men"
+    },
+    {
+     "id": "sbs",
+     "tier": 2,
+     "title": "Does Your Rowing Grip Actually Affect Back Development?",
+     "author": "Gill C, Stronger by Science",
+     "year": "n.d.",
+     "url": "https://www.strongerbyscience.com/rowing/",
+     "read": "full",
+     "sample": "review article"
+    },
+    {
+     "id": "vals",
+     "tier": 1,
+     "title": "The Valsalva maneuver: its effect on intra-abdominal pressure and safety issues during resistance exercise",
+     "author": "Hackett DA, Chow CM",
+     "year": "2013",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/23222073/",
+     "read": "abstract",
+     "sample": "review"
+    },
+    {
+     "id": "preg",
+     "tier": 1,
+     "title": "Rethinking Prenatal and Postpartum Exercise",
+     "author": "Olsen J",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12798931/",
+     "read": "full",
+     "sample": "review"
+    },
+    {
+     "id": "pfloor",
+     "tier": 1,
+     "title": "The effect of powerlifting on urinary incontinence in women",
+     "author": "Heidorn TM et al.",
+     "year": "2026",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12976749/",
+     "read": "full",
+     "sample": "survey of women powerlifters"
+    }
+   ],
+   "build": [
+    {
+     "text": "Long arms or large plates: use smaller plates so the handle reaches your chest.",
+     "basis": "geometry"
+    },
+    {
+     "text": "Short or tall: stand so the handle hangs under your upper chest.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Set",
+     "line": "Feet either side of the bar, knees bent about 30 degrees, torso 45 to 60 degrees from vertical (more upright than Barbell Row). Bar pivots on the floor behind the feet, plates in front, close handle, arms straight."
+    },
+    {
+     "phase": "Pull",
+     "line": "Blades back, elbows travel back close to the ribs. Handle and plates move on an arc round the pivot, toward lower chest. Legs and torso still."
+    },
+    {
+     "phase": "Top",
+     "line": "Handle at lower chest or upper belly, elbows just past the back, bent about 100 degrees, blades together."
+    },
+    {
+     "phase": "Lower",
+     "line": "Same arc down, arms straight, blades reach; plates stay just off the floor."
+    }
+   ],
+   "views": {
+    "best": "side",
+    "second": "front"
+   },
+   "checks": {
+    "men": "None found for the T-bar row in 5 row-family searches; muscle notes borrow from barbell and seated row studies in men.",
+    "women": "None found in 5 row-family searches. Same cues.",
+    "height": "Height or arm length technique: none found in 3 searches. The pivot is fixed, so change foot position or plate size (geometry)."
+   }
+  },
+  {
+   "name": "Seated Cable Row",
+   "setup": "Sit tall, feet on the plate, knees slightly bent. Hold the close handle with straight arms.",
+   "phases": [
+    {
+     "name": "Reach",
+     "do": "Sit tall, arms straight, let shoulder blades slide forward.",
+     "feel": "Stretch between your shoulder blades.",
+     "breath": "in",
+     "muscles": {
+      "lats": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "upperback": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "biceps": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned from the free shoulder blade technique tested in 14 men.",
+     "sources": [
+      "scap",
+      "sbs"
+     ]
+    },
+    {
+     "name": "Pull",
+     "do": "Draw shoulder blades back, then elbows past your ribs.",
+     "feel": "Lats and mid back squeezing.",
+     "breath": "out",
+     "muscles": {
+      "lats": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "upperback": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "reardelts": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "biceps": {
+       "level": 2,
+       "action": "shortening"
+      }
+     },
+     "evidence": "Measured activity, 14 men: fixed and free blades gave similar overall excitation; narrow grip favoured lats. Levels are estimates.",
+     "sources": [
+      "scap",
+      "grip",
+      "ace48"
+     ]
+    },
+    {
+     "name": "Squeeze",
+     "do": "Handle meets your stomach. Chest up, no lean.",
+     "feel": "Elbows back, back tight.",
+     "breath": "hold",
+     "muscles": {
+      "lats": {
+       "level": 3,
+       "action": "holding"
+      },
+      "upperback": {
+       "level": 3,
+       "action": "holding"
+      },
+      "reardelts": {
+       "level": 2,
+       "action": "holding"
+      },
+      "biceps": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned.",
+     "sources": [
+      "ace48",
+      "aceback",
+      "grip"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": "Straighten arms slowly and let shoulder blades reach.",
+     "feel": "Controlled stretch across your back.",
+     "breath": "in",
+     "muscles": {
+      "lats": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "upperback": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "reardelts": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "biceps": {
+       "level": 1,
+       "action": "lengthening"
+      }
+     },
+     "evidence": "The study protocol kept the trunk still on the way back.",
+     "sources": [
+      "grip",
+      "ace48"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Rocking the torso to move the weight",
+     "fix": "Keep your torso upright and lighten the load.",
+     "why": "The studied technique kept the trunk fixed, so the arms and back do the work.",
+     "sources": [
+      "grip",
+      "scap"
+     ]
+    },
+    {
+     "wrong": "Shoulders shrug toward your ears",
+     "fix": "Keep them low as you pull the elbows back.",
+     "why": "The pull should move the shoulder blades back, not up.",
+     "sources": [
+      "ace168",
+      "sbs"
+     ]
+    },
+    {
+     "wrong": "Lower back rounds reaching forward",
+     "fix": "Slide back, bend your knees more and reach with your shoulders.",
+     "why": "A steady, straight back is the starting position.",
+     "sources": [
+      "ace48",
+      "aceback"
+     ]
+    }
+   ],
+   "safety": "Sit securely before lifting the weight and set it down gently. Keep your back steady. Stop for back or shoulder pain.",
+   "bestSecondView": "front: handle centred, elbows even.",
+   "disagreements": [
+    {
+     "topic": "Torso movement",
+     "positions": "ExRx lets the lower back bend forward at the start and straighten while pulling; ACE and the studies keep it straight and still.",
+     "default": "Torso stays upright and still.",
+     "sources": [
+      "excab",
+      "ace48",
+      "grip"
+     ]
+    },
+    {
+     "topic": "Shoulder blades",
+     "positions": "Free and fixed blades gave similar muscle excitation (14 men).",
+     "default": "Let them reach and draw back, without rounding the spine.",
+     "sources": [
+      "scap",
+      "sbs"
+     ]
+    },
+    {
+     "topic": "Grip",
+     "positions": "Narrow grip favoured lats; wide bar favoured traps and side delts.",
+     "default": "Close neutral handle.",
+     "sources": [
+      "grip"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "ace48",
+     "tier": 1,
+     "title": "Seated Row, cable (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/48/seated-row/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "aceback",
+     "tier": 1,
+     "title": "ACE-SPONSORED RESEARCH: What Is the Best Back Exercise?",
+     "author": "Edelburg H, Porcari JP et al.",
+     "year": "2018",
+     "url": "https://www.acefitness.org/education-and-resources/professional/certified/april-2018/6959/ace-sponsored-research-what-is-the-best-back-exercise/",
+     "read": "full",
+     "sample": "19 men"
+    },
+    {
+     "id": "scap",
+     "tier": 1,
+     "title": "High-Density Surface Electromyography Excitation of Prime Movers Across Scapular Positions in the Seated Row",
+     "author": "Padovan R et al.",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12821611/",
+     "read": "full",
+     "sample": "14 men"
+    },
+    {
+     "id": "grip",
+     "tier": 1,
+     "title": "High-Density Surface Electromyography Excitation of Prime Movers in the Narrow vs. Wide Grip Seated Row Exercise",
+     "author": "Padovan R et al.",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13795292/",
+     "read": "full",
+     "sample": "14 men"
+    },
+    {
+     "id": "sbs",
+     "tier": 2,
+     "title": "Does Your Rowing Grip Actually Affect Back Development?",
+     "author": "Gill C, Stronger by Science",
+     "year": "n.d.",
+     "url": "https://www.strongerbyscience.com/rowing/",
+     "read": "full",
+     "sample": "review article"
+    },
+    {
+     "id": "excab",
+     "tier": 2,
+     "title": "Cable Seated Row",
+     "author": "ExRx",
+     "year": "n.d.",
+     "url": "https://exrx.net/WeightExercises/BackGeneral/CBSeatedRow",
+     "read": "extract",
+     "sample": "guidance"
+    },
+    {
+     "id": "ace168",
+     "tier": 1,
+     "title": "Seated Row, machine (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/168/seated-row/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    }
+   ],
+   "build": [
+    {
+     "text": "Long legs: move your seat back so your knees stay softly bent.",
+     "basis": "geometry"
+    },
+    {
+     "text": "Long arms: sit far enough back that the stack stays lifted at full reach.",
+     "basis": "geometry"
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Reach",
+     "line": "Seated on low bench, knees bent about 25 to 40 degrees, feet on plate. Torso vertical (0 degrees). Arms straight forward, slightly down. Blades forward. Cable from a low-mid pulley in front."
+    },
+    {
+     "phase": "Pull",
+     "line": "Torso still. Blades back first, then elbows bend and pass close to the ribs; handle moves level to the stomach."
+    },
+    {
+     "phase": "Squeeze",
+     "line": "Handle touches stomach, elbows behind the torso, bent about 100 to 110 degrees, blades together, chest up."
+    },
+    {
+     "phase": "Return",
+     "line": "Reverse; elbows straight, blades reach; hips and torso do not move."
+    }
+   ],
+   "views": {
+    "best": "side",
+    "second": "front"
+   },
+   "checks": {
+    "men": "14 men tested grip width and blade position: similar technique, different emphasis. Choose the grip for your aim.",
+    "women": "None found in 5 row-family searches comparing technique. Same cues.",
+    "height": "Height or arm length technique: none found in 3 searches. Seat position and foot distance are the fit settings (geometry)."
+   }
+  },
+  {
+   "name": "Chest-Supported Row",
+   "setup": "Bench at about 45 degrees. Lie chest down, feet planted, dumbbells hanging straight.",
+   "phases": [
+    {
+     "name": "Hang",
+     "do": "Rest chest on the pad, arms straight down.",
+     "feel": "Upper back slightly stretched.",
+     "breath": "in",
+     "muscles": {
+      "upperback": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "lats": {
+       "level": 1,
+       "action": "lengthening"
+      }
+     },
+     "evidence": "Reasoned.",
+     "sources": [
+      "acedelt",
+      "nieto"
+     ]
+    },
+    {
+     "name": "Pull",
+     "do": "Draw shoulder blades back, then row elbows past your ribs.",
+     "feel": "Upper back squeezing.",
+     "breath": "out",
+     "muscles": {
+      "upperback": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "lats": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "reardelts": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "biceps": {
+       "level": 2,
+       "action": "shortening"
+      }
+     },
+     "evidence": "Measured in 16 men for a 45 degree incline row with elbows wide: high rear and side delt activity. Elbow angle here is reasoned.",
+     "sources": [
+      "acedelt",
+      "nieto"
+     ]
+    },
+    {
+     "name": "Squeeze",
+     "do": "Chest stays on the pad. Squeeze briefly.",
+     "feel": "Blades together.",
+     "breath": "hold",
+     "muscles": {
+      "upperback": {
+       "level": 3,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 2,
+       "action": "holding"
+      },
+      "reardelts": {
+       "level": 2,
+       "action": "holding"
+      },
+      "biceps": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned.",
+     "sources": [
+      "nieto",
+      "acedelt"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Lower slowly until arms hang straight.",
+     "feel": "Shoulder blades spreading apart.",
+     "breath": "in",
+     "muscles": {
+      "upperback": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "lats": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "reardelts": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "biceps": {
+       "level": 1,
+       "action": "lengthening"
+      }
+     },
+     "evidence": "Reasoned. A prone row study held the torso still on the bench.",
+     "sources": [
+      "nieto",
+      "sbs"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Chest lifts off the pad",
+     "fix": "Lighten the load and keep your breastbone on the pad.",
+     "why": "The support is there to stop the torso helping.",
+     "sources": [
+      "nieto",
+      "sbsm"
+     ]
+    },
+    {
+     "wrong": "Neck cranes up",
+     "fix": "Look at the floor just ahead, chin slightly tucked.",
+     "why": "The prone row protocol kept head and neck in line with the trunk.",
+     "sources": [
+      "nieto"
+     ]
+    },
+    {
+     "wrong": "Cutting the reach short",
+     "fix": "Let arms straighten fully between reps.",
+     "why": "Reach and squeeze give the upper back its full range.",
+     "sources": [
+      "sbs",
+      "acedelt"
+     ]
+    }
+   ],
+   "safety": "If pregnant, skip face-down work from the second trimester and ask your doctor earlier. Set the bench firmly. Stop for shoulder or neck pain.",
+   "bestSecondView": "front: elbow flare and even dumbbells.",
+   "disagreements": [
+    {
+     "topic": "Elbow path",
+     "positions": "ACE study incline row: upper arms at right angles to the body (rear shoulders). A review reports more rear delt and less lat activity with wider elbows (3 people, not significant). Narrow grips favoured lats in seated rows.",
+     "default": "Elbows about 45 to 60 degrees from the ribs for a back row.",
+     "sources": [
+      "acedelt",
+      "sbs",
+      "grip",
+      "latrev"
+     ]
+    },
+    {
+     "topic": "Range",
+     "positions": "Upper-half range gave more lat activity in a prone barbell row, but results were mixed (16 men).",
+     "default": "Full range.",
+     "sources": [
+      "fischer"
+     ]
+    },
+    {
+     "topic": "Support and lower back",
+     "positions": "A free row loaded the lower back muscles more than machine rows (15 men). The pad likely reduces that load.",
+     "default": "Use the pad if your back tires first.",
+     "sources": [
+      "saeter",
+      "sbsm"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "acedelt",
+     "tier": 1,
+     "title": "Dynamite Delts: ACE Research Identifies Top Shoulder Exercises",
+     "author": "Sweeney S, Porcari JP et al.",
+     "year": "2014",
+     "url": "https://www.acefitness.org/continuing-education/prosource/september-2014/4972/dynamite-delts-ace-research-identifies-top-shoulder-exercises/",
+     "read": "full",
+     "sample": "16 men"
+    },
+    {
+     "id": "nieto",
+     "tier": 1,
+     "title": "Sex Differences in the Load-Velocity Profiles of Three Different Row Exercises",
+     "author": "Nieto-Acevedo R et al.",
+     "year": "2023",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10675667/",
+     "read": "full",
+     "sample": "14 men, 14 women"
+    },
+    {
+     "id": "fischer",
+     "tier": 1,
+     "title": "Impact of different ranges of motion in the prone barbell row on muscle excitation",
+     "author": "Fischer J et al.",
+     "year": "2025",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40513198/",
+     "read": "abstract",
+     "sample": "16 men"
+    },
+    {
+     "id": "saeter",
+     "tier": 1,
+     "title": "The Effect of Performing Bi- and Unilateral Row Exercises on Core Muscle Activation",
+     "author": "Saeterbakken A et al.",
+     "year": "2015",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/26134664/",
+     "read": "abstract",
+     "sample": "15 men"
+    },
+    {
+     "id": "sbs",
+     "tier": 2,
+     "title": "Does Your Rowing Grip Actually Affect Back Development?",
+     "author": "Gill C, Stronger by Science",
+     "year": "n.d.",
+     "url": "https://www.strongerbyscience.com/rowing/",
+     "read": "full",
+     "sample": "review article"
+    },
+    {
+     "id": "sbsm",
+     "tier": 2,
+     "title": "What makes a good muscle building exercise? (8 things to look out for)",
+     "author": "Stronger by Science",
+     "year": "n.d.",
+     "url": "https://www.strongerbyscience.com/good-muscle-building-exercise-tips/",
+     "read": "full",
+     "sample": "article"
+    },
+    {
+     "id": "grip",
+     "tier": 1,
+     "title": "High-Density Surface Electromyography Excitation of Prime Movers in the Narrow vs. Wide Grip Seated Row Exercise",
+     "author": "Padovan R et al.",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13795292/",
+     "read": "full",
+     "sample": "14 men"
+    },
+    {
+     "id": "latrev",
+     "tier": 1,
+     "title": "Electromyographic Analysis of Latissimus Dorsi Activation During Common Resistance Training Exercises: A Narrative Review",
+     "author": "Di Fonza D et al.",
+     "year": "2026",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13510307/",
+     "read": "full",
+     "sample": "narrative review"
+    },
+    {
+     "id": "preg",
+     "tier": 1,
+     "title": "Rethinking Prenatal and Postpartum Exercise",
+     "author": "Olsen J",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12798931/",
+     "read": "full",
+     "sample": "review"
+    }
+   ],
+   "build": [
+    {
+     "text": "Long arms: set the bench steeper or higher so dumbbells do not touch the floor.",
+     "basis": "geometry"
+    },
+    {
+     "text": "Short torso or short legs: keep chin clear of the top and brace your feet.",
+     "basis": "coaching judgement"
+    },
+    {
+     "text": "If the pad presses uncomfortably on your chest, set it lower or try Seated Cable Row.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Hang",
+     "line": "Prone on 45 degree incline: torso 45 to 50 degrees from vertical, legs back with feet on floor, knees slightly bent. Arms straight and vertical. Head just above the bench top. Blades forward."
+    },
+    {
+     "phase": "Pull",
+     "line": "Torso, hips, knees do not move. Blades back first, then elbows up and back, forearms staying vertical. Dumbbells rise beside the bench."
+    },
+    {
+     "phase": "Squeeze",
+     "line": "Dumbbells beside lower ribs, elbows just past the back, bent about 90 to 100 degrees, blades together."
+    },
+    {
+     "phase": "Lower",
+     "line": "Reverse to straight hanging arms; blades spread."
+    }
+   ],
+   "views": {
+    "best": "side",
+    "second": "front"
+   },
+   "checks": {
+    "men": "16 men (ACE incline row) and 16 men (prone barbell row) measured muscle activity. Technique not compared by body.",
+    "women": "14 women and 14 men did a prone bench row: women were slower at heavy shares of maximum. No technique difference was tested.",
+    "height": "Height or arm length technique: none found in 3 searches. Bench angle and height are the fit settings (geometry)."
+   }
+  },
+  {
+   "name": "Machine Row",
+   "setup": "Set seat so handles are level with your shoulders. Chest on the pad, feet flat.",
+   "phases": [
+    {
+     "name": "Reach",
+     "do": "Take the handles, arms straight, chest on the pad.",
+     "feel": "A light stretch in your upper back.",
+     "breath": "in",
+     "muscles": {
+      "upperback": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "lats": {
+       "level": 1,
+       "action": "lengthening"
+      }
+     },
+     "evidence": "Coaching guidance.",
+     "sources": [
+      "ace168",
+      "exlev"
+     ]
+    },
+    {
+     "name": "Pull",
+     "do": "Draw shoulder blades back, elbows back near your sides.",
+     "feel": "Mid back and lats working.",
+     "breath": "out",
+     "muscles": {
+      "upperback": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "lats": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "reardelts": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "biceps": {
+       "level": 2,
+       "action": "shortening"
+      }
+     },
+     "evidence": "Coaching guidance; machine row muscle study in 15 men measured trunk muscles only.",
+     "sources": [
+      "ace168",
+      "exlev",
+      "saeter"
+     ]
+    },
+    {
+     "name": "Squeeze",
+     "do": "Elbows pass your sides. Brief pause, chest still.",
+     "feel": "Shoulder blades together.",
+     "breath": "hold",
+     "muscles": {
+      "upperback": {
+       "level": 3,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 3,
+       "action": "holding"
+      },
+      "reardelts": {
+       "level": 2,
+       "action": "holding"
+      },
+      "biceps": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Coaching guidance.",
+     "sources": [
+      "ace168",
+      "exlev"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": "Straighten arms slowly, chest stays on the pad.",
+     "feel": "Controlled stretch.",
+     "breath": "in",
+     "muscles": {
+      "upperback": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "lats": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "reardelts": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "biceps": {
+       "level": 1,
+       "action": "lengthening"
+      }
+     },
+     "evidence": "Coaching guidance.",
+     "sources": [
+      "ace168",
+      "sbs"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Leaning back off the pad",
+     "fix": "Keep your chest on the pad and lower the weight.",
+     "why": "Leaning back turns the row into a body swing.",
+     "sources": [
+      "ace168",
+      "exlev"
+     ]
+    },
+    {
+     "wrong": "Shoulders roll forward or shrug",
+     "fix": "Keep them down and control the return.",
+     "why": "ACE cues shoulder blades back and down with no rounding on the return.",
+     "sources": [
+      "ace168"
+     ]
+    },
+    {
+     "wrong": "Seat too low or high",
+     "fix": "Set handles level with your shoulders.",
+     "why": "Seat height sets where your elbows travel.",
+     "sources": [
+      "ace168"
+     ]
+    }
+   ],
+   "safety": "Set the seat and pad before lifting. Start the weight gently and lower it without slamming. Stop for shoulder or back pain.",
+   "bestSecondView": "front: elbow width and even handles.",
+   "disagreements": [
+    {
+     "topic": "Shoulder blades",
+     "positions": "ACE holds them back and down; Stronger by Science advises full reach and squeeze.",
+     "default": "Allow a small reach forward without rounding, then draw back.",
+     "sources": [
+      "ace168",
+      "sbs"
+     ]
+    },
+    {
+     "topic": "Chest at the top",
+     "positions": "ExRx lifts the chest slightly while the lower chest stays on the pad; ACE keeps the body still.",
+     "default": "Chest stays on the pad.",
+     "sources": [
+      "exlev",
+      "ace168"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "ace168",
+     "tier": 1,
+     "title": "Seated Row, machine (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/168/seated-row/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "exlev",
+     "tier": 2,
+     "title": "Lever Seated Row",
+     "author": "ExRx",
+     "year": "n.d.",
+     "url": "https://exrx.net/WeightExercises/BackGeneral/LVSeatedRow",
+     "read": "extract",
+     "sample": "guidance"
+    },
+    {
+     "id": "saeter",
+     "tier": 1,
+     "title": "The Effect of Performing Bi- and Unilateral Row Exercises on Core Muscle Activation",
+     "author": "Saeterbakken A et al.",
+     "year": "2015",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/26134664/",
+     "read": "abstract",
+     "sample": "15 men"
+    },
+    {
+     "id": "sbs",
+     "tier": 2,
+     "title": "Does Your Rowing Grip Actually Affect Back Development?",
+     "author": "Gill C, Stronger by Science",
+     "year": "n.d.",
+     "url": "https://www.strongerbyscience.com/rowing/",
+     "read": "full",
+     "sample": "review article"
+    }
+   ],
+   "build": [
+    {
+     "text": "Short arms: move the chest pad back so you can straighten your arms with the weight lifted.",
+     "basis": "geometry"
+    },
+    {
+     "text": "Long arms: move the pad forward or use further grips so elbows can pass your sides.",
+     "basis": "geometry"
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Reach",
+     "line": "Seated, torso vertical (0 to 5 degrees) against a chest pad, knees about 90 degrees, feet flat. Arms forward, handles at shoulder to lower chest height, straight elbows, blades forward."
+    },
+    {
+     "phase": "Pull",
+     "line": "Torso still on pad. Blades back, elbows travel straight back close to the sides; lever handles follow a fixed arc."
+    },
+    {
+     "phase": "Squeeze",
+     "line": "Handles beside the chest, elbows behind torso, bent about 100 degrees, blades together."
+    },
+    {
+     "phase": "Return",
+     "line": "Reverse smoothly; arms straight, blades reach; weight does not clank down."
+    }
+   ],
+   "views": {
+    "best": "side",
+    "second": "front"
+   },
+   "checks": {
+    "men": "15 men: the free-weight bent-over row worked lower-back muscles more than machine rows. No technique difference reported.",
+    "women": "None found in 5 row-family searches. Same cues.",
+    "height": "Height or arm length technique: none found in 3 searches. Seat and chest pad settings handle size (ACE: handles level with shoulders)."
+   }
+  },
+  {
+   "name": "Inverted Row",
+   "setup": "Bar at about waist height. Lie under it, heels down, body straight, arms straight.",
+   "phases": [
+    {
+     "name": "Hang",
+     "do": "Grip the bar, squeeze glutes, body in one line.",
+     "feel": "Trunk and glutes holding.",
+     "breath": "in",
+     "muscles": {
+      "upperback": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "biceps": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Coaching and study protocol description.",
+     "sources": [
+      "aceback",
+      "exinv"
+     ]
+    },
+    {
+     "name": "Pull",
+     "do": "Draw shoulder blades back, pull chest to the bar.",
+     "feel": "Upper back and lats lifting you.",
+     "breath": "out",
+     "muscles": {
+      "upperback": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "lats": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "reardelts": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "biceps": {
+       "level": 2,
+       "action": "shortening"
+      }
+     },
+     "evidence": "Measured activity: lats, lower traps, biceps and rear delts very high (13 men, 13 women).",
+     "sources": [
+      "inv16",
+      "aceback"
+     ]
+    },
+    {
+     "name": "Top",
+     "do": "Chest near the bar, hips still in line.",
+     "feel": "Shoulder blades squeezed.",
+     "breath": "hold",
+     "muscles": {
+      "upperback": {
+       "level": 3,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 3,
+       "action": "holding"
+      },
+      "reardelts": {
+       "level": 2,
+       "action": "holding"
+      },
+      "biceps": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE study paused at the top.",
+     "sources": [
+      "aceback",
+      "inv16"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Lower until arms are straight, body stiff.",
+     "feel": "Slow stretch across your back.",
+     "breath": "in",
+     "muscles": {
+      "upperback": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "lats": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "reardelts": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "biceps": {
+       "level": 1,
+       "action": "lengthening"
+      }
+     },
+     "evidence": "Coaching and study protocol.",
+     "sources": [
+      "aceback",
+      "exinv"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Hips sag or pike",
+     "fix": "Squeeze glutes and abs; raise the bar if needed.",
+     "why": "The studied row keeps the body straight.",
+     "sources": [
+      "aceback",
+      "exinv"
+     ]
+    },
+    {
+     "wrong": "Stopping short",
+     "fix": "Pull chest to the bar and lower to straight arms.",
+     "why": "Full range trains the whole pull.",
+     "sources": [
+      "aceback",
+      "exinv"
+     ]
+    },
+    {
+     "wrong": "Shoulders roll forward at the bottom",
+     "fix": "Lower with control and keep shoulders from dropping forward.",
+     "why": "ACE cues not letting the shoulders roll forward on its suspension row.",
+     "sources": [
+      "aceback"
+     ]
+    }
+   ],
+   "safety": "Check the bar or rack cannot move or roll. Lower yourself, do not drop. Pregnant or recently gave birth: ask your doctor; keep lying-back work short from the second trimester.",
+   "bestSecondView": "front: grip width, elbows and level body. Draw the bar in front of the chest.",
+   "disagreements": [
+    {
+     "topic": "Grip width and direction",
+     "positions": "ACE study used wider than shoulders. A 26 person study found lat activity differed between overhand and underhand (abstract gives no direction).",
+     "default": "Overhand, a little wider than shoulders.",
+     "sources": [
+      "aceback",
+      "inv16"
+     ]
+    },
+    {
+     "topic": "Where the bar meets you",
+     "positions": "ExRx puts the lower chest under the bar; ACE says pull the chest to it.",
+     "default": "Lower chest to bar.",
+     "sources": [
+      "exinv",
+      "aceback"
+     ]
+    },
+    {
+     "topic": "Feet",
+     "positions": "A lower bar or feet further forward is harder.",
+     "default": "Heels on floor, legs straight; bend knees to make it easier.",
+     "sources": [
+      "exinv",
+      "vural"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "aceback",
+     "tier": 1,
+     "title": "ACE-SPONSORED RESEARCH: What Is the Best Back Exercise?",
+     "author": "Edelburg H, Porcari JP et al.",
+     "year": "2018",
+     "url": "https://www.acefitness.org/education-and-resources/professional/certified/april-2018/6959/ace-sponsored-research-what-is-the-best-back-exercise/",
+     "read": "full",
+     "sample": "19 men"
+    },
+    {
+     "id": "inv16",
+     "tier": 1,
+     "title": "Activation of Spinal Stabilizers and Shoulder Complex Muscles During an Inverted Row Using a Portable Pull-up Device and Body Weight Resistance",
+     "author": "Youdas JW et al.",
+     "year": "2016",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/26422610/",
+     "read": "abstract",
+     "sample": "13 men, 13 women"
+    },
+    {
+     "id": "exinv",
+     "tier": 2,
+     "title": "Inverted Row",
+     "author": "ExRx",
+     "year": "n.d.",
+     "url": "https://exrx.net/WeightExercises/BackGeneral/BWSupineRow",
+     "read": "extract",
+     "sample": "guidance"
+    },
+    {
+     "id": "fenwick",
+     "tier": 1,
+     "title": "Comparison of different rowing exercises: trunk muscle activation and lumbar spine motion, load, and stiffness",
+     "author": "Fenwick CM, Brown SH, McGill SM",
+     "year": "2009",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/19620925/",
+     "read": "abstract",
+     "sample": "7 men"
+    },
+    {
+     "id": "suspy",
+     "tier": 1,
+     "title": "Recruitment of Shoulder Complex and Torso Stabilizer Muscles With Rowing Exercises Using a Suspension Strap Training System",
+     "author": "Youdas JW et al.",
+     "year": "2021",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32940548/",
+     "read": "abstract",
+     "sample": "14 men, 14 women"
+    },
+    {
+     "id": "vural",
+     "tier": 1,
+     "title": "Can different variations of suspension exercises provide adequate loads and muscle activations for upper body training?",
+     "author": "Vural et al.",
+     "year": "2023",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10516423/",
+     "read": "full",
+     "sample": "male track athletes; power analysis 12"
+    },
+    {
+     "id": "preg",
+     "tier": 1,
+     "title": "Rethinking Prenatal and Postpartum Exercise",
+     "author": "Olsen J",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12798931/",
+     "read": "full",
+     "sample": "review"
+    }
+   ],
+   "build": [
+    {
+     "text": "Long legs or a low bar: check your back clears the floor at straight arms.",
+     "basis": "geometry"
+    },
+    {
+     "text": "Too hard: raise the bar or bend your knees. Too easy: lower the bar.",
+     "basis": "ExRx extract; coaching judgement"
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Hang",
+     "line": "On the back under a fixed bar about waist height, heels on floor, ankles-hips-shoulders in one straight line about 60 to 70 degrees from vertical. Arms straight up to the bar, blades spread."
+    },
+    {
+     "phase": "Pull",
+     "line": "Body rotates up about the heels as one stiff line. Blades together first, then elbows bend down and back about 45 to 60 degrees from the ribs. Bar and hands fixed."
+    },
+    {
+     "phase": "Top",
+     "line": "Lower chest at or just under the bar, elbows bent about 100 degrees behind the body, body steeper than at the start."
+    },
+    {
+     "phase": "Lower",
+     "line": "Reverse to straight arms; line kept; blades spread last."
+    }
+   ],
+   "views": {
+    "best": "side",
+    "second": "front"
+   },
+   "checks": {
+    "men": "7 men: the inverted row had the lowest lower-back load of three rows. 3 row types compared in that study.",
+    "women": "13 women and 13 men tested grips and foot support; the abstract reports no sex comparison. 14 women and 14 men tested suspension rows. Same cues; raise the bar to scale.",
+    "height": "Height or arm length technique: none found in 3 searches. Bar height sets difficulty; longer bodies need a higher bar or bent knees to clear (geometry)."
+   }
+  },
+  {
+   "name": "Rear Delt Fly",
+   "setup": "Hinge until chest nearly faces the floor, knees soft, dumbbells hanging, elbows slightly bent.",
+   "phases": [
+    {
+     "name": "Hang",
+     "do": "Brace, palms facing each other, elbows soft.",
+     "feel": "Back of shoulders lightly stretched.",
+     "breath": "in",
+     "muscles": {
+      "reardelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "upperback": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE descriptions.",
+     "sources": [
+      "acedelt",
+      "ace34"
+     ]
+    },
+    {
+     "name": "Raise",
+     "do": "Lift arms out sideways to shoulder level.",
+     "feel": "Back of your shoulders.",
+     "breath": "out",
+     "muscles": {
+      "reardelts": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "upperback": {
+       "level": 2,
+       "action": "shortening"
+      }
+     },
+     "evidence": "Measured: seated rear lateral raise about 73% of maximum for rear delts (16 men).",
+     "sources": [
+      "acedelt"
+     ]
+    },
+    {
+     "name": "Top",
+     "do": "Elbows level with shoulders, no swing. Brief hold.",
+     "feel": "Rear shoulders squeezed.",
+     "breath": "hold",
+     "muscles": {
+      "reardelts": {
+       "level": 3,
+       "action": "holding"
+      },
+      "upperback": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE: elbows at shoulder height, fixed bend.",
+     "sources": [
+      "acedelt",
+      "ace34"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Lower slowly, keeping the same elbow bend.",
+     "feel": "Slow stretch across shoulders.",
+     "breath": "in",
+     "muscles": {
+      "reardelts": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "upperback": {
+       "level": 1,
+       "action": "lengthening"
+      }
+     },
+     "evidence": "ACE description.",
+     "sources": [
+      "acedelt",
+      "ace34"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Swinging the weights up",
+     "fix": "Use light weights and keep your torso still.",
+     "why": "Swinging takes work away from the rear shoulders.",
+     "sources": [
+      "tech",
+      "acedelt"
+     ]
+    },
+    {
+     "wrong": "Bending elbows and rowing",
+     "fix": "Keep one small elbow bend the whole way.",
+     "why": "ACE uses a fixed elbow position, which makes it a fly rather than a row.",
+     "sources": [
+      "acedelt"
+     ]
+    },
+    {
+     "wrong": "Lifting behind the head line",
+     "fix": "Stop with arms level, beside or slightly ahead of your ears.",
+     "why": "Going further back shifts work toward the lats.",
+     "sources": [
+      "ace34"
+     ]
+    }
+   ],
+   "safety": "Use light weights and a braced, flat back. Stop for shoulder or back pain. Sit, with chest near thighs, if standing bent over bothers your back.",
+   "bestSecondView": "back: arms level and symmetrical.",
+   "disagreements": [
+    {
+     "topic": "Body position",
+     "positions": "ACE study: seated, torso on thighs. ACE library: chest on 45 to 60 degree incline. Also done standing hinged.",
+     "default": "Standing hinge, as drawn; sitting, incline or cables are fine.",
+     "sources": [
+      "acedelt",
+      "ace34",
+      "ace353"
+     ]
+    },
+    {
+     "topic": "Elbow bend",
+     "positions": "ACE study says 10 to 30 degrees fixed; ACE incline says slight.",
+     "default": "About 15 to 25 degrees, fixed.",
+     "sources": [
+      "acedelt",
+      "ace34"
+     ]
+    },
+    {
+     "topic": "Palms",
+     "positions": "Neutral beat overhand for rear delt activity on a reverse fly machine (19 men).",
+     "default": "Palms facing each other.",
+     "sources": [
+      "schoen",
+      "ace34"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "acedelt",
+     "tier": 1,
+     "title": "Dynamite Delts: ACE Research Identifies Top Shoulder Exercises",
+     "author": "Sweeney S, Porcari JP et al.",
+     "year": "2014",
+     "url": "https://www.acefitness.org/continuing-education/prosource/september-2014/4972/dynamite-delts-ace-research-identifies-top-shoulder-exercises/",
+     "read": "full",
+     "sample": "16 men"
+    },
+    {
+     "id": "ace34",
+     "tier": 1,
+     "title": "Incline Reverse Fly (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/34/incline-reverse-fly/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "ace353",
+     "tier": 1,
+     "title": "Reverse Fly, cable (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/353/reverse-fly/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "schoen",
+     "tier": 1,
+     "title": "Effect of hand position on EMG activity of the posterior shoulder musculature during a horizontal abduction exercise",
+     "author": "Schoenfeld B et al.",
+     "year": "2013",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/23302754/",
+     "read": "abstract",
+     "sample": "19 men"
+    },
+    {
+     "id": "zhu",
+     "tier": 1,
+     "title": "Biomechanical evaluation of posterior deltoid exercises and kinematic trajectory modeling",
+     "author": "Zhu Q et al.",
+     "year": "2025",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41964926/",
+     "read": "abstract",
+     "sample": "10 men, computer model"
+    },
+    {
+     "id": "tech",
+     "tier": 1,
+     "title": "Optimizing Resistance Training Technique to Maximize Muscle Hypertrophy: A Narrative Review",
+     "author": "Androulakis Korakakis P, Wolf M et al.",
+     "year": "2023",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10801605/",
+     "read": "full",
+     "sample": "narrative review"
+    }
+   ],
+   "build": [
+    {
+     "text": "Long arms: the weights feel heavier at full reach. Go lighter or bend elbows a little more, fixed.",
+     "basis": "geometry"
+    },
+    {
+     "text": "Tight hamstrings or long thighs: bend knees more or sit down.",
+     "basis": "geometry"
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Hang",
+     "line": "Torso 75 to 85 degrees from vertical, knees bent about 25 degrees, spine flat. Arms hang below shoulders, palms facing, elbows bent about 15 to 20 degrees. Blades slightly apart."
+    },
+    {
+     "phase": "Raise",
+     "line": "Only the arms move: upper arms travel out to the side in a wide arc, at right angles to the torso, about 80 to 90 degrees. Elbow angle fixed. Blades move together late in the raise."
+    },
+    {
+     "phase": "Top",
+     "line": "Elbows and dumbbells level with the back, in line with shoulders or ears, not behind."
+    },
+    {
+     "phase": "Lower",
+     "line": "Same arc down, slowly."
+    }
+   ],
+   "views": {
+    "best": "side",
+    "second": "back"
+   },
+   "checks": {
+    "men": "16 men (ACE) and 10 men (model) found high rear delt demand. No body-based technique change.",
+    "women": "None found in 5 row-family searches. Same cues, light weights.",
+    "height": "Height or arm length technique: none found in 3 searches. Arm length changes leverage, so choose weight by control (geometry)."
+   }
+  },
+  {
+   "name": "Reverse Pec Deck",
+   "setup": "Sit facing the pad, chest on it. Set seat so handles are level with your shoulders.",
+   "phases": [
+    {
+     "name": "Start",
+     "do": "Hold handles in front, elbows softly bent.",
+     "feel": "Rear shoulders lightly stretched.",
+     "breath": "in",
+     "muscles": {
+      "reardelts": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "upperback": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ExRx setup.",
+     "sources": [
+      "exfly"
+     ]
+    },
+    {
+     "name": "Open",
+     "do": "Sweep arms out and back, elbows high.",
+     "feel": "Back of your shoulders.",
+     "breath": "out",
+     "muscles": {
+      "reardelts": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "upperback": {
+       "level": 2,
+       "action": "shortening"
+      }
+     },
+     "evidence": "Measured: more rear delt activity than seated row or incline pulldown (12 men).",
+     "sources": [
+      "franke",
+      "exfly"
+     ]
+    },
+    {
+     "name": "Hold",
+     "do": "Stop with arms about level with your shoulders.",
+     "feel": "Squeeze behind the shoulders.",
+     "breath": "hold",
+     "muscles": {
+      "reardelts": {
+       "level": 3,
+       "action": "holding"
+      },
+      "upperback": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned; coaching stops at or just behind the back line.",
+     "sources": [
+      "exfly",
+      "ace34"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": "Bring handles forward slowly, chest still.",
+     "feel": "A controlled stretch.",
+     "breath": "in",
+     "muscles": {
+      "reardelts": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "upperback": {
+       "level": 1,
+       "action": "lengthening"
+      }
+     },
+     "evidence": "Reasoned.",
+     "sources": [
+      "exfly",
+      "schoen"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Elbows drop below the handles",
+     "fix": "Keep elbows high, level with shoulders.",
+     "why": "Dropping the elbows brings the lats in.",
+     "sources": [
+      "exfly",
+      "sbs"
+     ]
+    },
+    {
+     "wrong": "Pushing far behind your body",
+     "fix": "Stop just past your shoulder line.",
+     "why": "Going far back shifts work away from the rear shoulders.",
+     "sources": [
+      "ace34",
+      "exfly"
+     ]
+    },
+    {
+     "wrong": "Jerking or lifting chest off the pad",
+     "fix": "Use less weight and keep chest still.",
+     "why": "Momentum takes load off the target muscle.",
+     "sources": [
+      "tech",
+      "exfly"
+     ]
+    }
+   ],
+   "safety": "Set the seat and start position before loading. Move smoothly and stay in a range that feels comfortable. Stop for shoulder pain.",
+   "bestSecondView": "back: symmetry and elbow height.",
+   "disagreements": [
+    {
+     "topic": "Grip",
+     "positions": "Neutral handles gave slightly more rear delt and infraspinatus activity than overhand (19 men); ExRx has both.",
+     "default": "Neutral, palms facing, if the machine allows.",
+     "sources": [
+      "schoen",
+      "exfly"
+     ]
+    },
+    {
+     "topic": "End point",
+     "positions": "ExRx: elbows just behind the back. ACE incline fly: level with or ahead of the ears.",
+     "default": "In line with shoulders, or only just past.",
+     "sources": [
+      "exfly",
+      "ace34"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "exfly",
+     "tier": 2,
+     "title": "Lever Seated Reverse Fly (overhand grip)",
+     "author": "ExRx",
+     "year": "n.d.",
+     "url": "https://exrx.net/WeightExercises/DeltoidPosterior/LVReverseFlyOverhand",
+     "read": "extract",
+     "sample": "guidance"
+    },
+    {
+     "id": "franke",
+     "tier": 1,
+     "title": "Analysis of anterior, middle and posterior deltoid activation during single and multijoint exercises",
+     "author": "Franke RA et al.",
+     "year": "2015",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24947920/",
+     "read": "abstract",
+     "sample": "12 men"
+    },
+    {
+     "id": "schoen",
+     "tier": 1,
+     "title": "Effect of hand position on EMG activity of the posterior shoulder musculature during a horizontal abduction exercise",
+     "author": "Schoenfeld B et al.",
+     "year": "2013",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/23302754/",
+     "read": "abstract",
+     "sample": "19 men"
+    },
+    {
+     "id": "ace34",
+     "tier": 1,
+     "title": "Incline Reverse Fly (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/34/incline-reverse-fly/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "sbs",
+     "tier": 2,
+     "title": "Does Your Rowing Grip Actually Affect Back Development?",
+     "author": "Gill C, Stronger by Science",
+     "year": "n.d.",
+     "url": "https://www.strongerbyscience.com/rowing/",
+     "read": "full",
+     "sample": "review article"
+    },
+    {
+     "id": "tech",
+     "tier": 1,
+     "title": "Optimizing Resistance Training Technique to Maximize Muscle Hypertrophy: A Narrative Review",
+     "author": "Androulakis Korakakis P, Wolf M et al.",
+     "year": "2023",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10801605/",
+     "read": "full",
+     "sample": "narrative review"
+    }
+   ],
+   "build": [
+    {
+     "text": "Short or long arms: move the handle start so you reach with a soft elbow bend.",
+     "basis": "geometry"
+    },
+    {
+     "text": "Short torso: raise the seat until handles sit at shoulder height.",
+     "basis": "geometry"
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Start",
+     "line": "Seated astride, torso vertical against chest pad, feet flat. Arms forward at shoulder height, elbows bent about 15 to 25 degrees, handles nearly together."
+    },
+    {
+     "phase": "Open",
+     "line": "Torso still. Upper arms sweep horizontally out and back about 90 degrees, elbow angle fixed. Blades move together toward the end."
+    },
+    {
+     "phase": "Hold",
+     "line": "Arms about in line with the shoulders, seen from above a near straight line."
+    },
+    {
+     "phase": "Return",
+     "line": "Same arc forward under control."
+    }
+   ],
+   "views": {
+    "best": "side",
+    "second": "back"
+   },
+   "checks": {
+    "men": "19 men tested hand position and 12 men compared exercises. Choose neutral grip if offered.",
+    "women": "None found in 5 row-family searches. Same cues.",
+    "height": "Height or arm length technique: none found in 3 searches. Seat height and handle start are the fit settings (geometry)."
+   }
+  },
+  {
+   "name": "Face Pull",
+   "setup": "Rope on a high pulley. Stand tall, staggered or level feet, arms straight toward it.",
+   "phases": [
+    {
+     "name": "Reach",
+     "do": "Stand tall, ribs down, arms straight, rope taut.",
+     "feel": "Light stretch behind your shoulders.",
+     "breath": "in",
+     "muscles": {
+      "reardelts": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "upperback": {
+       "level": 1,
+       "action": "holding"
+      },
+      "traps": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "NSCA description.",
+     "sources": [
+      "nsca",
+      "exrope"
+     ]
+    },
+    {
+     "name": "Pull",
+     "do": "Draw shoulder blades back, pull rope to your face, elbows high.",
+     "feel": "Rear shoulders and mid back.",
+     "breath": "out",
+     "muscles": {
+      "reardelts": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "upperback": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "traps": {
+       "level": 2,
+       "action": "shortening"
+      }
+     },
+     "evidence": "NSCA sequence. A similar high suspension row was high for traps and rear delts (14 men, 14 women).",
+     "sources": [
+      "nsca",
+      "suspy"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": "Hands beside your ears, knuckles back.",
+     "feel": "Back of shoulders squeezed and turned.",
+     "breath": "hold",
+     "muscles": {
+      "reardelts": {
+       "level": 3,
+       "action": "holding"
+      },
+      "upperback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "traps": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Coaching: horizontal pull with outward rotation.",
+     "sources": [
+      "sbs",
+      "nsca"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": "Straighten arms slowly and let shoulder blades reach.",
+     "feel": "Controlled stretch.",
+     "breath": "in",
+     "muscles": {
+      "reardelts": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "upperback": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "traps": {
+       "level": 1,
+       "action": "lengthening"
+      }
+     },
+     "evidence": "NSCA description.",
+     "sources": [
+      "nsca"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Elbows drop toward your ribs",
+     "fix": "Keep elbows about shoulder height and lead them out.",
+     "why": "Low elbows turn it into a lat row.",
+     "sources": [
+      "exrope",
+      "sbs"
+     ]
+    },
+    {
+     "wrong": "Leaning back to move the weight",
+     "fix": "Stand tall and lighten the load.",
+     "why": "The torso stays upright in the described technique.",
+     "sources": [
+      "nsca",
+      "exrope"
+     ]
+    },
+    {
+     "wrong": "Pulling only with the arms",
+     "fix": "Let the shoulder blades draw back first.",
+     "why": "NSCA starts each rep with the shoulder blades.",
+     "sources": [
+      "nsca"
+     ]
+    }
+   ],
+   "safety": "Choose a light weight, brace so you do not tip, and pull toward your face slowly. Stop for shoulder pain.",
+   "bestSecondView": "back: elbows high and hands apart either side of the head.",
+   "disagreements": [
+    {
+     "topic": "External rotation",
+     "positions": "NSCA returns by rotating the upper arms inward, so the pull turns them out; Stronger by Science names horizontal pull plus outward rotation; ExRx rope row describes a pull to chest or neck without it.",
+     "default": "Finish with hands just above and outside the elbows, only as far as comfortable.",
+     "sources": [
+      "nsca",
+      "sbs",
+      "exrope"
+     ]
+    },
+    {
+     "topic": "Grip",
+     "positions": "NSCA: overhand, palms down. In a band pull-apart, palm up raised rotator cuff work and palm down raised rear delt work (10 men).",
+     "default": "Overhand rope ends, as NSCA.",
+     "sources": [
+      "nsca",
+      "band"
+     ]
+    },
+    {
+     "topic": "Pull height and target",
+     "positions": "NSCA: high pulley to the face. ExRx: head height or slightly above to upper chest or neck.",
+     "default": "Pulley just above head, pull to nose or forehead.",
+     "sources": [
+      "nsca",
+      "exrope"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "nsca",
+     "tier": 1,
+     "title": "Face Pull (Machine)",
+     "author": "NSCA",
+     "year": "n.d.",
+     "url": "https://www.nsca.com/education/articles/kinetic-select/face-pull-machine/",
+     "read": "extract",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "sbs",
+     "tier": 2,
+     "title": "Does Your Rowing Grip Actually Affect Back Development?",
+     "author": "Gill C, Stronger by Science",
+     "year": "n.d.",
+     "url": "https://www.strongerbyscience.com/rowing/",
+     "read": "full",
+     "sample": "review article"
+    },
+    {
+     "id": "exrope",
+     "tier": 2,
+     "title": "Cable Standing Rear Delt Row (with rope)",
+     "author": "ExRx",
+     "year": "n.d.",
+     "url": "https://exrx.net/WeightExercises/DeltoidPosterior/CBStandingRearDeltRowRope",
+     "read": "extract",
+     "sample": "guidance"
+    },
+    {
+     "id": "suspy",
+     "tier": 1,
+     "title": "Recruitment of Shoulder Complex and Torso Stabilizer Muscles With Rowing Exercises Using a Suspension Strap Training System",
+     "author": "Youdas JW et al.",
+     "year": "2021",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32940548/",
+     "read": "abstract",
+     "sample": "14 men, 14 women"
+    },
+    {
+     "id": "zhu",
+     "tier": 1,
+     "title": "Biomechanical evaluation of posterior deltoid exercises and kinematic trajectory modeling",
+     "author": "Zhu Q et al.",
+     "year": "2025",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41964926/",
+     "read": "abstract",
+     "sample": "10 men, computer model"
+    },
+    {
+     "id": "band",
+     "tier": 1,
+     "title": "Band Pull-Apart Exercise: Effects of Movement Direction and Hand Position on Shoulder Muscle Activity",
+     "author": "Fukunaga T et al.",
+     "year": "2022",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8975561/",
+     "read": "full",
+     "sample": "10 men"
+    }
+   ],
+   "build": [
+    {
+     "text": "Set the pulley a little above your own head, not the machine top.",
+     "basis": "coaching judgement"
+    },
+    {
+     "text": "Long arms: step further back so the stack stays lifted at full reach.",
+     "basis": "geometry"
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Reach",
+     "line": "Standing, knees soft, torso 0 degrees (no lean back beyond a few degrees). Arms straight forward and a little up toward a pulley just above head height. Blades forward."
+    },
+    {
+     "phase": "Pull",
+     "line": "Blades back first with straight elbows, then elbows travel out and back at shoulder height or slightly above, elbows bending. Rope ends split."
+    },
+    {
+     "phase": "Finish",
+     "line": "Rope ends beside the ears, elbows bent about 90 degrees, level with or just behind shoulders, forearms angled up (hands above elbows)."
+    },
+    {
+     "phase": "Return",
+     "line": "Rotate forearms down, straighten elbows, blades reach."
+    }
+   ],
+   "views": {
+    "best": "side",
+    "second": "back"
+   },
+   "checks": {
+    "men": "10 men (model) and 10 men (band pull-apart) informed the muscle notes. No body-based change.",
+    "women": "None found in 5 row-family searches for face pulls; a suspension row study included 14 women. Same cues.",
+    "height": "Height or arm length technique: none found in 3 searches. Set pulley height to your head (geometry)."
+   }
+  }
+ ]
+}

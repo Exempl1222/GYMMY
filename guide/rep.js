@@ -1,8 +1,10 @@
 /* How each rep plays: h = picture height, t = [ms, key poses travelled through] per phase (same order as the notes),
    v = the two angles [clip, derived view ('' = the clip's own), label, centre x]; clip 'map' = standing muscle view, front or back.
+   w = picture width, 94 unless given. Views 'chest' and 'spine' look square on to the body.
    fade = phases that end standing tall, where the load on the hips and knees drops away.
-   thumb = [key pose, centre x, width, height] for the small picture. */
-const D=[0,1,2,3,4],U=[4,3,2,1,0];
+   thumb = [key pose, centre x, width, height, which angle (first if left out)] for the small picture. */
+const D=[0,1,2,3,4],U=[4,3,2,1,0],P4=[[900,0],[1900,0,8],[800,8],[1300,8,0]];   // P4: hold, down, pause, up, for clips of nine poses. U4: hold, up, squeeze, down
+const U4=[[900,0],[1300,0,8],[1000,8],[1900,8,0]];
 const REP={
  'Back Squat':{fade:3,fam:'Squat and leg press',h:108,t:[[900,0],[2000,...D],[700,4],[1300,...U]],v:[['squatBack','','Side',-4],['squatBack','front','Front',0]],thumb:[4,-3,80,78]},
  'Front Squat':{fade:3,fam:'Squat and leg press',h:108,t:[[900,0],[2000,...D],[700,4],[1300,...U]],v:[['squatFront','','Side',-4],['squatFront','front','Front',0]],thumb:[4,-3,80,78]},
@@ -30,6 +32,41 @@ const REP={
  'Close-Grip Lat Pulldown':{fam:'Vertical pull',h:114,t:[[900,0],[1300,...D],[1000,4],[2000,...U]],v:[['pulldownClose','','Side',4],['pulldownCloseBack','','Back',0]],thumb:[4,4,104,108]},
  'Straight-Arm Pulldown':{fam:'Vertical pull',h:114,t:[[900,0],[1500,0,1],[1000,1],[2000,1,0]],v:[['pulldownStraight','','Side',12],['pulldownStraight','back','Back',0]],thumb:[1,12,104,112]},
  'Dead Hang':{fam:'Vertical pull',h:120,t:[[1500,0,1],[3500,1],[1500,1,0]],v:[['deadhang','','Front',0],['deadhangSide','','Side',2]],thumb:[1,0,92,114]},
+ 'Barbell Bench Press':{fam:'Bench, push-up and dips',h:86,t:P4,v:[['bench','','Side',-4],['bench','chest','From above',0]],thumb:[8,-4,90,72]},
+ 'Incline Barbell Bench Press':{fam:'Bench, push-up and dips',h:92,t:P4,v:[['benchIncl','','Side',0],['benchIncl','chest','Facing the chest',0]],thumb:[8,0,84,78]},
+ 'Decline Bench Press':{fam:'Bench, push-up and dips',h:86,t:P4,v:[['benchDecl','','Side',-1],['benchDecl','chest','From above',0]],thumb:[8,-1,92,72]},
+ 'Dumbbell Bench Press':{fam:'Bench, push-up and dips',h:86,t:P4,v:[['benchDb','','Side',-4],['benchDb','chest','From above',0]],thumb:[0,-4,90,72]},
+ 'Incline Dumbbell Press':{fam:'Bench, push-up and dips',h:92,t:P4,v:[['benchInclDb','','Side',0],['benchInclDb','chest','Facing the chest',0]],thumb:[0,0,84,88]},
+ 'Chest Press Machine':{fam:'Bench, push-up and dips',h:96,t:[[900,0],[1200,0,8],[1000,8],[1900,8,0]],v:[['pressMach','','Side',6],['pressMach','front','Front',0]],thumb:[8,6,84,92]},
+ 'Smith Machine Bench Press':{fam:'Bench, push-up and dips',h:86,t:P4,v:[['benchSmith','','Side',-4],['benchSmith','chest','From above',0]],thumb:[8,-4,90,78]},
+ 'Close-Grip Bench Press':{fam:'Bench, push-up and dips',h:86,t:P4,v:[['benchClose','','Side',-4],['benchClose','chest','From above',0]],thumb:[8,0,90,86,1]},
+ 'Push-Up':{fam:'Bench, push-up and dips',h:100,w:106,t:P4,v:[['pushup','','Side',-6],['pushup','chest','From below',0]],thumb:[8,-6,106,50]},
+ 'Diamond Push-Up':{fam:'Bench, push-up and dips',h:100,w:106,t:P4,v:[['pushupDiamond','','Side',-6],['pushupDiamond','chest','From below',0]],thumb:[8,0,80,104,1]},
+ 'Chest Dips':{fam:'Bench, push-up and dips',h:104,t:P4,v:[['dipsChest','','Side',-2],['dipsChest','front','Front',0]],thumb:[8,-2,84,92]},
+ 'Triceps Dips':{fam:'Bench, push-up and dips',h:104,t:P4,v:[['dipsTri','','Side',-2],['dipsTri','front','Front',0]],thumb:[8,-2,84,92]},
+ 'Bench Dips':{fam:'Bench, push-up and dips',h:80,t:P4,v:[['benchDips','','Side',4],['benchDips','front','Front',0]],thumb:[8,4,80,66]},
+ 'Overhead Press':{fam:'Overhead press and raises',h:116,t:U4,v:[['ohp','','Side',0],['ohp','front','Front',0]],thumb:[8,0,96,124]},
+ 'Dumbbell Shoulder Press':{fam:'Overhead press and raises',h:96,t:U4,v:[['dbPress','front','Front',0],['dbPress','','Side',4]],thumb:[0,0,80,76]},
+ 'Arnold Press':{fam:'Overhead press and raises',h:96,t:U4,v:[['arnold','front','Front',0],['arnold','','Side',4]],thumb:[0,0,80,76]},
+ 'Machine Shoulder Press':{fam:'Overhead press and raises',h:96,t:U4,v:[['machPress','','Side',10],['machPress','front','Front',0]],thumb:[8,10,84,92]},
+ 'Push Press':{fam:'Overhead press and raises',h:116,t:[[900,0],[900,0,2],[1300,3,10],[1000,10],[2000,10,17]],v:[['pushpress','','Side',0],['pushpress','front','Front',0]],thumb:[2,0,90,94]},
+ 'Lateral Raise':{fam:'Overhead press and raises',h:98,t:U4,v:[['latRaise','front','Front',0],['latRaise','','Side',4]],thumb:[8,0,94,106]},
+ 'Cable Lateral Raise':{fam:'Overhead press and raises',h:98,t:U4,v:[['latRaiseCable','front','Front',0],['latRaiseCable','','Side',4]],thumb:[8,0,94,106]},
+ 'Front Raise':{fam:'Overhead press and raises',h:98,t:U4,v:[['frontRaise','','Side',8],['frontRaise','front','Front',0]],thumb:[8,8,90,106]},
+ 'Upright Row':{fam:'Overhead press and raises',h:98,t:U4,v:[['upright','front','Front',0],['upright','','Side',2]],thumb:[8,0,84,106]},
+ 'Barbell Shrug':{fam:'Overhead press and raises',h:98,t:U4,v:[['shrugBb','back','Back',0],['shrugBb','','Side',2]],thumb:[8,0,94,106]},
+ 'Dumbbell Shrug':{fam:'Overhead press and raises',h:98,t:U4,v:[['shrugDb','back','Back',0],['shrugDb','','Side',2]],thumb:[8,0,84,106]},
+ 'Barbell Row':{fam:'Rows and rear shoulders',h:88,t:U4,v:[['rowBb','','Side',2],['rowBb','spine','Back, from above',0]],thumb:[8,2,84,80]},
+ 'Pendlay Row':{fam:'Rows and rear shoulders',h:88,t:U4,v:[['rowPend','','Side',2],['rowPend','spine','Back, from above',0]],thumb:[0,2,84,72]},
+ 'Dumbbell Row':{fam:'Rows and rear shoulders',h:88,t:U4,v:[['rowDb','','Side',0],['rowDb','spine','Back, from above',0]],thumb:[8,0,90,72]},
+ 'T-Bar Row':{fam:'Rows and rear shoulders',h:88,t:U4,v:[['rowT','','Side',-8],['rowT','spine','Back, from above',0]],thumb:[8,-10,92,80]},
+ 'Seated Cable Row':{fam:'Rows and rear shoulders',h:84,t:U4,v:[['rowCable','','Side',28],['rowCable','spine','Back',0]],thumb:[8,28,92,72]},
+ 'Chest-Supported Row':{fam:'Rows and rear shoulders',h:88,t:U4,v:[['rowChest','','Side',2],['rowChest','spine','Back, from above',0]],thumb:[8,2,84,80]},
+ 'Machine Row':{fam:'Rows and rear shoulders',h:88,t:U4,v:[['rowMach','','Side',14],['rowMach','back','Back',0]],thumb:[8,14,80,76]},
+ 'Inverted Row':{fam:'Rows and rear shoulders',h:98,w:106,t:U4,v:[['rowInv','','Side',28],['rowInv','spine','Back, from below',0]],thumb:[8,28,106,66]},
+ 'Rear Delt Fly':{fam:'Rows and rear shoulders',h:88,t:U4,v:[['rearFly','spine','Back, from above',0],['rearFly','','Side',2]],thumb:[8,0,94,84]},
+ 'Reverse Pec Deck':{fam:'Rows and rear shoulders',h:88,t:U4,v:[['rearDeck','back','Back',0],['rearDeck','','Side',10]],thumb:[8,0,94,84]},
+ 'Face Pull':{fam:'Rows and rear shoulders',h:104,t:U4,v:[['facepull','','Side',22],['facepull','back','Back',0]],thumb:[8,24,94,112]},
 };
 
 /* Hot spots. One fixed set of muscles per lift (the five that matter most), each at its own level in every phase,
