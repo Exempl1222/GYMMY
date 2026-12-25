@@ -16,7 +16,7 @@ Every citation behind the phase notes, mistakes, build tips and disagreements wa
 
 ## Not verified
 
-29 entries are search extracts from ExRx, NSCA, Squat University, Bret Contreras and The Conversation. ExRx refuses automated readers and the others are not reachable here. The leg press, hack squat and goblet squat tips above now rest on ExRx extracts alone.
+29 entries are search extracts from ExRx, NSCA, Squat University, Bret Contreras and The Conversation. ExRx refuses automated readers and the others are not reachable here. 21 of the mistake tips across 12 lifts rest on those extracts alone, mostly machine set-up and position cues.
 
 For studies marked abstract, only the abstract was compared.
 
