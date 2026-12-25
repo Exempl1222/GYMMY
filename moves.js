@@ -6,6 +6,9 @@
    sh = shoulder blade travel [forward, up], c = upper-back arch (+ lifts the chest). w = wrist angle, lk = leg shortening when the legs are turned out, ft = foot angle (0 flat). A trailing 2 (H2, U2, F2, L2, ft2) is the far limb; without it the far limb copies the near one.
    Arms that leave the side plane (presses, rows, raises): add Hz, how far the hand is from the middle of the body, and pole [forward, up, out], the way the
    elbow points. The arm is then solved in three dimensions, so the side view foreshortens it and every other view is the same arm from another angle.
+   Bending and turning: b = how far the spine curls forward between hips and shoulders (t is then the lean of the hips), tw = how far the shoulders turn on
+   the hips, near shoulder forward. A clip with lr:1 uses its two sides differently: both arms light up and front views put each side where it belongs.
+   Loops (cyc:1) run forwards for ever: the last key pose is the first one again. gx = how far the ground or belt has slid back.
    Extra views of a side pose: 'front', 'back', and square on to the body however it leans: 'chest' and 'spine' (y0 = height of the hips in that picture).
    Front pose: explicit points for the right half (E elbow, H hand, K knee, F ankle), mirrored unless a trailing 2 gives the other side.
    A clip is {v view, f key poses, p props, loop, tiles, note}. Each key pose only lists what changes from the one before. */
@@ -15,6 +18,8 @@ const TH=23,SH=23,TO=27,UA=15,FA=14,R=Math.PI/180;
 const dir=a=>[Math.sin(a*R),-Math.cos(a*R)],add=(p,d,l=1)=>[p[0]+d[0]*l,p[1]+d[1]*l];
 let BODY='m';
 const JOINT={m:[9,5],f:[8.5,5.4]};   // half width of the shoulder and hip joints
+/* a curled spine: the lean grows by b from the hips to the shoulders, most of it in the middle. Gives the line [forward, up] and lean at each eighth. */
+const SPN=8,arc=(t,b)=>{const out=[[0,0,t]];let x=0,y=0;for(let i=0;i<SPN*4;i++){const k=(i+.5)/SPN/4,g=(t+b*k*k*(3-2*k))*R;x+=Math.sin(g)*TO/SPN/4;y+=Math.cos(g)*TO/SPN/4;if(i%4===3){const q=(i+1)/SPN/4;out.push([x,y,t+b*q*q*(3-2*q)])}}return out};
 const V=(a,f)=>a.map(f),len=a=>Math.hypot(...a),dot=(a,b)=>a.reduce((s,v,i)=>s+v*b[i],0);
 const lerp=(a,b,k)=>a+(b-a)*k,dist=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1]);
 
@@ -408,18 +413,19 @@ function arm3(a,b,pole){   // shoulder a, wrist b, all [forward, up, out]: the e
 function side(p){
   if(p.gr){   // walking and running: drop the body until the lowest foot is on the ground (gs = slope)
     const o=side({...p,gr:0}),d=Math.min(...[o.P.a,o.P.t,o.Q.a,o.Q.t].map(q=>q[1]-(p.gs||0)*q[0]))-3;return side({...p,gr:0,h:[p.h[0],p.h[1]-d]})}
-  const u=up(p.t),f=fw(p.t),h=p.h&&!p.s?p.h:add(p.s,u,-TO),s=p.s||add(h,u,TO),sh=p.sh||[0,0],sj=add(add(s,f,sh[0]),u,sh[1]),o={h,s,sj,u,f,r:p.r,c:p.c||0,m:0};
-  const arm=(H,Hs,U,Hz,pole)=>{
-    if(Hz!==undefined){const q=arm3([...sj,JOINT[BODY][0]+(p.sw||0)],[...H,Hz],pole);o.m=Math.max(o.m,q.m);return q}
+  const bn=p.b||0,tt=p.t+bn,u=up(tt),f=fw(tt),sp=bn?arc(p.t,bn):0,sv=sp?sp[SPN]:0,h=p.h&&!p.s?p.h:sp?[p.s[0]-sv[0],p.s[1]-sv[1]]:add(p.s,u,-TO),s=p.s||(sp?[h[0]+sv[0],h[1]+sv[1]]:add(h,u,TO)),sh=p.sh||[0,0],s0=add(add(s,f,sh[0]),u,sh[1]);
+  const W=JOINT[BODY][0]+(p.sw||0),tw=(p.tw||0)*R,sj=tw?add(s0,f,W*Math.sin(tw)):s0,sj2=tw?add(s0,f,-W*Math.sin(tw)):s0,o={h,s,sj,sj2,u,f,sp,tw:p.tw||0,r:p.r,gx:p.gx,c:p.c||0,m:0};
+  const arm=(H,Hs,U,Hz,pole,sj=o.sj)=>{
+    if(Hz!==undefined){const q=arm3([...sj,W*Math.cos(tw)],[...H,Hz],pole);o.m=Math.max(o.m,q.m);return q}
     if(U){const e=add(sj,dir(U[0]),UA);return{e,w:add(e,dir(U[1]),FA)}}
     const q=ik(sj,Hs?[s[0]+f[0]*Hs[0]+u[0]*Hs[1],s[1]+f[1]*Hs[0]+u[1]*Hs[1]]:H,UA,FA,p.eb||-1);o.m=Math.max(o.m,q.m);return{e:q.j,w:q.e}};
   const leg=(F,L)=>{if(L){const k=add(h,dir(L[0]),TH);return{k,a:add(k,dir(L[1]),SH)}}const q=ik(h,F,TH*(p.lk||1),SH*(p.lk||1),1);o.m=Math.max(o.m,q.m);return{k:q.j,a:q.e}};
-  o.A=arm(p.H,p.Hs,p.U,p.Hz,p.pole);o.B=p.H2||p.U2?arm(p.H2,null,p.U2,p.Hz2,p.pole2):o.A;
+  o.A=arm(p.H,p.Hs,p.U,p.Hz,p.pole);o.B=p.H2||p.U2?arm(p.H2,null,p.U2,p.Hz2,p.pole2,sj2):o.A;
   o.P=leg(p.F,p.L);o.Q=p.F2||p.L2?leg(p.F2,p.L2):o.P;
   for(const q of[o.A,o.B]){if(q.f3){q.g=add(q.w,q.f3,p.gp||0);q.gz=q.wz+q.f3[2]*(p.gp||0);continue}const l=dist(q.e,q.w)||1;q.g=p.gp?add(q.w,[(q.w[0]-q.e[0])/l,(q.w[1]-q.e[1])/l],p.gp):add(q.w,p.w===undefined?[0,0]:dir(p.w),p.w===undefined?0:6)}   // gp: the bar sits in the palm, not at the wrist
   const toe=(a,t)=>add(a,[Math.cos((t||0)*R),Math.sin((t||0)*R)],8);
   o.P.t=toe(o.P.a,p.ft);o.Q.t=toe(o.Q.a,p.ft2===undefined&&o.Q===o.P?p.ft:p.ft2);
-  const hu=up(p.t+(p.hd||0));o.nk=add(s,hu,5);o.hd=add(s,hu,11.5);o.hf=fw(p.t+(p.hd||0));return o;
+  const hu=up(tt+(p.hd||0));o.nk=add(s,hu,5);o.hd=add(s,hu,11.5);o.hf=fw(tt+(p.hd||0));return o;
 }
 function frontal(p){
   const t=p.t||0,u=up(t),r=[u[1],-u[0]],tl=p.tl||TO,s=add(p.h,u,tl),at=(q,x,y=0)=>[q[0]+r[0]*x+u[0]*y,q[1]+r[1]*x+u[1]*y],mir=q=>p.free?q:[2*p.h[0]-q[0],q[1]];
@@ -429,22 +435,22 @@ function frontal(p){
   o.A=mk(1,p.E,p.H,p.K,p.F);o.B=mk(-1,p.E2||mir(p.E),p.H2||mir(p.H),p.K2||mir(p.K),p.F2||mir(p.F));return o;
 }
 /* second angle: the same side pose seen from the front or back. Heights come from the side view, widths from z:[knee, foot, elbow, hand] */
-function mate(p,view){
-  const q=side(p),z=p.z||[8,8,11,11],y=a=>[0,a[1]],o={h:y(q.h),s:y(q.s),u:[0,1],r:[1,0],tl:Math.max(6,q.s[1]-q.h[1]),hd:y(q.hd),nk:y(q.nk),m:0,lean:p.t,over:view==='front'&&q.P.k[0]-q.h[0]>8};
-  const wide=A=>A.f3?[A.ez,A.wz,A.gz]:[z[2],z[3],z[3]],W=JOINT[BODY][0]+(p.sw||0);
+function mate(p,view,lr){
+  const q=side(p),z=p.z||[8,8,11,11],z2=p.z2||z,flip=lr&&(view==='front'||view==='chest'),y=a=>[0,a[1]],o={h:y(q.h),s:y(q.s),u:[0,1],r:[1,0],tl:Math.max(6,q.s[1]-q.h[1]),hd:y(q.hd),nk:y(q.nk),m:0,lean:p.t,over:view==='front'&&q.P.k[0]-q.h[0]>8};
+  const wide=A=>A.f3?[A.ez,A.wz,A.gz]:[z[2],z[3],z[3]],W=(JOINT[BODY][0]+(p.sw||0))*Math.cos((p.tw||0)*R),pair=mk=>{const a=mk(flip?-1:1,q.A,q.P,q.sj,z),b=mk(flip?1:-1,q.B,q.Q,q.sj2,z2);[o.A,o.B]=flip?[b,a]:[a,b];o.near=flip?-1:1;o.tw=p.tw||0;return o};
   if(view==='chest'||view==='spine'){   // square on to the chest or the back, however the body leans
-    const y0=p.y0||40,on=a=>(a[0]-q.h[0])*q.u[0]+(a[1]-q.h[1])*q.u[1]+y0,Y=a=>[0,on(a)],mk=(sg,A,P)=>{const w=wide(A);return{S:[W*sg,on(q.sj)-1],E:[w[0]*sg,on(A.e)],H:[w[1]*sg,on(A.w)],g:[w[2]*sg,on(A.g)],I:[JOINT[BODY][1]*sg,y0],K:[z[0]*sg,on(P.k)],F:[z[1]*sg,on(P.a)]}};
-    const k=(q.P.k[0]-q.h[0])*q.f[0]+(q.P.k[1]-q.h[1])*q.f[1];return{...o,h:[0,y0],s:Y(q.s),tl:TO,hd:Y(q.hd),nk:Y(q.nk),lean:0,over:view==='chest'&&k>8,A:mk(1,q.A,q.P),B:mk(-1,q.B,q.Q)}}
-  const mk=(sg,A,P)=>({S:[W*sg,q.sj[1]-1],E:[wide(A)[0]*sg,A.e[1]],H:[wide(A)[1]*sg,A.f3?A.w[1]:A.g[1]],g:[wide(A)[2]*sg,A.g[1]],I:[JOINT[BODY][1]*sg,q.h[1]],K:[z[0]*sg,P.k[1]],F:[z[1]*sg,P.a[1]]});
+    const y0=p.y0||40,on=a=>(a[0]-q.h[0])*q.u[0]+(a[1]-q.h[1])*q.u[1]+y0,Y=a=>[0,on(a)],mk=(sg,A,P,sj,z)=>{const w=wide(A);return{S:[W*sg,on(sj)-1],E:[w[0]*sg,on(A.e)],H:[w[1]*sg,on(A.w)],g:[w[2]*sg,on(A.g)],I:[JOINT[BODY][1]*sg,y0],K:[z[0]*sg,on(P.k)],F:[z[1]*sg,on(P.a)]}};
+    const k=(q.P.k[0]-q.h[0])*q.f[0]+(q.P.k[1]-q.h[1])*q.f[1];Object.assign(o,{h:[0,y0],s:Y(q.s),tl:TO,hd:Y(q.hd),nk:Y(q.nk),lean:0,over:view==='chest'&&k>8});return pair(mk)}
+  const mk=(sg,A,P,sj,z)=>({S:[W*sg,sj[1]-1],E:[wide(A)[0]*sg,A.e[1]],H:[wide(A)[1]*sg,A.f3?A.w[1]:A.g[1]],g:[wide(A)[2]*sg,A.g[1]],I:[JOINT[BODY][1]*sg,q.h[1]],K:[z[0]*sg,P.k[1]],F:[z[1]*sg,P.a[1]]});
   const k=Math.min(1,Math.max(0,(q.A.w[1]-q.P.k[1])/((q.h[1]-q.P.k[1])||1)));o.rear=q.A.w[0]<lerp(q.P.k[0],q.h[0],k)-2;   // hands have passed behind the thighs
-  o.A=mk(1,q.A,q.P);o.B=mk(-1,q.B,q.Q);return o;
+  return pair(mk);
 }
 /* a curve through every key pose instead of straight lines between them, so no joint changes speed with a jolt.
    Slopes are the monotone kind (Fritsch-Carlson): it never overshoots a key pose. */
 function smooth(c,at,q){
   const f=c.f,n=f.length;let i=0;while(i<n-2&&q>=at[i+1])i++;
   const dx=j=>at[j+1]-at[j],k=(q-at[i])/dx(i);if(k<=0)return f[i];if(k>=1)return f[i+1];
-  const run=v=>{const d=j=>(v[j+1]-v[j])/dx(j),s=j=>{if(j===0)return d(0);if(j===n-1)return d(n-2);const a=d(j-1),b=d(j);if(a*b<=0)return 0;const w=2*dx(j)+dx(j-1),z=dx(j)+2*dx(j-1);return(w+z)/(w/a+z/b)};
+  const run=v=>{const d=j=>(v[j+1]-v[j])/dx(j),s=j=>{const e=j===0||j===n-1;if(e&&!c.cyc)return d(j?n-2:0);const a=d(e?n-2:j-1),b=d(e?0:j),p=dx(e?n-2:j-1),t=dx(e?0:j);if(a*b<=0)return 0;const w=2*t+p,z=t+2*p;return(w+z)/(w/a+z/b)};
     const h=dx(i),k2=k*k,k3=k2*k;return(2*k3-3*k2+1)*v[i]+(k3-2*k2+k)*h*s(i)+(3*k2-2*k3)*v[i+1]+(k3-k2)*h*s(i+1)};
   const o=mix(f[i],f[i+1],k),turn=v=>{for(let j=1;j<n;j++)v[j]=v[j-1]+angd(v[j-1],v[j]);return v};
   for(const y in f[i+1]){const v=f.map(p=>p[y]);if(v.some(x=>x===undefined))continue;
@@ -465,6 +471,7 @@ function along(c,p,k){   // pose at k (0..1) of the way through key poses p, pac
 }
 function timeline(c,x){   // x in 0..1 over one full cycle; eased, with a short hold on every key pose
   const n=c.f.length;if(n<2)return c.f[0];
+  if(c.cyc)return along(c,c.f.map((_,i)=>i),x%1);
   if(c.seq){const q=1-Math.abs(1-2*(x%1)),k=Math.min(1,Math.max(0,(q-.06)/.88)),v=k*k*(3-2*k);return along(c,c.f.map((_,i)=>i),v)}
   const seg=c.loop?n:2*(n-1),v=(x%1)*seg,i=Math.floor(v),k=v-i,a=c.loop?i:i<n?i:seg-i,b=c.loop?(i+1)%n:i+1<n?i+1:seg-i-1;
   const smooth=c.flow,q=smooth?k:Math.min(1,Math.max(0,(k-.1)/.8));
@@ -509,7 +516,10 @@ const curve=p=>{const n=p.length,g=i=>p[(i+n)%n];let d=`M${n1(p[0][0])} ${n1(-p[
 /* seg: {bone:[from, to], sg: which side is outward, c: upper-back arch} */
 function part(k,rows,seg,min=0){   // min: a muscle on an arm that points towards you keeps this much length, so it can still be seen
   const[a,b]=seg[k],d=[b[0]-a[0],b[1]-a[1]],l0=Math.hypot(...d)||.01,e=d.map(v=>v/l0),l=Math.max(l0,min),m=k==='to'?-1:k==='tx'?-(seg.sg||1):seg.sg||1,n=[-e[1]*m,e[0]*m],arch=t=>k==='to'&&seg.c?seg.c*Math.sin(Math.PI*Math.min(1,Math.max(0,t-.1))):0;
-  const at=(t,o)=>{const q=(t<0?t*STD[k]:t>1?l+(t-1)*STD[k]:t*l),w=o*girth(seg.nk?'nk':k,t,o)+arch(t);return[a[0]+e[0]*q+n[0]*w,a[1]+e[1]*q+n[1]*w]};
+  const bow=k==='to'&&seg.sp,turn=k==='tx'&&seg.tw?t=>seg.tw*R*Math.min(1,Math.max(0,t)):0;
+  const at=(t,o)=>{if(bow){const g=Math.min(1,Math.max(0,t))*SPN,i=Math.min(SPN-1,Math.floor(g)),v=bow[i].map((x,j)=>lerp(x,bow[i+1][j],g-i)),w=o*girth(k,t,o)+arch(t),x=(t-g/SPN)*STD.to,d=up(v[2]),f=fw(v[2]);return[a[0]+v[0]+d[0]*x+f[0]*w,a[1]+v[1]+d[1]*x+f[1]*w]}
+    if(turn){const g=turn(t),l=9.6*Math.cos(g);o=seg.out?o*Math.cos(g*.8):Math.min(l,Math.max(-l,o*Math.cos(g)+seg.sg*5.5*Math.sin(g)))}
+    const q=(t<0?t*STD[k]:t>1?l+(t-1)*STD[k]:t*l),w=o*girth(seg.nk?'nk':k,t,o)+arch(t);return[a[0]+e[0]*q+n[0]*w,a[1]+e[1]*q+n[1]*w]};
   return curve([...rows.map(x=>at(x[0],x[1])),...rows.slice().reverse().map(x=>at(x[0],x[2]))]);
 }
 /* info.lv = {muscle: 0..3} colours by how hard a muscle works right now; without it, main and also-working colours */
@@ -604,12 +614,12 @@ const HAIRF=[[0,7.5],[3.9,6.2],[5.4,2.2],[3.4,3.9],[0,4.6],[-3.4,3.9],[-5.4,2.2]
 const bun=p=>ball(p,3,COL.dk);
 const fist=(w,e,c)=>{const d=[w[0]-e[0],w[1]-e[1]],l=Math.hypot(...d)||1,q=d.map(v=>v/l);return placed(w,q,[-q[1],q[0]],[[-1.4,1.8],[1,2.8],[3.4,2.4],[4,0],[3.4,-2.4],[1,-2.8],[-1.4,-1.8]])};
 function figure(c,pose,info,view){
-  const o=view?mate(pose,view):solve(c,pose),split=view==='spine'||view==='back'&&c.split;if(view)c={...c,v:{chest:'front',spine:'back'}[view]||view,p:c.p2||[]};let s=props(c,o,0);const v=c.v,B=SHAPE[v];
+  const o=view?mate(pose,view,c.lr):solve(c,pose),split=view==='spine'||view==='back'&&c.split;if(view)c={...c,v:{chest:'front',spine:'back'}[view]||view,p:c.p2||[]};let s=props(c,o,0);const v=c.v,B=SHAPE[v];
   if(v==='side'){
-    const arm=(q,col,mu)=>{const g={ua:[o.sj,q.e],fa:[q.e,q.w]},f=[part('fa',B.fa,g),c.palm?placed(q.w,[1,0],[0,1],[[-2,2],[-2.6,-1],[-1,-2.7],[6.2,-2.7],[7,-1.6],[3,-.4],[2,1.8]]):fist(q.g,q.g===q.w||dist(q.g,q.w)<.1?q.e:q.w)];return limb([part('ua',B.ua,g),...f],col)+(mu?muscles(v,info,seg,['ua']):'')+over(fold(o.sj,q.e,q.w),f,col)+(mu?muscles(v,info,seg,['fa'])+(q.f3?muscles(v,info,seg,['ua'],1):''):'')};
+    const arm=(q,col,mu,sj=o.sj)=>{const g={ua:[sj,q.e],fa:[q.e,q.w]},f=[part('fa',B.fa,g),c.palm?placed(q.w,[1,0],[0,1],[[-2,2],[-2.6,-1],[-1,-2.7],[6.2,-2.7],[7,-1.6],[3,-.4],[2,1.8]]):fist(q.g,q.g===q.w||dist(q.g,q.w)<.1?q.e:q.w)];return limb([part('ua',B.ua,g),...f],col)+(mu?muscles(v,info,seg,['ua']):'')+over(fold(sj,q.e,q.w),f,col)+(mu?muscles(v,info,seg,['fa'])+(q.f3?muscles(v,info,seg,['ua'],1):''):'')};
     const leg=(q,col,mu)=>{const g={th:[o.h,q.k],sh:[q.k,q.a]},d=[q.t[0]-q.a[0],q.t[1]-q.a[1]].map(x=>x/8),k=d[0]*(q.k[1]-q.a[1])-d[1]*(q.k[0]-q.a[0])<0?-1:1;return limb([placed(q.a,d,[-d[1]*k,d[0]*k],FOOT),part('sh',B.sh,g),part('th',B.th,g)],col)+(mu?muscles(v,info,seg,['sh']):'')+over(fold(o.h,q.k,q.a),[part('th',B.th,g)],col)+(mu?muscles(v,info,seg,['th']):'')};
-    const seg={ua:[o.sj,o.A.e],fa:[o.A.e,o.A.w],th:[o.h,o.P.k],sh:[o.P.k,o.P.a],to:[o.h,o.s],sg:1,c:o.c},hu=[-o.hf[1],o.hf[0]],nk={sh:[o.hd,add(o.s,o.u,-3)],sg:-1,nk:1};
-    s+=`<g transform="translate(2.4 -1)">${arm(o.B,COL.dk)+leg(o.Q,COL.dk)}</g>`;
+    const seg={ua:[o.sj,o.A.e],fa:[o.A.e,o.A.w],th:[o.h,o.P.k],sh:[o.P.k,o.P.a],to:[o.h,o.s],sg:1,c:o.c,sp:o.sp},hu=[-o.hf[1],o.hf[0]],nk={sh:[o.hd,add(o.s,o.u,-3)],sg:-1,nk:1};
+    s+=`<g transform="translate(2.4 -1)">${arm(o.B,COL.dk,0,o.sj2)+leg(o.Q,COL.dk)}</g>`;
     if(BODY==='f'){const b=add(add(o.hd,o.hf,-6),hu,4.6);s+=bun(b[1]<4.5&&c.floor!==0?add(o.hd,hu,9):b)}   // lying down, the bun sits above the head, not in the floor
     s+=limb([part('sh',[[0,2.4,-2.4],[.5,2.6,-2.8],[1,3.4,-3.8]],nk),part('to',B.to,seg),placed(o.hd,o.hf,hu,HEADS)],COL.lt)+(BODY==='f'?limb([placed(o.hd,o.hf,hu,HAIRS)],COL.dk):'');
     s+=L(add(add(o.hd,o.hf,4.3),hu,1.5),add(add(o.hd,o.hf,2),hu,1.5),1.7,COL.ink)+muscles(v,info,seg,['to']);
@@ -625,14 +635,14 @@ function figure(c,pose,info,view){
     for(const[q,sg]of[[o.B,-1],[o.A,1]]){const g={th:[q.I,q.K],sh:[q.K,q.F],sg:-sg};g.sg=sg;
       const ft=bk?[[-2,1.6],[-2.6,-1.4],[-1.8,-2.9],[1.8,-2.9],[2.8,-1.4],[2,1.6]]:[[-2,1.8],[-2.6,-1.6],[-2.2,-3],[2.6,-3],[4,-1.8],[2,1.8]];
       legs+=limb([placed(q.F,[sg,0],[0,1],ft),part('sh',B.sh,g),part('th',B.th,g)],COL.lt)+muscles(v,info,g,['sh'])+over(fold(q.I,q.K,q.F),[part('th',B.th,g)],COL.lt)+muscles(v,info,g,['th'])}
-    const arms=half=>[[o.B,-1],[o.A,1]].map(([q,sg])=>{const info=sg<0&&pose.Hz2!==undefined?rest:all,g={ua:[q.S,q.E],fa:[q.E,q.H],sg},f=[part('fa',B.fa,g),fist(q.H,q.E)];if(half)return half===1?limb(f,COL.lt)+muscles(v,info,g,['fa']):limb([part('ua',B.ua,g)],COL.lt)+muscles(v,info,g,['ua']);return limb([part('ua',B.ua,g),...f],COL.lt)+muscles(v,info,g,['ua'])+over(fold(q.S,q.E,q.H),f,COL.lt)+muscles(v,info,g,['fa'])}).join('');
+    const arms=half=>[[o.B,-1],[o.A,1]].map(([q,sg])=>{const info=sg<0&&pose.Hz2!==undefined&&!c.lr?rest:all,g={ua:[q.S,q.E],fa:[q.E,q.H],sg},f=[part('fa',B.fa,g),fist(q.H,q.E)];if(half)return half===1?limb(f,COL.lt)+muscles(v,info,g,['fa']):limb([part('ua',B.ua,g)],COL.lt)+muscles(v,info,g,['ua']);return limb([part('ua',B.ua,g),...f],COL.lt)+muscles(v,info,g,['ua'])+over(fold(q.S,q.E,q.H),f,COL.lt)+muscles(v,info,g,['fa'])}).join('');
     const away=c.armsFar||bk&&(c.thru||c.far);if(split)s+=arms(1);else if(away)s+=(o.rear?'':props(c,o,2))+arms();   // seen from behind, pulling arms: forearms beyond the body, upper arms this side of it
-    s+=(far?neck+head:'')+(o.over?'':legs)+(far?'':neck)+limb([part('tx',B.tx,{tx,sg:1})],COL.lt);
-    const on=sg=>sg<0&&pose.Hz2!==undefined?rest:info;   // one-arm lifts light only the working side
-    for(const sg of[-1,1])s+=muscles(v,on(sg),{tx,sg},['tx']);
+    s+=(far?neck+head:'')+(o.over?'':legs)+(far?'':neck)+limb([part('tx',B.tx,{tx,sg:1,tw:o.tw,out:1})],COL.lt);
+    const on=sg=>sg<0&&pose.Hz2!==undefined&&!c.lr?rest:info;   // one-arm lifts light only the working side
+    for(const sg of[-1,1])s+=muscles(v,on(sg),{tx,sg,tw:o.tw},['tx']);
     s+=(o.over?legs:'')+(far?'':head)+props(c,o,1);
     if(split)s+=arms(2);else if(!away)s+=arms();else if(o.rear)s+=props(c,o,2)+fist(o.A.H,o.A.E)+fist(o.B.H,o.B.E);
-    if(info)for(const sg of[-1,1])s+=muscles(v,on(sg),{tx,sg},['tx'],1);
+    if(info)for(const sg of[-1,1])s+=muscles(v,on(sg),{tx,sg,tw:o.tw},['tx'],1);
   }
   return s;
 }

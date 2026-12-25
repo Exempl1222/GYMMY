@@ -93,5 +93,5 @@ const pump=(e,i,k)=>{const o={},n=e.phases.length,q=k*k*(3-2*k);
   return o};
 /* How far along its path a phase is, k (0..1) of the way through its time. It starts and stops gently, except where the next phase
    carries on along the same path (off the floor, then past the knees): there the bar keeps moving. alone = this phase is looping by itself. */
-const glide=(r,i,k,alone)=>{const T=r.t,n=T.length,sp=j=>T[j].length>2?(T[j].at(-1)-T[j][1])/T[j][0]:0,on=(a,b)=>!alone&&a>=0&&b<n&&sp(a)*sp(b)>0&&T[a].at(-1)===T[b][1];
+const glide=(r,i,k,alone)=>{if(r.loop&&!alone)return k;const T=r.t,n=T.length,sp=j=>T[j].length>2?(T[j].at(-1)-T[j][1])/T[j][0]:0,on=(a,b)=>!alone&&a>=0&&b<n&&sp(a)*sp(b)>0&&T[a].at(-1)===T[b][1];
   const v=(a,b)=>on(a,b)?Math.min(3,(sp(a)+sp(b))/2/sp(i)):0,a=v(i-1,i),b=v(i,i+1);return k*k*(3-2*k)+a*k*(1-k)*(1-k)-b*k*k*(1-k)};
