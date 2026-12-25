@@ -1,0 +1,3670 @@
+{
+ "exercises": [
+  {
+   "name": "Barbell Curl",
+   "setup": "Stand tall, feet about hip width, bar resting across your thighs, upper arms by your sides.",
+   "phases": [
+    {
+     "name": "Start",
+     "do": "Arms long, chest still, upper arms by your sides.",
+     "feel": "Arms relaxed, weight ready.",
+     "breath": "in",
+     "muscles": {
+      "biceps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Position from ACE. Levels are estimates.",
+     "sources": [
+      "ace70"
+     ]
+    },
+    {
+     "name": "Lift",
+     "do": "Bend your elbows and bring the bar toward your shoulders.",
+     "feel": "Front of the upper arms working hard.",
+     "breath": "out",
+     "muscles": {
+      "biceps": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Biceps and brachioradialis activity measured with a straight bar. Levels are estimates.",
+     "sources": [
+      "ace70",
+      "marc",
+      "corgrip"
+     ]
+    },
+    {
+     "name": "Hold",
+     "do": "Pause near the top, elbows still beside your body.",
+     "feel": "Biceps squeezed tight.",
+     "breath": "steady",
+     "muscles": {
+      "biceps": {
+       "level": 3,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned. The pause itself is not measured.",
+     "sources": [
+      "ace70"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Lower slowly until your arms are straight again.",
+     "feel": "Biceps controlling the weight down.",
+     "breath": "in",
+     "muscles": {
+      "biceps": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Biceps activity is lower lowering than lifting (10 male bodybuilders). Levels are estimates.",
+     "sources": [
+      "ace70",
+      "corgrip"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Swinging the hips or back to get the weight up",
+     "fix": "Stand tall and still. Use less weight.",
+     "why": "Coaches teach a still torso so the arms, not momentum, move the weight.",
+     "sources": [
+      "ace70",
+      "ace44"
+     ]
+    },
+    {
+     "wrong": "Elbows drifting forward",
+     "fix": "Keep your upper arms down by your sides.",
+     "why": "Moving the upper arm lets the front of the shoulder help. ACE offers it only as a deliberate variation.",
+     "sources": [
+      "ace44",
+      "acest"
+     ]
+    },
+    {
+     "wrong": "Letting the weight drop on the way down",
+     "fix": "Lower slowly until your arms are straight.",
+     "why": "ACE curl pages teach a slow, controlled lowering.",
+     "sources": [
+      "ace70",
+      "ace44"
+     ]
+    },
+    {
+     "wrong": "Grip much narrower or wider than the arms hang",
+     "fix": "Hands about shoulder width, wrists under elbows.",
+     "why": "ACE lines up wrists, elbows and shoulders.",
+     "sources": [
+      "ace70"
+     ]
+    }
+   ],
+   "safety": "Pick a weight you can curl without swinging. Set it down under control. Stop for sharp pain at the elbow or inner arm; a sudden pop needs a doctor the same day.",
+   "bestSecondView": "front: grip width and palms up, both sides level",
+   "disagreements": [
+    {
+     "topic": "Moving the upper arms",
+     "positions": "ACE barbell and dumbbell pages keep the elbows by the sides. A 10 bodybuilder study found more biceps activity on the way up when the arms also flexed forward, and less on the way down.",
+     "default": "Keep the upper arms still; it is easier to judge and to repeat.",
+     "sources": [
+      "ace70",
+      "ace44",
+      "corez"
+     ]
+    },
+    {
+     "topic": "Straight or EZ bar",
+     "positions": "One study (12 men) found little difference and called it comfort; another (10 men) found slightly more biceps activity with the straight bar on the way up without arm movement.",
+     "default": "Use whichever feels comfortable.",
+     "sources": [
+      "marc",
+      "corez"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "ace70",
+     "tier": 1,
+     "title": "Bicep Curl, barbell (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/70/bicep-curl/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "marc",
+     "tier": 1,
+     "title": "Differences in electromyographic activity of biceps brachii and brachioradialis while performing three variants of curl",
+     "author": "Marcolin G et al.",
+     "year": "2018",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6047503/",
+     "read": "full",
+     "sample": "12 trained men"
+    },
+    {
+     "id": "corgrip",
+     "tier": 1,
+     "title": "Biceps Brachii and Brachioradialis Excitation in Biceps Curl Exercise: Different Handgrips, Different Synergy",
+     "author": "Coratella G et al.",
+     "year": "2023",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10054060/",
+     "read": "full",
+     "sample": "10 male bodybuilders"
+    },
+    {
+     "id": "ace44",
+     "tier": 1,
+     "title": "Seated Biceps Curl, dumbbell (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/44/seated-biceps-curl/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "acest",
+     "tier": 1,
+     "title": "ACE Study Reveals Best Biceps Exercises (ACE commissioned, not peer reviewed)",
+     "author": "ACE",
+     "year": "2014",
+     "url": "https://www.acefitness.org/continuing-education/prosource/august-2014/4933/ace-study-reveals-best-biceps-exercises/",
+     "read": "full",
+     "sample": "8 men, 8 women"
+    },
+    {
+     "id": "corez",
+     "tier": 1,
+     "title": "Bilateral Biceps Curl Shows Distinct Biceps Brachii and Anterior Deltoid Excitation Comparing Straight vs. EZ Barbell Coupled with Arms Flexion/No-Flexion",
+     "author": "Coratella G et al.",
+     "year": "2023",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9944112/",
+     "read": "full",
+     "sample": "10 male bodybuilders"
+    },
+    {
+     "id": "cure",
+     "tier": 1,
+     "title": "Muscle hypertrophy in men and women",
+     "author": "Cureton KJ et al.",
+     "year": "1988",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/3173042/",
+     "read": "abstract",
+     "sample": "7 men, 8 women trained"
+    }
+   ],
+   "build": [
+    {
+     "text": "Forearms or wrists ache with the straight bar: try the EZ bar or dumbbells.",
+     "basis": "coaching judgement"
+    },
+    {
+     "text": "Arms angle out below the elbow: take a slightly wider grip so your wrists stay comfortable.",
+     "basis": "one curl study set straight bar width from the elbow angle"
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Start",
+     "line": "Standing, hips and knees straight but soft, torso 0 deg from vertical, spine neutral, shoulder blades still, feet hip width. Grip: underhand (palms forward and up), hands about shoulder width. Upper arms hang 0 to 5 deg from vertical and torso. Elbows about 5 to 10 deg bent (arms long). Bar at the thighs."
+    },
+    {
+     "phase": "Lift",
+     "line": "Only elbows move, about 10 to 135 deg of flexion. Upper arms stay at 0 to 5 deg. Bar travels an arc forward and up from the thighs."
+    },
+    {
+     "phase": "Hold",
+     "line": "Elbows about 135 deg, forearms up toward the front of the shoulders, wrists straight. Torso still."
+    },
+    {
+     "phase": "Lower",
+     "line": "Same arc back down to about 5 to 10 deg of elbow bend. Upper arms and torso do not move."
+    }
+   ],
+   "views": {
+    "best": "side: elbow arc, still upper arm and torso",
+    "second": "front: grip width and palms up, both sides level"
+   },
+   "checks": {
+    "men": "EMG studies of 12 trained men and 10 male bodybuilders. ACE test mixed 8 men and 8 women. Same cues.",
+    "women": "No technique difference between sexes found in 3 searches. In one study (7 men, 8 women) upper arm growth from arm training was similar. Same cues.",
+    "height": "None found in 2 PubMed searches on forearm or arm length and curls. Geometry only: a longer forearm moves the weight further and makes the same weight harder. Fit the weight and range to your own arm."
+   }
+  },
+  {
+   "name": "EZ-Bar Curl",
+   "setup": "Stand tall, feet about hip width, EZ bar resting across your thighs, upper arms by your sides.",
+   "phases": [
+    {
+     "name": "Start",
+     "do": "Arms long, chest still, upper arms by your sides.",
+     "feel": "Wrists comfortable, weight ready.",
+     "breath": "in",
+     "muscles": {
+      "biceps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned. Position as for a barbell curl (ACE).",
+     "sources": [
+      "ace70",
+      "corez"
+     ]
+    },
+    {
+     "name": "Lift",
+     "do": "Bend your elbows and bring the bar toward your shoulders.",
+     "feel": "Front of the upper arms working.",
+     "breath": "out",
+     "muscles": {
+      "biceps": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "EMG with an EZ bar measured biceps and brachioradialis. Levels are estimates.",
+     "sources": [
+      "marc",
+      "corez"
+     ]
+    },
+    {
+     "name": "Hold",
+     "do": "Pause near the top, elbows still beside your body.",
+     "feel": "Biceps squeezed tight.",
+     "breath": "steady",
+     "muscles": {
+      "biceps": {
+       "level": 3,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned.",
+     "sources": [
+      "ace70"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Lower slowly until your arms are straight again.",
+     "feel": "Biceps controlling the weight down.",
+     "breath": "in",
+     "muscles": {
+      "biceps": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "EZ bar lowering measured. Levels are estimates.",
+     "sources": [
+      "marc",
+      "corez"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Swinging the hips or back to get the weight up",
+     "fix": "Stand tall and still. Use less weight.",
+     "why": "Coaches teach a still torso so the arms, not momentum, move the weight.",
+     "sources": [
+      "ace70",
+      "ace44"
+     ]
+    },
+    {
+     "wrong": "Elbows drifting forward",
+     "fix": "Keep your upper arms down by your sides.",
+     "why": "Moving the upper arm lets the front of the shoulder help. ACE offers it only as a deliberate variation.",
+     "sources": [
+      "ace44",
+      "acest"
+     ]
+    },
+    {
+     "wrong": "Letting the weight drop on the way down",
+     "fix": "Lower slowly until your arms are straight.",
+     "why": "ACE curl pages teach a slow, controlled lowering.",
+     "sources": [
+      "ace70",
+      "ace44"
+     ]
+    },
+    {
+     "wrong": "Gripping the flat middle, or forcing palms fully up",
+     "fix": "Hold the angled parts so your palms tilt slightly inward.",
+     "why": "The bar is made for a half-turned hand position between palms up and palms facing.",
+     "sources": [
+      "corez",
+      "marc"
+     ]
+    }
+   ],
+   "safety": "Pick a weight you can curl without swinging. Set it down under control. Stop for sharp pain at the elbow or inner arm; a sudden pop needs a doctor the same day.",
+   "bestSecondView": "side: still upper arm, elbow arc",
+   "disagreements": [
+    {
+     "topic": "EZ against straight bar",
+     "positions": "Studies found small or mixed differences in biceps and brachioradialis activity (12 men, 10 men). Neither measured growth.",
+     "default": "A comfort choice.",
+     "sources": [
+      "marc",
+      "corez"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "ace70",
+     "tier": 1,
+     "title": "Bicep Curl, barbell (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/70/bicep-curl/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "corez",
+     "tier": 1,
+     "title": "Bilateral Biceps Curl Shows Distinct Biceps Brachii and Anterior Deltoid Excitation Comparing Straight vs. EZ Barbell Coupled with Arms Flexion/No-Flexion",
+     "author": "Coratella G et al.",
+     "year": "2023",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9944112/",
+     "read": "full",
+     "sample": "10 male bodybuilders"
+    },
+    {
+     "id": "marc",
+     "tier": 1,
+     "title": "Differences in electromyographic activity of biceps brachii and brachioradialis while performing three variants of curl",
+     "author": "Marcolin G et al.",
+     "year": "2018",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6047503/",
+     "read": "full",
+     "sample": "12 trained men"
+    },
+    {
+     "id": "ace44",
+     "tier": 1,
+     "title": "Seated Biceps Curl, dumbbell (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/44/seated-biceps-curl/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "acest",
+     "tier": 1,
+     "title": "ACE Study Reveals Best Biceps Exercises (ACE commissioned, not peer reviewed)",
+     "author": "ACE",
+     "year": "2014",
+     "url": "https://www.acefitness.org/continuing-education/prosource/august-2014/4933/ace-study-reveals-best-biceps-exercises/",
+     "read": "full",
+     "sample": "8 men, 8 women"
+    }
+   ],
+   "build": [
+    {
+     "text": "Choose the bend of the bar where your wrists feel straight; bars differ.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Start",
+     "line": "Standing, hips and knees straight but soft, torso 0 deg from vertical, spine neutral, shoulder blades still, feet hip width. Grip: underhand on the angled parts, palms tilted slightly inward (partly turned), hands about shoulder width. Upper arms hang 0 to 5 deg from vertical and torso. Elbows about 5 to 10 deg bent (arms long). EZ bar at the thighs."
+    },
+    {
+     "phase": "Lift",
+     "line": "Only elbows move, about 10 to 135 deg of flexion. Upper arms stay at 0 to 5 deg. Bar travels an arc forward and up."
+    },
+    {
+     "phase": "Hold",
+     "line": "Elbows about 135 deg, forearms up toward the front of the shoulders, wrists straight. Torso still."
+    },
+    {
+     "phase": "Lower",
+     "line": "Same arc back down to about 5 to 10 deg of elbow bend. Upper arms and torso do not move."
+    }
+   ],
+   "views": {
+    "best": "front: angled bar and tilted palms, the difference from the barbell curl",
+    "second": "side: still upper arm, elbow arc"
+   },
+   "checks": {
+    "men": "EMG studies of 12 trained men and 10 male bodybuilders.",
+    "women": "No EZ bar study of women found in 3 searches beyond the mixed ACE test (8 men, 8 women). Same cues.",
+    "height": "None found in 2 PubMed searches on forearm or arm length and curls. Geometry only: a longer forearm moves the weight further and makes the same weight harder. Fit the weight and range to your own arm."
+   }
+  },
+  {
+   "name": "Dumbbell Curl",
+   "setup": "Stand tall, feet about hip width, a dumbbell hanging at each side, upper arms by your sides.",
+   "phases": [
+    {
+     "name": "Start",
+     "do": "Arms long by your sides, wrists straight.",
+     "feel": "Arms hanging, shoulders down.",
+     "breath": "in",
+     "muscles": {
+      "biceps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Position from ACE (seated version). Levels are estimates.",
+     "sources": [
+      "ace44"
+     ]
+    },
+    {
+     "name": "Lift",
+     "do": "Bend your elbows, bringing both dumbbells toward your shoulders.",
+     "feel": "Front of the upper arms working.",
+     "breath": "out",
+     "muscles": {
+      "biceps": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Dumbbell curl biceps and brachioradialis activity measured. Levels are estimates.",
+     "sources": [
+      "ace44",
+      "marc",
+      "oliv"
+     ]
+    },
+    {
+     "name": "Hold",
+     "do": "Pause near the top without moving your elbows forward.",
+     "feel": "Biceps squeezed tight.",
+     "breath": "steady",
+     "muscles": {
+      "biceps": {
+       "level": 3,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned.",
+     "sources": [
+      "ace44"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Lower slowly until your arms are straight again.",
+     "feel": "Biceps controlling the weight down.",
+     "breath": "in",
+     "muscles": {
+      "biceps": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Lowering worked the biceps less than lifting. Levels are estimates.",
+     "sources": [
+      "ace44",
+      "oliv"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Swinging the hips or back to get the weight up",
+     "fix": "Stand tall and still. Use less weight.",
+     "why": "Coaches teach a still torso so the arms, not momentum, move the weight.",
+     "sources": [
+      "ace70",
+      "ace44"
+     ]
+    },
+    {
+     "wrong": "Elbows drifting forward",
+     "fix": "Keep your upper arms down by your sides.",
+     "why": "Moving the upper arm lets the front of the shoulder help. ACE offers it only as a deliberate variation.",
+     "sources": [
+      "ace44",
+      "acest"
+     ]
+    },
+    {
+     "wrong": "Letting the weight drop on the way down",
+     "fix": "Lower slowly until your arms are straight.",
+     "why": "ACE curl pages teach a slow, controlled lowering.",
+     "sources": [
+      "ace70",
+      "ace44"
+     ]
+    },
+    {
+     "wrong": "Wrists bending back under the weight",
+     "fix": "Keep your wrists straight in line with your forearms.",
+     "why": "ACE teaches a neutral wrist throughout.",
+     "sources": [
+      "ace44"
+     ]
+    }
+   ],
+   "safety": "Pick dumbbells you can curl without swinging. Set them down under control. Stop for sharp pain at the elbow or inner arm; a sudden pop needs a doctor the same day.",
+   "bestSecondView": "side: still upper arm, elbow arc",
+   "disagreements": [
+    {
+     "topic": "Palms up all the way or turning up",
+     "positions": "ACE starts palms forward and also offers starting palms in and turning up during the lift.",
+     "default": "Draw palms up throughout.",
+     "sources": [
+      "ace44"
+     ]
+    },
+    {
+     "topic": "Dumbbells against a bar",
+     "positions": "In 12 men the dumbbell curl showed less biceps and brachioradialis activity than the EZ bar. That is activity, not growth.",
+     "default": "Dumbbells remain a good choice; they let the hands move freely.",
+     "sources": [
+      "marc"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "ace44",
+     "tier": 1,
+     "title": "Seated Biceps Curl, dumbbell (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/44/seated-biceps-curl/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "marc",
+     "tier": 1,
+     "title": "Differences in electromyographic activity of biceps brachii and brachioradialis while performing three variants of curl",
+     "author": "Marcolin G et al.",
+     "year": "2018",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6047503/",
+     "read": "full",
+     "sample": "12 trained men"
+    },
+    {
+     "id": "oliv",
+     "tier": 1,
+     "title": "Effect of the shoulder position on the biceps brachii emg in different dumbbell curls",
+     "author": "Oliveira LF et al.",
+     "year": "2009",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24150552/",
+     "read": "abstract",
+     "sample": "22 subjects"
+    },
+    {
+     "id": "ace70",
+     "tier": 1,
+     "title": "Bicep Curl, barbell (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/70/bicep-curl/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "acest",
+     "tier": 1,
+     "title": "ACE Study Reveals Best Biceps Exercises (ACE commissioned, not peer reviewed)",
+     "author": "ACE",
+     "year": "2014",
+     "url": "https://www.acefitness.org/continuing-education/prosource/august-2014/4933/ace-study-reveals-best-biceps-exercises/",
+     "read": "full",
+     "sample": "8 men, 8 women"
+    },
+    {
+     "id": "cure",
+     "tier": 1,
+     "title": "Muscle hypertrophy in men and women",
+     "author": "Cureton KJ et al.",
+     "year": "1988",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/3173042/",
+     "read": "abstract",
+     "sample": "7 men, 8 women trained"
+    }
+   ],
+   "build": [
+    {
+     "text": "If straight arms push the weights into your hips, turn your palms in at the bottom and rotate up as you lift.",
+     "basis": "ACE notes elbow shape differs and offers this turn"
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Start",
+     "line": "Standing, hips and knees straight but soft, torso 0 deg from vertical, spine neutral, shoulder blades still, feet hip width. Grip: palms up, facing forward, one dumbbell each hand, thumbs round the handles, both arms together. Upper arms hang 0 to 5 deg from vertical and torso. Elbows about 5 to 10 deg bent (arms long). Dumbbells at the thighs."
+    },
+    {
+     "phase": "Lift",
+     "line": "Only elbows move, about 10 to 135 deg of flexion. Upper arms stay at 0 to 5 deg. Dumbbells rise in an arc just outside the thighs to the front of the shoulders."
+    },
+    {
+     "phase": "Hold",
+     "line": "Elbows about 135 deg, forearms up toward the front of the shoulders, wrists straight. Torso still."
+    },
+    {
+     "phase": "Lower",
+     "line": "Same arc back down to about 5 to 10 deg of elbow bend. Upper arms and torso do not move."
+    }
+   ],
+   "views": {
+    "best": "front: two separate dumbbells, palms up",
+    "second": "side: still upper arm, elbow arc"
+   },
+   "checks": {
+    "men": "EMG studies of 12 trained men and 22 people.",
+    "women": "No technique difference between sexes found in 3 searches. In one study (7 men, 8 women) upper arm growth from arm training was similar. Same cues.",
+    "height": "None found in 2 PubMed searches on forearm or arm length and curls. Geometry only: a longer forearm moves the weight further and makes the same weight harder. Fit the weight and range to your own arm."
+   }
+  },
+  {
+   "name": "Hammer Curl",
+   "setup": "Stand with one foot slightly ahead, a dumbbell hanging at each side, head in line with your spine.",
+   "phases": [
+    {
+     "name": "Start",
+     "do": "Arms long, thumbs forward, torso tall.",
+     "feel": "Grip firm, shoulders down.",
+     "breath": "in",
+     "muscles": {
+      "biceps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Position from ACE. Levels are estimates.",
+     "sources": [
+      "ace10"
+     ]
+    },
+    {
+     "name": "Lift",
+     "do": "Bend your elbows, thumbs leading, dumbbells toward your shoulders.",
+     "feel": "Upper arms and thumb side forearms.",
+     "breath": "out",
+     "muscles": {
+      "biceps": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "forearms": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Brachioradialis works in every hand position; which grip favours it is disputed. Levels are estimates.",
+     "sources": [
+      "ace10",
+      "cauf",
+      "corgrip"
+     ]
+    },
+    {
+     "name": "Hold",
+     "do": "Pause near the top, palms still facing each other.",
+     "feel": "Forearms and upper arms tight.",
+     "breath": "steady",
+     "muscles": {
+      "biceps": {
+       "level": 2,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 3,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned.",
+     "sources": [
+      "ace10"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Lower slowly until your elbows are straight.",
+     "feel": "Controlled stretch down the arm.",
+     "breath": "in",
+     "muscles": {
+      "biceps": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned. Activity is lower on the way down with a neutral grip.",
+     "sources": [
+      "ace10",
+      "corgrip"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Arching the back to start the lift",
+     "fix": "Brace and stay upright. Use less weight.",
+     "why": "ACE says keep the torso erect without arching the low back.",
+     "sources": [
+      "ace10"
+     ]
+    },
+    {
+     "wrong": "Elbows drifting forward",
+     "fix": "Keep your upper arms by your sides.",
+     "why": "ACE cues the curl without moving the elbows forward.",
+     "sources": [
+      "ace10"
+     ]
+    },
+    {
+     "wrong": "Turning the palms up as you lift",
+     "fix": "Keep palms facing each other all the way.",
+     "why": "That turns it into an ordinary dumbbell curl.",
+     "sources": [
+      "ace10"
+     ]
+    },
+    {
+     "wrong": "Shrugging your shoulders",
+     "fix": "Keep shoulders down and back.",
+     "why": "ACE cues this throughout.",
+     "sources": [
+      "ace10"
+     ]
+    }
+   ],
+   "safety": "Pick dumbbells you can curl without swinging. Set them down under control. Stop for sharp pain at the elbow or inner arm.",
+   "bestSecondView": "front: palms facing each other, dumbbells upright",
+   "disagreements": [
+    {
+     "topic": "Does a neutral grip hit brachioradialis more?",
+     "positions": "Common coaching says yes. A 10 bodybuilder cable study found more activity with palms up; Stronger by Science doubts neutral is better. A 40 adult isometric study saw the brachioradialis to biceps ratio higher with palms down at some angles.",
+     "default": "Keep hammer curls as a comfortable variation for elbow flexors and forearms; claim no clear advantage.",
+     "sources": [
+      "corgrip",
+      "sbsgrip",
+      "chen"
+     ]
+    },
+    {
+     "topic": "Which grip is strongest",
+     "positions": "Isometric torque was highest neutral, then palms up, then palms down (40 adults).",
+     "default": "You may handle a little more than with palms up.",
+     "sources": [
+      "chen"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "ace10",
+     "tier": 1,
+     "title": "Hammer Curl (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/10/hammer-curl/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "cauf",
+     "tier": 1,
+     "title": "The Role of the Muscle Brachioradialis in Elbow Flexion: An Electromyographic Study",
+     "author": "Caufriez B et al.",
+     "year": "2018",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/29409427/",
+     "read": "abstract",
+     "sample": "15 men"
+    },
+    {
+     "id": "corgrip",
+     "tier": 1,
+     "title": "Biceps Brachii and Brachioradialis Excitation in Biceps Curl Exercise: Different Handgrips, Different Synergy",
+     "author": "Coratella G et al.",
+     "year": "2023",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10054060/",
+     "read": "full",
+     "sample": "10 male bodybuilders"
+    },
+    {
+     "id": "sbsgrip",
+     "tier": 2,
+     "title": "The Evidence-Based Guide to Grip Strength Training and Forearm Muscle Development",
+     "author": "Stronger by Science",
+     "year": "n.d.",
+     "url": "https://www.strongerbyscience.com/grip/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "chen",
+     "tier": 1,
+     "title": "Effects of elbow angle and forearm rotation on elbow flexion torque and elbow-flexor surface electromyographic amplitudes",
+     "author": "Chen Y et al.",
+     "year": "2026",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43053970/",
+     "read": "abstract",
+     "sample": "40 adults"
+    },
+    {
+     "id": "cure",
+     "tier": 1,
+     "title": "Muscle hypertrophy in men and women",
+     "author": "Cureton KJ et al.",
+     "year": "1988",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/3173042/",
+     "read": "abstract",
+     "sample": "7 men, 8 women trained"
+    }
+   ],
+   "build": [
+    {
+     "text": "If the weights hit your hips with straight arms, hold them just clear; keep the wrists straight.",
+     "basis": "ACE notes elbow shape differs"
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Start",
+     "line": "Split stance, hips and knees straight but soft, torso 0 deg. Grip: neutral, palms face each other (toward thighs), thumbs forward, one dumbbell each hand. Upper arms 0 deg. Elbows 0 to 5 deg."
+    },
+    {
+     "phase": "Lift",
+     "line": "Only elbows move, 0 to about 135 deg. Upper arms stay vertical. Dumbbells upright (handle points forward then up), passing beside the thighs."
+    },
+    {
+     "phase": "Hold",
+     "line": "Elbows about 135 deg, dumbbells near the front of the shoulders, thumbs toward shoulders."
+    },
+    {
+     "phase": "Lower",
+     "line": "Same arc down to straight elbows, still neutral."
+    }
+   ],
+   "views": {
+    "best": "side: neutral grip shows as the dumbbell end on, upright handle at the top",
+    "second": "front: palms facing each other, dumbbells upright"
+   },
+   "checks": {
+    "men": "Brachioradialis studies used 15 men and 10 male bodybuilders.",
+    "women": "No technique difference between sexes found in 3 searches. In one study (7 men, 8 women) upper arm growth from arm training was similar. Same cues.",
+    "height": "None found in 2 PubMed searches on forearm or arm length and curls. Geometry only: a longer forearm moves the weight further and makes the same weight harder. Fit the weight and range to your own arm."
+   }
+  },
+  {
+   "name": "Incline Dumbbell Curl",
+   "setup": "Set the bench about 45 to 50 degrees. Lie back, head supported, feet flat, arms hanging straight down.",
+   "phases": [
+    {
+     "name": "Start",
+     "do": "Arms hang behind your body, elbows nearly straight.",
+     "feel": "Stretch across the front of the arms.",
+     "breath": "in",
+     "muscles": {
+      "biceps": {
+       "level": 2,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Forearm vertical at the start so the load on the elbow is small; biceps is long. Reasoned.",
+     "sources": [
+      "zab",
+      "oliv"
+     ]
+    },
+    {
+     "name": "Lift",
+     "do": "Curl up without letting your elbows move forward.",
+     "feel": "Biceps working through a long range.",
+     "breath": "out",
+     "muscles": {
+      "biceps": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Incline and standing dumbbell curls showed similar biceps activity through the range (22 people). Levels are estimates. ACE measured less brachioradialis work in incline and preacher curls than in the narrow-grip EZ-bar curl.",
+     "sources": [
+      "oliv",
+      "acest"
+     ]
+    },
+    {
+     "name": "Hold",
+     "do": "Pause, upper arms still pointing straight down.",
+     "feel": "Biceps tight, head on the pad.",
+     "breath": "steady",
+     "muscles": {
+      "biceps": {
+       "level": 3,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Activity stayed high to the top in Oliveira 2009 (22 people). Level is an estimate.",
+     "sources": [
+      "oliv"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Lower slowly to a comfortable straight arm.",
+     "feel": "Long stretch, under control.",
+     "breath": "in",
+     "muscles": {
+      "biceps": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Stretched position is under load on the way down. Levels reasoned. Less activity on the way down than up in all three curls Oliveira measured.",
+     "sources": [
+      "zab",
+      "kass",
+      "oliv"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Elbows swinging forward to lift",
+     "fix": "Keep upper arms hanging straight down.",
+     "why": "That removes the arm-behind-body position that sets this curl apart.",
+     "sources": [
+      "att",
+      "koba"
+     ]
+    },
+    {
+     "wrong": "Head and shoulders lifting off the bench",
+     "fix": "Stay resting on the pad and use less weight.",
+     "why": "ACE cues head and shoulders on the backrest for seated curls (neighbouring lift).",
+     "sources": [
+      "ace44"
+     ]
+    },
+    {
+     "wrong": "Forcing a deeper stretch than your shoulders like",
+     "fix": "Raise the bench a little.",
+     "why": "A more upright bench puts the arm less far behind you.",
+     "sources": [],
+     "basis": "coaching judgement"
+    },
+    {
+     "wrong": "Letting the weight drop on the way down",
+     "fix": "Lower slowly until your arms are straight.",
+     "why": "ACE curl pages teach a slow, controlled lowering.",
+     "sources": [
+      "ace70",
+      "ace44"
+     ]
+    }
+   ],
+   "safety": "Get into place with the dumbbells on your thighs, lie back, then let them hang. Stop for pain at the front of the shoulder or a pop at the elbow. Pregnant: keep time leaning back short from the second trimester; ask your doctor.",
+   "bestSecondView": "front: two dumbbells, palms up, bench behind",
+   "disagreements": [
+    {
+     "topic": "Incline or preacher for growth",
+     "positions": "Women, 63: incline grew the upper site more, preacher the lower. 21 untrained adults: incline grew biceps more, preacher grew brachialis and brachioradialis more, total the same. 38 women: preacher grew the lower site, incline grew no site.",
+     "default": "Both are useful; do not call one better overall.",
+     "sources": [
+      "kass",
+      "koba",
+      "zab"
+     ]
+    },
+    {
+     "topic": "Activation ranking",
+     "positions": "ACE found the concentration curl higher than the incline curl; a later shoulder angle cable study found no growth difference.",
+     "default": "Activity rankings are not growth.",
+     "sources": [
+      "acest",
+      "lars"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "zab",
+     "tier": 1,
+     "title": "Regional Hypertrophy: The Effect of Exercises at Long and Short Muscle Lengths in Recreationally Trained Women",
+     "author": "Zabaleta-Korta A et al.",
+     "year": "2023",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10407320/",
+     "read": "full",
+     "sample": "38 women"
+    },
+    {
+     "id": "oliv",
+     "tier": 1,
+     "title": "Effect of the shoulder position on the biceps brachii emg in different dumbbell curls",
+     "author": "Oliveira LF et al.",
+     "year": "2009",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24150552/",
+     "read": "abstract",
+     "sample": "22 subjects"
+    },
+    {
+     "id": "acest",
+     "tier": 1,
+     "title": "ACE Study Reveals Best Biceps Exercises (ACE commissioned, not peer reviewed)",
+     "author": "ACE",
+     "year": "2014",
+     "url": "https://www.acefitness.org/continuing-education/prosource/august-2014/4933/ace-study-reveals-best-biceps-exercises/",
+     "read": "full",
+     "sample": "8 men, 8 women"
+    },
+    {
+     "id": "kass",
+     "tier": 1,
+     "title": "Distinct muscle growth and strength adaptations after preacher and incline biceps curls",
+     "author": "Kassiano W et al.",
+     "year": "2025",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39809454/",
+     "read": "abstract",
+     "sample": "63 young women"
+    },
+    {
+     "id": "att",
+     "tier": 1,
+     "title": "Comparison Between Shoulder Flexed and Extended Positions in Elbow Flexion Resistance Training on Regional Hypertrophy and Maximum Strength: Preacher versus Bayesian Cable Curls",
+     "author": "Attarieh P et al.",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11906226/",
+     "read": "full",
+     "sample": "15 young men"
+    },
+    {
+     "id": "koba",
+     "tier": 1,
+     "title": "Exercise-specific preferential hypertrophy of individual elbow flexor muscles after incline versus preacher dumbbell curl training",
+     "author": "Kobayashi Y et al.",
+     "year": "2026",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42829982/",
+     "read": "abstract",
+     "sample": "21 untrained adults"
+    },
+    {
+     "id": "ace44",
+     "tier": 1,
+     "title": "Seated Biceps Curl, dumbbell (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/44/seated-biceps-curl/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "ace70",
+     "tier": 1,
+     "title": "Bicep Curl, barbell (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/70/bicep-curl/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "lars",
+     "tier": 1,
+     "title": "The effects of shoulder extension angle on elbow flexor hypertrophy in the cable curl exercise",
+     "author": "Larsen S et al.",
+     "year": "2026",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13076143/",
+     "read": "full",
+     "sample": "30 untrained men, 24 finished"
+    },
+    {
+     "id": "tsu",
+     "tier": 1,
+     "title": "Elbow flexion strength curves in untrained men and women and male bodybuilders",
+     "author": "Tsunoda N et al.",
+     "year": "1993",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/8477679/",
+     "read": "abstract",
+     "sample": "18 men, 15 women, 11 male bodybuilders"
+    }
+   ],
+   "build": [
+    {
+     "text": "Front of the shoulder uncomfortable: set the bench more upright, 60 degrees or more.",
+     "basis": "coaching judgement"
+    },
+    {
+     "text": "Long arms: check the dumbbells clear the floor at the bottom.",
+     "basis": "geometry"
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Start",
+     "line": "Seated on an incline bench, hips about 100 to 120 deg open, feet flat ahead. Torso reclined 40 to 45 deg back from vertical (bench 45 to 50 deg from floor), head on pad. Grip: palms up and forward, a dumbbell each hand. Upper arms vertical, so about 40 to 45 deg behind the torso. Elbows 0 to 10 deg."
+    },
+    {
+     "phase": "Lift",
+     "line": "Only elbows move, about 5 to 135 deg. Upper arms stay vertical. Torso, head and blades stay on the pad."
+    },
+    {
+     "phase": "Hold",
+     "line": "Elbows about 135 deg, dumbbells in front of the shoulders, upper arms still vertical."
+    },
+    {
+     "phase": "Lower",
+     "line": "Same arc down to nearly straight, forearms vertical again."
+    }
+   ],
+   "views": {
+    "best": "side: reclined torso with the arm hanging behind the body",
+    "second": "front: two dumbbells, palms up, bench behind"
+   },
+   "checks": {
+    "men": "Activity study of 22 people; a cable study of shoulder angle used men only.",
+    "women": "Growth studies of 63 and 38 women used incline curls. Same cues.",
+    "height": "None found in 2 PubMed searches on forearm or arm length and curls. Geometry only: a longer forearm moves the weight further and makes the same weight harder. Fit the weight and range to your own arm."
+   }
+  },
+  {
+   "name": "Preacher Curl",
+   "setup": "Seat so your armpits sit at the pad top, upper arms flat on the pad, chest close.",
+   "phases": [
+    {
+     "name": "Start",
+     "do": "Arms nearly straight on the pad, not locked.",
+     "feel": "Stretch low in the biceps.",
+     "breath": "in",
+     "muscles": {
+      "biceps": {
+       "level": 2,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Load on the elbow is high here with a free weight. Levels are estimates.",
+     "sources": [
+      "ace184",
+      "pedr",
+      "zab"
+     ]
+    },
+    {
+     "name": "Lift",
+     "do": "Curl up, upper arms staying on the pad.",
+     "feel": "Biceps, hardest near the bottom.",
+     "breath": "out",
+     "muscles": {
+      "biceps": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Preacher dumbbell curl activity was high only over a short part of the range (22 people). ACE measured less brachioradialis work in incline and preacher curls than in the narrow-grip EZ-bar curl.",
+     "sources": [
+      "ace184",
+      "oliv",
+      "acest"
+     ]
+    },
+    {
+     "name": "Hold",
+     "do": "Stop before forearms reach vertical. Squeeze.",
+     "feel": "Biceps tight, lighter load here.",
+     "breath": "steady",
+     "muscles": {
+      "biceps": {
+       "level": 2,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "With free weight the top is easy. Reasoned and Stronger by Science.",
+     "sources": [
+      "sbsrom",
+      "oliv"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Lower slowly into the last part. Never drop.",
+     "feel": "Strong stretch, fully in control.",
+     "breath": "in",
+     "muscles": {
+      "biceps": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Lower part of the range trained with more growth than the upper part. Levels are estimates. Less activity on the way down than up in all three curls Oliveira measured.",
+     "sources": [
+      "pedr",
+      "sbsrom",
+      "ace184",
+      "oliv"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Dropping fast into a straight arm",
+     "fix": "Lower slowly and stop just short of locking.",
+     "why": "Most distal biceps tears on video happened with a nearly straight elbow and palm up, mostly while holding; one preacher curl tear is reported.",
+     "sources": [
+      "jukes",
+      "lapp",
+      "rok",
+      "ace184"
+     ]
+    },
+    {
+     "wrong": "Lifting upper arms or seat off to finish",
+     "fix": "Keep both upper arms flat on the pad.",
+     "why": "That shifts work to the body and shoulders.",
+     "sources": [],
+     "basis": "coaching judgement"
+    },
+    {
+     "wrong": "Cutting the bottom half off",
+     "fix": "Use the full range you can control.",
+     "why": "In 19 women, training the lower half grew the far biceps more than the top half.",
+     "sources": [
+      "pedr"
+     ]
+    },
+    {
+     "wrong": "Wrists bending back",
+     "fix": "Keep wrists straight.",
+     "why": "ACE cues a neutral wrist.",
+     "sources": [
+      "ace184"
+     ]
+    }
+   ],
+   "safety": "Lower slowly; never drop into a straight arm. Use a weight you can stop at any point. A sudden pain or pop at the elbow needs a doctor the same day.",
+   "bestSecondView": "front: pad and grip width",
+   "disagreements": [
+    {
+     "topic": "Partial range",
+     "positions": "Lower half beat upper half for far-biceps growth (19 women; also 0 to 50 against 80 to 130 degrees). 13 trained lifters found only a trivial to small edge for lower partials over full range.",
+     "default": "Full range with a controlled bottom.",
+     "sources": [
+      "pedr",
+      "sbsrom",
+      "hav"
+     ]
+    },
+    {
+     "topic": "Cable or barbell preacher",
+     "positions": "Growth was the same in 35 adults though the hard point differs.",
+     "default": "Either works.",
+     "sources": [
+      "nunes"
+     ]
+    },
+    {
+     "topic": "How high to curl",
+     "positions": "The ACE machine page curls until the elbows bend no further. With a free weight the load is gone once the forearms are upright.",
+     "default": "Stop short of upright with a free weight. On a machine, bend fully.",
+     "sources": [
+      "ace184"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "ace184",
+     "tier": 1,
+     "title": "Seated Biceps Curl, preacher style machine (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/184/seated-biceps-curl/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "pedr",
+     "tier": 1,
+     "title": "Training in the Initial Range of Motion Promotes Greater Muscle Adaptations Than at Final in the Arm Curl",
+     "author": "Pedrosa GF et al.",
+     "year": "2023",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9960616/",
+     "read": "full",
+     "sample": "19 young women"
+    },
+    {
+     "id": "zab",
+     "tier": 1,
+     "title": "Regional Hypertrophy: The Effect of Exercises at Long and Short Muscle Lengths in Recreationally Trained Women",
+     "author": "Zabaleta-Korta A et al.",
+     "year": "2023",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10407320/",
+     "read": "full",
+     "sample": "38 women"
+    },
+    {
+     "id": "oliv",
+     "tier": 1,
+     "title": "Effect of the shoulder position on the biceps brachii emg in different dumbbell curls",
+     "author": "Oliveira LF et al.",
+     "year": "2009",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24150552/",
+     "read": "abstract",
+     "sample": "22 subjects"
+    },
+    {
+     "id": "sbsrom",
+     "tier": 2,
+     "title": "Longer and Stronger: How Range of Motion and Muscle Lengths Affect Muscle Growth and Strength Gains",
+     "author": "Stronger by Science",
+     "year": "n.d.",
+     "url": "https://www.strongerbyscience.com/rom/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "jukes",
+     "tier": 1,
+     "title": "Challenging the mechanism of distal biceps tendon rupture using a video analysis study",
+     "author": "Jukes C et al.",
+     "year": "2022",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36243942/",
+     "read": "abstract",
+     "sample": "57 videos, 22 patients"
+    },
+    {
+     "id": "lapp",
+     "tier": 1,
+     "title": "Distal biceps tendon ruptures occur with the almost extended elbow and supinated forearm - an online video analytic study",
+     "author": "Lappen S et al.",
+     "year": "2022",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35733124/",
+     "read": "abstract",
+     "sample": "56 videos, 55 men"
+    },
+    {
+     "id": "rok",
+     "tier": 1,
+     "title": "Simultaneous bilateral distal biceps tendon rupture during a preacher curl exercise: a case report",
+     "author": "Rokito AS, Iofin I",
+     "year": "2008",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/18333833/",
+     "read": "abstract",
+     "sample": "1 lifter"
+    },
+    {
+     "id": "hav",
+     "tier": 1,
+     "title": "Partial Range, Full Gains? The Effect of 8 Weeks of Partial Range of Motion Training at Long Muscle Lengths on Elbow Flexor Hypertrophy and Strength in Trained Individuals",
+     "author": "Havers T et al.",
+     "year": "2025",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41247250/",
+     "read": "abstract",
+     "sample": "11 men, 2 women"
+    },
+    {
+     "id": "nunes",
+     "tier": 1,
+     "title": "Placing Greater Torque at Shorter or Longer Muscle Lengths? Effects of Cable vs. Barbell Preacher Curl Training",
+     "author": "Nunes JP et al.",
+     "year": "2020",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32823490/",
+     "read": "abstract",
+     "sample": "25 men, 10 women"
+    },
+    {
+     "id": "kass",
+     "tier": 1,
+     "title": "Distinct muscle growth and strength adaptations after preacher and incline biceps curls",
+     "author": "Kassiano W et al.",
+     "year": "2025",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39809454/",
+     "read": "abstract",
+     "sample": "63 young women"
+    },
+    {
+     "id": "tsu",
+     "tier": 1,
+     "title": "Elbow flexion strength curves in untrained men and women and male bodybuilders",
+     "author": "Tsunoda N et al.",
+     "year": "1993",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/8477679/",
+     "read": "abstract",
+     "sample": "18 men, 15 women, 11 male bodybuilders"
+    },
+    {
+     "id": "koba",
+     "tier": 1,
+     "title": "Exercise-specific preferential hypertrophy of individual elbow flexor muscles after incline versus preacher dumbbell curl training",
+     "author": "Kobayashi Y et al.",
+     "year": "2026",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42829982/",
+     "read": "abstract",
+     "sample": "21 untrained adults"
+    },
+    {
+     "id": "acest",
+     "tier": 1,
+     "title": "ACE Study Reveals Best Biceps Exercises (ACE commissioned, not peer reviewed)",
+     "author": "ACE",
+     "year": "2014",
+     "url": "https://www.acefitness.org/continuing-education/prosource/august-2014/4933/ace-study-reveals-best-biceps-exercises/",
+     "read": "full",
+     "sample": "8 men, 8 women"
+    }
+   ],
+   "build": [
+    {
+     "text": "Set seat height so your armpits rest at the pad top without shrugging. On a machine, line elbows up with the pivot.",
+     "basis": "ACE machine set-up and coaching judgement"
+    },
+    {
+     "text": "Short arms or torso: raise the seat rather than reaching over the pad.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Start",
+     "line": "Seated, hips and knees about 90 deg, feet flat. Torso upright to 10 deg forward, chest against the back of the pad. Pad face about 45 to 50 deg from the floor. Grip: underhand, palms up, about shoulder width, straight or EZ bar. Upper arms flat on the pad, 40 to 45 deg forward of vertical (about 45 to 55 deg shoulder flexion). Elbows about 10 deg."
+    },
+    {
+     "phase": "Lift",
+     "line": "Only elbows move, about 10 to 120 deg. Elbows stay on the pad, on the machine pivot if a machine."
+    },
+    {
+     "phase": "Hold",
+     "line": "Elbows about 120 deg, forearms a little short of vertical so weight still pulls."
+    },
+    {
+     "phase": "Lower",
+     "line": "Slow same arc back to about 10 deg, not locked."
+    }
+   ],
+   "views": {
+    "best": "side: arm resting on the sloped pad, elbow range",
+    "second": "front: pad and grip width"
+   },
+   "checks": {
+    "men": "A trained group of 11 men and 2 women, and a mixed group of 35 adults.",
+    "women": "Growth studies in 19, 38 and 63 women. Elbow strength peaked at a different angle in untrained women than men (15 and 18). Same cues.",
+    "height": "None found in 2 PubMed searches on forearm or arm length and curls. Geometry only: a longer forearm moves the weight further and makes the same weight harder. Seat height changes the fit, not the form."
+   }
+  },
+  {
+   "name": "Concentration Curl",
+   "setup": "Sit on a bench, feet wide. Lean forward, back flat, upper arm against your inner thigh.",
+   "phases": [
+    {
+     "name": "Start",
+     "do": "Arm hangs long, other hand on the other thigh.",
+     "feel": "Elbow braced, shoulder quiet.",
+     "breath": "in",
+     "muscles": {
+      "biceps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE describes only the upper arm braced against the leg. Seat, stance and lean are coaching judgement. Levels are estimates.",
+     "sources": [
+      "acest"
+     ]
+    },
+    {
+     "name": "Lift",
+     "do": "Curl toward your shoulder without moving your upper arm.",
+     "feel": "Biceps working hard on one side.",
+     "breath": "out",
+     "muscles": {
+      "biceps": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE measured the highest biceps activity of eight exercises here (16 people).",
+     "sources": [
+      "acest"
+     ]
+    },
+    {
+     "name": "Hold",
+     "do": "Squeeze at the top, watch the biceps.",
+     "feel": "Tight peak in the upper arm.",
+     "breath": "steady",
+     "muscles": {
+      "biceps": {
+       "level": 3,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned.",
+     "sources": [
+      "acest"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Lower slowly until your arm is straight.",
+     "feel": "Biceps controlling the weight.",
+     "breath": "in",
+     "muscles": {
+      "biceps": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned.",
+     "sources": [
+      "acest"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Pushing up with the thigh or rocking",
+     "fix": "Keep the leg and torso still.",
+     "why": "The point is that the upper arm cannot sway.",
+     "sources": [
+      "acest"
+     ]
+    },
+    {
+     "wrong": "Lifting the upper arm off the thigh",
+     "fix": "Keep it pressed there.",
+     "why": "The thigh support stops the shoulder helping.",
+     "sources": [
+      "acest"
+     ]
+    },
+    {
+     "wrong": "Rounding hard over the weight",
+     "fix": "Hinge forward at the hips with a flat back.",
+     "why": "Keeps the back comfortable.",
+     "sources": [],
+     "basis": "coaching judgement"
+    },
+    {
+     "wrong": "Letting the weight drop on the way down",
+     "fix": "Lower slowly until your arms are straight.",
+     "why": "ACE curl pages teach a slow, controlled lowering.",
+     "sources": [
+      "ace70",
+      "ace44"
+     ]
+    }
+   ],
+   "safety": "Pick a light enough dumbbell to lift without heaving. Stop for sharp elbow pain or a pop. Sit on something stable that will not slide.",
+   "bestSecondView": "side: forward lean and hanging forearm",
+   "disagreements": [
+    {
+     "topic": "Is it the best biceps curl?",
+     "positions": "ACE measured the most biceps activity; this is an unreviewed activity test, not growth.",
+     "default": "A good isolation curl, not proven best.",
+     "sources": [
+      "acest"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "acest",
+     "tier": 1,
+     "title": "ACE Study Reveals Best Biceps Exercises (ACE commissioned, not peer reviewed)",
+     "author": "ACE",
+     "year": "2014",
+     "url": "https://www.acefitness.org/continuing-education/prosource/august-2014/4933/ace-study-reveals-best-biceps-exercises/",
+     "read": "full",
+     "sample": "8 men, 8 women"
+    },
+    {
+     "id": "ace70",
+     "tier": 1,
+     "title": "Bicep Curl, barbell (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/70/bicep-curl/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "ace44",
+     "tier": 1,
+     "title": "Seated Biceps Curl, dumbbell (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/44/seated-biceps-curl/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "mill",
+     "tier": 1,
+     "title": "Gender differences in strength and muscle fiber characteristics",
+     "author": "Miller AE et al.",
+     "year": "1993",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/8477683/",
+     "read": "abstract",
+     "sample": "8 men, 8 women"
+    }
+   ],
+   "build": [
+    {
+     "text": "Arm does not reach your thigh comfortably: lean further from the hips with a flat back, or set your feet wider.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Start",
+     "line": "Seated on a flat bench, hips about 90 deg plus forward lean, knees 90, feet wide. Torso leaning 40 to 45 deg forward, spine flat. Free hand on other thigh. Grip: one dumbbell, palm up and facing the opposite leg. Working upper arm near vertical (0 to 10 deg), back of the arm against the inner thigh. Elbow 0 to 10 deg."
+    },
+    {
+     "phase": "Lift",
+     "line": "Only the working elbow moves, about 5 to 130 deg. Dumbbell travels up toward the opposite side shoulder."
+    },
+    {
+     "phase": "Hold",
+     "line": "Elbow about 130 deg, upper arm unmoved, wrist straight."
+    },
+    {
+     "phase": "Lower",
+     "line": "Same path down until nearly straight."
+    }
+   ],
+   "views": {
+    "best": "front: wide knees, one arm braced inside the thigh",
+    "second": "side: forward lean and hanging forearm"
+   },
+   "checks": {
+    "men": "ACE test: 8 men, 8 women.",
+    "women": "Same ACE test included 8 women; no technique difference reported.",
+    "height": "None found in 2 PubMed searches on forearm or arm length and curls. Geometry only: a longer forearm moves the weight further and makes the same weight harder. Bench height sets how the elbow meets the thigh."
+   }
+  },
+  {
+   "name": "Cable Curl",
+   "setup": "Face the stack, low pulley with a straight bar. Stand tall, one step back, upper arms by your sides.",
+   "phases": [
+    {
+     "name": "Start",
+     "do": "Arms long, cable taut, stand tall.",
+     "feel": "Weight pulling your hands forward.",
+     "breath": "in",
+     "muscles": {
+      "biceps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Position from a cable curl study (arms parallel to trunk). Levels are estimates.",
+     "sources": [
+      "corgrip"
+     ]
+    },
+    {
+     "name": "Lift",
+     "do": "Bend your elbows, bar toward your shoulders.",
+     "feel": "Steady tension all the way up.",
+     "breath": "out",
+     "muscles": {
+      "biceps": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Cable curl biceps and brachioradialis activity measured with palms up. Levels are estimates.",
+     "sources": [
+      "corgrip",
+      "acest"
+     ]
+    },
+    {
+     "name": "Hold",
+     "do": "Squeeze at the top, elbows by your sides.",
+     "feel": "Biceps still pulling against the cable.",
+     "breath": "steady",
+     "muscles": {
+      "biceps": {
+       "level": 3,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned: the cable still pulls across the forearm at the top.",
+     "sources": [
+      "sbsrom"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Let the bar down slowly against the cable.",
+     "feel": "Biceps resisting on the way down.",
+     "breath": "in",
+     "muscles": {
+      "biceps": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Lower activity on the way down (10 bodybuilders). Levels are estimates.",
+     "sources": [
+      "corgrip"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Rocking the torso",
+     "fix": "Keep torso and legs still.",
+     "why": "The study technique avoided trunk swaying and leg movement.",
+     "sources": [
+      "corgrip"
+     ]
+    },
+    {
+     "wrong": "Shrugging as the bar rises",
+     "fix": "Keep shoulders down.",
+     "why": "The study technique avoided raising the shoulder blades much.",
+     "sources": [
+      "corgrip"
+     ]
+    },
+    {
+     "wrong": "Elbows drifting forward",
+     "fix": "Keep your upper arms down by your sides.",
+     "why": "Moving the upper arm lets the front of the shoulder help. ACE offers it only as a deliberate variation.",
+     "sources": [
+      "ace44",
+      "acest"
+     ]
+    },
+    {
+     "wrong": "Letting the weight drop on the way down",
+     "fix": "Lower slowly until your arms are straight.",
+     "why": "ACE curl pages teach a slow, controlled lowering.",
+     "sources": [
+      "ace70",
+      "ace44"
+     ]
+    }
+   ],
+   "safety": "Check the pin and clip before you start. Do not let go or let the stack slam. Stop for sharp elbow pain or a pop.",
+   "bestSecondView": "front: short bar, grip width, pulley at the floor",
+   "disagreements": [
+    {
+     "topic": "Cable or free weight",
+     "positions": "A cable preacher and a barbell preacher gave the same biceps growth (35 adults). ACE activity ranking put the concentration curl above the cable curl.",
+     "default": "Either is fine.",
+     "sources": [
+      "nunes",
+      "acest"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "corgrip",
+     "tier": 1,
+     "title": "Biceps Brachii and Brachioradialis Excitation in Biceps Curl Exercise: Different Handgrips, Different Synergy",
+     "author": "Coratella G et al.",
+     "year": "2023",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10054060/",
+     "read": "full",
+     "sample": "10 male bodybuilders"
+    },
+    {
+     "id": "acest",
+     "tier": 1,
+     "title": "ACE Study Reveals Best Biceps Exercises (ACE commissioned, not peer reviewed)",
+     "author": "ACE",
+     "year": "2014",
+     "url": "https://www.acefitness.org/continuing-education/prosource/august-2014/4933/ace-study-reveals-best-biceps-exercises/",
+     "read": "full",
+     "sample": "8 men, 8 women"
+    },
+    {
+     "id": "sbsrom",
+     "tier": 2,
+     "title": "Longer and Stronger: How Range of Motion and Muscle Lengths Affect Muscle Growth and Strength Gains",
+     "author": "Stronger by Science",
+     "year": "n.d.",
+     "url": "https://www.strongerbyscience.com/rom/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "ace44",
+     "tier": 1,
+     "title": "Seated Biceps Curl, dumbbell (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/44/seated-biceps-curl/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "ace70",
+     "tier": 1,
+     "title": "Bicep Curl, barbell (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/70/bicep-curl/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "nunes",
+     "tier": 1,
+     "title": "Placing Greater Torque at Shorter or Longer Muscle Lengths? Effects of Cable vs. Barbell Preacher Curl Training",
+     "author": "Nunes JP et al.",
+     "year": "2020",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32823490/",
+     "read": "abstract",
+     "sample": "25 men, 10 women"
+    },
+    {
+     "id": "mill",
+     "tier": 1,
+     "title": "Gender differences in strength and muscle fiber characteristics",
+     "author": "Miller AE et al.",
+     "year": "1993",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/8477683/",
+     "read": "abstract",
+     "sample": "8 men, 8 women"
+    }
+   ],
+   "build": [
+    {
+     "text": "Cable drags on your thighs or pulls you forward: step back a little.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Start",
+     "line": "Standing facing the stack, about one step away, torso 0 deg, knees soft. Low pulley in front. Grip: underhand, palms up, about shoulder width on a short straight bar. Upper arms 0 to 5 deg, elbows about 10 deg."
+    },
+    {
+     "phase": "Lift",
+     "line": "Only elbows move, 10 to about 135 deg. Cable runs from the low pulley up to the bar, angled forward and down."
+    },
+    {
+     "phase": "Hold",
+     "line": "Elbows about 135 deg, bar near chest, cable still taut."
+    },
+    {
+     "phase": "Lower",
+     "line": "Same arc down to about 10 deg, stack not touching down."
+    }
+   ],
+   "views": {
+    "best": "side: low pulley and cable line in front, unlike any free weight",
+    "second": "front: short bar, grip width, pulley at the floor"
+   },
+   "checks": {
+    "men": "A cable handgrip study used 10 male bodybuilders.",
+    "women": "ACE test included 8 women; no standing cable curl technique study of women found in 3 searches.",
+    "height": "None found in 2 PubMed searches on forearm or arm length and curls. Geometry only: a longer forearm moves the weight further and makes the same weight harder. Fit the weight and range to your own arm."
+   }
+  },
+  {
+   "name": "Spider Curl",
+   "setup": "Lie chest down on a bench set about 45 degrees, chin clear, toes on floor, arms hanging straight.",
+   "phases": [
+    {
+     "name": "Start",
+     "do": "Arms hang straight down, chest on the pad.",
+     "feel": "Arms long, shoulders relaxed.",
+     "breath": "in",
+     "muscles": {
+      "biceps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Face down on an incline with arms hanging: coaching search extracts. Load on the elbow is near zero with a vertical forearm. Reasoned.",
+     "sources": [
+      "slog",
+      "bbend",
+      "cweb",
+      "exspider"
+     ]
+    },
+    {
+     "name": "Lift",
+     "do": "Curl up while your upper arms stay hanging.",
+     "feel": "Biceps, harder as forearms reach level.",
+     "breath": "out",
+     "muscles": {
+      "biceps": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Upper arms staying still and vertical: coaching search extracts. Muscle levels reasoned from gravity; spider curl activity not measured.",
+     "sources": [
+      "slog",
+      "cweb",
+      "bbend"
+     ]
+    },
+    {
+     "name": "Hold",
+     "do": "Squeeze at the top, elbows pointing down.",
+     "feel": "Strong squeeze in the biceps.",
+     "breath": "steady",
+     "muscles": {
+      "biceps": {
+       "level": 3,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "A top squeeze is coached (search extracts). Levels reasoned.",
+     "sources": [
+      "bbend",
+      "cweb"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Lower slowly until your arms are straight.",
+     "feel": "Biceps controlling the weight down.",
+     "breath": "in",
+     "muscles": {
+      "biceps": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Slow, controlled lowering is coached (search extracts). Levels reasoned.",
+     "sources": [
+      "bbend",
+      "cweb",
+      "slog"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Elbows drifting forward or back",
+     "fix": "Keep upper arms hanging straight down.",
+     "why": "Coaches teach still upper arms; drifting forward lets the shoulders help.",
+     "sources": [
+      "slog",
+      "bbend",
+      "cweb"
+     ]
+    },
+    {
+     "wrong": "Chest coming off the pad",
+     "fix": "Stay down and use less weight.",
+     "why": "The pad is there to stop body swing.",
+     "sources": [],
+     "basis": "coaching judgement"
+    },
+    {
+     "wrong": "Cutting the bottom short",
+     "fix": "Lower until your arms are straight, under control.",
+     "why": "In a preacher study the lower half built more far biceps (neighbouring lift).",
+     "sources": [
+      "pedr"
+     ]
+    },
+    {
+     "wrong": "Craning the neck up",
+     "fix": "Keep your neck in line with your back.",
+     "why": "A neutral head position is the safe default.",
+     "sources": [
+      "bbend"
+     ]
+    }
+   ],
+   "safety": "Not in pregnancy: nothing face down, do a seated curl instead. Get up only after lowering the dumbbells. Stop if the bench presses your chest painfully or the elbow hurts.",
+   "bestSecondView": "front: dumbbells and chest on the pad",
+   "disagreements": [
+    {
+     "topic": "Spider against preacher",
+     "positions": "Both put the upper arm in front of the body, but a hanging arm is easiest at the bottom and a preacher pad is hard there. This is geometry, not a study.",
+     "default": "Treat them as different curls.",
+     "sources": [
+      "pedr",
+      "sbsrom"
+     ]
+    },
+    {
+     "topic": "Bench angle",
+     "positions": "StrengthLog and Coach give 45 degrees. BarBend gives 30 to 60 degrees, starting at 45, whichever lets the arms hang comfortably.",
+     "default": "About 45 degrees.",
+     "sources": [
+      "slog",
+      "cweb",
+      "bbend"
+     ]
+    },
+    {
+     "topic": "Head and neck",
+     "positions": "BarBend says the head may point any way, suggests neutral and looking forward. The other two extracts gave no spider curl neck cue.",
+     "default": "Neck in line with the back.",
+     "sources": [
+      "bbend"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "exspider",
+     "tier": 2,
+     "title": "Barbell Prone Incline Curl (also known as spider curl), seen only as a search result summary",
+     "author": "ExRx",
+     "year": "n.d.",
+     "url": "https://exrx.net/WeightExercises/Brachialis/BBProneInclineCurl",
+     "read": "extract",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "pedr",
+     "tier": 1,
+     "title": "Training in the Initial Range of Motion Promotes Greater Muscle Adaptations Than at Final in the Arm Curl",
+     "author": "Pedrosa GF et al.",
+     "year": "2023",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9960616/",
+     "read": "full",
+     "sample": "19 young women"
+    },
+    {
+     "id": "sbsrom",
+     "tier": 2,
+     "title": "Longer and Stronger: How Range of Motion and Muscle Lengths Affect Muscle Growth and Strength Gains",
+     "author": "Stronger by Science",
+     "year": "n.d.",
+     "url": "https://www.strongerbyscience.com/rom/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "slog",
+     "tier": 3,
+     "title": "How to Do Spider Curl (coaching site outside our tier 2 list, search extract, page not opened)",
+     "author": "StrengthLog",
+     "year": "n.d.",
+     "url": "https://www.strengthlog.com/spider-curl/",
+     "read": "extract",
+     "sample": "guidance, no sample; used only where coaching sites agree or a difference is recorded"
+    },
+    {
+     "id": "bbend",
+     "tier": 3,
+     "title": "How to Do the Spider Curl for Bigger, Better Arms (coaching site outside our tier 2 list, search extract, page not opened)",
+     "author": "BarBend",
+     "year": "n.d.",
+     "url": "https://barbend.com/spider-curl/",
+     "read": "extract",
+     "sample": "guidance, no sample; used only where coaching sites agree or a difference is recorded"
+    },
+    {
+     "id": "cweb",
+     "tier": 3,
+     "title": "How To Do The Spider Curl (coaching site outside our tier 2 list, search extract, page not opened)",
+     "author": "Coach",
+     "year": "n.d.",
+     "url": "https://www.coachweb.com/biceps-exercises/8357/how-to-do-the-spider-curl",
+     "read": "extract",
+     "sample": "guidance, no sample; used only where coaching sites agree or a difference is recorded"
+    }
+   ],
+   "build": [
+    {
+     "text": "Short torso: lie higher so your chin clears the top of the pad.",
+     "basis": "coaching judgement"
+    },
+    {
+     "text": "Chest uncomfortable on the pad: move the pad top to mid chest or choose seated curls.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Start",
+     "line": "Prone on a 45 deg incline, torso 45 deg from vertical, head just over the top, knees slightly bent, toes on floor. Grip: palms up and forward, a dumbbell each hand. Upper arms hang vertical (about 45 deg forward of the torso). Elbows 0 to 10 deg."
+    },
+    {
+     "phase": "Lift",
+     "line": "Only elbows move, about 5 to 130 deg. Upper arms stay vertical. Dumbbells travel forward and up, under the bench top."
+    },
+    {
+     "phase": "Hold",
+     "line": "Elbows about 130 deg, dumbbells near the shoulders, upper arms vertical."
+    },
+    {
+     "phase": "Lower",
+     "line": "Same arc down to hanging straight."
+    }
+   ],
+   "views": {
+    "best": "side: face down on the slope with arms hanging vertical",
+    "second": "front: dumbbells and chest on the pad"
+   },
+   "checks": {
+    "men": "None found in 5 searches on spider curls.",
+    "women": "None found in 5 searches on spider curls. Do not do it face down in pregnancy.",
+    "height": "None found in 2 PubMed searches on forearm or arm length and curls. Geometry only: a longer forearm moves the weight further and makes the same weight harder. Slide up or down the bench to fit."
+   }
+  },
+  {
+   "name": "Bayesian Cable Curl",
+   "setup": "Face away from a low pulley, handle in one hand, feet split, lean slightly forward, arm behind you.",
+   "phases": [
+    {
+     "name": "Start",
+     "do": "Arm long behind your body, shoulder quiet.",
+     "feel": "Stretch at the front of the arm.",
+     "breath": "in",
+     "muscles": {
+      "biceps": {
+       "level": 2,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Position from cable curl studies with the shoulder extended. Levels are estimates.",
+     "sources": [
+      "parpa",
+      "att",
+      "lars"
+     ]
+    },
+    {
+     "name": "Lift",
+     "do": "Curl the handle up, elbow staying behind you.",
+     "feel": "Biceps working from a long stretch.",
+     "breath": "out",
+     "muscles": {
+      "biceps": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "obliques": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Biceps activity measured (11 men). Levels are estimates.",
+     "sources": [
+      "parpa",
+      "att"
+     ]
+    },
+    {
+     "name": "Hold",
+     "do": "Squeeze with the elbow still behind your body.",
+     "feel": "Tight biceps, torso square.",
+     "breath": "steady",
+     "muscles": {
+      "biceps": {
+       "level": 2,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "obliques": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned.",
+     "sources": [
+      "lars"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Let the cable draw the arm straight, slowly.",
+     "feel": "Long stretch under control.",
+     "breath": "in",
+     "muscles": {
+      "biceps": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "obliques": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned from studies of the movement.",
+     "sources": [
+      "lars",
+      "att"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Elbow swinging forward as you curl",
+     "fix": "Keep the upper arm fixed behind your torso.",
+     "why": "The arm behind the body is the whole point of this version.",
+     "sources": [
+      "parpa",
+      "lars"
+     ]
+    },
+    {
+     "wrong": "Twisting or being pulled back",
+     "fix": "Split your stance, brace, keep hips and shoulders square.",
+     "why": "The backward pull makes balance and posture harder.",
+     "sources": [
+      "parpa"
+     ]
+    },
+    {
+     "wrong": "Reaching the arm as far back as it will go",
+     "fix": "Stay a little short of your limit.",
+     "why": "A near-maximum position gave no extra growth over arm by the side (24 men).",
+     "sources": [
+      "lars"
+     ]
+    },
+    {
+     "wrong": "Letting the weight drop on the way down",
+     "fix": "Lower slowly until your arms are straight.",
+     "why": "ACE curl pages teach a slow, controlled lowering.",
+     "sources": [
+      "ace70",
+      "ace44"
+     ]
+    }
+   ],
+   "safety": "Start light; the cable pulls the shoulder back. Turn toward the stack to put the handle down. Stop for pain at the front of the shoulder or a pop at the elbow.",
+   "bestSecondView": "front: one arm, split stance, cable hidden behind",
+   "disagreements": [
+    {
+     "topic": "Is the stretched position better?",
+     "positions": "Shoulder flexed against extended gave similar growth (15 men), and neutral against maximal extension did too (24 men).",
+     "default": "A good variation, not a proven upgrade.",
+     "sources": [
+      "att",
+      "lars"
+     ]
+    },
+    {
+     "topic": "Activity against dumbbell curl",
+     "positions": "11 men showed less biceps activity in the Bayesian than the dumbbell curl at matched effort.",
+     "default": "Activity is not growth.",
+     "sources": [
+      "parpa"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "parpa",
+     "tier": 1,
+     "title": "An Exploratory Study of Biceps Brachii Electromyographic Activity During Traditional Dumbbell Versus Bayesian Cable Curls",
+     "author": "Parpa K et al.",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12550948/",
+     "read": "full",
+     "sample": "11 men"
+    },
+    {
+     "id": "att",
+     "tier": 1,
+     "title": "Comparison Between Shoulder Flexed and Extended Positions in Elbow Flexion Resistance Training on Regional Hypertrophy and Maximum Strength: Preacher versus Bayesian Cable Curls",
+     "author": "Attarieh P et al.",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11906226/",
+     "read": "full",
+     "sample": "15 young men"
+    },
+    {
+     "id": "lars",
+     "tier": 1,
+     "title": "The effects of shoulder extension angle on elbow flexor hypertrophy in the cable curl exercise",
+     "author": "Larsen S et al.",
+     "year": "2026",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13076143/",
+     "read": "full",
+     "sample": "30 untrained men, 24 finished"
+    },
+    {
+     "id": "ace70",
+     "tier": 1,
+     "title": "Bicep Curl, barbell (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/70/bicep-curl/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "ace44",
+     "tier": 1,
+     "title": "Seated Biceps Curl, dumbbell (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/44/seated-biceps-curl/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    }
+   ],
+   "build": [
+    {
+     "text": "Shoulder uncomfortable: step closer and keep the elbow less far back.",
+     "basis": "coaching judgement"
+    },
+    {
+     "text": "Tall users: a pulley a little higher than the floor keeps the cable clear of your leg.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Start",
+     "line": "Standing facing away from the stack, split stance (opposite foot forward), torso 10 to 15 deg forward, spine neutral. Pulley behind, low to hip height. Grip: one D handle, palm up and forward. Working upper arm 30 to 40 deg behind vertical, so with the forward lean 20 to 30 deg behind the torso. Elbow about 10 deg."
+    },
+    {
+     "phase": "Lift",
+     "line": "Only the elbow moves, about 10 to 130 deg. Upper arm and torso fixed. Cable runs from behind and low to the hand."
+    },
+    {
+     "phase": "Hold",
+     "line": "Elbow about 130 deg, hand in front of the side of the chest, elbow still behind the torso."
+    },
+    {
+     "phase": "Lower",
+     "line": "Same arc back until nearly straight."
+    }
+   ],
+   "views": {
+    "best": "side: cable from behind and low, elbow behind the body",
+    "second": "front: one arm, split stance, cable hidden behind"
+   },
+   "checks": {
+    "men": "Studies of 11, 15 and 24 men only.",
+    "women": "None found in 2 searches on this lift in women. Same cues.",
+    "height": "None found in 2 PubMed searches on forearm or arm length and curls. Geometry only: a longer forearm moves the weight further and makes the same weight harder. Set pulley height and distance to your size."
+   }
+  },
+  {
+   "name": "Rope Hammer Curl",
+   "setup": "Face a low pulley with a rope, one step back. Stand tall, upper arms by your sides.",
+   "phases": [
+    {
+     "name": "Start",
+     "do": "Arms long, rope ends by your thighs.",
+     "feel": "Cable taut, shoulders down.",
+     "breath": "in",
+     "muscles": {
+      "biceps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Position from a cable curl study using a rope. Levels are estimates.",
+     "sources": [
+      "corgrip"
+     ]
+    },
+    {
+     "name": "Lift",
+     "do": "Curl up, thumbs toward your shoulders.",
+     "feel": "Upper arms and thumb side forearms.",
+     "breath": "out",
+     "muscles": {
+      "biceps": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "forearms": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Rope curl activity measured with neutral hands (10 bodybuilders). Levels are estimates.",
+     "sources": [
+      "corgrip",
+      "cauf"
+     ]
+    },
+    {
+     "name": "Hold",
+     "do": "Squeeze, palms still facing each other.",
+     "feel": "Forearms and upper arms tight.",
+     "breath": "steady",
+     "muscles": {
+      "biceps": {
+       "level": 2,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 3,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned.",
+     "sources": [
+      "corgrip"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Lower slowly until your elbows are straight.",
+     "feel": "Resisting the cable all the way.",
+     "breath": "in",
+     "muscles": {
+      "biceps": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Lower activity on the way down. Levels are estimates.",
+     "sources": [
+      "corgrip"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Swaying back with the weight",
+     "fix": "Stand still and use less weight.",
+     "why": "The study technique avoided trunk swaying and leg movement.",
+     "sources": [
+      "corgrip"
+     ]
+    },
+    {
+     "wrong": "Elbows moving forward",
+     "fix": "Keep upper arms beside your body.",
+     "why": "Upper arms stayed parallel to the trunk in the study.",
+     "sources": [
+      "corgrip"
+     ]
+    },
+    {
+     "wrong": "Turning palms up or down",
+     "fix": "Keep palms facing each other.",
+     "why": "That is the neutral grip that defines a hammer curl.",
+     "sources": [
+      "ace10"
+     ]
+    },
+    {
+     "wrong": "Shrugging",
+     "fix": "Keep shoulders down.",
+     "why": "ACE cues this for hammer curls.",
+     "sources": [
+      "ace10"
+     ]
+    }
+   ],
+   "safety": "Check the clip and rope before you start. Do not let the stack slam. Stop for sharp elbow pain.",
+   "bestSecondView": "side: low pulley, upright dumbbell-like hand, still upper arm",
+   "disagreements": [
+    {
+     "topic": "Neutral grip and brachioradialis",
+     "positions": "The same rope study found more activity with palms up than neutral for both biceps and brachioradialis.",
+     "default": "Use it as a comfortable variation; claim no forearm advantage.",
+     "sources": [
+      "corgrip"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "corgrip",
+     "tier": 1,
+     "title": "Biceps Brachii and Brachioradialis Excitation in Biceps Curl Exercise: Different Handgrips, Different Synergy",
+     "author": "Coratella G et al.",
+     "year": "2023",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10054060/",
+     "read": "full",
+     "sample": "10 male bodybuilders"
+    },
+    {
+     "id": "cauf",
+     "tier": 1,
+     "title": "The Role of the Muscle Brachioradialis in Elbow Flexion: An Electromyographic Study",
+     "author": "Caufriez B et al.",
+     "year": "2018",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/29409427/",
+     "read": "abstract",
+     "sample": "15 men"
+    },
+    {
+     "id": "ace10",
+     "tier": 1,
+     "title": "Hammer Curl (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/10/hammer-curl/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "mill",
+     "tier": 1,
+     "title": "Gender differences in strength and muscle fiber characteristics",
+     "author": "Miller AE et al.",
+     "year": "1993",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/8477683/",
+     "read": "abstract",
+     "sample": "8 men, 8 women"
+    }
+   ],
+   "build": [
+    {
+     "text": "Rope ends crowd your hips at the bottom: let the hands rest just in front of the thighs.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Start",
+     "line": "Standing facing the stack, torso 0 deg, knees soft. Low pulley in front. Grip: neutral, palms facing each other, thumbs up, one rope end each hand, hands narrow (about hip width or less). Upper arms 0 to 5 deg, elbows about 10 deg."
+    },
+    {
+     "phase": "Lift",
+     "line": "Only elbows move, 10 to about 135 deg. Rope ends stay by the sides, cable rises from the low pulley."
+    },
+    {
+     "phase": "Hold",
+     "line": "Elbows about 135 deg, rope ends in front of the shoulders, thumbs toward them."
+    },
+    {
+     "phase": "Lower",
+     "line": "Same arc down to about 10 deg."
+    }
+   ],
+   "views": {
+    "best": "front: the V of the rope and palms facing",
+    "second": "side: low pulley, upright dumbbell-like hand, still upper arm"
+   },
+   "checks": {
+    "men": "One rope study of 10 male bodybuilders.",
+    "women": "No study of women on rope curls found in 2 searches. Same cues.",
+    "height": "None found in 2 PubMed searches on forearm or arm length and curls. Geometry only: a longer forearm moves the weight further and makes the same weight harder. Fit the weight and range to your own arm."
+   }
+  },
+  {
+   "name": "Wrist Curl",
+   "setup": "Sit with forearms flat on your thighs or a bench, wrists just past the edge.",
+   "phases": [
+    {
+     "name": "Start",
+     "do": "Let the bar down, wrists bent back, fingers closed.",
+     "feel": "Stretch along the inner forearm.",
+     "breath": "in",
+     "muscles": {
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Bottom of the range is the start. Position from ACE (dumbbells, kneeling). Reasoned level.",
+     "sources": [
+      "acewc",
+      "sbsgrip"
+     ]
+    },
+    {
+     "name": "Lift",
+     "do": "Curl only your wrists up, forearms staying down.",
+     "feel": "Inner forearm working.",
+     "breath": "out",
+     "muscles": {
+      "forearms": {
+       "level": 3,
+       "action": "shortening"
+      }
+     },
+     "evidence": "Wrist curls train the wrist and finger flexors (coaching guide).",
+     "sources": [
+      "acewc",
+      "sbsgrip"
+     ]
+    },
+    {
+     "name": "Hold",
+     "do": "Pause at the top without moving your elbows.",
+     "feel": "Tight inner forearm.",
+     "breath": "steady",
+     "muscles": {
+      "forearms": {
+       "level": 3,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned.",
+     "sources": [
+      "acewc"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Lower slowly back to the stretch.",
+     "feel": "Forearm controlling the weight.",
+     "breath": "in",
+     "muscles": {
+      "forearms": {
+       "level": 2,
+       "action": "lengthening"
+      }
+     },
+     "evidence": "Reasoned.",
+     "sources": [
+      "acewc",
+      "sbsgrip"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Forearms lifting off the support",
+     "fix": "Keep them flat and move only the wrists.",
+     "why": "ACE cues not to extend the arms or lean.",
+     "sources": [
+      "acewc"
+     ]
+    },
+    {
+     "wrong": "Letting the bar roll to the fingertips",
+     "fix": "Keep the fingers closed around the bar.",
+     "why": "ACE warns it raises the risk of wrist injury and dropping the weight.",
+     "sources": [
+      "acewc"
+     ]
+    },
+    {
+     "wrong": "Too heavy, bouncing with the body",
+     "fix": "Use a light weight and a short pause.",
+     "why": "A small joint moves a small range; body help hides it.",
+     "sources": [],
+     "basis": "coaching judgement"
+    }
+   ],
+   "safety": "Use a light weight and build slowly. Stop for wrist or inner elbow pain. Keep your feet clear in case the bar slips.",
+   "bestSecondView": "front: palms up and bar width",
+   "disagreements": [
+    {
+     "topic": "Where to start and finish rolling",
+     "positions": "ACE starts from a straight wrist and warns against letting the bar roll to the fingers. Stronger by Science offers a finger roll on purpose to stretch the finger flexors.",
+     "default": "Keep fingers closed; the roll is an advanced option.",
+     "sources": [
+      "acewc",
+      "sbsgrip"
+     ]
+    },
+    {
+     "topic": "Do wrist curls build grip?",
+     "positions": "Stronger by Science says they can, but not by making the wrist itself stronger at gripping.",
+     "default": "Do not promise grip strength.",
+     "sources": [
+      "sbsgrip"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "acewc",
+     "tier": 1,
+     "title": "Wrist Curl, Flexion (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/30/wrist-curl-flexion/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "sbsgrip",
+     "tier": 2,
+     "title": "The Evidence-Based Guide to Grip Strength Training and Forearm Muscle Development",
+     "author": "Stronger by Science",
+     "year": "n.d.",
+     "url": "https://www.strongerbyscience.com/grip/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    }
+   ],
+   "build": [
+    {
+     "text": "Wrists uncomfortable with a straight bar: use dumbbells or an EZ bar.",
+     "basis": "coaching judgement"
+    },
+    {
+     "text": "Long forearms or short thighs: rest on a bench instead so the whole forearm is supported.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Start",
+     "line": "Seated (or kneeling at a bench as ACE shows), feet flat, torso leaning 30 to 40 deg forward, forearms horizontal on thighs, elbows about 90 deg, hands just past the knees. Grip: underhand, palms up, just inside shoulder width, straight bar. Start = wrists extended about 45 deg (hand hangs below forearm line)."
+    },
+    {
+     "phase": "Lift",
+     "line": "Only wrists move: from about 45 deg extension, through straight, to about 45 deg flexion (hand above forearm line). Total about 90 deg."
+    },
+    {
+     "phase": "Hold",
+     "line": "Wrists about 45 deg flexed."
+    },
+    {
+     "phase": "Lower",
+     "line": "Back to about 45 deg extension. Forearms stay glued down."
+    }
+   ],
+   "views": {
+    "best": "side close up: wrist angle change over the knee",
+    "second": "front: palms up and bar width"
+   },
+   "checks": {
+    "men": "None found in 2 searches on wrist curl technique by sex.",
+    "women": "None found in 2 searches on wrist curl technique by sex. Start with a weight you can move smoothly.",
+    "height": "None found in 2 PubMed searches on forearm or arm length and curls. Geometry only: a longer forearm moves the weight further and makes the same weight harder. Choose thighs or bench so forearms are fully supported."
+   }
+  },
+  {
+   "name": "Reverse Wrist Curl",
+   "setup": "Sit with forearms flat on your thighs or a bench, wrists just past the edge.",
+   "phases": [
+    {
+     "name": "Start",
+     "do": "Let your knuckles drop toward the floor.",
+     "feel": "Stretch along the top of the forearm.",
+     "breath": "in",
+     "muscles": {
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Bottom of the range is the start (ACE, dumbbells, kneeling). Reasoned level.",
+     "sources": [
+      "acerwc"
+     ]
+    },
+    {
+     "name": "Lift",
+     "do": "Raise your knuckles, forearms staying down.",
+     "feel": "Top of the forearm working.",
+     "breath": "out",
+     "muscles": {
+      "forearms": {
+       "level": 3,
+       "action": "shortening"
+      }
+     },
+     "evidence": "ACE names the forearm extensors. Level is an estimate.",
+     "sources": [
+      "acerwc"
+     ]
+    },
+    {
+     "name": "Hold",
+     "do": "Pause at the top, keep your grip.",
+     "feel": "Tight top of the forearm.",
+     "breath": "steady",
+     "muscles": {
+      "forearms": {
+       "level": 3,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned.",
+     "sources": [
+      "acerwc"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Lower slowly until knuckles point down.",
+     "feel": "Controlled stretch on top.",
+     "breath": "in",
+     "muscles": {
+      "forearms": {
+       "level": 2,
+       "action": "lengthening"
+      }
+     },
+     "evidence": "Reasoned.",
+     "sources": [
+      "acerwc"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Forearms lifting off the support",
+     "fix": "Keep them flat and move only the wrists.",
+     "why": "ACE cues not to extend the arms or lean.",
+     "sources": [
+      "acerwc"
+     ]
+    },
+    {
+     "wrong": "Loosening the grip on the way down",
+     "fix": "Keep your hands closed on the bar.",
+     "why": "ACE says move into flexion without releasing the grip.",
+     "sources": [
+      "acerwc"
+     ]
+    },
+    {
+     "wrong": "Using the wrist curl weight",
+     "fix": "Go much lighter.",
+     "why": "The muscles on top of the forearm are smaller than those underneath.",
+     "sources": [
+      "sbsgrip"
+     ]
+    }
+   ],
+   "safety": "Use a very light weight and build slowly. Stop for pain at the outer elbow or wrist.",
+   "bestSecondView": "front: palms down and bar width",
+   "disagreements": [
+    {
+     "topic": "Grip exercises or direct extension",
+     "positions": "Stronger by Science notes gripping may activate extensors more, yet expects direct extension work to grow them better.",
+     "default": "Keep it light and controlled.",
+     "sources": [
+      "sbsgrip"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "acerwc",
+     "tier": 1,
+     "title": "Wrist Curl, Extension (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/29/wrist-curl-extension/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "sbsgrip",
+     "tier": 2,
+     "title": "The Evidence-Based Guide to Grip Strength Training and Forearm Muscle Development",
+     "author": "Stronger by Science",
+     "year": "n.d.",
+     "url": "https://www.strongerbyscience.com/grip/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    }
+   ],
+   "build": [
+    {
+     "text": "Wrists or outer elbows ache: use light dumbbells so each wrist finds its own angle.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Start",
+     "line": "Same seat as wrist curl: forearms horizontal on thighs, elbows about 90 deg, torso 30 to 40 deg forward, hands past knees. Grip: overhand, palms down, just inside shoulder width. Start = wrists flexed about 45 deg (knuckles hanging down)."
+    },
+    {
+     "phase": "Lift",
+     "line": "Only wrists move: from about 45 deg flexion to about 40 deg extension (knuckles up)."
+    },
+    {
+     "phase": "Hold",
+     "line": "Wrists about 40 deg extended."
+    },
+    {
+     "phase": "Lower",
+     "line": "Back to about 45 deg flexion."
+    }
+   ],
+   "views": {
+    "best": "side close up: knuckles rising above the knee line",
+    "second": "front: palms down and bar width"
+   },
+   "checks": {
+    "men": "None found in 3 searches on reverse wrist curls by sex.",
+    "women": "None found in 3 searches on reverse wrist curls by sex. Same cues.",
+    "height": "None found in 2 PubMed searches on forearm or arm length and curls. Geometry only: a longer forearm moves the weight further and makes the same weight harder. Choose thighs or bench so forearms are fully supported."
+   }
+  },
+  {
+   "name": "Reverse Curl",
+   "setup": "Stand tall, feet about hip width, bar across your thighs, upper arms by your sides.",
+   "phases": [
+    {
+     "name": "Start",
+     "do": "Arms long, knuckles forward, wrists straight.",
+     "feel": "Grip firm, shoulders down.",
+     "breath": "in",
+     "muscles": {
+      "biceps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Position from ACE. Levels are estimates.",
+     "sources": [
+      "ace310"
+     ]
+    },
+    {
+     "name": "Lift",
+     "do": "Curl up, knuckles leading, elbows by your sides.",
+     "feel": "Top of forearms and upper arms.",
+     "breath": "out",
+     "muscles": {
+      "biceps": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "forearms": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Palms down gave the least biceps activity; brachioradialis was like neutral (10 bodybuilders). Levels are estimates.",
+     "sources": [
+      "ace310",
+      "corgrip"
+     ]
+    },
+    {
+     "name": "Hold",
+     "do": "Pause, wrists flat and level.",
+     "feel": "Forearms tight.",
+     "breath": "steady",
+     "muscles": {
+      "biceps": {
+       "level": 2,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 3,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned.",
+     "sources": [
+      "ace310"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Lower slowly until your arms are straight.",
+     "feel": "Forearms resisting on the way down.",
+     "breath": "in",
+     "muscles": {
+      "biceps": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned from the lifting data.",
+     "sources": [
+      "ace310",
+      "corgrip"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Wrists flopping down at the top",
+     "fix": "Keep knuckles in line with your forearms; go lighter.",
+     "why": "The wrist extensors must hold the wrist against the weight with palms down.",
+     "sources": [
+      "corgrip"
+     ]
+    },
+    {
+     "wrong": "Elbows drifting forward or out",
+     "fix": "Keep them close to your sides.",
+     "why": "ACE cues this.",
+     "sources": [
+      "ace310"
+     ]
+    },
+    {
+     "wrong": "Swinging",
+     "fix": "Stand still and use less than your normal curl weight.",
+     "why": "Palms down is the weakest curl position.",
+     "sources": [
+      "chen"
+     ]
+    },
+    {
+     "wrong": "Dropping the bar",
+     "fix": "Lower slowly.",
+     "why": "ACE cues a slow return.",
+     "sources": [
+      "ace310"
+     ]
+    }
+   ],
+   "safety": "Use less weight than for a palms up curl. Wrap your thumbs round the bar. Stop for wrist or outer elbow pain.",
+   "bestSecondView": "side: flat wrists, still upper arm",
+   "disagreements": [
+    {
+     "topic": "Does palms down favour brachioradialis?",
+     "positions": "One study found it no higher than neutral and lower than palms up; a 40 adult isometric study found the brachioradialis to biceps ratio higher with palms down at some angles.",
+     "default": "Say it shares more of the work with the forearm, not that it activates it most.",
+     "sources": [
+      "corgrip",
+      "chen"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "ace310",
+     "tier": 1,
+     "title": "Reverse Bicep Curl (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/310/reverse-bicep-curl/",
+     "read": "full",
+     "sample": "guidance, no sample"
+    },
+    {
+     "id": "corgrip",
+     "tier": 1,
+     "title": "Biceps Brachii and Brachioradialis Excitation in Biceps Curl Exercise: Different Handgrips, Different Synergy",
+     "author": "Coratella G et al.",
+     "year": "2023",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10054060/",
+     "read": "full",
+     "sample": "10 male bodybuilders"
+    },
+    {
+     "id": "chen",
+     "tier": 1,
+     "title": "Effects of elbow angle and forearm rotation on elbow flexion torque and elbow-flexor surface electromyographic amplitudes",
+     "author": "Chen Y et al.",
+     "year": "2026",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43053970/",
+     "read": "abstract",
+     "sample": "40 adults"
+    },
+    {
+     "id": "cure",
+     "tier": 1,
+     "title": "Muscle hypertrophy in men and women",
+     "author": "Cureton KJ et al.",
+     "year": "1988",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/3173042/",
+     "read": "abstract",
+     "sample": "7 men, 8 women trained"
+    },
+    {
+     "id": "mill",
+     "tier": 1,
+     "title": "Gender differences in strength and muscle fiber characteristics",
+     "author": "Miller AE et al.",
+     "year": "1993",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/8477683/",
+     "read": "abstract",
+     "sample": "8 men, 8 women"
+    }
+   ],
+   "build": [
+    {
+     "text": "Wrists uncomfortable on a straight bar: try an EZ bar held palms down.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    {
+     "phase": "Start",
+     "line": "Standing, hips and knees straight but soft, torso 0 deg from vertical, spine neutral, shoulder blades still, feet hip width. Grip: overhand, palms down, about shoulder width, thumbs round the bar. Upper arms hang 0 to 5 deg from vertical and torso. Elbows about 5 to 10 deg bent (arms long). Bar at the thighs."
+    },
+    {
+     "phase": "Lift",
+     "line": "Only elbows move, about 10 to 130 deg of flexion. Upper arms stay at 0 to 5 deg. Bar travels an arc forward and up, knuckles uppermost."
+    },
+    {
+     "phase": "Hold",
+     "line": "Elbows about 130 deg, forearms up toward the front of the shoulders, wrists straight. Torso still."
+    },
+    {
+     "phase": "Lower",
+     "line": "Same arc back down to about 5 to 10 deg of elbow bend. Upper arms and torso do not move."
+    }
+   ],
+   "views": {
+    "best": "front: knuckles toward the viewer, palms down",
+    "second": "side: flat wrists, still upper arm"
+   },
+   "checks": {
+    "men": "Studies of 10 male bodybuilders and 40 adults.",
+    "women": "No technique difference between sexes found in 3 searches. In one study (7 men, 8 women) upper arm growth from arm training was similar. Same cues.",
+    "height": "None found in 2 PubMed searches on forearm or arm length and curls. Geometry only: a longer forearm moves the weight further and makes the same weight harder. Fit the weight and range to your own arm."
+   }
+  }
+ ]
+}

@@ -1,10 +1,11 @@
 /* How each rep plays: h = picture height, t = [ms, key poses travelled through] per phase (same order as the notes),
-   v = the two angles [clip, derived view ('' = the clip's own), label, centre x]; clip 'map' = standing muscle view, front or back.
+   v = the two angles [clip, derived view ('' = the clip's own), label, centre x, zoom, how far up from the floor]; clip 'map' = standing muscle view, front or back.
+   Zoom .5 shows half as much, twice as big: for small movements.
    w = picture width, 94 unless given. Views 'chest' and 'spine' look square on to the body.
    fade = phases that end standing tall, where the load on the hips and knees drops away.
-   thumb = [key pose, centre x, width, height, which angle (first if left out)] for the small picture. */
+   thumb = [key pose (.5 = half way from the first to the second), centre x, width, height, which angle (first if left out), how far up from the floor] for the small picture. */
 const D=[0,1,2,3,4],U=[4,3,2,1,0],P4=[[900,0],[1900,0,8],[800,8],[1300,8,0]];   // P4: hold, down, pause, up, for clips of nine poses. U4: hold, up, squeeze, down
-const U4=[[900,0],[1300,0,8],[1000,8],[1900,8,0]];
+const U4=[[900,0],[1300,0,8],[1000,8],[1900,8,0]],A4=[[900,0],[1200,0,1],[1000,1],[2000,1,0]];   // A4: as U4, for clips of two poses
 const REP={
  'Back Squat':{fade:3,fam:'Squat and leg press',h:108,t:[[900,0],[2000,...D],[700,4],[1300,...U]],v:[['squatBack','','Side',-4],['squatBack','front','Front',0]],thumb:[4,-3,80,78]},
  'Front Squat':{fade:3,fam:'Squat and leg press',h:108,t:[[900,0],[2000,...D],[700,4],[1300,...U]],v:[['squatFront','','Side',-4],['squatFront','front','Front',0]],thumb:[4,-3,80,78]},
@@ -67,6 +68,44 @@ const REP={
  'Rear Delt Fly':{fam:'Rows and rear shoulders',h:88,t:U4,v:[['rearFly','spine','Back, from above',0],['rearFly','','Side',2]],thumb:[8,0,94,98]},
  'Reverse Pec Deck':{fam:'Rows and rear shoulders',h:88,t:U4,v:[['rearDeck','back','Back',0],['rearDeck','','Side',10]],thumb:[8,0,94,92]},
  'Face Pull':{fam:'Rows and rear shoulders',h:104,t:U4,v:[['facepull','','Side',22],['facepull','back','Back',0]],thumb:[8,24,94,112]},
+ /* wave 3 */
+ 'Bulgarian Split Squat':{fade:3,fam:'Single leg, leg curls and calves',h:98,t:[[900,0],[2000,0,4],[700,4],[1300,4,0]],v:[['bulgarian','','Side',-10],['bulgarian','front','Front',0]],thumb:[4,-12,106,80]},
+ 'Walking Lunge':{fade:3,fam:'Single leg, leg curls and calves',h:98,t:[[900,0],[1500,0,7],[1100,7,12],[2000,12,24]],v:[['lungeWalk','','Side',4],['lungeWalk','front','Front',0]],thumb:[7,6,122,92]},
+ 'Reverse Lunge':{fade:3,fam:'Single leg, leg curls and calves',h:98,t:[[900,0],[1100,0,4],[1100,4,8],[1500,8,0]],v:[['lungeRev','','Side',-14],['lungeRev','front','Front',0]],thumb:[8,-12,110,83]},
+ 'Step-Up':{fade:1,fam:'Single leg, leg curls and calves',h:114,t:[[900,0],[1700,0,12],[1000,12],[2100,12,0]],v:[['stepup','','Side',12],['stepup','front','Front',0]],thumb:[3,12,128,96]},
+ 'Lying Leg Curl':{fam:'Single leg, leg curls and calves',h:74,w:114,t:[[900,0],[1200,0,1],[1000,1],[2000,1,0]],v:[['curlLying','','Side',0],['map','back','Muscle map',0]],thumb:[1,8,90,68]},
+ 'Seated Leg Curl':{fam:'Single leg, leg curls and calves',h:88,t:[[900,0],[1200,0,1],[1000,1],[2000,1,0]],v:[['curlSeated','','Side',12],['map','back','Muscle map',0]],thumb:[1,8,104,78]},
+ 'Nordic Curl':{fam:'Single leg, leg curls and calves',h:88,w:112,t:[[900,0],[2600,0,6],[900,6,8],[2100,8,0]],v:[['nordic','','Side',18],['map','back','Muscle map',0]],thumb:[4,10,98,74]},
+ 'Glute-Ham Raise':{fam:'Single leg, leg curls and calves',h:112,w:128,t:[[900,0],[2200,0,8],[900,8],[1700,8,0]],v:[['ghr','','Side',20],['map','back','Muscle map',0]],thumb:[4,6,124,93]},
+ 'Standing Calf Raise':{fam:'Single leg, leg curls and calves',h:110,t:[[900,0],[1100,0,4],[1000,4],[1900,4,0]],v:[['calfStand','','Side',10],['calfStand','','Close up',6,.42]],thumb:[4,12,72,54]},
+ 'Seated Calf Raise':{fam:'Single leg, leg curls and calves',h:90,t:[[900,0],[1100,0,4],[1000,4],[1900,4,0]],v:[['calfSeat','','Side',14],['calfSeat','','Close up',28,.5]],thumb:[4,18,80,60]},
+ 'Leg Press Calf Raise':{fam:'Single leg, leg curls and calves',h:86,w:106,t:[[900,0],[1100,0,1],[1000,1],[1900,1,0]],v:[['calfPress','','Side',14],['calfPress','','Close up',24,.5,28]],thumb:[1,14,106,80]},
+ 'Donkey Calf Raise':{fam:'Single leg, leg curls and calves',h:92,t:[[900,0],[1100,0,4],[1000,4],[1900,4,0]],v:[['calfDonkey','','Side',14],['calfDonkey','','Close up',6,.48]],thumb:[4,10,112,84]},
+ 'Dumbbell Fly':{fam:'Chest flies',h:86,w:104,t:P4,v:[['fly','chest','From above',0],['fly','','Side',-4]],thumb:[4,0,108,81,0,13]},
+ 'Incline Dumbbell Fly':{fam:'Chest flies',h:92,w:104,t:P4,v:[['flyIncl','chest','Facing the chest',0],['flyIncl','','Side',0]],thumb:[0,0,104,78,1]},
+ 'Cable Crossover':{fam:'Chest flies',h:104,w:112,t:U4,v:[['crossover','front','Front',0],['crossover','','Side',4]],thumb:[5,0,116,87,0,14]},
+ 'Low-to-High Cable Fly':{fam:'Chest flies',h:104,w:112,t:U4,v:[['flyLow','front','Front',0],['flyLow','','Side',8]],thumb:[2,0,116,87,0,10]},
+ 'Pec Deck Machine':{fam:'Chest flies',h:96,w:104,t:U4,v:[['pecdeck','front','Front',0],['pecdeck','','Side',8]],thumb:[4,0,104,78,0,16]},
+ 'Triceps Pushdown (Rope)':{fam:'Triceps extensions',h:112,t:[[900,0],[1200,0,1],[1000,1],[2000,1,0]],v:[['pushdownRope','','Side',8],['pushdownRope','front','Front',0]],thumb:[1,10,100,75,0,36]},
+ 'Triceps Pushdown (Bar)':{fam:'Triceps extensions',h:112,t:[[900,0],[1200,0,1],[1000,1],[2000,1,0]],v:[['pushdownBar','','Side',8],['pushdownBar','back','Back',0]],thumb:[0,10,100,75,0,36]},
+ 'Skull Crusher':{fam:'Triceps extensions',h:86,t:[[900,0],[1900,0,1],[800,1],[1300,1,0]],v:[['skull','','Side',-4],['map','back','Muscle map',0]],thumb:[1,-6,92,69]},
+ 'Overhead Dumbbell Extension':{fam:'Triceps extensions',h:118,w:104,t:[[900,1],[1900,1,0],[900,0],[1300,0,1]],v:[['ohExtDb','','Side',0],['ohExtDb','back','Back',0]],thumb:[0,0,84,63,0,46]},
+ 'Overhead Cable Extension':{fam:'Triceps extensions',h:118,w:104,t:[[900,0],[1300,0,1],[1000,1],[1900,1,0]],v:[['ohExtCable','','Side',-8],['ohExtCable','back','Back',0]],thumb:[1,-14,152,114]},
+ 'Triceps Kickback':{fam:'Triceps extensions',h:88,t:[[900,0],[1200,0,1],[1000,1],[1900,1,0]],v:[['kickback','','Side',0],['kickback','spine','Back, from above',0]],thumb:[1,0,102,76]},
+ 'Barbell Curl':{fam:'Curls and forearms',h:98,t:A4,v:[['curlBb','','Side',4],['curlBb','front','Front',0]],thumb:[1,4,74,56,0,44]},
+ 'EZ-Bar Curl':{fam:'Curls and forearms',h:98,t:A4,v:[['curlEz','front','Front',0],['curlEz','','Side',4]],thumb:[.5,0,74,56,0,40]},
+ 'Dumbbell Curl':{fam:'Curls and forearms',h:98,t:A4,v:[['curlDb','front','Front',0],['curlDb','','Side',4]],thumb:[.6,0,74,56,0,42]},
+ 'Hammer Curl':{fam:'Curls and forearms',h:98,t:A4,v:[['curlHammer','','Side',4],['curlHammer','front','Front',0]],thumb:[1,4,74,56,0,44]},
+ 'Incline Dumbbell Curl':{fam:'Curls and forearms',h:86,t:A4,v:[['curlIncl','','Side',4],['curlIncl','front','Front',0]],thumb:[0,4,94,70]},
+ 'Preacher Curl':{fam:'Curls and forearms',h:90,t:A4,v:[['preacher','','Side',4],['preacher','front','Front',0]],thumb:[1,4,100,75]},
+ 'Concentration Curl':{fam:'Curls and forearms',h:80,t:A4,v:[['concentration','','Side',6],['concentration','front','Front',0]],thumb:[1,8,92,69]},
+ 'Cable Curl':{fam:'Curls and forearms',h:98,t:A4,v:[['curlCable','','Side',12],['curlCable','front','Front',0]],thumb:[1,10,126,95]},
+ 'Spider Curl':{fam:'Curls and forearms',h:88,t:A4,v:[['spider','','Side',2],['map','front','Muscle map',0]],thumb:[1,2,110,83]},
+ 'Bayesian Cable Curl':{fam:'Curls and forearms',h:98,t:A4,v:[['bayesian','','Side',-14],['bayesian','front','Front',0]],thumb:[0,-16,126,95]},
+ 'Rope Hammer Curl':{fam:'Curls and forearms',h:98,t:A4,v:[['curlRope','front','Front',0],['curlRope','','Side',12]],thumb:[1,0,126,95]},
+ 'Reverse Curl':{fam:'Curls and forearms',h:98,t:A4,v:[['curlRev','front','Front',0],['curlRev','','Side',4]],thumb:[0,0,74,56,0,40]},
+ 'Wrist Curl':{fam:'Curls and forearms',h:80,t:[[900,0],[1100,0,1],[1000,1],[1700,1,0]],v:[['wrist','','Side',8],['wrist','','Close up',22,.46,14]],thumb:[1,20,64,48,0,3]},
+ 'Reverse Wrist Curl':{fam:'Curls and forearms',h:80,t:[[900,0],[1100,0,1],[1000,1],[1700,1,0]],v:[['wristRev','','Side',8],['wristRev','','Close up',22,.46,14]],thumb:[0,20,64,48,0,3]},
 };
 
 /* wave 4. loop:1 = a stride, stroke or turn that joins up with itself, at one steady speed. alt:1 = left and right take turns: notes and levels are for the right side,

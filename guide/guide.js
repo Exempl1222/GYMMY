@@ -13372,6 +13372,7070 @@ const GUIDE=[
   ]
  },
  {
+  "name": "Barbell Curl",
+  "setup": "Stand tall, feet about hip width, bar resting across your thighs, upper arms by your sides.",
+  "safety": "Pick a weight you can curl without swinging. Set it down under control. Stop for sharp pain at the elbow or inner arm; a sudden pop needs a doctor the same day.",
+  "build": [
+   {
+    "text": "Forearms or wrists ache with the straight bar: try the EZ bar or dumbbells.",
+    "basis": "coaching judgement"
+   },
+   {
+    "text": "Arms angle out below the elbow: take a slightly wider grip so your wrists stay comfortable.",
+    "basis": "one curl study set straight bar width from the elbow angle"
+   }
+  ],
+  "phases": [
+   {
+    "name": "Start",
+    "do": "Arms long, chest still, upper arms by your sides.",
+    "feel": "Arms relaxed, weight ready.",
+    "breath": "in",
+    "muscles": {
+     "biceps": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     },
+     "frontdelts": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "ace70"
+    ]
+   },
+   {
+    "name": "Lift",
+    "do": "Bend your elbows and bring the bar toward your shoulders.",
+    "feel": "Front of the upper arms working hard.",
+    "breath": "out",
+    "muscles": {
+     "biceps": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     },
+     "frontdelts": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "ace70",
+     "marc",
+     "corgrip"
+    ]
+   },
+   {
+    "name": "Hold",
+    "do": "Pause near the top, elbows still beside your body.",
+    "feel": "Biceps squeezed tight.",
+    "breath": "steady",
+    "muscles": {
+     "biceps": {
+      "level": 3,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     },
+     "frontdelts": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "ace70"
+    ]
+   },
+   {
+    "name": "Lower",
+    "do": "Lower slowly until your arms are straight again.",
+    "feel": "Biceps controlling the weight down.",
+    "breath": "in",
+    "muscles": {
+     "biceps": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     },
+     "frontdelts": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "ace70",
+     "corgrip"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Swinging the hips or back to get the weight up",
+    "fix": "Stand tall and still. Use less weight.",
+    "why": "Coaches teach a still torso so the arms, not momentum, move the weight.",
+    "sources": [
+     "ace70",
+     "ace44"
+    ]
+   },
+   {
+    "wrong": "Elbows drifting forward",
+    "fix": "Keep your upper arms down by your sides.",
+    "why": "Moving the upper arm lets the front of the shoulder help. ACE offers it only as a deliberate variation.",
+    "sources": [
+     "ace44",
+     "acest"
+    ]
+   },
+   {
+    "wrong": "Letting the weight drop on the way down",
+    "fix": "Lower slowly until your arms are straight.",
+    "why": "ACE curl pages teach a slow, controlled lowering.",
+    "sources": [
+     "ace70",
+     "ace44"
+    ]
+   },
+   {
+    "wrong": "Grip much narrower or wider than the arms hang",
+    "fix": "Hands about shoulder width, wrists under elbows.",
+    "why": "ACE lines up wrists, elbows and shoulders.",
+    "sources": [
+     "ace70"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "ace70",
+    "title": "Bicep Curl, barbell (exercise library)",
+    "author": "ACE",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/70/bicep-curl/",
+    "read": "full"
+   },
+   {
+    "id": "marc",
+    "title": "Differences in electromyographic activity of biceps brachii and brachioradialis while performing three variants of curl",
+    "author": "Marcolin G et al.",
+    "year": "2018",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6047503/",
+    "read": "full"
+   },
+   {
+    "id": "corgrip",
+    "title": "Biceps Brachii and Brachioradialis Excitation in Biceps Curl Exercise: Different Handgrips, Different Synergy",
+    "author": "Coratella G et al.",
+    "year": "2023",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10054060/",
+    "read": "full"
+   },
+   {
+    "id": "ace44",
+    "title": "Seated Biceps Curl, dumbbell (exercise library)",
+    "author": "ACE",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/44/seated-biceps-curl/",
+    "read": "full"
+   },
+   {
+    "id": "acest",
+    "title": "ACE Study Reveals Best Biceps Exercises (ACE commissioned, not peer reviewed)",
+    "author": "ACE",
+    "year": "2014",
+    "url": "https://www.acefitness.org/continuing-education/prosource/august-2014/4933/ace-study-reveals-best-biceps-exercises/",
+    "read": "full"
+   }
+  ]
+ },
+ {
+  "name": "EZ-Bar Curl",
+  "setup": "Stand tall, feet about hip width, EZ bar resting across your thighs, upper arms by your sides.",
+  "safety": "Pick a weight you can curl without swinging. Set it down under control. Stop for sharp pain at the elbow or inner arm; a sudden pop needs a doctor the same day.",
+  "build": [
+   {
+    "text": "Choose the bend of the bar where your wrists feel straight; bars differ.",
+    "basis": "coaching judgement"
+   }
+  ],
+  "phases": [
+   {
+    "name": "Start",
+    "do": "Arms long, chest still, upper arms by your sides.",
+    "feel": "Wrists comfortable, weight ready.",
+    "breath": "in",
+    "muscles": {
+     "biceps": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     },
+     "frontdelts": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "ace70",
+     "corez"
+    ]
+   },
+   {
+    "name": "Lift",
+    "do": "Bend your elbows and bring the bar toward your shoulders.",
+    "feel": "Front of the upper arms working.",
+    "breath": "out",
+    "muscles": {
+     "biceps": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     },
+     "frontdelts": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "marc",
+     "corez"
+    ]
+   },
+   {
+    "name": "Hold",
+    "do": "Pause near the top, elbows still beside your body.",
+    "feel": "Biceps squeezed tight.",
+    "breath": "steady",
+    "muscles": {
+     "biceps": {
+      "level": 3,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     },
+     "frontdelts": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "ace70"
+    ]
+   },
+   {
+    "name": "Lower",
+    "do": "Lower slowly until your arms are straight again.",
+    "feel": "Biceps controlling the weight down.",
+    "breath": "in",
+    "muscles": {
+     "biceps": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     },
+     "frontdelts": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "marc",
+     "corez"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Swinging the hips or back to get the weight up",
+    "fix": "Stand tall and still. Use less weight.",
+    "why": "Coaches teach a still torso so the arms, not momentum, move the weight.",
+    "sources": [
+     "ace70",
+     "ace44"
+    ]
+   },
+   {
+    "wrong": "Elbows drifting forward",
+    "fix": "Keep your upper arms down by your sides.",
+    "why": "Moving the upper arm lets the front of the shoulder help. ACE offers it only as a deliberate variation.",
+    "sources": [
+     "ace44",
+     "acest"
+    ]
+   },
+   {
+    "wrong": "Letting the weight drop on the way down",
+    "fix": "Lower slowly until your arms are straight.",
+    "why": "ACE curl pages teach a slow, controlled lowering.",
+    "sources": [
+     "ace70",
+     "ace44"
+    ]
+   },
+   {
+    "wrong": "Gripping the flat middle, or forcing palms fully up",
+    "fix": "Hold the angled parts so your palms tilt slightly inward.",
+    "why": "The bar is made for a half-turned hand position between palms up and palms facing.",
+    "sources": [
+     "corez",
+     "marc"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "ace70",
+    "title": "Bicep Curl, barbell (exercise library)",
+    "author": "ACE",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/70/bicep-curl/",
+    "read": "full"
+   },
+   {
+    "id": "corez",
+    "title": "Bilateral Biceps Curl Shows Distinct Biceps Brachii and Anterior Deltoid Excitation Comparing Straight vs. EZ Barbell Coupled with Arms Flexion/No-Flexion",
+    "author": "Coratella G et al.",
+    "year": "2023",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9944112/",
+    "read": "full"
+   },
+   {
+    "id": "marc",
+    "title": "Differences in electromyographic activity of biceps brachii and brachioradialis while performing three variants of curl",
+    "author": "Marcolin G et al.",
+    "year": "2018",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6047503/",
+    "read": "full"
+   },
+   {
+    "id": "ace44",
+    "title": "Seated Biceps Curl, dumbbell (exercise library)",
+    "author": "ACE",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/44/seated-biceps-curl/",
+    "read": "full"
+   },
+   {
+    "id": "acest",
+    "title": "ACE Study Reveals Best Biceps Exercises (ACE commissioned, not peer reviewed)",
+    "author": "ACE",
+    "year": "2014",
+    "url": "https://www.acefitness.org/continuing-education/prosource/august-2014/4933/ace-study-reveals-best-biceps-exercises/",
+    "read": "full"
+   }
+  ]
+ },
+ {
+  "name": "Dumbbell Curl",
+  "setup": "Stand tall, feet about hip width, a dumbbell hanging at each side, upper arms by your sides.",
+  "safety": "Pick dumbbells you can curl without swinging. Set them down under control. Stop for sharp pain at the elbow or inner arm; a sudden pop needs a doctor the same day.",
+  "build": [
+   {
+    "text": "If straight arms push the weights into your hips, turn your palms in at the bottom and rotate up as you lift.",
+    "basis": "ACE notes elbow shape differs and offers this turn"
+   }
+  ],
+  "phases": [
+   {
+    "name": "Start",
+    "do": "Arms long by your sides, wrists straight.",
+    "feel": "Arms hanging, shoulders down.",
+    "breath": "in",
+    "muscles": {
+     "biceps": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     },
+     "frontdelts": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "ace44"
+    ]
+   },
+   {
+    "name": "Lift",
+    "do": "Bend your elbows, bringing both dumbbells toward your shoulders.",
+    "feel": "Front of the upper arms working.",
+    "breath": "out",
+    "muscles": {
+     "biceps": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     },
+     "frontdelts": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "ace44",
+     "marc",
+     "oliv"
+    ]
+   },
+   {
+    "name": "Hold",
+    "do": "Pause near the top without moving your elbows forward.",
+    "feel": "Biceps squeezed tight.",
+    "breath": "steady",
+    "muscles": {
+     "biceps": {
+      "level": 3,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     },
+     "frontdelts": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "ace44"
+    ]
+   },
+   {
+    "name": "Lower",
+    "do": "Lower slowly until your arms are straight again.",
+    "feel": "Biceps controlling the weight down.",
+    "breath": "in",
+    "muscles": {
+     "biceps": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     },
+     "frontdelts": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "ace44",
+     "oliv"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Swinging the hips or back to get the weight up",
+    "fix": "Stand tall and still. Use less weight.",
+    "why": "Coaches teach a still torso so the arms, not momentum, move the weight.",
+    "sources": [
+     "ace70",
+     "ace44"
+    ]
+   },
+   {
+    "wrong": "Elbows drifting forward",
+    "fix": "Keep your upper arms down by your sides.",
+    "why": "Moving the upper arm lets the front of the shoulder help. ACE offers it only as a deliberate variation.",
+    "sources": [
+     "ace44",
+     "acest"
+    ]
+   },
+   {
+    "wrong": "Letting the weight drop on the way down",
+    "fix": "Lower slowly until your arms are straight.",
+    "why": "ACE curl pages teach a slow, controlled lowering.",
+    "sources": [
+     "ace70",
+     "ace44"
+    ]
+   },
+   {
+    "wrong": "Wrists bending back under the weight",
+    "fix": "Keep your wrists straight in line with your forearms.",
+    "why": "ACE teaches a neutral wrist throughout.",
+    "sources": [
+     "ace44"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "ace44",
+    "title": "Seated Biceps Curl, dumbbell (exercise library)",
+    "author": "ACE",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/44/seated-biceps-curl/",
+    "read": "full"
+   },
+   {
+    "id": "marc",
+    "title": "Differences in electromyographic activity of biceps brachii and brachioradialis while performing three variants of curl",
+    "author": "Marcolin G et al.",
+    "year": "2018",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6047503/",
+    "read": "full"
+   },
+   {
+    "id": "oliv",
+    "title": "Effect of the shoulder position on the biceps brachii emg in different dumbbell curls",
+    "author": "Oliveira LF et al.",
+    "year": "2009",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24150552/",
+    "read": "abstract"
+   },
+   {
+    "id": "ace70",
+    "title": "Bicep Curl, barbell (exercise library)",
+    "author": "ACE",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/70/bicep-curl/",
+    "read": "full"
+   },
+   {
+    "id": "acest",
+    "title": "ACE Study Reveals Best Biceps Exercises (ACE commissioned, not peer reviewed)",
+    "author": "ACE",
+    "year": "2014",
+    "url": "https://www.acefitness.org/continuing-education/prosource/august-2014/4933/ace-study-reveals-best-biceps-exercises/",
+    "read": "full"
+   }
+  ]
+ },
+ {
+  "name": "Hammer Curl",
+  "setup": "Stand with one foot slightly ahead, a dumbbell hanging at each side, head in line with your spine.",
+  "safety": "Pick dumbbells you can curl without swinging. Set them down under control. Stop for sharp pain at the elbow or inner arm.",
+  "build": [
+   {
+    "text": "If the weights hit your hips with straight arms, hold them just clear; keep the wrists straight.",
+    "basis": "ACE notes elbow shape differs"
+   }
+  ],
+  "phases": [
+   {
+    "name": "Start",
+    "do": "Arms long, thumbs forward, torso tall.",
+    "feel": "Grip firm, shoulders down.",
+    "breath": "in",
+    "muscles": {
+     "biceps": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "ace10"
+    ]
+   },
+   {
+    "name": "Lift",
+    "do": "Bend your elbows, thumbs leading, dumbbells toward your shoulders.",
+    "feel": "Upper arms and thumb side forearms.",
+    "breath": "out",
+    "muscles": {
+     "biceps": {
+      "level": 2,
+      "action": "shortening"
+     },
+     "forearms": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "ace10",
+     "cauf",
+     "corgrip"
+    ]
+   },
+   {
+    "name": "Hold",
+    "do": "Pause near the top, palms still facing each other.",
+    "feel": "Forearms and upper arms tight.",
+    "breath": "steady",
+    "muscles": {
+     "biceps": {
+      "level": 2,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 3,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "ace10"
+    ]
+   },
+   {
+    "name": "Lower",
+    "do": "Lower slowly until your elbows are straight.",
+    "feel": "Controlled stretch down the arm.",
+    "breath": "in",
+    "muscles": {
+     "biceps": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "forearms": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "ace10",
+     "corgrip"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Arching the back to start the lift",
+    "fix": "Brace and stay upright. Use less weight.",
+    "why": "ACE says keep the torso erect without arching the low back.",
+    "sources": [
+     "ace10"
+    ]
+   },
+   {
+    "wrong": "Elbows drifting forward",
+    "fix": "Keep your upper arms by your sides.",
+    "why": "ACE cues the curl without moving the elbows forward.",
+    "sources": [
+     "ace10"
+    ]
+   },
+   {
+    "wrong": "Turning the palms up as you lift",
+    "fix": "Keep palms facing each other all the way.",
+    "why": "That turns it into an ordinary dumbbell curl.",
+    "sources": [
+     "ace10"
+    ]
+   },
+   {
+    "wrong": "Shrugging your shoulders",
+    "fix": "Keep shoulders down and back.",
+    "why": "ACE cues this throughout.",
+    "sources": [
+     "ace10"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "ace10",
+    "title": "Hammer Curl (exercise library)",
+    "author": "ACE",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/10/hammer-curl/",
+    "read": "full"
+   },
+   {
+    "id": "cauf",
+    "title": "The Role of the Muscle Brachioradialis in Elbow Flexion: An Electromyographic Study",
+    "author": "Caufriez B et al.",
+    "year": "2018",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29409427/",
+    "read": "abstract"
+   },
+   {
+    "id": "corgrip",
+    "title": "Biceps Brachii and Brachioradialis Excitation in Biceps Curl Exercise: Different Handgrips, Different Synergy",
+    "author": "Coratella G et al.",
+    "year": "2023",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10054060/",
+    "read": "full"
+   }
+  ]
+ },
+ {
+  "name": "Incline Dumbbell Curl",
+  "setup": "Set the bench about 45 to 50 degrees. Lie back, head supported, feet flat, arms hanging straight down.",
+  "safety": "Get into place with the dumbbells on your thighs, lie back, then let them hang. Stop for pain at the front of the shoulder or a pop at the elbow. Pregnant: keep time leaning back short from the second trimester; ask your doctor.",
+  "build": [
+   {
+    "text": "Front of the shoulder uncomfortable: set the bench more upright, 60 degrees or more.",
+    "basis": "coaching judgement"
+   },
+   {
+    "text": "Long arms: check the dumbbells clear the floor at the bottom.",
+    "basis": "geometry"
+   }
+  ],
+  "phases": [
+   {
+    "name": "Start",
+    "do": "Arms hang behind your body, elbows nearly straight.",
+    "feel": "Stretch across the front of the arms.",
+    "breath": "in",
+    "muscles": {
+     "biceps": {
+      "level": 2,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "zab",
+     "oliv"
+    ]
+   },
+   {
+    "name": "Lift",
+    "do": "Curl up without letting your elbows move forward.",
+    "feel": "Biceps working through a long range.",
+    "breath": "out",
+    "muscles": {
+     "biceps": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "oliv",
+     "acest"
+    ]
+   },
+   {
+    "name": "Hold",
+    "do": "Pause, upper arms still pointing straight down.",
+    "feel": "Biceps tight, head on the pad.",
+    "breath": "steady",
+    "muscles": {
+     "biceps": {
+      "level": 3,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "oliv"
+    ]
+   },
+   {
+    "name": "Lower",
+    "do": "Lower slowly to a comfortable straight arm.",
+    "feel": "Long stretch, under control.",
+    "breath": "in",
+    "muscles": {
+     "biceps": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "zab",
+     "kass",
+     "oliv"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Elbows swinging forward to lift",
+    "fix": "Keep upper arms hanging straight down.",
+    "why": "That removes the arm-behind-body position that sets this curl apart.",
+    "sources": [
+     "att",
+     "koba"
+    ]
+   },
+   {
+    "wrong": "Head and shoulders lifting off the bench",
+    "fix": "Stay resting on the pad and use less weight.",
+    "why": "ACE cues head and shoulders on the backrest for seated curls (neighbouring lift).",
+    "sources": [
+     "ace44"
+    ]
+   },
+   {
+    "wrong": "Forcing a deeper stretch than your shoulders like",
+    "fix": "Raise the bench a little.",
+    "why": "A more upright bench puts the arm less far behind you.",
+    "sources": [],
+    "basis": "coaching judgement"
+   },
+   {
+    "wrong": "Letting the weight drop on the way down",
+    "fix": "Lower slowly until your arms are straight.",
+    "why": "ACE curl pages teach a slow, controlled lowering.",
+    "sources": [
+     "ace70",
+     "ace44"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "zab",
+    "title": "Regional Hypertrophy: The Effect of Exercises at Long and Short Muscle Lengths in Recreationally Trained Women",
+    "author": "Zabaleta-Korta A et al.",
+    "year": "2023",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10407320/",
+    "read": "full"
+   },
+   {
+    "id": "oliv",
+    "title": "Effect of the shoulder position on the biceps brachii emg in different dumbbell curls",
+    "author": "Oliveira LF et al.",
+    "year": "2009",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24150552/",
+    "read": "abstract"
+   },
+   {
+    "id": "acest",
+    "title": "ACE Study Reveals Best Biceps Exercises (ACE commissioned, not peer reviewed)",
+    "author": "ACE",
+    "year": "2014",
+    "url": "https://www.acefitness.org/continuing-education/prosource/august-2014/4933/ace-study-reveals-best-biceps-exercises/",
+    "read": "full"
+   },
+   {
+    "id": "kass",
+    "title": "Distinct muscle growth and strength adaptations after preacher and incline biceps curls",
+    "author": "Kassiano W et al.",
+    "year": "2025",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39809454/",
+    "read": "abstract"
+   },
+   {
+    "id": "att",
+    "title": "Comparison Between Shoulder Flexed and Extended Positions in Elbow Flexion Resistance Training on Regional Hypertrophy and Maximum Strength: Preacher versus Bayesian Cable Curls",
+    "author": "Attarieh P et al.",
+    "year": "2025",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11906226/",
+    "read": "full"
+   },
+   {
+    "id": "koba",
+    "title": "Exercise-specific preferential hypertrophy of individual elbow flexor muscles after incline versus preacher dumbbell curl training",
+    "author": "Kobayashi Y et al.",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42829982/",
+    "read": "abstract"
+   },
+   {
+    "id": "ace44",
+    "title": "Seated Biceps Curl, dumbbell (exercise library)",
+    "author": "ACE",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/44/seated-biceps-curl/",
+    "read": "full"
+   },
+   {
+    "id": "ace70",
+    "title": "Bicep Curl, barbell (exercise library)",
+    "author": "ACE",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/70/bicep-curl/",
+    "read": "full"
+   }
+  ]
+ },
+ {
+  "name": "Preacher Curl",
+  "setup": "Seat so your armpits sit at the pad top, upper arms flat on the pad, chest close.",
+  "safety": "Lower slowly; never drop into a straight arm. Use a weight you can stop at any point. A sudden pain or pop at the elbow needs a doctor the same day.",
+  "build": [
+   {
+    "text": "Set seat height so your armpits rest at the pad top without shrugging. On a machine, line elbows up with the pivot.",
+    "basis": "ACE machine set-up and coaching judgement"
+   },
+   {
+    "text": "Short arms or torso: raise the seat rather than reaching over the pad.",
+    "basis": "coaching judgement"
+   }
+  ],
+  "phases": [
+   {
+    "name": "Start",
+    "do": "Arms nearly straight on the pad, not locked.",
+    "feel": "Stretch low in the biceps.",
+    "breath": "in",
+    "muscles": {
+     "biceps": {
+      "level": 2,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "ace184",
+     "pedr",
+     "zab"
+    ]
+   },
+   {
+    "name": "Lift",
+    "do": "Curl up, upper arms staying on the pad.",
+    "feel": "Biceps, hardest near the bottom.",
+    "breath": "out",
+    "muscles": {
+     "biceps": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "ace184",
+     "oliv",
+     "acest"
+    ]
+   },
+   {
+    "name": "Hold",
+    "do": "Stop before forearms reach vertical. Squeeze.",
+    "feel": "Biceps tight, lighter load here.",
+    "breath": "steady",
+    "muscles": {
+     "biceps": {
+      "level": 2,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "sbsrom",
+     "oliv"
+    ]
+   },
+   {
+    "name": "Lower",
+    "do": "Lower slowly into the last part. Never drop.",
+    "feel": "Strong stretch, fully in control.",
+    "breath": "in",
+    "muscles": {
+     "biceps": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "pedr",
+     "sbsrom",
+     "ace184",
+     "oliv"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Dropping fast into a straight arm",
+    "fix": "Lower slowly and stop just short of locking.",
+    "why": "Most distal biceps tears on video happened with a nearly straight elbow and palm up, mostly while holding; one preacher curl tear is reported.",
+    "sources": [
+     "jukes",
+     "lapp",
+     "rok",
+     "ace184"
+    ]
+   },
+   {
+    "wrong": "Lifting upper arms or seat off to finish",
+    "fix": "Keep both upper arms flat on the pad.",
+    "why": "That shifts work to the body and shoulders.",
+    "sources": [],
+    "basis": "coaching judgement"
+   },
+   {
+    "wrong": "Cutting the bottom half off",
+    "fix": "Use the full range you can control.",
+    "why": "In 19 women, training the lower half grew the far biceps more than the top half.",
+    "sources": [
+     "pedr"
+    ]
+   },
+   {
+    "wrong": "Wrists bending back",
+    "fix": "Keep wrists straight.",
+    "why": "ACE cues a neutral wrist.",
+    "sources": [
+     "ace184"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "ace184",
+    "title": "Seated Biceps Curl, preacher style machine (exercise library)",
+    "author": "ACE",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/184/seated-biceps-curl/",
+    "read": "full"
+   },
+   {
+    "id": "pedr",
+    "title": "Training in the Initial Range of Motion Promotes Greater Muscle Adaptations Than at Final in the Arm Curl",
+    "author": "Pedrosa GF et al.",
+    "year": "2023",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9960616/",
+    "read": "full"
+   },
+   {
+    "id": "zab",
+    "title": "Regional Hypertrophy: The Effect of Exercises at Long and Short Muscle Lengths in Recreationally Trained Women",
+    "author": "Zabaleta-Korta A et al.",
+    "year": "2023",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10407320/",
+    "read": "full"
+   },
+   {
+    "id": "oliv",
+    "title": "Effect of the shoulder position on the biceps brachii emg in different dumbbell curls",
+    "author": "Oliveira LF et al.",
+    "year": "2009",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24150552/",
+    "read": "abstract"
+   },
+   {
+    "id": "sbsrom",
+    "title": "Longer and Stronger: How Range of Motion and Muscle Lengths Affect Muscle Growth and Strength Gains",
+    "author": "Stronger by Science",
+    "url": "https://www.strongerbyscience.com/rom/",
+    "read": "full"
+   },
+   {
+    "id": "jukes",
+    "title": "Challenging the mechanism of distal biceps tendon rupture using a video analysis study",
+    "author": "Jukes C et al.",
+    "year": "2022",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36243942/",
+    "read": "abstract"
+   },
+   {
+    "id": "lapp",
+    "title": "Distal biceps tendon ruptures occur with the almost extended elbow and supinated forearm - an online video analytic study",
+    "author": "Lappen S et al.",
+    "year": "2022",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35733124/",
+    "read": "abstract"
+   },
+   {
+    "id": "rok",
+    "title": "Simultaneous bilateral distal biceps tendon rupture during a preacher curl exercise: a case report",
+    "author": "Rokito AS, Iofin I",
+    "year": "2008",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18333833/",
+    "read": "abstract"
+   },
+   {
+    "id": "acest",
+    "title": "ACE Study Reveals Best Biceps Exercises (ACE commissioned, not peer reviewed)",
+    "author": "ACE",
+    "year": "2014",
+    "url": "https://www.acefitness.org/continuing-education/prosource/august-2014/4933/ace-study-reveals-best-biceps-exercises/",
+    "read": "full"
+   }
+  ]
+ },
+ {
+  "name": "Concentration Curl",
+  "setup": "Sit on a bench, feet wide. Lean forward, back flat, upper arm against your inner thigh.",
+  "safety": "Pick a light enough dumbbell to lift without heaving. Stop for sharp elbow pain or a pop. Sit on something stable that will not slide.",
+  "build": [
+   {
+    "text": "Arm does not reach your thigh comfortably: lean further from the hips with a flat back, or set your feet wider.",
+    "basis": "coaching judgement"
+   }
+  ],
+  "phases": [
+   {
+    "name": "Start",
+    "do": "Arm hangs long, other hand on the other thigh.",
+    "feel": "Elbow braced, shoulder quiet.",
+    "breath": "in",
+    "muscles": {
+     "biceps": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "acest"
+    ]
+   },
+   {
+    "name": "Lift",
+    "do": "Curl toward your shoulder without moving your upper arm.",
+    "feel": "Biceps working hard on one side.",
+    "breath": "out",
+    "muscles": {
+     "biceps": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "forearms": {
+      "level": 2,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "acest"
+    ]
+   },
+   {
+    "name": "Hold",
+    "do": "Squeeze at the top, watch the biceps.",
+    "feel": "Tight peak in the upper arm.",
+    "breath": "steady",
+    "muscles": {
+     "biceps": {
+      "level": 3,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "acest"
+    ]
+   },
+   {
+    "name": "Lower",
+    "do": "Lower slowly until your arm is straight.",
+    "feel": "Biceps controlling the weight.",
+    "breath": "in",
+    "muscles": {
+     "biceps": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "acest"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Pushing up with the thigh or rocking",
+    "fix": "Keep the leg and torso still.",
+    "why": "The point is that the upper arm cannot sway.",
+    "sources": [
+     "acest"
+    ]
+   },
+   {
+    "wrong": "Lifting the upper arm off the thigh",
+    "fix": "Keep it pressed there.",
+    "why": "The thigh support stops the shoulder helping.",
+    "sources": [
+     "acest"
+    ]
+   },
+   {
+    "wrong": "Rounding hard over the weight",
+    "fix": "Hinge forward at the hips with a flat back.",
+    "why": "Keeps the back comfortable.",
+    "sources": [],
+    "basis": "coaching judgement"
+   },
+   {
+    "wrong": "Letting the weight drop on the way down",
+    "fix": "Lower slowly until your arms are straight.",
+    "why": "ACE curl pages teach a slow, controlled lowering.",
+    "sources": [
+     "ace70",
+     "ace44"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "acest",
+    "title": "ACE Study Reveals Best Biceps Exercises (ACE commissioned, not peer reviewed)",
+    "author": "ACE",
+    "year": "2014",
+    "url": "https://www.acefitness.org/continuing-education/prosource/august-2014/4933/ace-study-reveals-best-biceps-exercises/",
+    "read": "full"
+   },
+   {
+    "id": "ace70",
+    "title": "Bicep Curl, barbell (exercise library)",
+    "author": "ACE",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/70/bicep-curl/",
+    "read": "full"
+   },
+   {
+    "id": "ace44",
+    "title": "Seated Biceps Curl, dumbbell (exercise library)",
+    "author": "ACE",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/44/seated-biceps-curl/",
+    "read": "full"
+   }
+  ]
+ },
+ {
+  "name": "Cable Curl",
+  "setup": "Face the stack, low pulley with a straight bar. Stand tall, one step back, upper arms by your sides.",
+  "safety": "Check the pin and clip before you start. Do not let go or let the stack slam. Stop for sharp elbow pain or a pop.",
+  "build": [
+   {
+    "text": "Cable drags on your thighs or pulls you forward: step back a little.",
+    "basis": "coaching judgement"
+   }
+  ],
+  "phases": [
+   {
+    "name": "Start",
+    "do": "Arms long, cable taut, stand tall.",
+    "feel": "Weight pulling your hands forward.",
+    "breath": "in",
+    "muscles": {
+     "biceps": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     },
+     "frontdelts": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "corgrip"
+    ]
+   },
+   {
+    "name": "Lift",
+    "do": "Bend your elbows, bar toward your shoulders.",
+    "feel": "Steady tension all the way up.",
+    "breath": "out",
+    "muscles": {
+     "biceps": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "forearms": {
+      "level": 2,
+      "action": "holding"
+     },
+     "frontdelts": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "corgrip",
+     "acest"
+    ]
+   },
+   {
+    "name": "Hold",
+    "do": "Squeeze at the top, elbows by your sides.",
+    "feel": "Biceps still pulling against the cable.",
+    "breath": "steady",
+    "muscles": {
+     "biceps": {
+      "level": 3,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 2,
+      "action": "holding"
+     },
+     "frontdelts": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "sbsrom"
+    ]
+   },
+   {
+    "name": "Lower",
+    "do": "Let the bar down slowly against the cable.",
+    "feel": "Biceps resisting on the way down.",
+    "breath": "in",
+    "muscles": {
+     "biceps": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     },
+     "frontdelts": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "corgrip"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Rocking the torso",
+    "fix": "Keep torso and legs still.",
+    "why": "The study technique avoided trunk swaying and leg movement.",
+    "sources": [
+     "corgrip"
+    ]
+   },
+   {
+    "wrong": "Shrugging as the bar rises",
+    "fix": "Keep shoulders down.",
+    "why": "The study technique avoided raising the shoulder blades much.",
+    "sources": [
+     "corgrip"
+    ]
+   },
+   {
+    "wrong": "Elbows drifting forward",
+    "fix": "Keep your upper arms down by your sides.",
+    "why": "Moving the upper arm lets the front of the shoulder help. ACE offers it only as a deliberate variation.",
+    "sources": [
+     "ace44",
+     "acest"
+    ]
+   },
+   {
+    "wrong": "Letting the weight drop on the way down",
+    "fix": "Lower slowly until your arms are straight.",
+    "why": "ACE curl pages teach a slow, controlled lowering.",
+    "sources": [
+     "ace70",
+     "ace44"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "corgrip",
+    "title": "Biceps Brachii and Brachioradialis Excitation in Biceps Curl Exercise: Different Handgrips, Different Synergy",
+    "author": "Coratella G et al.",
+    "year": "2023",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10054060/",
+    "read": "full"
+   },
+   {
+    "id": "acest",
+    "title": "ACE Study Reveals Best Biceps Exercises (ACE commissioned, not peer reviewed)",
+    "author": "ACE",
+    "year": "2014",
+    "url": "https://www.acefitness.org/continuing-education/prosource/august-2014/4933/ace-study-reveals-best-biceps-exercises/",
+    "read": "full"
+   },
+   {
+    "id": "sbsrom",
+    "title": "Longer and Stronger: How Range of Motion and Muscle Lengths Affect Muscle Growth and Strength Gains",
+    "author": "Stronger by Science",
+    "url": "https://www.strongerbyscience.com/rom/",
+    "read": "full"
+   },
+   {
+    "id": "ace44",
+    "title": "Seated Biceps Curl, dumbbell (exercise library)",
+    "author": "ACE",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/44/seated-biceps-curl/",
+    "read": "full"
+   },
+   {
+    "id": "ace70",
+    "title": "Bicep Curl, barbell (exercise library)",
+    "author": "ACE",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/70/bicep-curl/",
+    "read": "full"
+   }
+  ]
+ },
+ {
+  "name": "Spider Curl",
+  "setup": "Lie chest down on a bench set about 45 degrees, chin clear, toes on floor, arms hanging straight.",
+  "safety": "Not in pregnancy: nothing face down, do a seated curl instead. Get up only after lowering the dumbbells. Stop if the bench presses your chest painfully or the elbow hurts.",
+  "build": [
+   {
+    "text": "Short torso: lie higher so your chin clears the top of the pad.",
+    "basis": "coaching judgement"
+   },
+   {
+    "text": "Chest uncomfortable on the pad: move the pad top to mid chest or choose seated curls.",
+    "basis": "coaching judgement"
+   }
+  ],
+  "phases": [
+   {
+    "name": "Start",
+    "do": "Arms hang straight down, chest on the pad.",
+    "feel": "Arms long, shoulders relaxed.",
+    "breath": "in",
+    "muscles": {
+     "biceps": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "slog",
+     "bbend",
+     "cweb",
+     "exspider"
+    ]
+   },
+   {
+    "name": "Lift",
+    "do": "Curl up while your upper arms stay hanging.",
+    "feel": "Biceps, harder as forearms reach level.",
+    "breath": "out",
+    "muscles": {
+     "biceps": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "forearms": {
+      "level": 2,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "slog",
+     "cweb",
+     "bbend"
+    ]
+   },
+   {
+    "name": "Hold",
+    "do": "Squeeze at the top, elbows pointing down.",
+    "feel": "Strong squeeze in the biceps.",
+    "breath": "steady",
+    "muscles": {
+     "biceps": {
+      "level": 3,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 2,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "bbend",
+     "cweb"
+    ]
+   },
+   {
+    "name": "Lower",
+    "do": "Lower slowly until your arms are straight.",
+    "feel": "Biceps controlling the weight down.",
+    "breath": "in",
+    "muscles": {
+     "biceps": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "bbend",
+     "cweb",
+     "slog"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Elbows drifting forward or back",
+    "fix": "Keep upper arms hanging straight down.",
+    "why": "Coaches teach still upper arms; drifting forward lets the shoulders help.",
+    "sources": [
+     "slog",
+     "bbend",
+     "cweb"
+    ]
+   },
+   {
+    "wrong": "Chest coming off the pad",
+    "fix": "Stay down and use less weight.",
+    "why": "The pad is there to stop body swing.",
+    "sources": [],
+    "basis": "coaching judgement"
+   },
+   {
+    "wrong": "Cutting the bottom short",
+    "fix": "Lower until your arms are straight, under control.",
+    "why": "In a preacher study the lower half built more far biceps (neighbouring lift).",
+    "sources": [
+     "pedr"
+    ]
+   },
+   {
+    "wrong": "Craning the neck up",
+    "fix": "Keep your neck in line with your back.",
+    "why": "A neutral head position is the safe default.",
+    "sources": [
+     "bbend"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "exspider",
+    "title": "Barbell Prone Incline Curl (also known as spider curl), seen only as a search result summary",
+    "author": "ExRx",
+    "url": "https://exrx.net/WeightExercises/Brachialis/BBProneInclineCurl",
+    "read": "extract"
+   },
+   {
+    "id": "pedr",
+    "title": "Training in the Initial Range of Motion Promotes Greater Muscle Adaptations Than at Final in the Arm Curl",
+    "author": "Pedrosa GF et al.",
+    "year": "2023",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9960616/",
+    "read": "full"
+   },
+   {
+    "id": "slog",
+    "title": "How to Do Spider Curl (coaching site outside our tier 2 list, search extract, page not opened)",
+    "author": "StrengthLog",
+    "url": "https://www.strengthlog.com/spider-curl/",
+    "read": "extract"
+   },
+   {
+    "id": "bbend",
+    "title": "How to Do the Spider Curl for Bigger, Better Arms (coaching site outside our tier 2 list, search extract, page not opened)",
+    "author": "BarBend",
+    "url": "https://barbend.com/spider-curl/",
+    "read": "extract"
+   },
+   {
+    "id": "cweb",
+    "title": "How To Do The Spider Curl (coaching site outside our tier 2 list, search extract, page not opened)",
+    "author": "Coach",
+    "url": "https://www.coachweb.com/biceps-exercises/8357/how-to-do-the-spider-curl",
+    "read": "extract"
+   }
+  ]
+ },
+ {
+  "name": "Bayesian Cable Curl",
+  "setup": "Face away from a low pulley, handle in one hand, feet split, lean slightly forward, arm behind you.",
+  "safety": "Start light; the cable pulls the shoulder back. Turn toward the stack to put the handle down. Stop for pain at the front of the shoulder or a pop at the elbow.",
+  "build": [
+   {
+    "text": "Shoulder uncomfortable: step closer and keep the elbow less far back.",
+    "basis": "coaching judgement"
+   },
+   {
+    "text": "Tall users: a pulley a little higher than the floor keeps the cable clear of your leg.",
+    "basis": "coaching judgement"
+   }
+  ],
+  "phases": [
+   {
+    "name": "Start",
+    "do": "Arm long behind your body, shoulder quiet.",
+    "feel": "Stretch at the front of the arm.",
+    "breath": "in",
+    "muscles": {
+     "biceps": {
+      "level": 2,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     },
+     "frontdelts": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "parpa",
+     "att",
+     "lars"
+    ]
+   },
+   {
+    "name": "Lift",
+    "do": "Curl the handle up, elbow staying behind you.",
+    "feel": "Biceps working from a long stretch.",
+    "breath": "out",
+    "muscles": {
+     "biceps": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "forearms": {
+      "level": 2,
+      "action": "holding"
+     },
+     "frontdelts": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "obliques": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "parpa",
+     "att"
+    ]
+   },
+   {
+    "name": "Hold",
+    "do": "Squeeze with the elbow still behind your body.",
+    "feel": "Tight biceps, torso square.",
+    "breath": "steady",
+    "muscles": {
+     "biceps": {
+      "level": 2,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 2,
+      "action": "holding"
+     },
+     "frontdelts": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "obliques": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "lars"
+    ]
+   },
+   {
+    "name": "Lower",
+    "do": "Let the cable draw the arm straight, slowly.",
+    "feel": "Long stretch under control.",
+    "breath": "in",
+    "muscles": {
+     "biceps": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     },
+     "frontdelts": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "obliques": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "lars",
+     "att"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Elbow swinging forward as you curl",
+    "fix": "Keep the upper arm fixed behind your torso.",
+    "why": "The arm behind the body is the whole point of this version.",
+    "sources": [
+     "parpa",
+     "lars"
+    ]
+   },
+   {
+    "wrong": "Twisting or being pulled back",
+    "fix": "Split your stance, brace, keep hips and shoulders square.",
+    "why": "The backward pull makes balance and posture harder.",
+    "sources": [
+     "parpa"
+    ]
+   },
+   {
+    "wrong": "Reaching the arm as far back as it will go",
+    "fix": "Stay a little short of your limit.",
+    "why": "A near-maximum position gave no extra growth over arm by the side (24 men).",
+    "sources": [
+     "lars"
+    ]
+   },
+   {
+    "wrong": "Letting the weight drop on the way down",
+    "fix": "Lower slowly until your arms are straight.",
+    "why": "ACE curl pages teach a slow, controlled lowering.",
+    "sources": [
+     "ace70",
+     "ace44"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "parpa",
+    "title": "An Exploratory Study of Biceps Brachii Electromyographic Activity During Traditional Dumbbell Versus Bayesian Cable Curls",
+    "author": "Parpa K et al.",
+    "year": "2025",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12550948/",
+    "read": "full"
+   },
+   {
+    "id": "att",
+    "title": "Comparison Between Shoulder Flexed and Extended Positions in Elbow Flexion Resistance Training on Regional Hypertrophy and Maximum Strength: Preacher versus Bayesian Cable Curls",
+    "author": "Attarieh P et al.",
+    "year": "2025",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11906226/",
+    "read": "full"
+   },
+   {
+    "id": "lars",
+    "title": "The effects of shoulder extension angle on elbow flexor hypertrophy in the cable curl exercise",
+    "author": "Larsen S et al.",
+    "year": "2026",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13076143/",
+    "read": "full"
+   },
+   {
+    "id": "ace70",
+    "title": "Bicep Curl, barbell (exercise library)",
+    "author": "ACE",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/70/bicep-curl/",
+    "read": "full"
+   },
+   {
+    "id": "ace44",
+    "title": "Seated Biceps Curl, dumbbell (exercise library)",
+    "author": "ACE",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/44/seated-biceps-curl/",
+    "read": "full"
+   }
+  ]
+ },
+ {
+  "name": "Rope Hammer Curl",
+  "setup": "Face a low pulley with a rope, one step back. Stand tall, upper arms by your sides.",
+  "safety": "Check the clip and rope before you start. Do not let the stack slam. Stop for sharp elbow pain.",
+  "build": [
+   {
+    "text": "Rope ends crowd your hips at the bottom: let the hands rest just in front of the thighs.",
+    "basis": "coaching judgement"
+   }
+  ],
+  "phases": [
+   {
+    "name": "Start",
+    "do": "Arms long, rope ends by your thighs.",
+    "feel": "Cable taut, shoulders down.",
+    "breath": "in",
+    "muscles": {
+     "biceps": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "corgrip"
+    ]
+   },
+   {
+    "name": "Lift",
+    "do": "Curl up, thumbs toward your shoulders.",
+    "feel": "Upper arms and thumb side forearms.",
+    "breath": "out",
+    "muscles": {
+     "biceps": {
+      "level": 2,
+      "action": "shortening"
+     },
+     "forearms": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "corgrip",
+     "cauf"
+    ]
+   },
+   {
+    "name": "Hold",
+    "do": "Squeeze, palms still facing each other.",
+    "feel": "Forearms and upper arms tight.",
+    "breath": "steady",
+    "muscles": {
+     "biceps": {
+      "level": 2,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 3,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "corgrip"
+    ]
+   },
+   {
+    "name": "Lower",
+    "do": "Lower slowly until your elbows are straight.",
+    "feel": "Resisting the cable all the way.",
+    "breath": "in",
+    "muscles": {
+     "biceps": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "forearms": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "corgrip"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Swaying back with the weight",
+    "fix": "Stand still and use less weight.",
+    "why": "The study technique avoided trunk swaying and leg movement.",
+    "sources": [
+     "corgrip"
+    ]
+   },
+   {
+    "wrong": "Elbows moving forward",
+    "fix": "Keep upper arms beside your body.",
+    "why": "Upper arms stayed parallel to the trunk in the study.",
+    "sources": [
+     "corgrip"
+    ]
+   },
+   {
+    "wrong": "Turning palms up or down",
+    "fix": "Keep palms facing each other.",
+    "why": "That is the neutral grip that defines a hammer curl.",
+    "sources": [
+     "ace10"
+    ]
+   },
+   {
+    "wrong": "Shrugging",
+    "fix": "Keep shoulders down.",
+    "why": "ACE cues this for hammer curls.",
+    "sources": [
+     "ace10"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "corgrip",
+    "title": "Biceps Brachii and Brachioradialis Excitation in Biceps Curl Exercise: Different Handgrips, Different Synergy",
+    "author": "Coratella G et al.",
+    "year": "2023",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10054060/",
+    "read": "full"
+   },
+   {
+    "id": "cauf",
+    "title": "The Role of the Muscle Brachioradialis in Elbow Flexion: An Electromyographic Study",
+    "author": "Caufriez B et al.",
+    "year": "2018",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29409427/",
+    "read": "abstract"
+   },
+   {
+    "id": "ace10",
+    "title": "Hammer Curl (exercise library)",
+    "author": "ACE",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/10/hammer-curl/",
+    "read": "full"
+   }
+  ]
+ },
+ {
+  "name": "Wrist Curl",
+  "setup": "Sit with forearms flat on your thighs or a bench, wrists just past the edge.",
+  "safety": "Use a light weight and build slowly. Stop for wrist or inner elbow pain. Keep your feet clear in case the bar slips.",
+  "build": [
+   {
+    "text": "Wrists uncomfortable with a straight bar: use dumbbells or an EZ bar.",
+    "basis": "coaching judgement"
+   },
+   {
+    "text": "Long forearms or short thighs: rest on a bench instead so the whole forearm is supported.",
+    "basis": "coaching judgement"
+   }
+  ],
+  "phases": [
+   {
+    "name": "Start",
+    "do": "Let the bar down, wrists bent back, fingers closed.",
+    "feel": "Stretch along the inner forearm.",
+    "breath": "in",
+    "muscles": {
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "acewc",
+     "sbsgrip"
+    ]
+   },
+   {
+    "name": "Lift",
+    "do": "Curl only your wrists up, forearms staying down.",
+    "feel": "Inner forearm working.",
+    "breath": "out",
+    "muscles": {
+     "forearms": {
+      "level": 3,
+      "action": "shortening"
+     }
+    },
+    "sources": [
+     "acewc",
+     "sbsgrip"
+    ]
+   },
+   {
+    "name": "Hold",
+    "do": "Pause at the top without moving your elbows.",
+    "feel": "Tight inner forearm.",
+    "breath": "steady",
+    "muscles": {
+     "forearms": {
+      "level": 3,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "acewc"
+    ]
+   },
+   {
+    "name": "Lower",
+    "do": "Lower slowly back to the stretch.",
+    "feel": "Forearm controlling the weight.",
+    "breath": "in",
+    "muscles": {
+     "forearms": {
+      "level": 2,
+      "action": "lengthening"
+     }
+    },
+    "sources": [
+     "acewc",
+     "sbsgrip"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Forearms lifting off the support",
+    "fix": "Keep them flat and move only the wrists.",
+    "why": "ACE cues not to extend the arms or lean.",
+    "sources": [
+     "acewc"
+    ]
+   },
+   {
+    "wrong": "Letting the bar roll to the fingertips",
+    "fix": "Keep the fingers closed around the bar.",
+    "why": "ACE warns it raises the risk of wrist injury and dropping the weight.",
+    "sources": [
+     "acewc"
+    ]
+   },
+   {
+    "wrong": "Too heavy, bouncing with the body",
+    "fix": "Use a light weight and a short pause.",
+    "why": "A small joint moves a small range; body help hides it.",
+    "sources": [],
+    "basis": "coaching judgement"
+   }
+  ],
+  "sources": [
+   {
+    "id": "acewc",
+    "title": "Wrist Curl, Flexion (exercise library)",
+    "author": "ACE",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/30/wrist-curl-flexion/",
+    "read": "full"
+   },
+   {
+    "id": "sbsgrip",
+    "title": "The Evidence-Based Guide to Grip Strength Training and Forearm Muscle Development",
+    "author": "Stronger by Science",
+    "url": "https://www.strongerbyscience.com/grip/",
+    "read": "full"
+   }
+  ]
+ },
+ {
+  "name": "Reverse Wrist Curl",
+  "setup": "Sit with forearms flat on your thighs or a bench, wrists just past the edge.",
+  "safety": "Use a very light weight and build slowly. Stop for pain at the outer elbow or wrist.",
+  "build": [
+   {
+    "text": "Wrists or outer elbows ache: use light dumbbells so each wrist finds its own angle.",
+    "basis": "coaching judgement"
+   }
+  ],
+  "phases": [
+   {
+    "name": "Start",
+    "do": "Let your knuckles drop toward the floor.",
+    "feel": "Stretch along the top of the forearm.",
+    "breath": "in",
+    "muscles": {
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "acerwc"
+    ]
+   },
+   {
+    "name": "Lift",
+    "do": "Raise your knuckles, forearms staying down.",
+    "feel": "Top of the forearm working.",
+    "breath": "out",
+    "muscles": {
+     "forearms": {
+      "level": 3,
+      "action": "shortening"
+     }
+    },
+    "sources": [
+     "acerwc"
+    ]
+   },
+   {
+    "name": "Hold",
+    "do": "Pause at the top, keep your grip.",
+    "feel": "Tight top of the forearm.",
+    "breath": "steady",
+    "muscles": {
+     "forearms": {
+      "level": 3,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "acerwc"
+    ]
+   },
+   {
+    "name": "Lower",
+    "do": "Lower slowly until knuckles point down.",
+    "feel": "Controlled stretch on top.",
+    "breath": "in",
+    "muscles": {
+     "forearms": {
+      "level": 2,
+      "action": "lengthening"
+     }
+    },
+    "sources": [
+     "acerwc"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Forearms lifting off the support",
+    "fix": "Keep them flat and move only the wrists.",
+    "why": "ACE cues not to extend the arms or lean.",
+    "sources": [
+     "acerwc"
+    ]
+   },
+   {
+    "wrong": "Loosening the grip on the way down",
+    "fix": "Keep your hands closed on the bar.",
+    "why": "ACE says move into flexion without releasing the grip.",
+    "sources": [
+     "acerwc"
+    ]
+   },
+   {
+    "wrong": "Using the wrist curl weight",
+    "fix": "Go much lighter.",
+    "why": "The muscles on top of the forearm are smaller than those underneath.",
+    "sources": [
+     "sbsgrip"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "acerwc",
+    "title": "Wrist Curl, Extension (exercise library)",
+    "author": "ACE",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/29/wrist-curl-extension/",
+    "read": "full"
+   },
+   {
+    "id": "sbsgrip",
+    "title": "The Evidence-Based Guide to Grip Strength Training and Forearm Muscle Development",
+    "author": "Stronger by Science",
+    "url": "https://www.strongerbyscience.com/grip/",
+    "read": "full"
+   }
+  ]
+ },
+ {
+  "name": "Reverse Curl",
+  "setup": "Stand tall, feet about hip width, bar across your thighs, upper arms by your sides.",
+  "safety": "Use less weight than for a palms up curl. Wrap your thumbs round the bar. Stop for wrist or outer elbow pain.",
+  "build": [
+   {
+    "text": "Wrists uncomfortable on a straight bar: try an EZ bar held palms down.",
+    "basis": "coaching judgement"
+   }
+  ],
+  "phases": [
+   {
+    "name": "Start",
+    "do": "Arms long, knuckles forward, wrists straight.",
+    "feel": "Grip firm, shoulders down.",
+    "breath": "in",
+    "muscles": {
+     "biceps": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     },
+     "frontdelts": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "ace310"
+    ]
+   },
+   {
+    "name": "Lift",
+    "do": "Curl up, knuckles leading, elbows by your sides.",
+    "feel": "Top of forearms and upper arms.",
+    "breath": "out",
+    "muscles": {
+     "biceps": {
+      "level": 2,
+      "action": "shortening"
+     },
+     "forearms": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "frontdelts": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "ace310",
+     "corgrip"
+    ]
+   },
+   {
+    "name": "Hold",
+    "do": "Pause, wrists flat and level.",
+    "feel": "Forearms tight.",
+    "breath": "steady",
+    "muscles": {
+     "biceps": {
+      "level": 2,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 3,
+      "action": "holding"
+     },
+     "frontdelts": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "ace310"
+    ]
+   },
+   {
+    "name": "Lower",
+    "do": "Lower slowly until your arms are straight.",
+    "feel": "Forearms resisting on the way down.",
+    "breath": "in",
+    "muscles": {
+     "biceps": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "forearms": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "frontdelts": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "ace310",
+     "corgrip"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Wrists flopping down at the top",
+    "fix": "Keep knuckles in line with your forearms; go lighter.",
+    "why": "The wrist extensors must hold the wrist against the weight with palms down.",
+    "sources": [
+     "corgrip"
+    ]
+   },
+   {
+    "wrong": "Elbows drifting forward or out",
+    "fix": "Keep them close to your sides.",
+    "why": "ACE cues this.",
+    "sources": [
+     "ace310"
+    ]
+   },
+   {
+    "wrong": "Swinging",
+    "fix": "Stand still and use less than your normal curl weight.",
+    "why": "Palms down is the weakest curl position.",
+    "sources": [
+     "chen"
+    ]
+   },
+   {
+    "wrong": "Dropping the bar",
+    "fix": "Lower slowly.",
+    "why": "ACE cues a slow return.",
+    "sources": [
+     "ace310"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "ace310",
+    "title": "Reverse Bicep Curl (exercise library)",
+    "author": "ACE",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/310/reverse-bicep-curl/",
+    "read": "full"
+   },
+   {
+    "id": "corgrip",
+    "title": "Biceps Brachii and Brachioradialis Excitation in Biceps Curl Exercise: Different Handgrips, Different Synergy",
+    "author": "Coratella G et al.",
+    "year": "2023",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10054060/",
+    "read": "full"
+   },
+   {
+    "id": "chen",
+    "title": "Effects of elbow angle and forearm rotation on elbow flexion torque and elbow-flexor surface electromyographic amplitudes",
+    "author": "Chen Y et al.",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43053970/",
+    "read": "abstract"
+   }
+  ]
+ },
+ {
+  "name": "Dumbbell Fly",
+  "setup": "Lie flat, feet planted, shoulder blades down and back. Dumbbells over your shoulders, elbows slightly bent.",
+  "safety": "Go slowly and stop short of any shoulder pain. Bring weights in over your chest to finish; a spotter helps. Pregnant: keep time on your back short from the second trimester; ask your doctor.",
+  "build": [
+   {
+    "text": "Long arms: the bottom is a longer lever. Use less weight and stop at chest height.",
+    "basis": "coaching judgement"
+   }
+  ],
+  "phases": [
+   {
+    "name": "Start",
+    "do": "Arms up over shoulders, palms facing, elbows soft.",
+    "feel": "Shoulders firm on the bench.",
+    "breath": "in",
+    "muscles": {
+     "chest": {
+      "level": 1,
+      "action": "holding"
+     },
+     "frontdelts": {
+      "level": 1,
+      "action": "holding"
+     },
+     "biceps": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "ace21"
+    ]
+   },
+   {
+    "name": "Lower",
+    "do": "Open wide in an arc. Keep the elbow bend.",
+    "feel": "Stretch across your chest.",
+    "breath": "in",
+    "muscles": {
+     "chest": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "frontdelts": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "biceps": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "ace21"
+    ]
+   },
+   {
+    "name": "Bottom",
+    "do": "Stop with hands at chest height.",
+    "feel": "Stretched chest, comfortable shoulders.",
+    "breath": "hold",
+    "muscles": {
+     "chest": {
+      "level": 3,
+      "action": "holding"
+     },
+     "frontdelts": {
+      "level": 2,
+      "action": "holding"
+     },
+     "biceps": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "ace21"
+    ]
+   },
+   {
+    "name": "Raise",
+    "do": "Hug back up the same arc.",
+    "feel": "Chest drawing your arms together.",
+    "breath": "out",
+    "muscles": {
+     "chest": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "frontdelts": {
+      "level": 2,
+      "action": "shortening"
+     },
+     "biceps": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "ace21",
+     "welsch"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Bending and straightening the elbows",
+    "fix": "Lock in a soft bend and move only at the shoulders.",
+    "why": "A changing elbow turns it into a press.",
+    "sources": [
+     "ace21",
+     "exfly"
+    ]
+   },
+   {
+    "wrong": "Dropping hands far below the chest",
+    "fix": "Stop level with your chest or shoulders.",
+    "why": "Deeper stretches the front of the shoulder hard for little known gain.",
+    "sources": [
+     "ace21"
+    ],
+    "basis": "coaching judgement for the reason"
+   },
+   {
+    "wrong": "Going too heavy",
+    "fix": "Use clearly less than you press.",
+    "why": "Long arms out to the sides make each kilo hard on the shoulder.",
+    "sources": [],
+    "basis": "coaching judgement from leverage"
+   },
+   {
+    "wrong": "Shoulders lifting off the bench",
+    "fix": "Keep shoulder blades down and back.",
+    "why": "Holds the set position ACE describes.",
+    "sources": [
+     "ace21"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "ace21",
+    "title": "Lying Chest Fly (exercise library)",
+    "author": "ACE",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/21/lying-chest-fly/",
+    "read": "full"
+   },
+   {
+    "id": "welsch",
+    "title": "Electromyographic activity of the pectoralis major and anterior deltoid muscles during three upper-body lifts",
+    "author": "Welsch EA et al.",
+    "year": "2005",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15903389/",
+    "read": "abstract"
+   },
+   {
+    "id": "exfly",
+    "title": "Dumbbell Incline Fly",
+    "author": "ExRx",
+    "url": "https://exrx.net/WeightExercises/PectoralClavicular/DBInclineFly",
+    "read": "extract"
+   }
+  ]
+ },
+ {
+  "name": "Incline Dumbbell Fly",
+  "setup": "Bench at about 30 degrees, feet planted, shoulder blades down and back. Dumbbells over your upper chest, elbows slightly bent.",
+  "safety": "Light to moderate weight, slow lowering, stop at any shoulder pain. Bring weights to your thighs to sit up. Pregnant: keep time on your back short from the second trimester; ask your doctor.",
+  "build": [
+   {
+    "text": "Long arms: stop as soon as you feel the stretch, even above shoulder height.",
+    "basis": "coaching judgement"
+   },
+   {
+    "text": "Short legs: rest feet on plates so you can brace.",
+    "basis": "ACE allows a raised platform on the incline press",
+    "sources": [
+     "ace25"
+    ]
+   }
+  ],
+  "phases": [
+   {
+    "name": "Start",
+    "do": "Arms up over upper chest, palms facing.",
+    "feel": "Back and shoulders firm on bench.",
+    "breath": "in",
+    "muscles": {
+     "chest": {
+      "level": 1,
+      "action": "holding"
+     },
+     "frontdelts": {
+      "level": 1,
+      "action": "holding"
+     },
+     "biceps": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "exfly",
+     "rodri"
+    ]
+   },
+   {
+    "name": "Lower",
+    "do": "Open out to your sides. Keep the elbow bend.",
+    "feel": "Stretch across your upper chest.",
+    "breath": "in",
+    "muscles": {
+     "chest": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "frontdelts": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "biceps": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "exfly",
+     "ace21"
+    ]
+   },
+   {
+    "name": "Bottom",
+    "do": "Stop at a comfortable stretch, hands shoulder-high.",
+    "feel": "Upper chest stretched, shoulders comfortable.",
+    "breath": "hold",
+    "muscles": {
+     "chest": {
+      "level": 3,
+      "action": "holding"
+     },
+     "frontdelts": {
+      "level": 2,
+      "action": "holding"
+     },
+     "biceps": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "exfly"
+    ]
+   },
+   {
+    "name": "Raise",
+    "do": "Hug back up over your upper chest.",
+    "feel": "Upper chest working, front of shoulder.",
+    "breath": "out",
+    "muscles": {
+     "chest": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "frontdelts": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "biceps": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "exfly",
+     "rabello",
+     "rodri"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Bench set very steep",
+    "fix": "Keep it near 30 degrees.",
+    "why": "In incline press studies steeper angles raised front shoulder work and cut chest work past 45.",
+    "sources": [
+     "rodri"
+    ]
+   },
+   {
+    "wrong": "Turning it into a press",
+    "fix": "Keep the elbows at one soft angle.",
+    "why": "The chest moves the arm at the shoulder; the elbow is not the mover.",
+    "sources": [
+     "exfly"
+    ]
+   },
+   {
+    "wrong": "Forcing the hands low",
+    "fix": "Stop where the stretch is comfortable.",
+    "why": "Range is likely smaller than flat, and the shoulder is exposed at the end.",
+    "sources": [
+     "exfly"
+    ],
+    "basis": "coaching judgement for the reason"
+   },
+   {
+    "wrong": "Feet or hips lifting",
+    "fix": "Feet flat, hips on the seat.",
+    "why": "A steady base keeps the set position.",
+    "sources": [
+     "ace25"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "exfly",
+    "title": "Dumbbell Incline Fly",
+    "author": "ExRx",
+    "url": "https://exrx.net/WeightExercises/PectoralClavicular/DBInclineFly",
+    "read": "extract"
+   },
+   {
+    "id": "rodri",
+    "title": "Effect of Five Bench Inclinations on the Electromyographic Activity of the Pectoralis Major, Anterior Deltoid, and Triceps Brachii during the Bench Press Exercise",
+    "author": "Rodríguez-Ridao D et al.",
+    "year": "2020",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33049982/",
+    "read": "abstract"
+   },
+   {
+    "id": "ace21",
+    "title": "Lying Chest Fly (exercise library)",
+    "author": "ACE",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/21/lying-chest-fly/",
+    "read": "full"
+   },
+   {
+    "id": "rabello",
+    "title": "Activation of the three deltoid muscle portions during common strengthening exercises: A systematic review",
+    "author": "Rabello R et al.",
+    "year": "2024",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39593452/",
+    "read": "abstract"
+   },
+   {
+    "id": "ace25",
+    "title": "Incline Chest Press (exercise library)",
+    "author": "ACE",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/25/incline-chest-press/",
+    "read": "full"
+   }
+  ]
+ },
+ {
+  "name": "Cable Crossover",
+  "setup": "Pulleys slightly above shoulder height. Step forward, staggered stance, slight forward lean, elbows slightly bent.",
+  "safety": "Set both sides alike. Step into position with soft elbows, return the handles with control, and stop for shoulder pain.",
+  "build": [
+   {
+    "text": "Long arms: step a little further forward and keep the stretch comfortable.",
+    "basis": "coaching judgement"
+   },
+   {
+    "text": "Tall: check the pulleys still sit slightly above your shoulders.",
+    "basis": "ACE pulley height",
+    "sources": [
+     "ace160"
+    ]
+   }
+  ],
+  "phases": [
+   {
+    "name": "Start",
+    "do": "Arms wide, elbows soft, chest up.",
+    "feel": "Stretch across your chest.",
+    "breath": "in",
+    "muscles": {
+     "chest": {
+      "level": 2,
+      "action": "holding"
+     },
+     "frontdelts": {
+      "level": 1,
+      "action": "holding"
+     },
+     "biceps": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "ace160"
+    ]
+   },
+   {
+    "name": "Sweep in",
+    "do": "Hug hands down and together.",
+    "feel": "Chest pulling your arms in.",
+    "breath": "out",
+    "muscles": {
+     "chest": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "frontdelts": {
+      "level": 2,
+      "action": "shortening"
+     },
+     "biceps": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "acechest",
+     "ace160"
+    ]
+   },
+   {
+    "name": "Squeeze",
+    "do": "Hands meet in front. Pause.",
+    "feel": "Chest squeezed.",
+    "breath": "hold",
+    "muscles": {
+     "chest": {
+      "level": 3,
+      "action": "holding"
+     },
+     "frontdelts": {
+      "level": 2,
+      "action": "holding"
+     },
+     "biceps": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "ace160"
+    ]
+   },
+   {
+    "name": "Open",
+    "do": "Let your arms open slowly.",
+    "feel": "Controlled stretch.",
+    "breath": "in",
+    "muscles": {
+     "chest": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "frontdelts": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "biceps": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "ace160",
+     "acechest"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Pressing instead of hugging",
+    "fix": "Keep one soft elbow angle all rep.",
+    "why": "Bending more turns it into a cable press.",
+    "sources": [
+     "excable"
+    ],
+    "basis": "coaching judgement"
+   },
+   {
+    "wrong": "Leaning further in to move the weight",
+    "fix": "Hold the same lean. Lower the load.",
+    "why": "ACE warns against moving the torso toward the hands.",
+    "sources": [
+     "acechest"
+    ]
+   },
+   {
+    "wrong": "Letting arms fly far back",
+    "fix": "Stop the stretch near your body line.",
+    "why": "ACE warns of shoulder injury risk in hyperextension.",
+    "sources": [
+     "acechest"
+    ]
+   },
+   {
+    "wrong": "Shoulders rolling forward at the finish",
+    "fix": "Chest up, shoulder blades steady.",
+    "why": "Keeps the shoulder in a controlled position.",
+    "sources": [],
+    "basis": "coaching judgement"
+   }
+  ],
+  "sources": [
+   {
+    "id": "ace160",
+    "title": "Standing Chest Fly (exercise library)",
+    "author": "ACE",
+    "url": "https://www.acefitness.org/education-and-resources/lifestyle/exercise-library/160/standing-chest-fly/",
+    "read": "full"
+   },
+   {
+    "id": "acechest",
+    "title": "ACE-Sponsored Research: Top 3 Most Effective Chest Exercises",
+    "author": "Schanke W, Porcari JP et al.",
+    "year": "2012",
+    "url": "https://www.acefitness.org/certifiednewsarticle/2884/ace-sponsored-research-top-3-most-effective-chest-exercises/",
+    "read": "full"
+   },
+   {
+    "id": "excable",
+    "title": "Cable Isolateral Standing Fly",
+    "author": "ExRx",
+    "url": "https://exrx.net/WeightExercises/PectoralSternal/CBStandingFly",
+    "read": "extract"
+   }
+  ]
+ },
+ {
+  "name": "Low-to-High Cable Fly",
+  "setup": "Pulleys low, between knee and hip height. Staggered stance, trunk upright, arms down and out, elbows slightly bent.",
+  "safety": "Use a light load you can hold upright with. Get set with soft elbows, return slowly, and stop for shoulder pain.",
+  "build": [
+   {
+    "text": "Tall: pulleys at the lowest setting may sit nearer knee height; that is fine.",
+    "basis": "ACE: knee to hip height",
+    "sources": [
+     "ace163"
+    ]
+   }
+  ],
+  "phases": [
+   {
+    "name": "Start",
+    "do": "Arms low and wide, elbows soft.",
+    "feel": "Ribs down, feet steady.",
+    "breath": "in",
+    "muscles": {
+     "chest": {
+      "level": 2,
+      "action": "holding"
+     },
+     "frontdelts": {
+      "level": 1,
+      "action": "holding"
+     },
+     "biceps": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "ace163"
+    ]
+   },
+   {
+    "name": "Sweep up",
+    "do": "Scoop hands up and together.",
+    "feel": "Upper chest and front shoulders.",
+    "breath": "out",
+    "muscles": {
+     "chest": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "frontdelts": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "biceps": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "ace163"
+    ]
+   },
+   {
+    "name": "Squeeze",
+    "do": "Hands meet at face height. Pause.",
+    "feel": "Upper chest squeezed.",
+    "breath": "hold",
+    "muscles": {
+     "chest": {
+      "level": 3,
+      "action": "holding"
+     },
+     "frontdelts": {
+      "level": 3,
+      "action": "holding"
+     },
+     "biceps": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "ace163"
+    ]
+   },
+   {
+    "name": "Lower",
+    "do": "Lower down and out slowly.",
+    "feel": "Stretch returning, controlled.",
+    "breath": "in",
+    "muscles": {
+     "chest": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "frontdelts": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "biceps": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "ace163"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Leaning forward",
+    "fix": "Stay upright and lower the weight.",
+    "why": "ACE says leaning usually means the load is too heavy.",
+    "sources": [
+     "ace163"
+    ]
+   },
+   {
+    "wrong": "Arching the lower back to lift",
+    "fix": "Brace your abs, ribs down.",
+    "why": "ACE cues bracing without arching.",
+    "sources": [
+     "ace163"
+    ]
+   },
+   {
+    "wrong": "Curling the hands up",
+    "fix": "Keep the elbow bend fixed; move from the shoulder.",
+    "why": "Curling shifts work to the biceps.",
+    "sources": [],
+    "basis": "coaching judgement"
+   },
+   {
+    "wrong": "Shrugging at the top",
+    "fix": "Shoulders down as the hands rise.",
+    "why": "Keeps the neck out of it.",
+    "sources": [],
+    "basis": "coaching judgement"
+   }
+  ],
+  "sources": [
+   {
+    "id": "ace163",
+    "title": "Standing Incline Cable Flyes (exercise library)",
+    "author": "ACE",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/163/standing-incline-cable-flyes/",
+    "read": "full"
+   }
+  ]
+ },
+ {
+  "name": "Pec Deck Machine",
+  "setup": "Back against the pad, feet flat. Seat set so upper arms sit at shoulder height, elbows bent 75 to 90 degrees on the pads.",
+  "safety": "This holds your shoulder turned out and raised. Skip or ask a professional if you have had shoulder trouble. Set the start position within a comfortable stretch.",
+  "build": [
+   {
+    "text": "Long arms or tight shoulders: set the arms' start position further forward if the machine allows.",
+    "basis": "coaching judgement"
+   },
+   {
+    "text": "Short: raise the seat so upper arms stay level with shoulders; rest feet on a plate if needed.",
+    "basis": "coaching judgement"
+   }
+  ],
+  "phases": [
+   {
+    "name": "Start",
+    "do": "Forearms on pads, elbows at shoulder height.",
+    "feel": "Back on the pad, chest open.",
+    "breath": "in",
+    "muscles": {
+     "chest": {
+      "level": 2,
+      "action": "holding"
+     },
+     "frontdelts": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "acechest"
+    ]
+   },
+   {
+    "name": "Close",
+    "do": "Press pads together with your elbows.",
+    "feel": "Chest doing the squeeze.",
+    "breath": "out",
+    "muscles": {
+     "chest": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "frontdelts": {
+      "level": 2,
+      "action": "shortening"
+     }
+    },
+    "sources": [
+     "acechest"
+    ]
+   },
+   {
+    "name": "Squeeze",
+    "do": "Stop just before the pads meet.",
+    "feel": "Chest squeezed.",
+    "breath": "hold",
+    "muscles": {
+     "chest": {
+      "level": 3,
+      "action": "holding"
+     },
+     "frontdelts": {
+      "level": 2,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "acechest"
+    ]
+   },
+   {
+    "name": "Open",
+    "do": "Open slowly to the start.",
+    "feel": "Stretch across your chest.",
+    "breath": "in",
+    "muscles": {
+     "chest": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "frontdelts": {
+      "level": 2,
+      "action": "lengthening"
+     }
+    },
+    "sources": [
+     "acechest",
+     "expec"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Seat too low or high",
+    "fix": "Put upper arms level with your shoulders.",
+    "why": "That is the position ACE describes and tested.",
+    "sources": [
+     "acechest"
+    ]
+   },
+   {
+    "wrong": "Pushing with the hands",
+    "fix": "Drive through elbows and forearms on the pads.",
+    "why": "Keeps the force on the pads where the chest moves the arm.",
+    "sources": [
+     "acechest"
+    ],
+    "basis": "coaching judgement for the reason"
+   },
+   {
+    "wrong": "Opening far behind the body",
+    "fix": "Stop in line with your shoulders.",
+    "why": "This position loads the shoulder while turned out and raised.",
+    "sources": [
+     "acechest"
+    ],
+    "basis": "coaching judgement for the stop point"
+   },
+   {
+    "wrong": "Head and back leaving the pad",
+    "fix": "Stay against the back pad.",
+    "why": "ACE says press your back into the pad and warns against changing technique to lift more.",
+    "sources": [
+     "acechest"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "acechest",
+    "title": "ACE-Sponsored Research: Top 3 Most Effective Chest Exercises",
+    "author": "Schanke W, Porcari JP et al.",
+    "year": "2012",
+    "url": "https://www.acefitness.org/certifiednewsarticle/2884/ace-sponsored-research-top-3-most-effective-chest-exercises/",
+    "read": "full"
+   },
+   {
+    "id": "expec",
+    "title": "Lever Seated Fly (gripless)",
+    "author": "ExRx",
+    "url": "https://exrx.net/WeightExercises/PectoralSternal/LVSeatedFlyGripless",
+    "read": "extract"
+   }
+  ]
+ },
+ {
+  "name": "Triceps Pushdown (Rope)",
+  "setup": "High pulley, rope. Stand tall, knees soft, elbows at your sides.",
+  "safety": "Check the clip and attachment before you pull. Keep your face clear of the handle on the way up, and stop for elbow pain.",
+  "build": [
+   {
+    "text": "Long forearms: your hands travel further; step slightly back so the cable clears your body.",
+    "basis": "coaching judgement"
+   },
+   {
+    "text": "Short: if you must reach up to start, step closer or use a slightly lower pulley.",
+    "basis": "coaching judgement"
+   }
+  ],
+  "phases": [
+   {
+    "name": "Start",
+    "do": "Elbows at your sides, forearms up.",
+    "feel": "Back tall, elbows heavy.",
+    "breath": "in",
+    "muscles": {
+     "triceps": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "lats": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "ace3",
+     "ace185"
+    ]
+   },
+   {
+    "name": "Press",
+    "do": "Straighten elbows. Only forearms move.",
+    "feel": "Back of the upper arm working.",
+    "breath": "out",
+    "muscles": {
+     "triceps": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "forearms": {
+      "level": 2,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "lats": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "ace3",
+     "ace185"
+    ]
+   },
+   {
+    "name": "Lockout",
+    "do": "Straighten; spread the rope ends a little.",
+    "feel": "Triceps tight.",
+    "breath": "hold",
+    "muscles": {
+     "triceps": {
+      "level": 3,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 2,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "lats": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "ace185",
+     "ace3"
+    ],
+    "basis": "coaching judgement for spreading the rope"
+   },
+   {
+    "name": "Return",
+    "do": "Let hands rise slowly. Elbows stay put.",
+    "feel": "Slow stretch in triceps.",
+    "breath": "in",
+    "muscles": {
+     "triceps": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "lats": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "ace185"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Elbows drifting forward or flaring",
+    "fix": "Keep them by your ribs.",
+    "why": "ACE says forward drift brings in the lats and takes work from the triceps.",
+    "sources": [
+     "ace185"
+    ]
+   },
+   {
+    "wrong": "Wrists bending back",
+    "fix": "Keep wrists straight.",
+    "why": "ACE cues neutral wrists.",
+    "sources": [
+     "ace185"
+    ]
+   },
+   {
+    "wrong": "Stopping well short of straight",
+    "fix": "Finish by straightening the elbows.",
+    "why": "Cuts off the end of the range.",
+    "sources": [
+     "ace3"
+    ],
+    "basis": "coaching judgement for the reason"
+   },
+   {
+    "wrong": "Leaning your weight onto the handle",
+    "fix": "Stand tall, lower the load.",
+    "why": "Body weight then does the job of the elbows.",
+    "sources": [
+     "ace185"
+    ],
+    "basis": "coaching judgement for the reason"
+   }
+  ],
+  "sources": [
+   {
+    "id": "ace3",
+    "title": "Triceps Pressdown, rope (exercise library)",
+    "author": "ACE",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/3/triceps-pressdown/",
+    "read": "full"
+   },
+   {
+    "id": "ace185",
+    "title": "Triceps Pushdowns (exercise library)",
+    "author": "ACE",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/185/triceps-pushdowns/",
+    "read": "full"
+   }
+  ]
+ },
+ {
+  "name": "Triceps Pushdown (Bar)",
+  "setup": "High pulley, straight bar. Stand tall, knees soft, elbows at your sides.",
+  "safety": "Check the clip and attachment before you pull. Keep your face clear of the handle on the way up, and stop for elbow pain.",
+  "build": [
+   {
+    "text": "Long forearms: your hands travel further; step slightly back so the cable clears your body.",
+    "basis": "coaching judgement"
+   },
+   {
+    "text": "Short: if you must reach up to start, step closer or use a slightly lower pulley.",
+    "basis": "coaching judgement"
+   }
+  ],
+  "phases": [
+   {
+    "name": "Start",
+    "do": "Elbows at your sides, forearms up.",
+    "feel": "Back tall, elbows heavy.",
+    "breath": "in",
+    "muscles": {
+     "triceps": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "lats": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "ace333",
+     "ace185"
+    ]
+   },
+   {
+    "name": "Press",
+    "do": "Straighten elbows. Only forearms move.",
+    "feel": "Back of the upper arm working.",
+    "breath": "out",
+    "muscles": {
+     "triceps": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "forearms": {
+      "level": 2,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "lats": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "ace333",
+     "ace185"
+    ]
+   },
+   {
+    "name": "Lockout",
+    "do": "Straighten fully, bar near thighs.",
+    "feel": "Triceps tight.",
+    "breath": "hold",
+    "muscles": {
+     "triceps": {
+      "level": 3,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 2,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "lats": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "ace185",
+     "ace333"
+    ]
+   },
+   {
+    "name": "Return",
+    "do": "Let hands rise slowly. Elbows stay put.",
+    "feel": "Slow stretch in triceps.",
+    "breath": "in",
+    "muscles": {
+     "triceps": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "lats": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "ace185"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Elbows drifting forward or flaring",
+    "fix": "Keep them by your ribs.",
+    "why": "ACE says forward drift brings in the lats and takes work from the triceps.",
+    "sources": [
+     "ace185"
+    ]
+   },
+   {
+    "wrong": "Wrists curling or bending back",
+    "fix": "Keep wrists straight.",
+    "why": "ACE cues neutral wrists.",
+    "sources": [
+     "ace185"
+    ]
+   },
+   {
+    "wrong": "Gripping very wide",
+    "fix": "Hands about shoulder width or narrower.",
+    "why": "Wide hands push the elbows out from the ribs.",
+    "sources": [],
+    "basis": "coaching judgement"
+   },
+   {
+    "wrong": "Leaning your weight onto the handle",
+    "fix": "Stand tall, lower the load.",
+    "why": "Body weight then does the job of the elbows.",
+    "sources": [
+     "ace185"
+    ],
+    "basis": "coaching judgement for the reason"
+   }
+  ],
+  "sources": [
+   {
+    "id": "ace333",
+    "title": "Tricep Pressdown, bar (exercise library)",
+    "author": "ACE",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/333/tricep-pressdown/",
+    "read": "full"
+   },
+   {
+    "id": "ace185",
+    "title": "Triceps Pushdowns (exercise library)",
+    "author": "ACE",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/185/triceps-pushdowns/",
+    "read": "full"
+   }
+  ]
+ },
+ {
+  "name": "Skull Crusher",
+  "setup": "Lie flat, feet planted. Straight or EZ bar held with arms straight above your face.",
+  "safety": "Use a spotter or light dumbbells. Stuck: lower your elbows toward your hips, rest the bar on your chest. Never push out a doubtful rep over your face. Pregnant: keep time on your back short from the second trimester; ask your doctor.",
+  "build": [
+   {
+    "text": "Long forearms: the bar is a longer lever. Use less weight.",
+    "basis": "coaching judgement"
+   },
+   {
+    "text": "Sore elbows or wrists: try an EZ bar or two dumbbells with palms facing.",
+    "basis": "coaching judgement"
+   }
+  ],
+  "phases": [
+   {
+    "name": "Start",
+    "do": "Arms straight above face. Elbows shoulder width.",
+    "feel": "Upper arms steady.",
+    "breath": "in",
+    "muscles": {
+     "triceps": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     },
+     "frontdelts": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "ace36"
+    ]
+   },
+   {
+    "name": "Lower",
+    "do": "Bend only elbows. Bar toward forehead.",
+    "feel": "Stretch in the back of arms.",
+    "breath": "in",
+    "muscles": {
+     "triceps": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     },
+     "frontdelts": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "ace36",
+     "exskull"
+    ]
+   },
+   {
+    "name": "Bottom",
+    "do": "Stop just above forehead or behind head.",
+    "feel": "Triceps stretched, elbows comfortable.",
+    "breath": "hold",
+    "muscles": {
+     "triceps": {
+      "level": 3,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     },
+     "frontdelts": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "ace36",
+     "ace6112"
+    ]
+   },
+   {
+    "name": "Extend",
+    "do": "Straighten elbows. Bar back up.",
+    "feel": "Triceps pushing the bar up.",
+    "breath": "out",
+    "muscles": {
+     "triceps": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     },
+     "frontdelts": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "ace36",
+     "brandao"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Elbows flaring wide",
+    "fix": "Keep them about shoulder width.",
+    "why": "ACE cue for this lift.",
+    "sources": [
+     "ace36"
+    ]
+   },
+   {
+    "wrong": "Upper arms swinging",
+    "fix": "Hold them still and move at the elbows.",
+    "why": "Swinging turns it into a pullover and press.",
+    "sources": [
+     "ace36"
+    ]
+   },
+   {
+    "wrong": "Too heavy to control near the face",
+    "fix": "Drop the weight; lower slowly.",
+    "why": "The bar passes over your head.",
+    "sources": [],
+    "basis": "coaching judgement"
+   },
+   {
+    "wrong": "Wrists folding back",
+    "fix": "Keep them straight.",
+    "why": "ACE cues neutral wrists.",
+    "sources": [
+     "ace36"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "ace36",
+    "title": "Lying Barbell Triceps Extensions (exercise library)",
+    "author": "ACE",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/36/lying-barbell-triceps-extensions/",
+    "read": "full"
+   },
+   {
+    "id": "exskull",
+    "title": "Barbell Lying Triceps Extension \"Skull Crusher\"",
+    "author": "ExRx",
+    "url": "https://exrx.net/WeightExercises/Triceps/BBLyingTriExtSC",
+    "read": "extract"
+   },
+   {
+    "id": "ace6112",
+    "title": "6 Exercises for Stronger Triceps",
+    "author": "Kovar E (ACE)",
+    "year": "2023",
+    "url": "https://www.acefitness.org/resources/pros/expert-articles/6112/6-exercises-for-stronger-triceps/",
+    "read": "full"
+   },
+   {
+    "id": "brandao",
+    "title": "Varying the Order of Combinations of Single- and Multi-Joint Exercises Differentially Affects Resistance Training Adaptations",
+    "author": "Brandão L et al.",
+    "year": "2020",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32149887/",
+    "read": "abstract"
+   }
+  ]
+ },
+ {
+  "name": "Overhead Dumbbell Extension",
+  "setup": "Split stance. One dumbbell held upright in both hands, arms straight overhead, abs tight.",
+  "safety": "Check the plates are fixed. Lift it to the shoulder with both hands, then overhead. If it gets heavy, stop and bring it down in front.",
+  "build": [
+   {
+    "text": "Stiff shoulders: if arms cannot go straight up without arching, sit with back support or use the cable.",
+    "basis": "coaching judgement"
+   },
+   {
+    "text": "Long forearms: lower only to a right angle and go lighter.",
+    "basis": "coaching judgement"
+   }
+  ],
+  "phases": [
+   {
+    "name": "Start",
+    "do": "Arms up, dumbbell over your head.",
+    "feel": "Ribs down, abs tight.",
+    "breath": "in",
+    "muscles": {
+     "triceps": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     },
+     "frontdelts": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "ace74",
+     "exdb"
+    ]
+   },
+   {
+    "name": "Lower",
+    "do": "Bend elbows; weight goes behind your head.",
+    "feel": "Long stretch in back of arms.",
+    "breath": "in",
+    "muscles": {
+     "triceps": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     },
+     "frontdelts": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "ace74"
+    ]
+   },
+   {
+    "name": "Stretch",
+    "do": "Pause with elbows about right angle.",
+    "feel": "Triceps stretched, back not arched.",
+    "breath": "hold",
+    "muscles": {
+     "triceps": {
+      "level": 3,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     },
+     "frontdelts": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "ace74"
+    ]
+   },
+   {
+    "name": "Press",
+    "do": "Straighten elbows to lift it overhead.",
+    "feel": "Triceps lifting.",
+    "breath": "out",
+    "muscles": {
+     "triceps": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     },
+     "frontdelts": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "ace74",
+     "maeo"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Lower back arching",
+    "fix": "Brace abs, ribs down, split stance.",
+    "why": "ACE cues a braced torso.",
+    "sources": [
+     "ace74"
+    ]
+   },
+   {
+    "wrong": "Upper arms tipping back or elbows flaring",
+    "fix": "Point elbows up, about shoulder width.",
+    "why": "ACE says stop if upper arms move back.",
+    "sources": [
+     "ace74"
+    ]
+   },
+   {
+    "wrong": "Knocking the head",
+    "fix": "Lower behind the head with control.",
+    "why": "ACE warns against touching the back of the head.",
+    "sources": [
+     "ace74"
+    ]
+   },
+   {
+    "wrong": "Loose or one-sided grip",
+    "fix": "Both hands under the plate, thumbs round.",
+    "why": "The weight is above your head.",
+    "sources": [
+     "exdb"
+    ],
+    "basis": "coaching judgement for the reason"
+   }
+  ],
+  "sources": [
+   {
+    "id": "ace74",
+    "title": "Triceps Extension (dumbbell overhead, exercise library)",
+    "author": "ACE",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/74/triceps-extension/",
+    "read": "full"
+   },
+   {
+    "id": "exdb",
+    "title": "Dumbbell Triceps Extension",
+    "author": "ExRx",
+    "url": "https://exrx.net/WeightExercises/Triceps/DBTriExt",
+    "read": "extract"
+   },
+   {
+    "id": "maeo",
+    "title": "Triceps brachii hypertrophy is substantially greater after elbow extension training performed in the overhead versus neutral arm position",
+    "author": "Maeo S et al.",
+    "year": "2023",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35819335/",
+    "read": "abstract"
+   }
+  ]
+ },
+ {
+  "name": "Overhead Cable Extension",
+  "setup": "Rope on a low pulley. Face away, split stance, lean slightly forward, hands behind your head.",
+  "safety": "Get into position with a light load and keep your head clear of the rope and cable. Stop for elbow or shoulder pain.",
+  "build": [
+   {
+    "text": "Stiff shoulders: hinge further forward so arms need less overhead reach.",
+    "basis": "coaching judgement"
+   },
+   {
+    "text": "Tall or long arms: take a longer split stance so the stack does not bottom out.",
+    "basis": "coaching judgement"
+   }
+  ],
+  "phases": [
+   {
+    "name": "Start",
+    "do": "Elbows up by your ears, forearms back.",
+    "feel": "Long stretch in back of arms.",
+    "breath": "in",
+    "muscles": {
+     "triceps": {
+      "level": 2,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     },
+     "frontdelts": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "ace6112",
+     "exrope"
+    ]
+   },
+   {
+    "name": "Extend",
+    "do": "Straighten elbows forward and up.",
+    "feel": "Triceps working.",
+    "breath": "out",
+    "muscles": {
+     "triceps": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     },
+     "frontdelts": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "ace6112",
+     "maeo"
+    ]
+   },
+   {
+    "name": "Lockout",
+    "do": "Arms straight; split the rope.",
+    "feel": "Triceps tight.",
+    "breath": "hold",
+    "muscles": {
+     "triceps": {
+      "level": 3,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     },
+     "frontdelts": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "ace6112"
+    ]
+   },
+   {
+    "name": "Return",
+    "do": "Bend elbows slowly, keep tension.",
+    "feel": "Deep controlled stretch.",
+    "breath": "in",
+    "muscles": {
+     "triceps": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     },
+     "frontdelts": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "ace6112"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Elbows dropping forward as you push",
+    "fix": "Pin the upper arms; move forearms only.",
+    "why": "Turns it into a press or pulldown, losing the overhead stretch.",
+    "sources": [
+     "maeo"
+    ],
+    "basis": "coaching judgement for the reason"
+   },
+   {
+    "wrong": "Arching the lower back",
+    "fix": "Split stance, slight hip hinge, brace.",
+    "why": "ACE cues a slight hinge for a neutral spine.",
+    "sources": [
+     "ace6112"
+    ]
+   },
+   {
+    "wrong": "Elbows flaring wide",
+    "fix": "Point them forward, about shoulder width.",
+    "why": "Keeps the forearms moving in one line.",
+    "sources": [],
+    "basis": "coaching judgement"
+   },
+   {
+    "wrong": "Cutting the stretch short",
+    "fix": "Bend to at least a right angle.",
+    "why": "The study trained from 90 degrees to straight.",
+    "sources": [
+     "maeo"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "ace6112",
+    "title": "6 Exercises for Stronger Triceps",
+    "author": "Kovar E (ACE)",
+    "year": "2023",
+    "url": "https://www.acefitness.org/resources/pros/expert-articles/6112/6-exercises-for-stronger-triceps/",
+    "read": "full"
+   },
+   {
+    "id": "exrope",
+    "title": "Cable Triceps Extension (with rope)",
+    "author": "ExRx",
+    "url": "https://exrx.net/WeightExercises/Triceps/CBStandingTricepsExtensionRope",
+    "read": "extract"
+   },
+   {
+    "id": "maeo",
+    "title": "Triceps brachii hypertrophy is substantially greater after elbow extension training performed in the overhead versus neutral arm position",
+    "author": "Maeo S et al.",
+    "year": "2023",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35819335/",
+    "read": "abstract"
+   }
+  ]
+ },
+ {
+  "name": "Triceps Kickback",
+  "setup": "Split stance, free hand on front thigh, lean forward. Upper arm beside your torso, elbow at right angle.",
+  "safety": "Support yourself on your thigh or a bench, keep your back neutral, and use a weight you can hold straight without swinging.",
+  "build": [
+   {
+    "text": "Long arms: use a lighter dumbbell; the same weight feels heavier at lockout.",
+    "basis": "coaching judgement"
+   },
+   {
+    "text": "Back tires: kneel one hand and knee on a bench.",
+    "basis": "coaching judgement"
+   }
+  ],
+  "phases": [
+   {
+    "name": "Start",
+    "do": "Upper arm along your side, forearm hanging.",
+    "feel": "Back flat, shoulder set.",
+    "breath": "in",
+    "muscles": {
+     "triceps": {
+      "level": 1,
+      "action": "holding"
+     },
+     "reardelts": {
+      "level": 1,
+      "action": "holding"
+     },
+     "lats": {
+      "level": 1,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "ace55"
+    ]
+   },
+   {
+    "name": "Extend",
+    "do": "Straighten elbow. Upper arm stays still.",
+    "feel": "Triceps pushing back.",
+    "breath": "out",
+    "muscles": {
+     "triceps": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "reardelts": {
+      "level": 2,
+      "action": "holding"
+     },
+     "lats": {
+      "level": 1,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "ace55",
+     "acetri"
+    ]
+   },
+   {
+    "name": "Squeeze",
+    "do": "Arm straight, pause.",
+    "feel": "Hard triceps squeeze.",
+    "breath": "hold",
+    "muscles": {
+     "triceps": {
+      "level": 3,
+      "action": "holding"
+     },
+     "reardelts": {
+      "level": 2,
+      "action": "holding"
+     },
+     "lats": {
+      "level": 1,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "ace55"
+    ],
+    "basis": "coaching judgement for the pause"
+   },
+   {
+    "name": "Return",
+    "do": "Bend slowly back to a right angle.",
+    "feel": "Slow controlled triceps.",
+    "breath": "in",
+    "muscles": {
+     "triceps": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "reardelts": {
+      "level": 1,
+      "action": "holding"
+     },
+     "lats": {
+      "level": 1,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "ace55"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Upper arm dropping",
+    "fix": "Keep it parallel to your torso.",
+    "why": "ACE says it stays stationary beside you.",
+    "sources": [
+     "acetri",
+     "ace55"
+    ]
+   },
+   {
+    "wrong": "Swinging the weight",
+    "fix": "Go lighter and stop at the bottom.",
+    "why": "Momentum does the work.",
+    "sources": [],
+    "basis": "coaching judgement"
+   },
+   {
+    "wrong": "Back sagging or torso twisting",
+    "fix": "Brace, hand on thigh, hips square.",
+    "why": "ACE names both.",
+    "sources": [
+     "ace55"
+    ]
+   },
+   {
+    "wrong": "Upright torso",
+    "fix": "Lean further forward.",
+    "why": "Upright, gravity barely resists near lockout.",
+    "sources": [],
+    "basis": "coaching judgement from mechanics"
+   }
+  ],
+  "sources": [
+   {
+    "id": "ace55",
+    "title": "Triceps Kickback (exercise library)",
+    "author": "ACE",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/55/triceps-kickback/",
+    "read": "full"
+   },
+   {
+    "id": "acetri",
+    "title": "ACE Study Identifies Best Triceps Exercises",
+    "author": "Boehler B, Porcari JP et al.",
+    "year": "n.d. (2011-2012 issue)",
+    "url": "https://www.acefitness.org/certifiednewsarticle/3008/ace-study-identifies-best-triceps-exercises/",
+    "read": "full"
+   }
+  ]
+ },
+ {
+  "name": "Bulgarian Split Squat",
+  "setup": "Rear foot on a knee-height bench, front foot well forward, feet hip width apart. Dumbbell in each hand. Finish one leg, then swap.",
+  "safety": "Start with no weight while you learn the balance. Stand close to something you can hold. If a rep goes wrong, drop the dumbbells and step the back foot down.",
+  "build": [
+   {
+    "text": "A longer stance asks more of the buttock. About one leg length is a useful start.",
+    "basis": "Split squat study with rear foot on the floor, used here as a guide",
+    "sources": [
+     "song"
+    ]
+   },
+   {
+    "text": "Long thighs may need the front foot further forward to keep the heel down.",
+    "basis": "geometry"
+   },
+   {
+    "text": "Short legs: use a lower bench or step, so the back leg is comfortable.",
+    "basis": "coaching judgement"
+   }
+  ],
+  "phases": [
+   {
+    "name": "Set",
+    "do": "Stand tall on your front leg. Back foot rests.",
+    "feel": "Front foot flat and firm.",
+    "breath": "in",
+    "muscles": {
+     "glutes": {
+      "level": 1,
+      "action": "holding"
+     },
+     "quads": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abductors": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "acebss"
+    ]
+   },
+   {
+    "name": "Lower",
+    "do": "Drop your back knee toward the floor.",
+    "feel": "Front thigh and buttock loading.",
+    "breath": "in",
+    "muscles": {
+     "glutes": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "quads": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "adductors": {
+      "level": 1,
+      "action": "lengthening"
+     },
+     "hamstrings": {
+      "level": 1,
+      "action": "lengthening"
+     },
+     "abductors": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "acebss"
+    ]
+   },
+   {
+    "name": "Bottom",
+    "do": "Stop just above the floor. Front heel down.",
+    "feel": "Deep stretch in the front buttock.",
+    "breath": "hold",
+    "muscles": {
+     "glutes": {
+      "level": 3,
+      "action": "holding"
+     },
+     "quads": {
+      "level": 3,
+      "action": "holding"
+     },
+     "adductors": {
+      "level": 2,
+      "action": "holding"
+     },
+     "hamstrings": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abductors": {
+      "level": 2,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "mcc",
+     "acebss"
+    ]
+   },
+   {
+    "name": "Drive up",
+    "do": "Push through your front foot to stand.",
+    "feel": "Front leg does the work.",
+    "breath": "out",
+    "muscles": {
+     "glutes": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "quads": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "adductors": {
+      "level": 2,
+      "action": "shortening"
+     },
+     "hamstrings": {
+      "level": 1,
+      "action": "shortening"
+     },
+     "abductors": {
+      "level": 2,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "mcc",
+     "maus",
+     "helme",
+     "acebss"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Pushing hard off the back foot",
+    "fix": "Let the back foot balance you. Drive with the front.",
+    "why": "The front foot carried about 84 percent of the force (26 men).",
+    "sources": [
+     "helme"
+    ]
+   },
+   {
+    "wrong": "Front heel lifting",
+    "fix": "Move the front foot forward until the heel stays down.",
+    "why": "ACE presses the front foot into the floor to stand.",
+    "sources": [
+     "acebss"
+    ],
+    "basis": "coaching judgement"
+   },
+   {
+    "wrong": "Feet on one narrow line",
+    "fix": "Keep your feet hip width apart, like two rails.",
+    "why": "ACE starts hip width; the steadier base is coaching judgement.",
+    "sources": [
+     "acebss"
+    ],
+    "basis": "coaching judgement"
+   },
+   {
+    "wrong": "Dropping onto the back knee",
+    "fix": "Lower under control and stop just above the floor.",
+    "why": "ACE turns the rep around before the knee lands.",
+    "sources": [
+     "acebss"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "acebss",
+    "title": "How To Do a Bulgarian Split Squat (exercise library)",
+    "author": "ACE",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/366/bulgarian-split-squat/",
+    "read": "full"
+   },
+   {
+    "id": "mcc",
+    "title": "Hip and Knee Extensor Activation During the Hip Thrust and Rear-Foot-Elevated Split Squat in Trained Females",
+    "author": "McCurdy K et al.",
+    "year": "2021",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33900255/",
+    "read": "abstract"
+   },
+   {
+    "id": "maus",
+    "title": "Muscle Activation in Unilateral Barbell Exercises: Implications for Strength Training and Rehabilitation",
+    "author": "Mausehund L et al.",
+    "year": "2019",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29870422/",
+    "read": "abstract"
+   },
+   {
+    "id": "helme",
+    "title": "Is the Rear Foot Elevated Split Squat Unilateral? An Investigation Into the Kinetic and Kinematic Demands",
+    "author": "Helme M et al.",
+    "year": "2022",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32796420/",
+    "read": "abstract"
+   },
+   {
+    "id": "song",
+    "title": "Effects of step lengths on biomechanical characteristics of lower extremity during split squat movement",
+    "author": "Song Q et al.",
+    "year": "2023",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10667687/",
+    "read": "full"
+   }
+  ]
+ },
+ {
+  "name": "Walking Lunge",
+  "setup": "Stand tall with feet hip width, a dumbbell in each hand, clear straight path ahead. Legs take turns.",
+  "safety": "Clear the floor first. Start without weight. If you lose balance, drop the dumbbells to your sides and bring your feet together.",
+  "build": [
+   {
+    "text": "Taller and longer legged: take longer steps. Judge by a flat front heel, not floor tiles.",
+    "basis": "Lunge studies scale steps to height or leg length",
+    "sources": [
+     "riem",
+     "stas"
+    ]
+   },
+   {
+    "text": "For more buttock, a slight forward lean from the hips is fine.",
+    "basis": "Trunk lean study of a forward lunge",
+    "sources": [
+     "farr"
+    ]
+   }
+  ],
+  "phases": [
+   {
+    "name": "Stand",
+    "do": "Stand tall, ribs down, shoulders back.",
+    "feel": "Balanced on your feet.",
+    "breath": "in",
+    "muscles": {
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abductors": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "acewalk"
+    ]
+   },
+   {
+    "name": "Step",
+    "do": "Step forward, heel first. Plant the whole foot.",
+    "feel": "Front leg catching you.",
+    "breath": "in",
+    "muscles": {
+     "quads": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "glutes": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "abductors": {
+      "level": 2,
+      "action": "holding"
+     },
+     "adductors": {
+      "level": 1,
+      "action": "holding"
+     },
+     "hamstrings": {
+      "level": 1,
+      "action": "holding"
+     },
+     "calves": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "acewalk",
+     "jon"
+    ]
+   },
+   {
+    "name": "Lower",
+    "do": "Sink your hips. Back knee toward floor, front foot still.",
+    "feel": "Front buttock and thigh stretch.",
+    "breath": "in",
+    "muscles": {
+     "glutes": {
+      "level": 3,
+      "action": "lengthening"
+     },
+     "quads": {
+      "level": 3,
+      "action": "lengthening"
+     },
+     "adductors": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "hamstrings": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abductors": {
+      "level": 2,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "acewalk",
+     "esc"
+    ]
+   },
+   {
+    "name": "Drive through",
+    "do": "Push through the front foot. Swing back leg through.",
+    "feel": "Front leg lifts you.",
+    "breath": "out",
+    "muscles": {
+     "glutes": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "quads": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "adductors": {
+      "level": 2,
+      "action": "shortening"
+     },
+     "hamstrings": {
+      "level": 1,
+      "action": "shortening"
+     },
+     "abductors": {
+      "level": 2,
+      "action": "holding"
+     },
+     "calves": {
+      "level": 1,
+      "action": "shortening"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "acewalk",
+     "bez"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Very short steps",
+    "fix": "Step long enough that the front heel stays flat.",
+    "why": "Longer steps gave more glute, thigh and hamstring activity in forward lunges (20 adults).",
+    "sources": [
+     "esc"
+    ]
+   },
+   {
+    "wrong": "Wobbling side to side",
+    "fix": "Keep feet hip width apart. Go slower.",
+    "why": "ACE: avoid sideways tilting or swaying of the upper body.",
+    "sources": [
+     "acewalk"
+    ]
+   },
+   {
+    "wrong": "Driving the hips forward",
+    "fix": "Think down, not forward.",
+    "why": "ACE: dropping the hips limits how far the shin travels forward.",
+    "sources": [
+     "acewalk"
+    ]
+   },
+   {
+    "wrong": "Rounding your back",
+    "fix": "Lean from the hips and keep a long flat back.",
+    "why": "A small forward lean is fine; the bend should be at the hips.",
+    "sources": [
+     "acewalk",
+     "farr"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "acewalk",
+    "title": "Walking Lunges with Twists (exercise library; a walking lunge with a rotation added)",
+    "author": "ACE",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/139/walking-lunges-with-twists/",
+    "read": "full"
+   },
+   {
+    "id": "jon",
+    "title": "Muscle activation and length changes during two lunge exercises: implications for rehabilitation",
+    "author": "Jönhagen S et al.",
+    "year": "2009",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19708966/",
+    "read": "abstract"
+   },
+   {
+    "id": "esc",
+    "title": "Effects of Step Length and Stride Variation During Forward Lunges on Lower-Extremity Muscle Activity",
+    "author": "Escamilla RF et al.",
+    "year": "2025",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11843896/",
+    "read": "full"
+   },
+   {
+    "id": "bez",
+    "title": "Influence of Trunk Position during Three Lunge Exercises on Muscular Activation in Trained Women",
+    "author": "Bezerra ES et al.",
+    "year": "2021",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34055138/",
+    "read": "abstract"
+   },
+   {
+    "id": "farr",
+    "title": "Trunk position influences the kinematics, kinetics, and muscle activity of the lead lower extremity during the forward lunge exercise",
+    "author": "Farrokhi S et al.",
+    "year": "2008",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18591759/",
+    "read": "abstract"
+   },
+   {
+    "id": "riem",
+    "title": "Biomechanical comparison of forward and lateral lunges at varying step lengths",
+    "author": "Riemann B et al.",
+    "year": "2013",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23584319/",
+    "read": "abstract"
+   },
+   {
+    "id": "stas",
+    "title": "Does the Dumbbell-Carrying Position Change the Muscle Activity in Split Squats and Walking Lunges?",
+    "author": "Stastny P et al.",
+    "year": "2015",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4640053/",
+    "read": "full"
+   }
+  ]
+ },
+ {
+  "name": "Reverse Lunge",
+  "setup": "Stand tall, feet hip width, dumbbell in each hand. Room to step back. Finish one leg, or take turns.",
+  "safety": "Start without weight. Look ahead, keep the space behind you clear, and lower the back knee gently.",
+  "build": [
+   {
+    "text": "Long legs: step further back so the front heel stays down.",
+    "basis": "geometry"
+   },
+   {
+    "text": "Learn this before forward lunges if your knees dislike lunging: it loaded them a little less in testing.",
+    "basis": "Comfort 2015, bodyweight, 9 men",
+    "sources": [
+     "comf"
+    ]
+   }
+  ],
+  "phases": [
+   {
+    "name": "Stand",
+    "do": "Stand tall on both feet, ribs down.",
+    "feel": "Weight over your front foot.",
+    "breath": "in",
+    "muscles": {
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abductors": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "acerev"
+    ]
+   },
+   {
+    "name": "Step back",
+    "do": "Step back onto the ball of your foot.",
+    "feel": "Front leg takes your weight.",
+    "breath": "in",
+    "muscles": {
+     "quads": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "glutes": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "abductors": {
+      "level": 2,
+      "action": "holding"
+     },
+     "adductors": {
+      "level": 1,
+      "action": "holding"
+     },
+     "hamstrings": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "acerev"
+    ]
+   },
+   {
+    "name": "Lower",
+    "do": "Back knee toward the floor. Front foot still.",
+    "feel": "Front buttock and thigh stretch.",
+    "breath": "in",
+    "muscles": {
+     "glutes": {
+      "level": 3,
+      "action": "lengthening"
+     },
+     "quads": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "adductors": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "hamstrings": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abductors": {
+      "level": 2,
+      "action": "holding"
+     },
+     "calves": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "acerev",
+     "comf"
+    ]
+   },
+   {
+    "name": "Return",
+    "do": "Push through front foot. Bring back leg forward.",
+    "feel": "Front leg pulls you up.",
+    "breath": "out",
+    "muscles": {
+     "glutes": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "quads": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "adductors": {
+      "level": 2,
+      "action": "shortening"
+     },
+     "hamstrings": {
+      "level": 1,
+      "action": "shortening"
+     },
+     "abductors": {
+      "level": 2,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "acerev"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Pushing off the back foot",
+    "fix": "Press through the front foot to return.",
+    "why": "ACE: press the front foot down and pull the knee back.",
+    "sources": [
+     "acerev"
+    ]
+   },
+   {
+    "wrong": "Stepping back on a tightrope",
+    "fix": "Step straight back, hip width apart.",
+    "why": "ACE sets feet hip width, which keeps you steadier.",
+    "sources": [
+     "acerev"
+    ]
+   },
+   {
+    "wrong": "Short step, front heel lifting",
+    "fix": "Step further back until the front heel stays down.",
+    "why": "You work through a flat front foot.",
+    "sources": [],
+    "basis": "coaching judgement"
+   },
+   {
+    "wrong": "Collapsing the chest",
+    "fix": "Keep your chest up and back long.",
+    "why": "ACE: keep the chest raised.",
+    "sources": [
+     "acerev"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "acerev",
+    "title": "Reverse Lunge (exercise library, barbell)",
+    "author": "ACE",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/319/reverse-lunge/",
+    "read": "full"
+   },
+   {
+    "id": "comf",
+    "title": "Joint Kinetics and Kinematics During Common Lower Limb Rehabilitation Exercises",
+    "author": "Comfort P et al.",
+    "year": "2015",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26418958/",
+    "read": "abstract"
+   }
+  ]
+ },
+ {
+  "name": "Step-Up",
+  "setup": "Face a knee-height or lower box, dumbbells at your sides. Put one whole foot on it. Finish one leg, then swap.",
+  "safety": "Use a stable box that will not slide. Start low and without weight. Set your whole foot on the box before pushing.",
+  "build": [
+   {
+    "text": "Short legs: use a lower box. Start where your thigh is at most level with the floor.",
+    "basis": "coaching judgement"
+   },
+   {
+    "text": "Sore knees: use a lower step and lower gently.",
+    "basis": "coaching judgement"
+   }
+  ],
+  "phases": [
+   {
+    "name": "Plant",
+    "do": "Whole foot on the box, knee over toes.",
+    "feel": "Front leg ready to push.",
+    "breath": "in",
+    "muscles": {
+     "glutes": {
+      "level": 2,
+      "action": "holding"
+     },
+     "quads": {
+      "level": 2,
+      "action": "holding"
+     },
+     "abductors": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "acestep"
+    ]
+   },
+   {
+    "name": "Step up",
+    "do": "Drive through the top foot to stand.",
+    "feel": "Top leg buttock and thigh.",
+    "breath": "out",
+    "muscles": {
+     "glutes": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "quads": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "adductors": {
+      "level": 2,
+      "action": "shortening"
+     },
+     "hamstrings": {
+      "level": 1,
+      "action": "shortening"
+     },
+     "abductors": {
+      "level": 2,
+      "action": "holding"
+     },
+     "calves": {
+      "level": 1,
+      "action": "shortening"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "sim",
+     "kipp",
+     "acestep"
+    ]
+   },
+   {
+    "name": "Top",
+    "do": "Stand tall on the box, hips level.",
+    "feel": "Balanced and tall.",
+    "breath": "hold",
+    "muscles": {
+     "glutes": {
+      "level": 2,
+      "action": "holding"
+     },
+     "quads": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abductors": {
+      "level": 2,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "acestep"
+    ]
+   },
+   {
+    "name": "Step down",
+    "do": "Reach back and lower slowly to the floor.",
+    "feel": "Top leg braking.",
+    "breath": "in",
+    "muscles": {
+     "glutes": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "quads": {
+      "level": 3,
+      "action": "lengthening"
+     },
+     "adductors": {
+      "level": 1,
+      "action": "lengthening"
+     },
+     "hamstrings": {
+      "level": 1,
+      "action": "lengthening"
+     },
+     "abductors": {
+      "level": 2,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "acestep"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Springing off the floor foot",
+    "fix": "Push mostly with the foot on the box.",
+    "why": "Keeps the work in the top leg. ACE does describe a push from the floor foot.",
+    "sources": [],
+    "basis": "coaching judgement"
+   },
+   {
+    "wrong": "Knee caving in",
+    "fix": "Point the knee over your second toe.",
+    "why": "ACE asks you to keep the knee aligned over the second toe.",
+    "sources": [
+     "acestep"
+    ]
+   },
+   {
+    "wrong": "Folding far forward",
+    "fix": "Keep your chest up; lean only a little.",
+    "why": "ACE allows torso and shin slightly past vertical, not excessive.",
+    "sources": [
+     "acestep"
+    ]
+   },
+   {
+    "wrong": "Dropping back down",
+    "fix": "Lower slowly and land softly.",
+    "why": "A slow return keeps the top leg working and the landing soft.",
+    "sources": [],
+    "basis": "coaching judgement"
+   }
+  ],
+  "sources": [
+   {
+    "id": "acestep",
+    "title": "Step-Up (exercise library)",
+    "author": "ACE",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/28/step-up/",
+    "read": "full"
+   },
+   {
+    "id": "sim",
+    "title": "Electromyographical analysis of lower extremity muscle activation during variations of the loaded step-up exercise",
+    "author": "Simenz CJ et al.",
+    "year": "2012",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22237139/",
+    "read": "abstract"
+   },
+   {
+    "id": "kipp",
+    "title": "Muscle Forces During the Squat, Split Squat, and Step-Up Across a Range of External Loads in College-Aged Men",
+    "author": "Kipp K, Kim H, Wolf WI",
+    "year": "2022",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32569122/",
+    "read": "abstract"
+   }
+  ]
+ },
+ {
+  "name": "Lying Leg Curl",
+  "setup": "Lie face down, knees level with the machine pivot, pad on the lower calves, clear of the heels. Hold the handles.",
+  "safety": "If you are pregnant or recently had a baby, avoid lying face down; use a seated curl and ask your doctor. Stop for a sharp pull behind the thigh or knee.",
+  "build": [
+   {
+    "text": "Line your knees with the pivot first, then set the ankle pad. Height changes pad settings, not form.",
+    "basis": "ACE machine setup",
+    "sources": [
+     "acelie"
+    ]
+   },
+   {
+    "text": "Ankle angle is a matter of comfort; it did not change hamstring growth in one study.",
+    "basis": "Summary by Stronger by Science",
+    "sources": [
+     "sbsham"
+    ]
+   }
+  ],
+  "phases": [
+   {
+    "name": "Start",
+    "do": "Legs almost straight, hips down, brace lightly.",
+    "feel": "Stretch behind your knees.",
+    "breath": "in",
+    "muscles": {
+     "hamstrings": {
+      "level": 1,
+      "action": "lengthening"
+     },
+     "calves": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "acelie"
+    ]
+   },
+   {
+    "name": "Curl",
+    "do": "Pull your heels toward your buttocks.",
+    "feel": "Back of the thighs working.",
+    "breath": "out",
+    "muscles": {
+     "hamstrings": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "calves": {
+      "level": 2,
+      "action": "shortening"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "maeo",
+     "acelie",
+     "marc"
+    ]
+   },
+   {
+    "name": "Squeeze",
+    "do": "Pause, hips still on the pad.",
+    "feel": "Tight hamstrings.",
+    "breath": "hold",
+    "muscles": {
+     "hamstrings": {
+      "level": 3,
+      "action": "holding"
+     },
+     "calves": {
+      "level": 2,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "acelie"
+    ]
+   },
+   {
+    "name": "Lower",
+    "do": "Return slowly until legs are nearly straight.",
+    "feel": "Hamstrings lengthening under control.",
+    "breath": "in",
+    "muscles": {
+     "hamstrings": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "calves": {
+      "level": 1,
+      "action": "lengthening"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "acelie"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Arching your lower back",
+    "fix": "Brace, keep hips down, lighten the load.",
+    "why": "ACE: poor technique recruits the back muscles.",
+    "sources": [
+     "acelie"
+    ]
+   },
+   {
+    "wrong": "Knees out of line with the pivot",
+    "fix": "Slide until your knee joint sits at the axis.",
+    "why": "ACE aligns the middle of the knee with the lever axis.",
+    "sources": [
+     "acelie"
+    ]
+   },
+   {
+    "wrong": "Pad on the heels",
+    "fix": "Move the pad up to the lower calf.",
+    "why": "ACE: avoid contact at or just above the heel.",
+    "sources": [
+     "acelie"
+    ]
+   },
+   {
+    "wrong": "Dropping the weight",
+    "fix": "Take the way down slowly.",
+    "why": "ACE lowers the pads under control.",
+    "sources": [
+     "acelie"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "acelie",
+    "title": "Lying Hamstrings Curl (exercise library)",
+    "author": "ACE",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/153/lying-hamstrings-curl/",
+    "read": "full"
+   },
+   {
+    "id": "maeo",
+    "title": "Greater Hamstrings Muscle Hypertrophy but Similar Damage Protection after Training at Long versus Short Muscle Lengths",
+    "author": "Maeo S et al.",
+    "year": "2021",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7969179/",
+    "read": "full"
+   },
+   {
+    "id": "marc",
+    "title": "Different Knee and Ankle Positions Affect Force and Muscle Activation During Prone Leg Curl in Trained Subjects",
+    "author": "Marchetti PH et al.",
+    "year": "2021",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31469769/",
+    "read": "abstract"
+   },
+   {
+    "id": "sbsham",
+    "title": "Exercise selection for the hamstrings: a guide",
+    "author": "Milo Wolf, Stronger by Science",
+    "year": "2025",
+    "url": "https://www.strongerbyscience.com/exercise-selection-hamstrings/",
+    "read": "full"
+   }
+  ]
+ },
+ {
+  "name": "Seated Leg Curl",
+  "setup": "Sit back, knees at the machine pivot, ankle pad behind lower calves, thigh pad snug above the knees.",
+  "safety": "Start light, keep the thigh pad snug, and stop for sharp pain behind the knee or thigh. Do not let the weight snap your knees straight.",
+  "build": [
+   {
+    "text": "Short legs: move the backrest forward so knees still reach the pivot.",
+    "basis": "geometry"
+   },
+   {
+    "text": "Want more stretch? Sit tall or lean forward slightly from the hips.",
+    "basis": "Forward lean used in a later study, summarised by Stronger by Science",
+    "sources": [
+     "sbsham"
+    ]
+   }
+  ],
+  "phases": [
+   {
+    "name": "Start",
+    "do": "Legs nearly straight, hips and back on seat.",
+    "feel": "Stretch in your hamstrings.",
+    "breath": "in",
+    "muscles": {
+     "hamstrings": {
+      "level": 1,
+      "action": "lengthening"
+     },
+     "calves": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "maeo"
+    ]
+   },
+   {
+    "name": "Curl",
+    "do": "Pull your heels down and under the seat.",
+    "feel": "Back of thighs working.",
+    "breath": "out",
+    "muscles": {
+     "hamstrings": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "calves": {
+      "level": 2,
+      "action": "shortening"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "maeo",
+     "sbsham"
+    ]
+   },
+   {
+    "name": "Squeeze",
+    "do": "Pause with knees bent.",
+    "feel": "Hamstrings tight.",
+    "breath": "hold",
+    "muscles": {
+     "hamstrings": {
+      "level": 3,
+      "action": "holding"
+     },
+     "calves": {
+      "level": 2,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "maeo"
+    ]
+   },
+   {
+    "name": "Return",
+    "do": "Let your legs rise slowly to nearly straight.",
+    "feel": "Long stretch under control.",
+    "breath": "in",
+    "muscles": {
+     "hamstrings": {
+      "level": 3,
+      "action": "lengthening"
+     },
+     "calves": {
+      "level": 1,
+      "action": "lengthening"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "forearms": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "maeo",
+     "sbsham"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Knees not at the pivot",
+    "fix": "Move the backrest until knee and axis match.",
+    "why": "Same rule ACE gives for the lying curl.",
+    "sources": [
+     "acelie"
+    ]
+   },
+   {
+    "wrong": "Hips lifting or sliding",
+    "fix": "Tighten the thigh pad or belt.",
+    "why": "The study strapped the pelvis to stop extra movement.",
+    "sources": [
+     "maeo"
+    ]
+   },
+   {
+    "wrong": "Short half reps",
+    "fix": "Use the range from nearly straight to about 90 degrees or more.",
+    "why": "The study grew muscle through 0 to 90 degrees.",
+    "sources": [
+     "maeo"
+    ]
+   },
+   {
+    "wrong": "Letting the weight yank you back",
+    "fix": "Return slowly.",
+    "why": "Control keeps tension and protects the knees.",
+    "sources": [],
+    "basis": "coaching judgement"
+   }
+  ],
+  "sources": [
+   {
+    "id": "maeo",
+    "title": "Greater Hamstrings Muscle Hypertrophy but Similar Damage Protection after Training at Long versus Short Muscle Lengths",
+    "author": "Maeo S et al.",
+    "year": "2021",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7969179/",
+    "read": "full"
+   },
+   {
+    "id": "sbsham",
+    "title": "Exercise selection for the hamstrings: a guide",
+    "author": "Milo Wolf, Stronger by Science",
+    "year": "2025",
+    "url": "https://www.strongerbyscience.com/exercise-selection-hamstrings/",
+    "read": "full"
+   },
+   {
+    "id": "acelie",
+    "title": "Lying Hamstrings Curl (exercise library)",
+    "author": "ACE",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/153/lying-hamstrings-curl/",
+    "read": "full"
+   }
+  ]
+ },
+ {
+  "name": "Nordic Curl",
+  "setup": "Kneel on a padded mat, toes tucked, ankles held firmly by a strap or partner. Body straight, hands ready in front.",
+  "safety": "Catch yourself with your hands, onto a mat. Never do it without anchored ankles. Stop for a sharp hamstring or knee pain. If pregnant or recently postpartum, skip it (face down) and ask your doctor.",
+  "build": [
+   {
+    "text": "Too hard? Loop a band round your chest to a high point. Use less help as you get stronger.",
+    "basis": "Assisted Nordic trials",
+    "sources": [
+     "ish",
+     "alt"
+    ]
+   },
+   {
+    "text": "Longer, taller bodies usually find it harder: more weight further from the knees.",
+    "basis": "geometry, not tested"
+   },
+   {
+    "text": "A raised slope under your shins lets you go further under control.",
+    "basis": "Slope study, 18 adults",
+    "sources": [
+     "sar"
+    ]
+   }
+  ],
+  "phases": [
+   {
+    "name": "Tall kneel",
+    "do": "Knees, hips, shoulders in line. Brace.",
+    "feel": "Glutes and belly firm.",
+    "breath": "in",
+    "muscles": {
+     "hamstrings": {
+      "level": 1,
+      "action": "holding"
+     },
+     "glutes": {
+      "level": 1,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 1,
+      "action": "holding"
+     },
+     "calves": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "aug"
+    ]
+   },
+   {
+    "name": "Lower",
+    "do": "Fall forward slowly, hips straight.",
+    "feel": "Hamstrings straining to brake you.",
+    "breath": "in",
+    "muscles": {
+     "hamstrings": {
+      "level": 3,
+      "action": "lengthening"
+     },
+     "calves": {
+      "level": 1,
+      "action": "holding"
+     },
+     "glutes": {
+      "level": 2,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 2,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "aug",
+     "sar",
+     "mess"
+    ]
+   },
+   {
+    "name": "Catch",
+    "do": "When you cannot hold, catch with your hands.",
+    "feel": "Controlled landing on your hands.",
+    "breath": "out",
+    "muscles": {
+     "hamstrings": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "chest": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "frontdelts": {
+      "level": 1,
+      "action": "lengthening"
+     },
+     "triceps": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "aug"
+    ]
+   },
+   {
+    "name": "Push back",
+    "do": "Push off the floor and pull back up.",
+    "feel": "Hamstrings and arms together.",
+    "breath": "out",
+    "muscles": {
+     "hamstrings": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "chest": {
+      "level": 2,
+      "action": "shortening"
+     },
+     "triceps": {
+      "level": 2,
+      "action": "shortening"
+     },
+     "frontdelts": {
+      "level": 1,
+      "action": "shortening"
+     },
+     "glutes": {
+      "level": 2,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 2,
+      "action": "holding"
+     }
+    },
+    "sources": [],
+    "basis": "coaching judgement"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Folding at the hips",
+    "fix": "Keep hips forward so you stay straight from knee to head.",
+    "why": "The standard version keeps hips neutral; bending changes the exercise.",
+    "sources": [
+     "sar"
+    ]
+   },
+   {
+    "wrong": "Dropping instead of braking",
+    "fix": "Lower only as far as you can control.",
+    "why": "The point is the slow lean until you cannot hold it.",
+    "sources": [
+     "aug"
+    ]
+   },
+   {
+    "wrong": "No way to stop",
+    "fix": "Keep hands ready, or use a band for help.",
+    "why": "Studies catch with the hands; band help gave similar gains with less soreness.",
+    "sources": [
+     "aug",
+     "ish"
+    ]
+   },
+   {
+    "wrong": "Going all out on day one",
+    "fix": "Start with few reps and band help.",
+    "why": "Soreness was higher without assistance in youth players.",
+    "sources": [
+     "ish"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "aug",
+    "title": "Differences in Peak Knee Flexor Force between Eccentric-Only and Combined Eccentric-Concentric Nordic Hamstring Exercise",
+    "author": "Augustsson J, Andersson H",
+    "year": "2023",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9961423/",
+    "read": "full"
+   },
+   {
+    "id": "sar",
+    "title": "Kinematic and electromyographic analysis of variations in Nordic hamstring exercise",
+    "author": "Šarabon N et al.",
+    "year": "2019",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6808554/",
+    "read": "full"
+   },
+   {
+    "id": "mess",
+    "title": "Hamstring Muscle Use in Women During Hip Extension and the Nordic Hamstring Exercise: A Functional Magnetic Resonance Imaging Study",
+    "author": "Messer DJ et al.",
+    "year": "2018",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29685059/",
+    "read": "abstract"
+   },
+   {
+    "id": "ish",
+    "title": "Less pain, same gain? A randomized controlled trial comparing assisted- versus non-assisted Nordic Hamstring exercise training",
+    "author": "Ishøi L et al.",
+    "year": "2025",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40056728/",
+    "read": "abstract"
+   },
+   {
+    "id": "alt",
+    "title": "Assisted or unassisted Nordic Hamstring Exercise? Resistance exercise determinants at a glance",
+    "author": "Alt T et al.",
+    "year": "2024",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33726613/",
+    "read": "abstract"
+   }
+  ]
+ },
+ {
+  "name": "Glute-Ham Raise",
+  "setup": "Kneel on the bench, feet locked against the plate, thighs on the pad. Body tall, hands crossed or ready.",
+  "safety": "Check the footplate and pads before you load them. Get help or a band for first reps, and lower only as far as you control. Face down: skip if pregnant or recently postpartum and ask your doctor.",
+  "build": [
+   {
+    "text": "Set footplate distance so the pad sits just above your knees. Height changes the setting, not the movement.",
+    "basis": "coaching judgement"
+   },
+   {
+    "text": "Too hard? Use a band or partner help, or push lightly off a box in front.",
+    "basis": "Progression from a coaching protocol; box variation is judgement",
+    "sources": [
+     "myer"
+    ]
+   }
+  ],
+  "phases": [
+   {
+    "name": "Tall",
+    "do": "Stand tall on your knees, hips straight.",
+    "feel": "Glutes and hamstrings ready.",
+    "breath": "in",
+    "muscles": {
+     "hamstrings": {
+      "level": 1,
+      "action": "holding"
+     },
+     "glutes": {
+      "level": 1,
+      "action": "holding"
+     },
+     "calves": {
+      "level": 2,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "myer"
+    ]
+   },
+   {
+    "name": "Lower",
+    "do": "Straighten knees slowly until flat.",
+    "feel": "Hamstrings lengthening.",
+    "breath": "in",
+    "muscles": {
+     "hamstrings": {
+      "level": 3,
+      "action": "lengthening"
+     },
+     "glutes": {
+      "level": 2,
+      "action": "holding"
+     },
+     "calves": {
+      "level": 2,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 2,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "myer",
+     "mcal"
+    ]
+   },
+   {
+    "name": "Flat",
+    "do": "Hold level, hips straight, back flat.",
+    "feel": "Body like a plank.",
+    "breath": "hold",
+    "muscles": {
+     "hamstrings": {
+      "level": 3,
+      "action": "holding"
+     },
+     "glutes": {
+      "level": 2,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 2,
+      "action": "holding"
+     },
+     "calves": {
+      "level": 2,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "myer"
+    ]
+   },
+   {
+    "name": "Curl up",
+    "do": "Bend your knees to pull back up.",
+    "feel": "Back of thighs does the lift.",
+    "breath": "out",
+    "muscles": {
+     "hamstrings": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "calves": {
+      "level": 2,
+      "action": "shortening"
+     },
+     "glutes": {
+      "level": 2,
+      "action": "holding"
+     },
+     "lowback": {
+      "level": 2,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "myer",
+     "mcal",
+     "chiu"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Folding at the hips",
+    "fix": "Keep hips straight from knee to head.",
+    "why": "Folding turns it into a back extension.",
+    "sources": [
+     "myer"
+    ]
+   },
+   {
+    "wrong": "Arching the lower back",
+    "fix": "Ribs down, squeeze your glutes.",
+    "why": "A flat back keeps the load on hips and hamstrings.",
+    "sources": [],
+    "basis": "coaching judgement"
+   },
+   {
+    "wrong": "Pad in the wrong place",
+    "fix": "Set it so knees can bend freely, pad just above them.",
+    "why": "Pad position changes how hard and comfortable the rep is.",
+    "sources": [],
+    "basis": "coaching judgement"
+   },
+   {
+    "wrong": "Dropping to the bottom",
+    "fix": "Lower in control; use help if needed.",
+    "why": "A coached progression includes partner and band assisted stages.",
+    "sources": [
+     "myer"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "myer",
+    "title": "An Integrated Approach to Change the Outcome Part II: Targeted Neuromuscular Training Techniques to Reduce Identified ACL Injury Risk Factors",
+    "author": "Myer GD et al.",
+    "year": "2012",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4159730/",
+    "read": "full"
+   },
+   {
+    "id": "mcal",
+    "title": "Muscle activation during various hamstring exercises",
+    "author": "McAllister MJ et al.",
+    "year": "2014",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24149748/",
+    "read": "abstract"
+   },
+   {
+    "id": "chiu",
+    "title": "Addition of Glute-Ham-Gastroc Raise to a Resistance Training Program: Effect on Jump Propulsion and Landing",
+    "author": "Chiu LZF et al.",
+    "year": "2017",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28658084/",
+    "read": "abstract"
+   }
+  ]
+ },
+ {
+  "name": "Standing Calf Raise",
+  "setup": "Balls of feet on a step or plate, hip width, toes forward. Shoulders under the pads, knees straight but soft.",
+  "safety": "Start light and hold on if unsteady. Keep the whole forefoot on the step so you do not slip. Stop for sharp pain in the heel or calf.",
+  "build": [
+   {
+    "text": "Foot angle: comfortable and straight is a fine default.",
+    "basis": "Neutral position used in the growth study",
+    "sources": [
+     "kino"
+    ]
+   },
+   {
+    "text": "Tall or short: set the pad height so you can lower fully without crouching.",
+    "basis": "geometry"
+   }
+  ],
+  "phases": [
+   {
+    "name": "Stretch",
+    "do": "Let your heels sink below the step.",
+    "feel": "Stretch in the calves.",
+    "breath": "in",
+    "muscles": {
+     "calves": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "kass",
+     "kino"
+    ]
+   },
+   {
+    "name": "Raise",
+    "do": "Push through the big toe side. Rise high.",
+    "feel": "Calves squeezing.",
+    "breath": "out",
+    "muscles": {
+     "calves": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "acecalf",
+     "kino"
+    ]
+   },
+   {
+    "name": "Top",
+    "do": "Pause at the top.",
+    "feel": "Hard calf squeeze.",
+    "breath": "hold",
+    "muscles": {
+     "calves": {
+      "level": 3,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "acecalf",
+     "acebar"
+    ]
+   },
+   {
+    "name": "Lower",
+    "do": "Lower slowly, all the way down.",
+    "feel": "Calves lengthening.",
+    "breath": "in",
+    "muscles": {
+     "calves": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "kino",
+     "acebar"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Bouncing at the bottom",
+    "fix": "Pause low, then rise smoothly.",
+    "why": "ACE pauses at the bottom as well as the top.",
+    "sources": [
+     "acebar"
+    ]
+   },
+   {
+    "wrong": "Short range near the top",
+    "fix": "Sink the heels low every rep.",
+    "why": "Work in the stretched half grew calves more than the top half.",
+    "sources": [
+     "kass",
+     "sbsstr"
+    ]
+   },
+   {
+    "wrong": "Bending the knees to heave",
+    "fix": "Keep the knees at the same soft angle.",
+    "why": "Straight knees keep the gastrocnemius long and working.",
+    "sources": [
+     "kino"
+    ]
+   },
+   {
+    "wrong": "Rolling onto the outer foot",
+    "fix": "Push through the whole forefoot, ankles straight.",
+    "why": "Keeps the ankle steady.",
+    "sources": [],
+    "basis": "coaching judgement"
+   }
+  ],
+  "sources": [
+   {
+    "id": "kass",
+    "title": "Greater Gastrocnemius Muscle Hypertrophy After Partial Range of Motion Training Performed at Long Muscle Lengths",
+    "author": "Kassiano W et al.",
+    "year": "2023",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37015016/",
+    "read": "abstract"
+   },
+   {
+    "id": "kino",
+    "title": "Triceps surae muscle hypertrophy is greater after standing versus seated calf-raise training",
+    "author": "Kinoshita M et al.",
+    "year": "2023",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10753835/",
+    "read": "full"
+   },
+   {
+    "id": "acecalf",
+    "title": "Standing Calf Raises, Wall (exercise library)",
+    "author": "ACE",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/73/standing-calf-raises-wall/",
+    "read": "full"
+   },
+   {
+    "id": "acebar",
+    "title": "Calf Raises (exercise library, barbell)",
+    "author": "ACE",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/51/calf-raises/",
+    "read": "full"
+   },
+   {
+    "id": "sbsstr",
+    "title": "Stretch-mediated hypertrophy (article)",
+    "author": "Stronger by Science",
+    "url": "https://www.strongerbyscience.com/stretch-mediated-hypertrophy/",
+    "read": "full"
+   }
+  ]
+ },
+ {
+  "name": "Seated Calf Raise",
+  "setup": "Sit with knees bent 90 degrees, pad on lower thighs, balls of feet on the step, toes forward.",
+  "safety": "Hook the pad and release the safety catch with care; put the catch back before getting off. Stop for sharp pain in the heel or calf.",
+  "build": [
+   {
+    "text": "Short legs: put a plate under your feet or lower the pad so your knee stays about 90 degrees.",
+    "basis": "coaching judgement"
+   },
+   {
+    "text": "A bent knee puts the gastrocnemius short, so this is mainly the soleus.",
+    "basis": "Kinoshita and knee angle torque study",
+    "sources": [
+     "kino",
+     "kov"
+    ]
+   }
+  ],
+  "phases": [
+   {
+    "name": "Stretch",
+    "do": "Lower your heels below the step.",
+    "feel": "Deep lower calf stretch.",
+    "breath": "in",
+    "muscles": {
+     "calves": {
+      "level": 2,
+      "action": "lengthening"
+     }
+    },
+    "sources": [
+     "kino"
+    ]
+   },
+   {
+    "name": "Raise",
+    "do": "Push up onto the balls of your feet.",
+    "feel": "Lower calf working.",
+    "breath": "out",
+    "muscles": {
+     "calves": {
+      "level": 3,
+      "action": "shortening"
+     }
+    },
+    "sources": [
+     "kino"
+    ]
+   },
+   {
+    "name": "Top",
+    "do": "Pause high.",
+    "feel": "Calf squeeze.",
+    "breath": "hold",
+    "muscles": {
+     "calves": {
+      "level": 3,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "kino"
+    ]
+   },
+   {
+    "name": "Lower",
+    "do": "Lower slowly to a full stretch.",
+    "feel": "Calves lengthening.",
+    "breath": "in",
+    "muscles": {
+     "calves": {
+      "level": 2,
+      "action": "lengthening"
+     }
+    },
+    "sources": [
+     "kino"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Bouncing the weight",
+    "fix": "Move slowly, pause low.",
+    "why": "The study used a steady 2 seconds each way.",
+    "sources": [
+     "kino"
+    ]
+   },
+   {
+    "wrong": "Short range",
+    "fix": "Let heels drop, then rise high.",
+    "why": "The study models this raise from 20 degrees flexed to 30 degrees pointed.",
+    "sources": [
+     "kino"
+    ]
+   },
+   {
+    "wrong": "Pad on the kneecaps",
+    "fix": "Set it on the lower thighs, just behind the knees.",
+    "why": "More comfortable and stable.",
+    "sources": [],
+    "basis": "coaching judgement"
+   },
+   {
+    "wrong": "Expecting it to build the upper calf",
+    "fix": "Add a straight knee raise too.",
+    "why": "Seated barely grew the gastrocnemius; standing did.",
+    "sources": [
+     "kino"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "kino",
+    "title": "Triceps surae muscle hypertrophy is greater after standing versus seated calf-raise training",
+    "author": "Kinoshita M et al.",
+    "year": "2023",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10753835/",
+    "read": "full"
+   },
+   {
+    "id": "kov",
+    "title": "Effects of knee joint position on the triceps surae torque-size relationship during plantarflexion in healthy young adults",
+    "author": "Kovács B et al.",
+    "year": "2024",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39577118/",
+    "read": "abstract"
+   }
+  ]
+ },
+ {
+  "name": "Leg Press Calf Raise",
+  "setup": "Sit in the leg press, legs straight but soft, balls of feet on the bottom edge. Keep safety stops engaged.",
+  "safety": "Keep the safety stops in place so the sled cannot fall on you; make sure your feet cannot slide off. Keep knees soft. If pregnant, do not lie flat on your back and ask your doctor.",
+  "build": [
+   {
+    "text": "Set the seat so knees are nearly straight with feet on the edge.",
+    "basis": "ACE machine setup",
+    "sources": [
+     "acepress"
+    ]
+   },
+   {
+    "text": "Foot angle: straight is a fine default; turning toes shifts which head grows a little.",
+    "basis": "Leg press calf raise study, 22 men",
+    "sources": [
+     "nunes"
+    ]
+   }
+  ],
+  "phases": [
+   {
+    "name": "Stretch",
+    "do": "Let toes come back toward you.",
+    "feel": "Calf stretch.",
+    "breath": "in",
+    "muscles": {
+     "calves": {
+      "level": 2,
+      "action": "lengthening"
+     }
+    },
+    "sources": [
+     "kass",
+     "acepress"
+    ]
+   },
+   {
+    "name": "Press",
+    "do": "Push through the balls of your feet.",
+    "feel": "Calves squeezing.",
+    "breath": "out",
+    "muscles": {
+     "calves": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "quads": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "acepress"
+    ]
+   },
+   {
+    "name": "Top",
+    "do": "Pause with feet pointed.",
+    "feel": "Tight calves.",
+    "breath": "hold",
+    "muscles": {
+     "calves": {
+      "level": 3,
+      "action": "holding"
+     },
+     "quads": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "acepress"
+    ]
+   },
+   {
+    "name": "Return",
+    "do": "Come back slowly to the stretch.",
+    "feel": "Slow lengthening.",
+    "breath": "in",
+    "muscles": {
+     "calves": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "quads": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "acepress",
+     "sbsstr"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Knees bending and pressing the sled",
+    "fix": "Keep the knees at one soft angle.",
+    "why": "ACE keeps the legs straight so the ankles do the work.",
+    "sources": [
+     "acepress"
+    ]
+   },
+   {
+    "wrong": "Knees locked hard",
+    "fix": "Keep a tiny bend.",
+    "why": "A locked knee under a heavy sled is a risk.",
+    "sources": [],
+    "basis": "coaching judgement"
+   },
+   {
+    "wrong": "Feet too high on the platform",
+    "fix": "Put the balls of your feet on the lower edge, heels free.",
+    "why": "Lets the heels travel fully.",
+    "sources": [
+     "acepress"
+    ]
+   },
+   {
+    "wrong": "Short bounces",
+    "fix": "Sink fully and pause.",
+    "why": "Work in the stretched half grew the calves most.",
+    "sources": [
+     "kass",
+     "sbsstr"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "kass",
+    "title": "Greater Gastrocnemius Muscle Hypertrophy After Partial Range of Motion Training Performed at Long Muscle Lengths",
+    "author": "Kassiano W et al.",
+    "year": "2023",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37015016/",
+    "read": "abstract"
+   },
+   {
+    "id": "acepress",
+    "title": "Calf Raise (exercise library, machine with legs straight out)",
+    "author": "ACE",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/294/calf-raise/",
+    "read": "full"
+   },
+   {
+    "id": "sbsstr",
+    "title": "Stretch-mediated hypertrophy (article)",
+    "author": "Stronger by Science",
+    "url": "https://www.strongerbyscience.com/stretch-mediated-hypertrophy/",
+    "read": "full"
+   },
+   {
+    "id": "nunes",
+    "title": "Different Foot Positioning During Calf Training to Induce Portion-Specific Gastrocnemius Muscle Hypertrophy",
+    "author": "Nunes JP et al.",
+    "year": "2020",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32735428/",
+    "read": "abstract"
+   }
+  ]
+ },
+ {
+  "name": "Donkey Calf Raise",
+  "setup": "Balls of feet on a step, hinge at the hips with forearms on a support, knees straight but soft, weight over hips.",
+  "safety": "Use a stable step and support. Put weight over the hips, never the mid back. Stop for heel or back pain. If pregnant, check with your doctor before loading your hips.",
+  "build": [
+   {
+    "text": "Set the support about an upper arm's length below your shoulders, back level. Longer arms: lower it. Longer legs: raise it.",
+    "basis": "geometry"
+   }
+  ],
+  "phases": [
+   {
+    "name": "Stretch",
+    "do": "Sink your heels below the step.",
+    "feel": "Calf stretch.",
+    "breath": "in",
+    "muscles": {
+     "calves": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "kino",
+     "kass"
+    ]
+   },
+   {
+    "name": "Raise",
+    "do": "Rise onto your toes as high as you can.",
+    "feel": "Calves squeezing.",
+    "breath": "out",
+    "muscles": {
+     "calves": {
+      "level": 3,
+      "action": "shortening"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "acecalf"
+    ]
+   },
+   {
+    "name": "Top",
+    "do": "Pause at the top.",
+    "feel": "Hard squeeze.",
+    "breath": "hold",
+    "muscles": {
+     "calves": {
+      "level": 3,
+      "action": "holding"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "acecalf"
+    ]
+   },
+   {
+    "name": "Lower",
+    "do": "Lower slowly to a full stretch.",
+    "feel": "Calves lengthening.",
+    "breath": "in",
+    "muscles": {
+     "calves": {
+      "level": 2,
+      "action": "lengthening"
+     },
+     "abs": {
+      "level": 1,
+      "action": "holding"
+     }
+    },
+    "sources": [
+     "acecalf",
+     "kino"
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Bending the knees",
+    "fix": "Keep knees straight but soft.",
+    "why": "Straight knees keep the upper calf working, as in standing raises.",
+    "sources": [
+     "kino"
+    ]
+   },
+   {
+    "wrong": "Rounding your back",
+    "fix": "Keep a long back and rest your forearms.",
+    "why": "A still trunk lets the ankles do the work.",
+    "sources": [],
+    "basis": "coaching judgement"
+   },
+   {
+    "wrong": "Partner sitting on the lower back",
+    "fix": "Load sits over the hips, or use a belt.",
+    "why": "The hips carry it better than the spine.",
+    "sources": [],
+    "basis": "coaching judgement"
+   },
+   {
+    "wrong": "Bouncing low",
+    "fix": "Pause in the stretch.",
+    "why": "Stretched range calf reps grew more in a leg press study.",
+    "sources": [
+     "kass"
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "kino",
+    "title": "Triceps surae muscle hypertrophy is greater after standing versus seated calf-raise training",
+    "author": "Kinoshita M et al.",
+    "year": "2023",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10753835/",
+    "read": "full"
+   },
+   {
+    "id": "kass",
+    "title": "Greater Gastrocnemius Muscle Hypertrophy After Partial Range of Motion Training Performed at Long Muscle Lengths",
+    "author": "Kassiano W et al.",
+    "year": "2023",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37015016/",
+    "read": "abstract"
+   },
+   {
+    "id": "acecalf",
+    "title": "Standing Calf Raises, Wall (exercise library)",
+    "author": "ACE",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/73/standing-calf-raises-wall/",
+    "read": "full"
+   }
+  ]
+ },
+ {
   "name": "Treadmill Run",
   "setup": "Clip the safety cord to your shirt. Start the belt slowly, stand tall, look ahead, stay mid-belt.",
   "safety": "Clip the safety cord to your clothes. Hold the rails to start and stop, not while running. Stop for chest pain, dizziness or joint pain. Pregnant, recently gave birth or have a heart condition: check with your doctor first.",

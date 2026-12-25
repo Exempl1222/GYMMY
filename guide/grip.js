@@ -16,6 +16,9 @@ const D={
  dbs:bell(20)+over(20,1)+bell(60)+over(60,-1),
  one:r(37.5,3,5,31,2.5,S)+fist(40,1),
  ropeover:`<path d="M40 1L20 15M40 1L60 15" fill="none" stroke="${R}" stroke-width="4" stroke-linecap="round"/>`+over(20,1)+over(60,-1),
+ ez:`<path d="M1 15H9L20 11.5L31 17L40 13L49 17L60 11.5L71 15H79" fill="none" stroke="${K}" stroke-width="6" stroke-linejoin="round"/><path d="M1 15H9L20 11.5L31 17L40 13L49 17L60 11.5L71 15H79" fill="none" stroke="${S}" stroke-width="3.6" stroke-linejoin="round"/>`+`<g transform="rotate(14 24 14)">${under(24,-1)}</g><g transform="rotate(-14 56 14)">${under(56,1)}</g>`,
+ dbu:bell(20)+under(20,-1)+bell(60)+under(60,1),
+ oneu:bell(40)+under(40,1),
  sides:r(15.5,3,5,31,2.5,S)+r(59.5,3,5,31,2.5,S)+fist(18,-1)+fist(62,1),
  over:bar()+over(24,1)+over(56,-1),
  under:bar()+under(24,-1)+under(56,1),
@@ -63,6 +66,25 @@ set('sides','Neutral. Palms face each other.','Chest-Supported Row','Rear Delt F
 set('over','Overhand, about shoulder width.','Machine Row');
 set('over','Overhand, a little wider than shoulders.','Inverted Row');
 set('ropeover','Overhand. One rope end in each hand, palms down.','Face Pull');
+/* wave 3 */
+set('sides','Neutral. Palms face your sides, one dumbbell in each hand.','Bulgarian Split Squat','Walking Lunge','Reverse Lunge','Step-Up');
+set('sides','Neutral. Palms face each other over your chest.','Dumbbell Fly','Incline Dumbbell Fly');
+set('sides','One handle in each hand, palms face each other as they meet.','Cable Crossover');
+set('sides','One handle in each hand, palms up as they rise.','Low-to-High Cable Fly');
+set('rope','Neutral. One rope end in each hand, thumbs up.','Triceps Pushdown (Rope)','Overhead Cable Extension','Rope Hammer Curl');
+set('over','Overhand, about shoulder width.','Triceps Pushdown (Bar)');
+set('over','Overhand, about shoulder width, thumbs round the bar.','Skull Crusher');
+set('cup','Both palms flat under the top plate, thumbs round the handle.','Overhead Dumbbell Extension');
+set('one','Neutral. Palm faces your body.','Triceps Kickback');
+set('under','Underhand, about shoulder width.','Barbell Curl','Cable Curl','Preacher Curl');
+set('ez','Underhand on the angled parts, palms tilted slightly in.','EZ-Bar Curl');
+set('dbu','Palms up, thumbs round the handles.','Dumbbell Curl','Incline Dumbbell Curl','Spider Curl');
+set('sides','Neutral. Palms face each other the whole way.','Hammer Curl');
+set('oneu','Palm up, one dumbbell.','Concentration Curl');
+set('oneu','Palm up, one cable handle.','Bayesian Cable Curl');
+set('over','Overhand, about shoulder width. Palms face down.','Reverse Curl');
+set('under','Palms up, hands just inside shoulder width.','Wrist Curl');
+set('over','Palms down, hands just inside shoulder width.','Reverse Wrist Curl');
 /* wave 4 */
 set('sides','One rope end in each hand, held still beside your head.','Cable Crunch');
 set('over','Overhand, about shoulder width, thumbs wrapped.','Hanging Leg Raise','Hanging Knee Raise');
