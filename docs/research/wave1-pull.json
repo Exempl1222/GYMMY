@@ -2,7 +2,7 @@
  "exercises": [
   {
    "name": "Pull-Up",
-   "setup": "Overhand grip just wider than shoulders. Hang with straight arms, legs still, ribs down.",
+   "setup": "Overhand grip, palms facing away, just wider than shoulders. Hang with straight arms, legs still, ribs down.",
    "phases": [
     {
      "name": "Hang",
@@ -391,7 +391,7 @@
   },
   {
    "name": "Chin-Up",
-   "setup": "Underhand grip about shoulder width. Hang with straight arms, legs still, ribs down.",
+   "setup": "Underhand grip, palms facing you, about shoulder width. Hang with straight arms, legs still, ribs down.",
    "phases": [
     {
      "name": "Hang",
@@ -563,7 +563,7 @@
     }
    ],
    "safety": "Stop for shoulder, elbow or wrist pain; try neutral handles. The underhand grip puts the shoulder in strong rotation at the bottom, so move smoothly. Step down, do not drop.",
-   "bestSecondView": "back: shows shoulder blades and whether both sides pull evenly.",
+   "bestSecondView": "front: shows grip width and elbows staying in front.",
    "disagreements": [
     {
      "topic": "Shoulder risk",
@@ -585,7 +585,7 @@
     },
     {
      "topic": "Grip and lats",
-     "positions": "Biceps and chest were higher than in pull-ups; lat work was broadly similar across grips.",
+     "positions": "Biceps and chest were higher than in pull-ups; lat work was broadly similar across grips. Biceps were higher in chin-ups in one EMG study, a second found the grips similar (PMID 28011412), and a model favoured the overhand grip (PMID 32715526).",
      "default": "Choose by comfort and goal.",
      "sources": [
       "youdas",
@@ -814,7 +814,7 @@
        "action": "holding"
       }
      },
-     "evidence": "EMG: lats similar across handles; V handle raised biceps. Levels are estimates.",
+     "evidence": "EMG: lats similar across handles; a wide V handle raised biceps, a close handle was not tested. Levels are estimates.",
      "sources": [
       "lu",
       "lusk",
@@ -872,7 +872,7 @@
        "action": "lengthening"
       },
       "upperback": {
-       "level": 1,
+       "level": 2,
        "action": "lengthening"
       },
       "forearms": {
@@ -1107,14 +1107,14 @@
        "action": "holding"
       }
      },
-     "evidence": "EMG: lats and triceps had the highest activity. Levels are estimates.",
+     "evidence": "EMG: lats and triceps worked harder here than in a barbell pullover. Levels are estimates.",
      "sources": [
       "muyor"
      ]
     },
     {
      "name": "Squeeze",
-     "do": "Upper arms by your sides, chest tall, pause.",
+     "do": "Bar to your thighs, chest tall, pause.",
      "feel": "Tight under your armpits.",
      "breath": "hold",
      "muscles": {

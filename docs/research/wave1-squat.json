@@ -253,7 +253,7 @@
    "bestSecondView": "front: shows knees tracking over toes, stance width and even elbows.",
    "checks": {
     "men": "Studies compared front with back squats in trained lifters (sex often not stated); heel position was tested in 12 men. More upright trunk than back squat; same cues apply to men.",
-    "women": "Tested in 13 women (muscle activity) and 24 women (training growth, similar to back squat; one left with shoulder pain). No separate technique found in 2 searches comparing sexes.",
+    "women": "13 women in a muscle activity study. In a training study, 12 women front squatted and 12 back squatted: growth was similar, back squats gave more leg press strength. No separate technique found.",
     "height": "No front squat study by height or limb length found in 4 searches. Coaching says long thighs make it harder. One 11-man back squat study found segment ratios did not clearly predict lean; ankle range did."
    },
    "disagreements": [
@@ -642,7 +642,7 @@
    "bestSecondView": "front: shows elbows inside knees, knees over toes and stance.",
    "checks": {
     "men": "16 men did goblet squats in one study, with lower front-thigh activity than the women. It gives no reason to change technique.",
-    "women": "16 women in the same study showed more quad activity than men at 30% of body weight. A muscle-signal difference, not a technique rule; coach the same way.",
+    "women": "16 women in the same study showed more quad activity than men at 30% of body weight. It did not test technique, so we keep the same cues.",
     "height": "None found in 2 searches. Adjust stance and depth to your proportions; a tall lifter may simply need a heavier or differently held weight."
    },
    "disagreements": [
@@ -701,11 +701,11 @@
   },
   {
    "name": "Leg Press",
-   "setup": "Hips and back flat on the pad, feet shoulder width mid-platform. Set seat so knees start bent about 90 degrees or more.",
+   "setup": "Hips and back flat on the pad, feet shoulder width mid-platform. Set the seat so your hips stay down when your knees bend to about 90 degrees.",
    "phases": [
     {
      "name": "Set",
-     "do": "Feet flat, grip handles, brace, then release the safeties.",
+     "do": "Press the weight up, hips on the pad, then release the safeties.",
      "feel": "Back and hips glued to pad.",
      "breath": "in",
      "muscles": {
@@ -902,7 +902,7 @@
     }
    ],
    "motion": [
-    "Set: hips and back on pad, spine neutral, knees bent about 90 degrees or more, shins roughly parallel to platform push line, feet flat, hands on handles.",
+    "Set: hips and back on pad, spine neutral, legs nearly straight, knees soft, shins roughly parallel to platform push line, feet flat, hands on handles.",
     "Lower: knees bend and travel toward chest and slightly out, hips flex, pelvis and spine stay still, platform moves toward body on its rail.",
     "Bottom: knees bent about 90 to 110 degrees or deeper if hips stay down, heels down, thighs near but not squashing the ribs.",
     "Press: knees and hips extend together along the rail, stopping with knees about 5 to 10 degrees short of straight."
@@ -1207,7 +1207,7 @@
     }
    ],
    "motion": [
-    "Set: torso lies along the sled, about 30 to 45 degrees from vertical depending on the machine (estimate), spine neutral, knees soft, feet slightly in front of hips, hands on handles.",
+    "Set: torso lies along the sled, about 25 to 45 degrees from vertical depending on the machine (estimate), spine neutral, knees soft, feet slightly in front of hips, hands on handles.",
     "Lower: sled slides down the rail, knees travel forward over toes, hips flex, torso angle does not change.",
     "Bottom: knees bent about 90 to 130 degrees (estimate), heels down, hips and back on pad.",
     "Drive: knees and hips extend together, sled rises on the rail, stop just short of lockout."
@@ -1271,7 +1271,7 @@
    "phases": [
     {
      "name": "Set",
-     "do": "Sit back, hold the handles, knees fully bent.",
+     "do": "Sit back, hold the handles, knees well bent.",
      "feel": "Hips down, thighs supported.",
      "breath": "in",
      "muscles": {
@@ -1755,7 +1755,7 @@
    ],
    "motion": [
     "Unhook: hips and knees straighten, torso near vertical (0 to 10 degrees, estimate), shoulder blades back and down, hands just outside shoulders, wrists turn to free hooks.",
-    "Lower: bar slides on fixed rails, hips back and down, knees forward and out, torso tips about 15 to 35 degrees (estimate), spine neutral.",
+    "Lower: bar slides on fixed rails, hips back and down, knees forward and out, torso tips about 15 to 40 degrees (estimate), spine neutral.",
     "Bottom: thighs about parallel or lower, shins about 20 to 35 degrees (estimate), heels down, bar on rails.",
     "Drive: hips and knees extend together, bar travels the rail line, turn hooks in only at the top."
    ],
@@ -1766,7 +1766,7 @@
    "bestSecondView": "front: shows knees over toes and even bar.",
    "checks": {
     "men": "19 trained men showed no significant muscle activity difference from free squats; small 6-person study favoured free weight. Same squat technique.",
-    "women": "63 women grew outer thigh well with Smith squats; 14 women took part in a trial against free squats. No separate technique found.",
+    "women": "In a study of 63 women, the 30 who did Smith squats grew the outer thigh. 14 women took part in a trial against free squats. No separate technique found.",
     "height": "None found in 3 searches. Because the bar path is fixed, adjust foot position and hook height to your proportions."
    },
    "disagreements": [

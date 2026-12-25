@@ -61,7 +61,10 @@ let cur='Back Squat',lay='two',flip=0,lock=-1,on=!matchMedia('(prefers-reduced-m
 const mus=n=>M.EX[n].main.map(m=>M.NAMES[m]).join(', '),g=()=>G.find(x=>x.name===cur),ease=k=>k*k*(3-2*k);
 const pose=(c,seg,k)=>{const f=M.C[c].f,p=seg.slice(1);if(p.length<2)return f[p[0]];return M.along(M.C[c],p,ease(k))};
 const top=p=>Object.entries(p.muscles).sort((a,b)=>b[1].level-a[1].level).slice(0,3),lv=p=>Object.fromEntries(top(p).map(([m,v])=>[m,v.level]));
-function blend(i,k){const P=g().phases,a=lv(P[i]),b=lv(P[lock>=0?i:(i+1)%P.length]),q=ease(Math.max(0,(k-.75)/.25))/2,z=lv(P[lock>=0?i:(i+P.length-1)%P.length]),w=(1-ease(Math.min(1,k/.25)))/2,o={};new Set([...Object.keys(a),...Object.keys(b),...Object.keys(z)]).forEach(m=>o[m]=(a[m]||0)*(1-q-w)+(b[m]||0)*q+(z[m]||0)*w);return o}
+function blend(i,k){   // hot spots now: this phase, easing from the one before and into the next
+  const P=g().phases,R=REP[cur],n=P.length,S=j=>lv(P[j]),tall=(o,j,k)=>{if(R.fade!==j)return o;const e=ease(Math.max(0,(k-.45)/.55));return Object.fromEntries(Object.entries(o).map(([m,v])=>[m,v+(Math.min(v,1.3)-v)*e]))};
+  const a=tall(S(i),i,k),b=S(lock>=0?i:(i+1)%n),y=lock>=0?i:(i+n-1)%n,z=lock>=0?S(i):tall(S(y),y,1),q=ease(Math.max(0,(k-.75)/.25))/2,w=(1-ease(Math.min(1,k/.25)))/2,o={};
+  new Set([...Object.keys(a),...Object.keys(b),...Object.keys(z)]).forEach(m=>o[m]=(a[m]||0)*(1-q-w)+(b[m]||0)*q+(z[m]||0)*w);return o}
 const at=()=>{const T=REP[cur].t;if(lock>=0)return[lock,(t%(T[lock][0]+500))/T[lock][0]>1?1:(t%(T[lock][0]+500))/T[lock][0]];let x=t%T.reduce((s,q)=>s+q[0],0);for(let i=0;i<T.length;i++){if(x<T[i][0])return[i,x/T[i][0]];x-=T[i][0]}return[0,0]};
 function paint(){
   const[i,k]=at(),r=REP[cur],l=blend(i,k),vs=lay==='two'?r.v:[r.v[flip]];

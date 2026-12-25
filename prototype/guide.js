@@ -1241,7 +1241,7 @@ const GUIDE=[
     "breath": "in",
     "muscles": {
      "hamstrings": {
-      "level": 3,
+      "level": 2,
       "action": "lengthening"
      },
      "glutes": {
@@ -1296,7 +1296,7 @@ const GUIDE=[
    {
     "wrong": "Using your Romanian deadlift weight",
     "fix": "Start lighter and build up.",
-    "why": "Straight knees are harder to control.",
+    "why": "It is a different lift with a longer range.",
     "sources": [
      "exsl"
     ]
@@ -1336,8 +1336,8 @@ const GUIDE=[
    },
    {
     "id": "spine",
-    "title": "Spine alignment during the deadlift: men and women",
-    "author": "Gustafsson and colleagues",
+    "title": "Thoracolumbar and lumbopelvic alignment during the deadlift: men and women",
+    "author": "Bengtsson V, Aasa U, Ohberg F",
     "year": "2022",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9528690/",
     "read": "full"
@@ -1473,7 +1473,7 @@ const GUIDE=[
       "action": "shortening"
      },
      "hamstrings": {
-      "level": 3,
+      "level": 2,
       "action": "shortening"
      },
      "adductors": {
@@ -1826,8 +1826,8 @@ const GUIDE=[
     "basis": "coaching judgement"
    },
    {
-    "text": "Short arms or long torso often suit sumo, but test both styles; body shape predicts little.",
-    "basis": "study"
+    "text": "Body shape predicts little. Try both styles and keep the one that feels strong.",
+    "basis": "Cholewa 2019: one weak link, in beginners"
    }
   ],
   "phases": [
@@ -2007,16 +2007,15 @@ const GUIDE=[
    {
     "wrong": "Knees caving in",
     "fix": "Push knees out in line with toes.",
-    "why": "Keeps the hips close to the bar and tracking steady.",
+    "why": "Knees in line with toes keep the push going through your feet.",
     "sources": [
-     "sbs",
-     "han"
+     "sbs"
     ]
    },
    {
-    "wrong": "Hips shooting up first",
-    "fix": "Push with legs; chest and hips rise together.",
-    "why": "Otherwise the back takes over.",
+    "wrong": "Shins tipping into the bar",
+    "fix": "Keep shins near vertical until bar passes knees.",
+    "why": "It keeps the bar path clear of your knees.",
     "sources": [
      "sbs"
     ]
@@ -2024,17 +2023,17 @@ const GUIDE=[
    {
     "wrong": "Stance as wide as possible",
     "fix": "Start where shins look vertical from front and side.",
-    "why": "Very wide can cost strength and comfort.",
+    "why": "The widest stance is not the strongest for everyone. Test slightly wider and narrower.",
     "sources": [
      "sbs"
     ]
    },
    {
-    "wrong": "Jerking the bar off the floor",
-    "fix": "Tighten against the bar, then push.",
-    "why": "Sumo starts slowly; yanking loses position.",
+    "wrong": "Back rounding as the bar leaves the floor",
+    "fix": "Lower the weight; set your back before you push.",
+    "why": "Your back should hold its shape while your hips and knees work.",
     "sources": [
-     "sbs"
+     "sbsround"
     ]
    }
   ],
@@ -2069,6 +2068,13 @@ const GUIDE=[
     "year": "2025",
     "url": "https://pubmed.ncbi.nlm.nih.gov/39705135/",
     "read": "abstract"
+   },
+   {
+    "id": "sbsround",
+    "title": "How to Deadlift: The Definitive Guide",
+    "author": "Stronger by Science",
+    "url": "https://www.strongerbyscience.com/how-to-deadlift/",
+    "read": "extract"
    }
   ]
  },
@@ -2680,11 +2686,12 @@ const GUIDE=[
     ]
    },
    {
-    "wrong": "Sliding bench or rolling bar",
-    "fix": "Brace the bench; hold and pad the bar.",
-    "why": "A moving setup spoils control.",
+    "wrong": "Bench too high or low",
+    "fix": "Rest just below shoulder blades; change bench height.",
+    "why": "Bench height sets your torso angle and reach.",
     "sources": [
-     "exht"
+     "exht",
+     "bret"
     ]
    }
   ],
@@ -2726,12 +2733,19 @@ const GUIDE=[
     "author": "ACE",
     "url": "https://www.acefitness.org/resources/pros/expert-articles/6355/8-butt-toning-moves/",
     "read": "extract"
+   },
+   {
+    "id": "bret",
+    "title": "How to Hip Thrust",
+    "author": "Bret Contreras",
+    "url": "https://bretcontreras.com/how-to-hip-thrust/",
+    "read": "extract"
    }
   ]
  },
  {
   "name": "Glute Bridge",
-  "setup": "Lie on your back, knees bent, feet flat and hip width. Optional bar or weight over hips.",
+  "setup": "Lie on your back, knees bent, feet flat and hip width. Optional padded bar over hips, held with both hands.",
   "safety": "Stop if your back hurts. In pregnancy check with your doctor first; from the second trimester keep lying-on-back exercise short. Pad any weight on your hips.",
   "build": [
    {
@@ -2869,10 +2883,11 @@ const GUIDE=[
     ]
    },
    {
-    "wrong": "Rushing the reps",
-    "fix": "Pause briefly at the top.",
-    "why": "Control shows whether your glutes are lifting.",
+    "wrong": "Pushing through your toes",
+    "fix": "Drive through your heels.",
+    "why": "Coaches use it to get the glutes working.",
     "sources": [
+     "su",
      "aceb"
     ]
    }
@@ -2900,6 +2915,14 @@ const GUIDE=[
     "year": "2020",
     "url": "https://pubmed.ncbi.nlm.nih.gov/32567954/",
     "read": "abstract"
+   },
+   {
+    "id": "su",
+    "title": "The Single Leg Bridge Test",
+    "author": "Squat University",
+    "year": "2017",
+    "url": "https://squatuniversity.com/2017/05/18/the-single-leg-bridge-test/amp/",
+    "read": "extract"
    }
   ]
  },
@@ -3050,8 +3073,7 @@ const GUIDE=[
     "fix": "Stop the leg where your pelvis stays still.",
     "why": "Extra height comes from your back, not glutes.",
     "sources": [
-     "lew",
-     "exk"
+     "acegl"
     ]
    },
    {
@@ -3059,13 +3081,13 @@ const GUIDE=[
     "fix": "Keep both hips facing the stack.",
     "why": "Keeps the work at the hip, not the trunk.",
     "sources": [
-     "lew"
+     "acegl"
     ]
    },
    {
-    "wrong": "Swinging the weight",
-    "fix": "Use less weight and move smoothly.",
-    "why": "Momentum does the work for you.",
+    "wrong": "Torso bobbing up and down",
+    "fix": "Hold the frame and keep the same lean.",
+    "why": "A steady supported lean spares the spine extra work.",
     "sources": [
      "exk"
     ]
@@ -3102,6 +3124,14 @@ const GUIDE=[
     "year": "2009",
     "url": "https://pubmed.ncbi.nlm.nih.gov/19478835/",
     "read": "abstract"
+   },
+   {
+    "id": "acegl",
+    "title": "Build Strong Glutes and a Pain-free Lower Back",
+    "author": "ACE",
+    "year": "2014",
+    "url": "https://www.acefitness.org/continuing-education/prosource/october-2014/5013/build-strong-glutes-and-a-pain-free-lower-back/",
+    "read": "extract"
    }
   ]
  },
@@ -3208,35 +3238,35 @@ const GUIDE=[
   ],
   "mistakes": [
    {
-    "wrong": "Bouncing the plates",
-    "fix": "Slow down and stop just before they touch.",
-    "why": "Keeps tension and control.",
+    "wrong": "Letting the weight slam back",
+    "fix": "Bring knees in under control.",
+    "why": "Your hip muscles work on the way back too.",
     "sources": [
-     "exab"
+     "paz"
     ]
    },
    {
-    "wrong": "Using momentum or rocking",
-    "fix": "Keep your torso still; lower the weight.",
-    "why": "Rocking moves your body, not your hips.",
+    "wrong": "Rocking or lifting off the seat",
+    "fix": "Stay back on the pad; use less weight.",
+    "why": "The setup is meant to keep you supported.",
     "sources": [
      "exab"
     ]
    },
    {
     "wrong": "Forcing a very wide start",
-    "fix": "Set the start where hips feel comfortable.",
-    "why": "Range is personal; pinching is a warning.",
+    "fix": "Get in with pads apart, then set a comfortable start.",
+    "why": "Hips differ. A start you can control works better than the widest one.",
     "sources": [
      "exqa"
     ]
    },
    {
-    "wrong": "Only tiny pulses",
-    "fix": "Use your full comfortable range.",
-    "why": "Full reps are what the studies tested.",
+    "wrong": "Legs outside or off the pads",
+    "fix": "Start with legs inside the side pads.",
+    "why": "The pads are where you push.",
     "sources": [
-     "paz"
+     "exab"
     ]
    }
   ],
@@ -3475,7 +3505,7 @@ const GUIDE=[
  },
  {
   "name": "Pull-Up",
-  "setup": "Overhand grip just wider than shoulders. Hang with straight arms, legs still, ribs down.",
+  "setup": "Overhand grip, palms facing away, just wider than shoulders. Hang with straight arms, legs still, ribs down.",
   "safety": "Stop for shoulder or elbow pain. Use a box to get on and off, lower under control and do not drop. Wide grips load the shoulder more.",
   "build": [
    {
@@ -3735,7 +3765,7 @@ const GUIDE=[
  },
  {
   "name": "Chin-Up",
-  "setup": "Underhand grip about shoulder width. Hang with straight arms, legs still, ribs down.",
+  "setup": "Underhand grip, palms facing you, about shoulder width. Hang with straight arms, legs still, ribs down.",
   "safety": "Stop for shoulder, elbow or wrist pain; try neutral handles. The underhand grip puts the shoulder in strong rotation at the bottom, so move smoothly. Step down, do not drop.",
   "build": [
    {
@@ -4099,7 +4129,7 @@ const GUIDE=[
       "action": "lengthening"
      },
      "upperback": {
-      "level": 1,
+      "level": 2,
       "action": "lengthening"
      },
      "forearms": {
@@ -4257,7 +4287,7 @@ const GUIDE=[
    },
    {
     "name": "Squeeze",
-    "do": "Upper arms by your sides, chest tall, pause.",
+    "do": "Bar to your thighs, chest tall, pause.",
     "feel": "Tight under your armpits.",
     "breath": "hold",
     "muscles": {
@@ -5082,7 +5112,7 @@ const GUIDE=[
  },
  {
   "name": "Leg Press",
-  "setup": "Hips and back flat on the pad, feet shoulder width mid-platform. Set seat so knees start bent about 90 degrees or more.",
+  "setup": "Hips and back flat on the pad, feet shoulder width mid-platform. Set the seat so your hips stay down when your knees bend to about 90 degrees.",
   "safety": "Know where the safety catches are before loading. Never let your hips curl off the pad. Breathe each rep. Pregnant, recently gave birth, or heart or blood pressure problems: ask your doctor. Leaking or pelvic heaviness: go lighter, see a physio.",
   "build": [
    {
@@ -5101,7 +5131,7 @@ const GUIDE=[
   "phases": [
    {
     "name": "Set",
-    "do": "Feet flat, grip handles, brace, then release the safeties.",
+    "do": "Press the weight up, hips on the pad, then release the safeties.",
     "feel": "Back and hips glued to pad.",
     "breath": "in",
     "muscles": {
@@ -5548,7 +5578,7 @@ const GUIDE=[
   "phases": [
    {
     "name": "Set",
-    "do": "Sit back, hold the handles, knees fully bent.",
+    "do": "Sit back, hold the handles, knees well bent.",
     "feel": "Hips down, thighs supported.",
     "breath": "in",
     "muscles": {

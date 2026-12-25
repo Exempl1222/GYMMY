@@ -225,7 +225,7 @@
     },
     {
      "topic": "Which works more, Romanian or stiff-leg",
-     "positions": "In 10 male bodybuilders Romanian gave more semitendinosus, stiff-leg more glute EMG. EMG is not growth.",
+     "positions": "On the way up, in 10 male bodybuilders, Romanian gave more semitendinosus, stiff-leg more glute EMG; no difference on the way down. The study's Romanian also touched the floor. EMG is not growth.",
      "default": "Treat both as hamstring and glute lifts.",
      "sources": [
       "cor"
@@ -463,7 +463,7 @@
      "breath": "in",
      "muscles": {
       "hamstrings": {
-       "level": 3,
+       "level": 2,
        "action": "lengthening"
       },
       "glutes": {
@@ -519,7 +519,7 @@
     {
      "wrong": "Using your Romanian deadlift weight",
      "fix": "Start lighter and build up.",
-     "why": "Straight knees are harder to control.",
+     "why": "It is a different lift with a longer range.",
      "sources": [
       "exsl"
      ]
@@ -589,8 +589,8 @@
     {
      "id": "spine",
      "tier": 1,
-     "title": "Spine alignment during the deadlift: men and women",
-     "author": "Gustafsson and colleagues",
+     "title": "Thoracolumbar and lumbopelvic alignment during the deadlift: men and women",
+     "author": "Bengtsson V, Aasa U, Ohberg F",
      "year": "2022",
      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9528690/",
      "read": "full",
@@ -727,7 +727,7 @@
        "action": "holding"
       }
      },
-     "evidence": "Depth from NSCA; muscle levels are estimates.",
+     "evidence": "Depth from NSCA; muscle levels are estimates. Hamstring level reasoned from their stretched length.",
      "sources": [
       "nscagm",
       "vig"
@@ -744,7 +744,7 @@
        "action": "shortening"
       },
       "hamstrings": {
-       "level": 3,
+       "level": 2,
        "action": "shortening"
       },
       "adductors": {
@@ -882,7 +882,7 @@
    ],
    "motion": [
     "Brace: standing; knees soft; torso 0 deg; spine neutral; shoulder blades pinched to shelf the bar; hands on bar wide, elbows down; bar on upper traps.",
-    "Bow: hips back far to balance; knees slowly to about 15 to 25 deg; torso tips toward 75 to 90 deg from vertical; bar moves down and slightly forward but stays over mid-foot; arms locked to it.",
+    "Bow: hips back far to balance; knees slowly to about 15 to 25 deg; torso tips toward 70 to 90 deg from vertical; bar moves down and slightly forward but stays over mid-foot; arms locked to it.",
     "Bottom: hip flexion about 75 deg and knees about 17 to 25 deg were measured in trained men, with about 25 deg lower-back bend; bar never passes forward of toes.",
     "Stand: hips drive forward and torso rises together back to 0 deg; knees return to soft; bar follows the upper back; finish upright."
    ],
@@ -892,7 +892,7 @@
    },
    "checks": {
     "men": "Tested in 15 trained men: lower back flexed about 25 degrees and knee bend grew with load. Aim to keep both steady.",
-    "women": "One modelling study of 8 women at light load showed large glute and hamstring forces. It did not compare technique with men; same cues.",
+    "women": "One modelling study of 8 women at light load showed large glute forces but low hamstring forces. It did not compare technique with men; same cues.",
     "height": "No study of height or limb length; none found in 3 searches. A longer torso lengthens the lever, so load by feel and position, not by numbers from others."
    }
   },
@@ -1167,7 +1167,7 @@
     }
    ],
    "motion": [
-    "Set up: hips bent about 45 to 70 deg of torso lean (estimate); knees 20 to 40 deg; spine neutral; shoulders over or slightly ahead of bar; arms straight; bar at pins near knee.",
+    "Set up: hips bent about 45 to 70 deg of torso lean (estimate); knees about 50 to 60 deg (estimate); spine neutral; shoulders over or slightly ahead of bar; arms straight; bar at pins near knee.",
     "Pull: hips and knees extend together; torso to vertical; lats hold bar against thighs; bar travels only about knee to upper thigh, much shorter than a deadlift.",
     "Lock out: hips and knees straight; torso 0 deg; shoulders down and back, no shrug; bar at upper thigh.",
     "Lower: hips back first, knees bend a little; bar straight down to pins and fully rests before next rep."
@@ -1366,16 +1366,15 @@
     {
      "wrong": "Knees caving in",
      "fix": "Push knees out in line with toes.",
-     "why": "Keeps the hips close to the bar and tracking steady.",
+     "why": "Knees in line with toes keep the push going through your feet.",
      "sources": [
-      "sbs",
-      "han"
+      "sbs"
      ]
     },
     {
-     "wrong": "Hips shooting up first",
-     "fix": "Push with legs; chest and hips rise together.",
-     "why": "Otherwise the back takes over.",
+     "wrong": "Shins tipping into the bar",
+     "fix": "Keep shins near vertical until bar passes knees.",
+     "why": "It keeps the bar path clear of your knees.",
      "sources": [
       "sbs"
      ]
@@ -1383,17 +1382,17 @@
     {
      "wrong": "Stance as wide as possible",
      "fix": "Start where shins look vertical from front and side.",
-     "why": "Very wide can cost strength and comfort.",
+     "why": "The widest stance is not the strongest for everyone. Test slightly wider and narrower.",
      "sources": [
       "sbs"
      ]
     },
     {
-     "wrong": "Jerking the bar off the floor",
-     "fix": "Tighten against the bar, then push.",
-     "why": "Sumo starts slowly; yanking loses position.",
+     "wrong": "Back rounding as the bar leaves the floor",
+     "fix": "Lower the weight; set your back before you push.",
+     "why": "Your back should hold its shape while your hips and knees work.",
      "sources": [
-      "sbs"
+      "sbsround"
      ]
     }
    ],
@@ -1473,12 +1472,21 @@
     {
      "id": "ui",
      "tier": 1,
-     "title": "Stress urinary incontinence survey of women powerlifters",
-     "author": "Survey authors",
-     "year": "2025",
+     "title": "The effect of powerlifting on urinary incontinence in women",
+     "author": "Heidorn TM, Pilsetniece Z",
+     "year": "2026",
      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12976749/",
      "read": "full",
      "sample": "1,072 women"
+    },
+    {
+     "id": "sbsround",
+     "tier": 2,
+     "title": "How to Deadlift: The Definitive Guide",
+     "author": "Stronger by Science",
+     "year": "n.d.",
+     "url": "https://www.strongerbyscience.com/how-to-deadlift/",
+     "read": "extract"
     }
    ],
    "build": [
@@ -1487,14 +1495,14 @@
      "basis": "coaching judgement"
     },
     {
-     "text": "Short arms or long torso often suit sumo, but test both styles; body shape predicts little.",
-     "basis": "study"
+     "text": "Body shape predicts little. Try both styles and keep the one that feels strong.",
+     "basis": "Cholewa 2019: one weak link, in beginners"
     }
    ],
    "motion": [
     "Set up: hips low, knees about 60 to 70 deg (estimate); thighs 11 to 16 deg nearer horizontal and torso 5 to 10 deg more upright than conventional; feet about 70 cm apart, toes out about 42 deg; grip about 47 cm; bar over mid-foot.",
     "Off floor: knees and hips extend together; torso angle nearly holds until bar passes knees; shins stay near vertical; arms straight.",
-    "Lock out: hips drive forward; torso to 0 deg; knees straight; shoulders back; bar at upper thigh; total bar travel 25 to 40% shorter than conventional.",
+    "Lock out: hips drive forward; torso to 0 deg; knees straight; shoulders back; bar at upper thigh; total bar travel about 20 to 30% shorter than conventional.",
     "Lower: hips go back, then knees bend once bar passes them; bar straight down to floor."
    ],
    "views": {
@@ -2024,7 +2032,7 @@
     }
    ],
    "motion": [
-    "Hike: hips far back; knees about 20 to 40 deg; torso 45 to 75 deg (estimate); spine neutral; lats on; forearms against inner thighs; bell behind, above knees.",
+    "Hike: hips far back; knees up to about 50 deg (measured in 23 women); torso 45 to 75 deg (estimate); spine neutral; lats on; forearms against inner thighs; bell behind, above knees.",
     "Hip snap: hips and knees extend fast; torso to vertical; arms straight; bell swings forward off hips.",
     "Float: hips and knees straight; torso 0 deg; shoulders down; arms about horizontal; bell at chest height, about 90 deg from hanging.",
     "Fall: body stays tall until arms near the trunk, then hips go back; bell returns high between legs."
@@ -2203,11 +2211,12 @@
      ]
     },
     {
-     "wrong": "Sliding bench or rolling bar",
-     "fix": "Brace the bench; hold and pad the bar.",
-     "why": "A moving setup spoils control.",
+     "wrong": "Bench too high or low",
+     "fix": "Rest just below shoulder blades; change bench height.",
+     "why": "Bench height sets your torso angle and reach.",
      "sources": [
-      "exht"
+      "exht",
+      "bret"
      ]
     }
    ],
@@ -2284,16 +2293,6 @@
      "sample": "coaching, no sample"
     },
     {
-     "id": "ken",
-     "tier": 1,
-     "title": "EMG differences between barbell hip thrust and glute bridge",
-     "author": "Kennedy D et al.",
-     "year": "2022",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/35586943/",
-     "read": "abstract",
-     "sample": "10 men"
-    },
-    {
      "id": "bret",
      "tier": 2,
      "title": "How to Hip Thrust",
@@ -2304,10 +2303,20 @@
      "sample": "coaching, no sample"
     },
     {
+     "id": "ken",
+     "tier": 1,
+     "title": "EMG differences between barbell hip thrust and glute bridge",
+     "author": "Kennedy D et al.",
+     "year": "2022",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35586943/",
+     "read": "abstract",
+     "sample": "10 men"
+    },
+    {
      "id": "preg",
      "tier": 1,
-     "title": "2025 review of exercise in pregnancy",
-     "author": "Review authors",
+     "title": "Rethinking prenatal and postpartum exercise",
+     "author": "Olsen J",
      "year": "2025",
      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12798931/",
      "read": "full",
@@ -2342,7 +2351,7 @@
   },
   {
    "name": "Glute Bridge",
-   "setup": "Lie on your back, knees bent, feet flat and hip width. Optional bar or weight over hips.",
+   "setup": "Lie on your back, knees bent, feet flat and hip width. Optional padded bar over hips, held with both hands.",
    "phases": [
     {
      "name": "Start",
@@ -2477,10 +2486,11 @@
      ]
     },
     {
-     "wrong": "Rushing the reps",
-     "fix": "Pause briefly at the top.",
-     "why": "Control shows whether your glutes are lifting.",
+     "wrong": "Pushing through your toes",
+     "fix": "Drive through your heels.",
+     "why": "Coaches use it to get the glutes working.",
      "sources": [
+      "su",
       "aceb"
      ]
     }
@@ -2530,6 +2540,16 @@
      "sample": "25 active men"
     },
     {
+     "id": "su",
+     "tier": 2,
+     "title": "The Single Leg Bridge Test",
+     "author": "Squat University",
+     "year": "2017",
+     "url": "https://squatuniversity.com/2017/05/18/the-single-leg-bridge-test/amp/",
+     "read": "extract",
+     "sample": "coaching, no sample"
+    },
+    {
      "id": "ken",
      "tier": 1,
      "title": "EMG differences between barbell hip thrust and glute bridge",
@@ -2552,8 +2572,8 @@
     {
      "id": "preg",
      "tier": 1,
-     "title": "2025 review of exercise in pregnancy",
-     "author": "Review authors",
+     "title": "Rethinking prenatal and postpartum exercise",
+     "author": "Olsen J",
      "year": "2025",
      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12798931/",
      "read": "full",
@@ -2722,8 +2742,7 @@
      "fix": "Stop the leg where your pelvis stays still.",
      "why": "Extra height comes from your back, not glutes.",
      "sources": [
-      "lew",
-      "exk"
+      "acegl"
      ]
     },
     {
@@ -2731,13 +2750,13 @@
      "fix": "Keep both hips facing the stack.",
      "why": "Keeps the work at the hip, not the trunk.",
      "sources": [
-      "lew"
+      "acegl"
      ]
     },
     {
-     "wrong": "Swinging the weight",
-     "fix": "Use less weight and move smoothly.",
-     "why": "Momentum does the work for you.",
+     "wrong": "Torso bobbing up and down",
+     "fix": "Hold the frame and keep the same lean.",
+     "why": "A steady supported lean spares the spine extra work.",
      "sources": [
       "exk"
      ]
@@ -2794,6 +2813,16 @@
      "url": "https://pubmed.ncbi.nlm.nih.gov/19478835/",
      "read": "abstract",
      "sample": "11 women"
+    },
+    {
+     "id": "acegl",
+     "tier": 1,
+     "title": "Build Strong Glutes and a Pain-free Lower Back",
+     "author": "ACE",
+     "year": "2014",
+     "url": "https://www.acefitness.org/continuing-education/prosource/october-2014/5013/build-strong-glutes-and-a-pain-free-lower-back/",
+     "read": "extract",
+     "sample": "coaching, no sample"
     },
     {
      "id": "jeo",
@@ -2928,35 +2957,35 @@
    ],
    "mistakes": [
     {
-     "wrong": "Bouncing the plates",
-     "fix": "Slow down and stop just before they touch.",
-     "why": "Keeps tension and control.",
+     "wrong": "Letting the weight slam back",
+     "fix": "Bring knees in under control.",
+     "why": "Your hip muscles work on the way back too.",
      "sources": [
-      "exab"
+      "paz"
      ]
     },
     {
-     "wrong": "Using momentum or rocking",
-     "fix": "Keep your torso still; lower the weight.",
-     "why": "Rocking moves your body, not your hips.",
+     "wrong": "Rocking or lifting off the seat",
+     "fix": "Stay back on the pad; use less weight.",
+     "why": "The setup is meant to keep you supported.",
      "sources": [
       "exab"
      ]
     },
     {
      "wrong": "Forcing a very wide start",
-     "fix": "Set the start where hips feel comfortable.",
-     "why": "Range is personal; pinching is a warning.",
+     "fix": "Get in with pads apart, then set a comfortable start.",
+     "why": "Hips differ. A start you can control works better than the widest one.",
      "sources": [
       "exqa"
      ]
     },
     {
-     "wrong": "Only tiny pulses",
-     "fix": "Use your full comfortable range.",
-     "why": "Full reps are what the studies tested.",
+     "wrong": "Legs outside or off the pads",
+     "fix": "Start with legs inside the side pads.",
+     "why": "The pads are where you push.",
      "sources": [
-      "paz"
+      "exab"
      ]
     }
    ],
@@ -3056,7 +3085,7 @@
     "second": "side: shows seat position, back contact and any trunk lean."
    },
    "checks": {
-    "men": "11 men: machine gave similar gluteus medius activity to other moves and less of the front-side hip muscle. No male-specific setup found in 2 searches.",
+    "men": "11 men: machine gave similar gluteus medius activity to other moves and less of the front-side hip muscle than side-lying raises. No male-specific setup found in 2 searches.",
     "women": "16 untrained women: bands gave more gluteus medius EMG than a machine. 18 women had higher medius EMG than 18 men in side-lying abduction, which does not change setup.",
     "height": "No height study; none found in 2 searches. Use the pad and seat adjustments for your size."
    }
@@ -3169,7 +3198,7 @@
        "action": "holding"
       }
      },
-     "evidence": "Upper range showed higher glute and hamstring EMG.",
+     "evidence": "In the upper range, glute and hamstring EMG beat the two other exercises tested.",
      "sources": [
       "and",
       "exbx"
@@ -3320,8 +3349,8 @@
     {
      "id": "preg",
      "tier": 1,
-     "title": "2025 review of exercise in pregnancy",
-     "author": "Review authors",
+     "title": "Rethinking prenatal and postpartum exercise",
+     "author": "Olsen J",
      "year": "2025",
      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12798931/",
      "read": "full",

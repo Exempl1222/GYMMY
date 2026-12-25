@@ -69,3 +69,20 @@ test('rack pull and sumo: the bar stays close and never passes through the knees
   const b=o.A.g,k=o.P.k;assert.ok(b[0]>1&&b[0]<7.2,`${id} ${i}: bar at ${b[0].toFixed(1)}`);if(id==='rackpull'&&Math.abs(b[1]-k[1])<4)assert.ok(k[0]<b[0]+.5,`${id} ${i}: knee ${k[0].toFixed(1)} past bar ${b[0].toFixed(1)}`)})});
 test('moves where the torso should hold still do',()=>{for(const id of['kickCable','pulldownStraight','pulldownClose','legext','hack','legpress'])for(const p of M.C[id].f)assert.equal(p.t,M.C[id].f[0].t,id)});
 test('swing: the hips lead and the arms follow',()=>{const[a,b,c]=M.C.swing.f;assert.ok(b.t<10&&b.H[1]<c.H[1]-15)});
+test('hinges keep the knee bend their notes give, and stay different from each other',()=>{
+  const bend=(id,i)=>{const c=M.C[id],o=M.solve(c,c.f[i]),a=(p,q)=>Math.atan2(q[0]-p[0],q[1]-p[1])*180/Math.PI;return Math.abs(a(o.P.a,o.P.k)-a(o.P.k,o.h))};
+  const deg=bend('rdl',4),st=bend('stiff',4),gm=bend('goodmorning',4);
+  assert.ok(deg>14&&deg<27,`Romanian ${deg}`);assert.ok(st<16,`stiff-leg ${st}`);assert.ok(gm>14&&gm<27,`good morning ${gm}`);
+  for(const id of['rdl','stiff','goodmorning'])assert.ok(Math.abs(bend(id,2)-bend(id,4))<4,`${id} knees drift ${bend(id,2)} to ${bend(id,4)}`)});
+test('glute bridge: shoulders, hips and knees make one line at the top',()=>{const c=M.C.bridge,o=M.solve(c,c.f[1]),a=(p,q)=>Math.atan2(q[1]-p[1],q[0]-p[0])*180/Math.PI;
+  assert.ok(Math.abs(a(o.s,o.h)-a(o.h,o.P.k))<6)});
+test('hangs start with straight arms',()=>{for(const id of['pullupSide','chinup','deadhangSide']){const c=M.C[id],o=M.solve(c,c.f[0]),d=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1]);assert.ok(d(o.sj,o.A.w)/29>.97,id)}});
+test('every exercise and every guide view actually draws, on both bodies',()=>{
+  const rep=readFileSync(new URL('../prototype/rep.js',import.meta.url),'utf8'),REP=new Function(rep+';return REP')(),guide=readFileSync(new URL('../prototype/guide.js',import.meta.url),'utf8'),G=new Function(guide+';return GUIDE')();
+  assert.deepEqual(G.map(e=>e.name).sort(),Object.keys(REP).sort());
+  const ok=(s,n)=>assert.ok(s.length>500&&!/NaN|undefined|Infinity/.test(s),n);
+  for(const b of['m','f']){M.setBody(b);
+    for(const[id,c]of Object.entries(M.C))c.f.forEach(p=>ok(M.figure(c,p,{lv:{quads:3,lats:2,biceps:1}}),id));
+    for(const e of G){const r=REP[e.name];assert.equal(r.t.length,e.phases.length,e.name);
+      for(const[id,view]of r.v){if(id==='map')continue;for(const t of r.t)for(const i of t.slice(1)){assert.ok(M.C[id].f[i],`${e.name}: ${id} has no pose ${i}`);ok(M.figure(M.C[id],M.C[id].f[i],{lv:{quads:3}},view||undefined),`${e.name} ${id} ${view}`)}}}}
+  M.setBody('m')});
