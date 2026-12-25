@@ -1,6 +1,6 @@
 # Exercise guide: plan and working rules
 
-Status: wave 1 (26 squat, hinge and vertical pull lifts) is live in the app. Wave 2 (35 bench, overhead press and row lifts) and wave 3 (37 single leg, leg curl, calf, fly, triceps and curl lifts) are drawn and reviewed on `claude/wave-2-push-row` and `claude/wave-3-isolation`, waiting for the owner. Wave 4 is in progress on its own branch. The other lifts show a simple drawing marked as not reviewed, and those in `HOLD` in `moves.js` show only their muscles.
+Status: waves 1 and 2 (61 squat, hinge, vertical pull, bench, overhead press and row lifts) are live in the app. Wave 3 (37 single leg, leg curl, calf, fly, triceps and curl lifts) is drawn and reviewed on `claude/wave-3-isolation`, waiting for the owner. Wave 4 is in progress on its own branch. The other lifts show a simple drawing marked as not reviewed, and those in `HOLD` in `moves.js` show only their muscles.
 
 Briefs: `docs/WAVE-2.md`, `docs/WAVE-3.md`, `docs/WAVE-4.md`.
 
