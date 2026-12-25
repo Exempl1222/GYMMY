@@ -2,7 +2,7 @@
  "exercises": [
   {
    "name": "Dumbbell Fly",
-   "setup": "Lie flat, feet planted, shoulder blades down and back. Dumbbells over shoulders, palms facing, elbows slightly bent.",
+   "setup": "Lie flat, feet planted, shoulder blades down and back. Dumbbells over your shoulders, elbows slightly bent.",
    "phases": [
     {
      "name": "Start",
@@ -252,7 +252,7 @@
   },
   {
    "name": "Incline Dumbbell Fly",
-   "setup": "Bench at about 30 degrees, feet planted, shoulder blades down and back. Dumbbells over upper chest, palms facing, elbows slightly bent.",
+   "setup": "Bench at about 30 degrees, feet planted, shoulder blades down and back. Dumbbells over your upper chest, elbows slightly bent.",
    "phases": [
     {
      "name": "Start",
@@ -460,11 +460,12 @@
     },
     {
      "topic": "Best incline angle",
-     "positions": "Rodríguez-Ridao: upper chest peaked at 30. Trebs: higher at 44 than 28 degrees. Both presses.",
+     "positions": "Rodríguez-Ridao: upper chest peaked at 30. Trebs: higher at 44 than 28 degrees. Both presses. An ACE incline press page uses 45 to 60 degrees.",
      "default": "30 degrees.",
      "sources": [
       "rodri",
-      "trebs"
+      "trebs",
+      "ace25"
      ]
     }
    ],
@@ -553,7 +554,7 @@
   },
   {
    "name": "Cable Crossover",
-   "setup": "Pulleys slightly above shoulder height. Step forward, staggered stance, slight forward lean, palms facing forward and down, elbows slightly bent.",
+   "setup": "Pulleys slightly above shoulder height. Step forward, staggered stance, slight forward lean, elbows slightly bent.",
    "phases": [
     {
      "name": "Start",
@@ -562,7 +563,7 @@
      "breath": "in",
      "muscles": {
       "chest": {
-       "level": 1,
+       "level": 2,
        "action": "holding"
       },
       "frontdelts": {
@@ -828,7 +829,7 @@
   },
   {
    "name": "Low-to-High Cable Fly",
-   "setup": "Pulleys low, between knee and hip height. Staggered stance, trunk upright, arms down and out, palms forward, elbows slightly bent.",
+   "setup": "Pulleys low, between knee and hip height. Staggered stance, trunk upright, arms down and out, elbows slightly bent.",
    "phases": [
     {
      "name": "Start",
@@ -837,7 +838,7 @@
      "breath": "in",
      "muscles": {
       "chest": {
-       "level": 1,
+       "level": 2,
        "action": "holding"
       },
       "frontdelts": {
@@ -1063,7 +1064,7 @@
      "breath": "in",
      "muscles": {
       "chest": {
-       "level": 1,
+       "level": 2,
        "action": "holding"
       },
       "frontdelts": {
@@ -1257,7 +1258,7 @@
   },
   {
    "name": "Triceps Pushdown (Rope)",
-   "setup": "High pulley, rope. Stand tall, knees soft, elbows at your sides, palms facing each other.",
+   "setup": "High pulley, rope. Stand tall, knees soft, elbows at your sides.",
    "phases": [
     {
      "name": "Start",
@@ -1554,7 +1555,7 @@
   },
   {
    "name": "Triceps Pushdown (Bar)",
-   "setup": "High pulley, straight bar. Stand tall, knees soft, elbows at your sides, palms down, hands about shoulder width.",
+   "setup": "High pulley, straight bar. Stand tall, knees soft, elbows at your sides.",
    "phases": [
     {
      "name": "Start",
@@ -1830,7 +1831,7 @@
   },
   {
    "name": "Skull Crusher",
-   "setup": "Lie flat, feet planted. Overhand grip on EZ or straight bar, hands shoulder width, arms straight above your face.",
+   "setup": "Lie flat, feet planted. Straight or EZ bar held with arms straight above your face.",
    "phases": [
     {
      "name": "Start",
@@ -1965,7 +1966,7 @@
      ]
     }
    ],
-   "safety": "Use a spotter or light dumbbells. Failing: swing elbows forward, bring the bar to your chest, then press it close-grip. Never push out a doubtful rep over your face. Pregnant: keep time on your back short from the second trimester; ask your doctor.",
+   "safety": "Use a spotter or light dumbbells. Stuck: lower your elbows toward your hips, rest the bar on your chest. Never push out a doubtful rep over your face. Pregnant: keep time on your back short from the second trimester; ask your doctor.",
    "build": [
     {
      "text": "Long forearms: the bar is a longer lever. Use less weight.",
@@ -2030,6 +2031,12 @@
       "ace6112",
       "sbsrom"
      ]
+    },
+    {
+     "topic": "Getting out of a stuck rep",
+     "positions": "Lowering the bar to the chest is coaching judgement: no cited page describes it.",
+     "default": "A spotter or dumbbells first.",
+     "sources": []
     }
    ],
    "sources": [
@@ -2117,7 +2124,7 @@
   },
   {
    "name": "Overhead Dumbbell Extension",
-   "setup": "Split stance. Both hands under the top plate of one dumbbell, thumbs round the handle, arms straight overhead, abs tight.",
+   "setup": "Split stance. One dumbbell held upright in both hands, arms straight overhead, abs tight.",
    "phases": [
     {
      "name": "Start",
@@ -2393,7 +2400,7 @@
   },
   {
    "name": "Overhead Cable Extension",
-   "setup": "Rope on a low pulley. Face away, split stance, lean slightly forward, hands behind head, palms facing each other.",
+   "setup": "Rope on a low pulley. Face away, split stance, lean slightly forward, hands behind your head.",
    "phases": [
     {
      "name": "Start",
@@ -2648,7 +2655,7 @@
   },
   {
    "name": "Triceps Kickback",
-   "setup": "Split stance, free hand on front thigh, lean forward. Upper arm beside your torso, elbow at right angle, palm facing in.",
+   "setup": "Split stance, free hand on front thigh, lean forward. Upper arm beside your torso, elbow at right angle.",
    "phases": [
     {
      "name": "Start",

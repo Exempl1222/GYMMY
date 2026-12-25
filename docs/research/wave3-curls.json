@@ -1176,11 +1176,11 @@
        "action": "shortening"
       },
       "forearms": {
-       "level": 2,
+       "level": 1,
        "action": "holding"
       }
      },
-     "evidence": "Incline and standing dumbbell curls showed similar biceps activity through the range (22 people). Levels are estimates.",
+     "evidence": "Incline and standing dumbbell curls showed similar biceps activity through the range (22 people). Levels are estimates. ACE measured less brachioradialis work in incline and preacher curls than in the others.",
      "sources": [
       "oliv",
       "acest"
@@ -1193,7 +1193,7 @@
      "breath": "steady",
      "muscles": {
       "biceps": {
-       "level": 2,
+       "level": 3,
        "action": "holding"
       },
       "forearms": {
@@ -1201,7 +1201,7 @@
        "action": "holding"
       }
      },
-     "evidence": "Reasoned.",
+     "evidence": "Activity stayed high to the top in Oliveira 2009 (22 people). Level is an estimate.",
      "sources": [
       "oliv"
      ]
@@ -1213,18 +1213,19 @@
      "breath": "in",
      "muscles": {
       "biceps": {
-       "level": 3,
+       "level": 2,
        "action": "lengthening"
       },
       "forearms": {
-       "level": 2,
+       "level": 1,
        "action": "holding"
       }
      },
-     "evidence": "Stretched position is under load on the way down. Levels reasoned.",
+     "evidence": "Stretched position is under load on the way down. Levels reasoned. Less activity on the way down than up in all three curls Oliveira measured.",
      "sources": [
       "zab",
-      "kass"
+      "kass",
+      "oliv"
      ]
     }
    ],
@@ -1263,7 +1264,7 @@
      ]
     }
    ],
-   "safety": "Get into place with the dumbbells on your thighs, lie back, then let them hang. Stop for pain at the front of the shoulder or a pop at the elbow.",
+   "safety": "Get into place with the dumbbells on your thighs, lie back, then let them hang. Stop for pain at the front of the shoulder or a pop at the elbow. Pregnant: keep time leaning back short from the second trimester; ask your doctor.",
    "bestSecondView": "front: two dumbbells, palms up, bench behind",
    "disagreements": [
     {
@@ -1463,14 +1464,15 @@
        "action": "shortening"
       },
       "forearms": {
-       "level": 2,
+       "level": 1,
        "action": "holding"
       }
      },
-     "evidence": "Preacher dumbbell curl activity was high only over a short part of the range (22 people).",
+     "evidence": "Preacher dumbbell curl activity was high only over a short part of the range (22 people). ACE measured less brachioradialis work in incline and preacher curls than in the others.",
      "sources": [
       "ace184",
-      "oliv"
+      "oliv",
+      "acest"
      ]
     },
     {
@@ -1501,26 +1503,27 @@
      "breath": "in",
      "muscles": {
       "biceps": {
-       "level": 3,
+       "level": 2,
        "action": "lengthening"
       },
       "forearms": {
-       "level": 2,
+       "level": 1,
        "action": "holding"
       }
      },
-     "evidence": "Lower part of the range trained with more growth than the upper part. Levels are estimates.",
+     "evidence": "Lower part of the range trained with more growth than the upper part. Levels are estimates. Less activity on the way down than up in all three curls Oliveira measured.",
      "sources": [
       "pedr",
       "sbsrom",
-      "ace184"
+      "ace184",
+      "oliv"
      ]
     }
    ],
    "mistakes": [
     {
      "wrong": "Dropping fast into a straight arm",
-     "fix": "Take two or three seconds down and stop just short of locking.",
+     "fix": "Lower slowly and stop just short of locking.",
      "why": "Most distal biceps tears on video happened with a nearly straight elbow and palm up, mostly while holding; one preacher curl tear is reported.",
      "sources": [
       "jukes",
@@ -1572,6 +1575,14 @@
      "default": "Either works.",
      "sources": [
       "nunes"
+     ]
+    },
+    {
+     "topic": "How high to curl",
+     "positions": "The ACE machine page curls until the elbows bend no further. With a free weight the load is gone once the forearms are upright.",
+     "default": "Stop short of upright with a free weight. On a machine, bend fully.",
+     "sources": [
+      "ace184"
      ]
     }
    ],
@@ -1705,6 +1716,16 @@
      "url": "https://pubmed.ncbi.nlm.nih.gov/42829982/",
      "read": "abstract",
      "sample": "21 untrained adults"
+    },
+    {
+     "id": "acest",
+     "tier": 1,
+     "title": "ACE Study Reveals Best Biceps Exercises (ACE commissioned, not peer reviewed)",
+     "author": "ACE",
+     "year": "2014",
+     "url": "https://www.acefitness.org/continuing-education/prosource/august-2014/4933/ace-study-reveals-best-biceps-exercises/",
+     "read": "full",
+     "sample": "8 men, 8 women"
     }
    ],
    "build": [
@@ -1768,7 +1789,7 @@
        "action": "holding"
       }
      },
-     "evidence": "Position from ACE study description. Levels are estimates.",
+     "evidence": "ACE describes only the upper arm braced against the leg. Seat, stance and lean are coaching judgement. Levels are estimates.",
      "sources": [
       "acest"
      ]
@@ -1936,11 +1957,7 @@
    ],
    "build": [
     {
-     "text": "Long upper arms or a low bench: the elbow can sit higher on the thigh.",
-     "basis": "coaching judgement"
-    },
-    {
-     "text": "Short arms: a lower bench or wider feet helps you reach the thigh without rounding.",
+     "text": "Arm does not reach your thigh comfortably: lean further from the hips with a flat back, or set your feet wider.",
      "basis": "coaching judgement"
     }
    ],
@@ -2674,7 +2691,7 @@
     {
      "wrong": "Reaching the arm as far back as it will go",
      "fix": "Stay a little short of your limit.",
-     "why": "A maximum position gave no extra growth over arm by the side (24 men).",
+     "why": "A near-maximum position gave no extra growth over arm by the side (24 men).",
      "sources": [
       "lars"
      ]

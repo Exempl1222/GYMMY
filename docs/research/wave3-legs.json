@@ -1,0 +1,2976 @@
+{
+ "exercises": [
+  {
+   "name": "Bulgarian Split Squat",
+   "setup": "Rear foot on a knee-height bench, front foot well forward, feet hip width apart. Dumbbell in each hand.",
+   "phases": [
+    {
+     "name": "Set",
+     "do": "Stand tall on your front leg. Back foot rests.",
+     "feel": "Front foot flat and firm.",
+     "breath": "in",
+     "muscles": {
+      "glutes": {
+       "level": 1,
+       "action": "holding"
+      },
+      "quads": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abductors": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Setup from ACE, which holds one dumbbell at the chest. Levels reasoned.",
+     "sources": [
+      "acebss"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Drop your back knee toward the floor.",
+     "feel": "Front thigh and buttock loading.",
+     "breath": "in",
+     "muscles": {
+      "glutes": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "quads": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "adductors": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "hamstrings": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "abductors": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE coaching. Levels reasoned.",
+     "sources": [
+      "acebss"
+     ]
+    },
+    {
+     "name": "Bottom",
+     "do": "Stop just above the floor. Front heel down.",
+     "feel": "Deep stretch in the front buttock.",
+     "breath": "hold",
+     "muscles": {
+      "glutes": {
+       "level": 3,
+       "action": "holding"
+      },
+      "quads": {
+       "level": 3,
+       "action": "holding"
+      },
+      "adductors": {
+       "level": 2,
+       "action": "holding"
+      },
+      "hamstrings": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abductors": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "EMG was highest at the bottom (20 women). Levels are estimates.",
+     "sources": [
+      "mcc",
+      "acebss"
+     ]
+    },
+    {
+     "name": "Drive up",
+     "do": "Push through your front foot to stand.",
+     "feel": "Front leg does the work.",
+     "breath": "out",
+     "muscles": {
+      "glutes": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "quads": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "adductors": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "hamstrings": {
+       "level": 1,
+       "action": "shortening"
+      },
+      "abductors": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "EMG in men and women shows glutes and thigh working; front foot carried most of the force. Levels are estimates.",
+     "sources": [
+      "mcc",
+      "maus",
+      "helme",
+      "acebss"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Pushing hard off the back foot",
+     "fix": "Let the back foot balance you. Drive with the front.",
+     "why": "The front foot carried about 84 percent of the force (26 men).",
+     "sources": [
+      "helme"
+     ]
+    },
+    {
+     "wrong": "Front heel lifting",
+     "fix": "Move the front foot forward until the heel stays down.",
+     "why": "ACE presses the front foot into the floor to stand.",
+     "sources": [
+      "acebss"
+     ]
+    },
+    {
+     "wrong": "Feet on one narrow line",
+     "fix": "Keep your feet hip width apart, like two rails.",
+     "why": "ACE starts hip width, which gives you a steadier base.",
+     "sources": [
+      "acebss"
+     ]
+    },
+    {
+     "wrong": "Dropping onto the back knee",
+     "fix": "Lower under control and stop just above the floor.",
+     "why": "ACE turns the rep around before the knee lands.",
+     "sources": [
+      "acebss"
+     ]
+    }
+   ],
+   "safety": "Start with no weight while you learn the balance. Stand close to something you can hold. If a rep goes wrong, drop the dumbbells and step the back foot down.",
+   "build": [
+    {
+     "text": "A longer stance asks more of the buttock. About one leg length is a useful start.",
+     "basis": "Split squat study with rear foot on the floor, used here as a guide",
+     "sources": [
+      "song"
+     ]
+    },
+    {
+     "text": "Long thighs may need the front foot further forward to keep the heel down.",
+     "basis": "geometry"
+    },
+    {
+     "text": "Short legs: use a lower bench or step, so the back leg is comfortable.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    "Set: front hip and knee nearly straight (about 10 deg), rear foot laces-down on bench at knee height, rear knee bent about 60 to 80 deg; torso 0 to 10 deg forward; arms hang with dumbbells.",
+    "Lower: front knee flexes to about 95 to 105 deg and front hip about 95 to 100 deg (split squat, Song 2023); torso leans to about 10 to 25 deg forward with straight back (estimate); front shin tilts forward a little; front foot fixed.",
+    "Bottom: front thigh about parallel; rear knee a few cm off floor, bent about 90 to 110 deg, rear hip slightly extended; dumbbells hang beside front shin/ankle; hips travel mostly straight down.",
+    "Drive up: front hip and knee extend together back to start; torso returns to 0 to 10 deg; neither foot moves; shoulder blades down, arms straight."
+   ],
+   "views": {
+    "best": "side",
+    "second": "front: hip width stance, front knee tracking over toes, level hips."
+   },
+   "checks": {
+    "men": "Activation and force data include men (20 students, 26 trained lifters, 8 rugby players), mostly at moderate to heavy loads. No different technique was found.",
+    "women": "Tested in 20 trained women (EMG highest at the bottom). Mausehund tested a mixed or unstated group. No technique change for women was found in 2 searches.",
+    "height": "No study of height or limb length on this lift; none found in 2 searches. Split squat work set stance from leg length, so scale the stance to your legs."
+   },
+   "disagreements": [
+    {
+     "topic": "Stance length",
+     "positions": "Song: longer split squat steps raised glute and hip extensor work and suggested about one leg length (rear foot on floor). ACE gives no number.",
+     "default": "About one leg length, then adjust for a flat front heel.",
+     "sources": [
+      "song",
+      "acebss"
+     ]
+    },
+    {
+     "topic": "Hamstrings",
+     "positions": "RFESS gave more biceps femoris EMG than a split squat (Mausehund). EMG is not growth.",
+     "default": "Show hamstrings as a helper only.",
+     "sources": [
+      "maus"
+     ]
+    },
+    {
+     "topic": "Where the weight goes",
+     "positions": "ACE holds one dumbbell vertically at the chest; other studies used a barbell or two dumbbells.",
+     "default": "Draw a dumbbell in each hand at the sides.",
+     "sources": [
+      "acebss",
+      "maus"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "acebss",
+     "tier": 1,
+     "title": "How To Do a Bulgarian Split Squat (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/366/bulgarian-split-squat/",
+     "read": "full",
+     "sample": "coaching page, no sample"
+    },
+    {
+     "id": "mcc",
+     "tier": 1,
+     "title": "Hip and Knee Extensor Activation During the Hip Thrust and Rear-Foot-Elevated Split Squat in Trained Females",
+     "author": "McCurdy K et al.",
+     "year": "2021",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33900255/",
+     "read": "abstract",
+     "sample": "20 women"
+    },
+    {
+     "id": "maus",
+     "tier": 1,
+     "title": "Muscle Activation in Unilateral Barbell Exercises: Implications for Strength Training and Rehabilitation",
+     "author": "Mausehund L et al.",
+     "year": "2019",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/29870422/",
+     "read": "abstract",
+     "sample": "11 moderately strength trained adults"
+    },
+    {
+     "id": "helme",
+     "tier": 1,
+     "title": "Is the Rear Foot Elevated Split Squat Unilateral? An Investigation Into the Kinetic and Kinematic Demands",
+     "author": "Helme M et al.",
+     "year": "2022",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32796420/",
+     "read": "abstract",
+     "sample": "26 trained men"
+    },
+    {
+     "id": "song",
+     "tier": 1,
+     "title": "Effects of step lengths on biomechanical characteristics of lower extremity during split squat movement",
+     "author": "Song Q et al.",
+     "year": "2023",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10667687/",
+     "read": "full",
+     "sample": "20 male students; split squat, rear foot on the floor"
+    }
+   ]
+  },
+  {
+   "name": "Walking Lunge",
+   "setup": "Stand tall with feet hip width, a dumbbell in each hand, clear straight path ahead.",
+   "phases": [
+    {
+     "name": "Stand",
+     "do": "Stand tall, ribs down, shoulders back.",
+     "feel": "Balanced on your feet.",
+     "breath": "in",
+     "muscles": {
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abductors": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE setup for a walking lunge with a twist added. Levels reasoned.",
+     "sources": [
+      "acewalk"
+     ]
+    },
+    {
+     "name": "Step",
+     "do": "Step forward, heel first. Plant the whole foot.",
+     "feel": "Front leg catching you.",
+     "breath": "in",
+     "muscles": {
+      "quads": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "abductors": {
+       "level": 2,
+       "action": "holding"
+      },
+      "adductors": {
+       "level": 1,
+       "action": "holding"
+      },
+      "hamstrings": {
+       "level": 1,
+       "action": "holding"
+      },
+      "calves": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE cue (heel strikes first); quads work to brake the landing (5 athletes).",
+     "sources": [
+      "acewalk",
+      "jon"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Sink your hips. Back knee toward floor, front foot still.",
+     "feel": "Front buttock and thigh stretch.",
+     "breath": "in",
+     "muscles": {
+      "glutes": {
+       "level": 3,
+       "action": "lengthening"
+      },
+      "quads": {
+       "level": 3,
+       "action": "lengthening"
+      },
+      "adductors": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "hamstrings": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abductors": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE cue. EMG studies measure glutes and thighs high; levels are estimates.",
+     "sources": [
+      "acewalk",
+      "esc"
+     ]
+    },
+    {
+     "name": "Drive through",
+     "do": "Push through the front foot. Swing back leg through.",
+     "feel": "Front leg lifts you.",
+     "breath": "out",
+     "muscles": {
+      "glutes": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "quads": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "adductors": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "hamstrings": {
+       "level": 1,
+       "action": "shortening"
+      },
+      "abductors": {
+       "level": 2,
+       "action": "holding"
+      },
+      "calves": {
+       "level": 1,
+       "action": "shortening"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE cue. Walking lunges gave more glute EMG than static ones (12 women). Levels are estimates.",
+     "sources": [
+      "acewalk",
+      "bez"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Very short steps",
+     "fix": "Step long enough that the front heel stays flat.",
+     "why": "Longer steps gave more glute, thigh and hamstring activity in forward lunges (20 adults).",
+     "sources": [
+      "esc"
+     ]
+    },
+    {
+     "wrong": "Wobbling side to side",
+     "fix": "Keep feet hip width apart. Go slower.",
+     "why": "ACE: avoid sideways tilting or swaying of the upper body.",
+     "sources": [
+      "acewalk"
+     ]
+    },
+    {
+     "wrong": "Driving the hips forward",
+     "fix": "Think down, not forward.",
+     "why": "ACE: dropping the hips limits how far the shin travels forward.",
+     "sources": [
+      "acewalk"
+     ]
+    },
+    {
+     "wrong": "Rounding your back",
+     "fix": "Lean from the hips and keep a long flat back.",
+     "why": "A small forward lean is fine; the bend should be at the hips.",
+     "sources": [
+      "acewalk",
+      "farr"
+     ]
+    }
+   ],
+   "safety": "Clear the floor first. Start without weight. If you lose balance, drop the dumbbells to your sides and bring your feet together.",
+   "build": [
+    {
+     "text": "Taller and longer legged: take longer steps. Judge by a flat front heel, not floor tiles.",
+     "basis": "Lunge studies scale steps to height or leg length",
+     "sources": [
+      "riem",
+      "stas"
+     ]
+    },
+    {
+     "text": "For more buttock, a slight forward lean from the hips is fine.",
+     "basis": "Trunk lean study of a forward lunge",
+     "sources": [
+      "farr"
+     ]
+    }
+   ],
+   "motion": [
+    "Stand: torso 0 deg, hips and knees straight, arms straight with dumbbells at sides, shoulder blades down.",
+    "Step: lead leg swings forward about half body height (Escamilla: 86 cm at 176 cm), heel lands first; rear foot stays put; torso 0 to 15 deg forward.",
+    "Lower: front knee about 90 to 100 deg, front hip about 90 deg, torso 10 to 20 deg forward (Escamilla); rear knee about 90 deg just above floor, rear heel raised on the ball of the foot; FRONT foot does not slide.",
+    "Drive through: front knee and hip extend, body travels forward and up, rear foot leaves floor and swings past; front foot stays planted; finish standing, then alternate."
+   ],
+   "views": {
+    "best": "side",
+    "second": "front: hip width foot placement, knee over toes, no sway."
+   },
+   "checks": {
+    "men": "Forward lunge and walking lunge EMG studies include men; no different technique was found.",
+    "women": "Trained women (12) showed high glute activity in walking lunges, more lower back activity when leaning forward. In a lunge test women used less knee bend and more hip extension than men; no cue change.",
+    "height": "No study of height effect on walking lunge form; none found in 2 searches. Studies scale step length to leg length or height, so do the same."
+   },
+   "disagreements": [
+    {
+     "topic": "Trunk angle",
+     "positions": "ACE: lean forward slightly at the hips. Stastny kept the trunk upright. Farrokhi: leaning forward raised hip extensor work.",
+     "default": "Upright to slightly leaning, back flat.",
+     "sources": [
+      "acewalk",
+      "stas",
+      "farr"
+     ]
+    },
+    {
+     "topic": "Which hand holds one dumbbell",
+     "positions": "With a single dumbbell, holding it opposite the front leg raised side-hip activity (28 people).",
+     "default": "Draw two dumbbells.",
+     "sources": [
+      "stas"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "acewalk",
+     "tier": 1,
+     "title": "Walking Lunges with Twists (exercise library; a walking lunge with a rotation added)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/139/x/",
+     "read": "full",
+     "sample": "coaching page, no sample"
+    },
+    {
+     "id": "jon",
+     "tier": 1,
+     "title": "Muscle activation and length changes during two lunge exercises: implications for rehabilitation",
+     "author": "Jönhagen S et al.",
+     "year": "2009",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/19708966/",
+     "read": "abstract",
+     "sample": "5 athletes; walking and jumping forward lunges"
+    },
+    {
+     "id": "esc",
+     "tier": 1,
+     "title": "Effects of Step Length and Stride Variation During Forward Lunges on Lower-Extremity Muscle Activity",
+     "author": "Escamilla RF et al.",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11843896/",
+     "read": "full",
+     "sample": "20 adults, men and women; forward lunge"
+    },
+    {
+     "id": "bez",
+     "tier": 1,
+     "title": "Influence of Trunk Position during Three Lunge Exercises on Muscular Activation in Trained Women",
+     "author": "Bezerra ES et al.",
+     "year": "2021",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34055138/",
+     "read": "abstract",
+     "sample": "12 trained women"
+    },
+    {
+     "id": "farr",
+     "tier": 1,
+     "title": "Trunk position influences the kinematics, kinetics, and muscle activity of the lead lower extremity during the forward lunge exercise",
+     "author": "Farrokhi S et al.",
+     "year": "2008",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/18591759/",
+     "read": "abstract",
+     "sample": "10 adults (5 men, 5 women); forward lunge"
+    },
+    {
+     "id": "riem",
+     "tier": 1,
+     "title": "Biomechanical comparison of forward and lateral lunges at varying step lengths",
+     "author": "Riemann B et al.",
+     "year": "2013",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/23584319/",
+     "read": "abstract",
+     "sample": "16 men, 16 women"
+    },
+    {
+     "id": "stas",
+     "tier": 1,
+     "title": "Does the Dumbbell-Carrying Position Change the Muscle Activity in Split Squats and Walking Lunges?",
+     "author": "Stastny P et al.",
+     "year": "2015",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4640053/",
+     "read": "full",
+     "sample": "14 trained and 14 untrained"
+    }
+   ]
+  },
+  {
+   "name": "Reverse Lunge",
+   "setup": "Stand tall, feet hip width, dumbbell in each hand. Room to step back.",
+   "phases": [
+    {
+     "name": "Stand",
+     "do": "Stand tall on both feet, ribs down.",
+     "feel": "Weight over your front foot.",
+     "breath": "in",
+     "muscles": {
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abductors": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE setup. Levels reasoned.",
+     "sources": [
+      "acerev"
+     ]
+    },
+    {
+     "name": "Step back",
+     "do": "Step back onto the ball of your foot.",
+     "feel": "Front leg takes your weight.",
+     "breath": "in",
+     "muscles": {
+      "quads": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "abductors": {
+       "level": 2,
+       "action": "holding"
+      },
+      "adductors": {
+       "level": 1,
+       "action": "holding"
+      },
+      "hamstrings": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE cue. Levels reasoned.",
+     "sources": [
+      "acerev"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Back knee toward the floor. Front foot still.",
+     "feel": "Front buttock and thigh stretch.",
+     "breath": "in",
+     "muscles": {
+      "glutes": {
+       "level": 3,
+       "action": "lengthening"
+      },
+      "quads": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "adductors": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "hamstrings": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abductors": {
+       "level": 2,
+       "action": "holding"
+      },
+      "calves": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE cue; knee and hip angles matched the forward lunge (9 men). Levels are estimates.",
+     "sources": [
+      "acerev",
+      "comf"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": "Push through front foot. Bring back leg forward.",
+     "feel": "Front leg pulls you up.",
+     "breath": "out",
+     "muscles": {
+      "glutes": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "quads": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "adductors": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "hamstrings": {
+       "level": 1,
+       "action": "shortening"
+      },
+      "abductors": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE cue. Levels are estimates.",
+     "sources": [
+      "acerev"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Pushing off the back foot",
+     "fix": "Press through the front foot to return.",
+     "why": "ACE: press the front foot down and pull the knee back.",
+     "sources": [
+      "acerev"
+     ]
+    },
+    {
+     "wrong": "Stepping back on a tightrope",
+     "fix": "Step straight back, hip width apart.",
+     "why": "ACE sets feet hip width, which keeps you steadier.",
+     "sources": [
+      "acerev"
+     ]
+    },
+    {
+     "wrong": "Short step, front heel lifting",
+     "fix": "Step further back until the front heel stays down.",
+     "why": "You work through a flat front foot.",
+     "sources": [],
+     "basis": "coaching judgement"
+    },
+    {
+     "wrong": "Collapsing the chest",
+     "fix": "Keep your chest up and back long.",
+     "why": "ACE: keep the chest raised.",
+     "sources": [
+      "acerev"
+     ]
+    }
+   ],
+   "safety": "Start without weight. Look ahead, keep the space behind you clear, and lower the back knee gently.",
+   "build": [
+    {
+     "text": "Long legs: step further back so the front heel stays down.",
+     "basis": "geometry"
+    },
+    {
+     "text": "Learn this before forward lunges if your knees dislike lunging: it loaded them a little less in testing.",
+     "basis": "Comfort 2015, bodyweight, 9 men",
+     "sources": [
+      "comf"
+     ]
+    }
+   ],
+   "motion": [
+    "Stand: torso 0 deg, legs straight, dumbbells hang.",
+    "Step back: one foot reaches back about a lunge step, lands on the ball of the foot; front foot never moves; hips begin to drop.",
+    "Lower: front knee about 90 to 100 deg, front hip about 90 deg, shin near vertical to slightly forward; torso 10 to 20 deg forward (estimate from forward lunge); rear knee about 90 deg just above floor; hips move down and slightly back.",
+    "Return: front hip and knee extend, torso back to upright, rear leg swings forward to meet front foot; front foot planted all rep."
+   ],
+   "views": {
+    "best": "side",
+    "second": "front: hip width track, front knee over toes, level hips."
+   },
+   "checks": {
+    "men": "Compared with a forward lunge in 9 men: same knee and hip angles, smaller hip moment in the reverse lunge. No different technique found.",
+    "women": "No reverse lunge study in women was found in 2 searches. Lunge studies in women show less knee bend and more hip extension than men; use the same cues.",
+    "height": "No study of height or limb length on reverse lunge; none found in 2 searches. Scale the step to your legs."
+   },
+   "disagreements": [
+    {
+     "topic": "Hip work against forward lunge",
+     "positions": "Comfort: the forward lunge had the higher hip moment, with the same joint angles, at bodyweight.",
+     "default": "Treat both as glute and quad lifts.",
+     "sources": [
+      "comf"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "acerev",
+     "tier": 1,
+     "title": "Reverse Lunge (exercise library, barbell)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/319/x/",
+     "read": "full",
+     "sample": "coaching page, no sample"
+    },
+    {
+     "id": "comf",
+     "tier": 1,
+     "title": "Joint Kinetics and Kinematics During Common Lower Limb Rehabilitation Exercises",
+     "author": "Comfort P et al.",
+     "year": "2015",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/26418958/",
+     "read": "abstract",
+     "sample": "9 men; bodyweight forward and reverse lunge"
+    }
+   ]
+  },
+  {
+   "name": "Step-Up",
+   "setup": "Face a knee-height or lower box, dumbbells at your sides. Put one whole foot on it.",
+   "phases": [
+    {
+     "name": "Plant",
+     "do": "Whole foot on the box, knee over toes.",
+     "feel": "Front leg ready to push.",
+     "breath": "in",
+     "muscles": {
+      "glutes": {
+       "level": 2,
+       "action": "holding"
+      },
+      "quads": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abductors": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE setup. Levels reasoned.",
+     "sources": [
+      "acestep"
+     ]
+    },
+    {
+     "name": "Step up",
+     "do": "Drive through the top foot to stand.",
+     "feel": "Top leg buttock and thigh.",
+     "breath": "out",
+     "muscles": {
+      "glutes": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "quads": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "adductors": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "hamstrings": {
+       "level": 1,
+       "action": "shortening"
+      },
+      "abductors": {
+       "level": 2,
+       "action": "holding"
+      },
+      "calves": {
+       "level": 1,
+       "action": "shortening"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "EMG (15 trained women) and modelled forces (9 men). Levels are estimates.",
+     "sources": [
+      "sim",
+      "kipp",
+      "acestep"
+     ]
+    },
+    {
+     "name": "Top",
+     "do": "Stand tall on the box, hips level.",
+     "feel": "Balanced and tall.",
+     "breath": "hold",
+     "muscles": {
+      "glutes": {
+       "level": 2,
+       "action": "holding"
+      },
+      "quads": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abductors": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE coaching. Levels reasoned.",
+     "sources": [
+      "acestep"
+     ]
+    },
+    {
+     "name": "Step down",
+     "do": "Reach back and lower slowly to the floor.",
+     "feel": "Top leg braking.",
+     "breath": "in",
+     "muscles": {
+      "glutes": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "quads": {
+       "level": 3,
+       "action": "lengthening"
+      },
+      "adductors": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "hamstrings": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "abductors": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE cue. Stepping down stressed the kneecap more than stepping up (20 adults).",
+     "sources": [
+      "acestep",
+      "chink"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Springing off the floor foot",
+     "fix": "Push mostly with the foot on the box.",
+     "why": "Keeps the work in the top leg. ACE does describe a push from the floor foot.",
+     "sources": [],
+     "basis": "coaching judgement"
+    },
+    {
+     "wrong": "Knee caving in",
+     "fix": "Point the knee over your second toe.",
+     "why": "ACE asks you to keep the knee aligned over the second toe.",
+     "sources": [
+      "acestep"
+     ]
+    },
+    {
+     "wrong": "Folding far forward",
+     "fix": "Keep your chest up; lean only a little.",
+     "why": "ACE allows torso and shin slightly past vertical, not excessive.",
+     "sources": [
+      "acestep"
+     ]
+    },
+    {
+     "wrong": "Dropping back down",
+     "fix": "Lower slowly and land softly.",
+     "why": "Stepping down loaded the kneecap more than stepping up.",
+     "sources": [
+      "chink"
+     ]
+    }
+   ],
+   "safety": "Use a stable box that will not slide. Start low and without weight. Set your whole foot on the box before pushing.",
+   "build": [
+    {
+     "text": "Short legs: use a lower box. Start where your thigh is at most level with the floor.",
+     "basis": "coaching judgement"
+    },
+    {
+     "text": "Sore knees: use a lower step and lower gently.",
+     "basis": "Step-down kneecap stress study; box height itself was fixed at a 45 degree knee",
+     "sources": [
+      "chink"
+     ]
+    }
+   ],
+   "motion": [
+    "Plant: top foot flat on box, top knee bent about 80 to 100 deg (box near knee height, estimate), floor leg straight; torso 0 to 15 deg forward; dumbbells hang.",
+    "Step up: hips travel up and forward over top foot; top hip and knee extend to straight; torso and shin move slightly past vertical; floor foot leaves and rises to the box.",
+    "Top: both feet on box, hips and knees straight, torso 0 deg.",
+    "Step down: trailing foot steps back to floor first; top knee and hip flex slowly; torso leans slightly forward; top foot stays planted on box."
+   ],
+   "views": {
+    "best": "side",
+    "second": "front: knee over second toe, level pelvis, foot fully on box."
+   },
+   "checks": {
+    "men": "Modelled muscle forces in 9 adults in a study of men: step-up raised glute and quad forces with load. No different technique found.",
+    "women": "Tested in 15 trained women on an 18 inch box; the plain step-up beat three other versions for glutes and hamstrings. Women used less knee bend than men in a step-up-and-over test.",
+    "height": "No study of height or limb length on step-up form; none found in 4 searches. Set the box by your own thigh, not a fixed height."
+   },
+   "disagreements": [
+    {
+     "topic": "The trailing leg",
+     "positions": "ACE pushes off the floor foot; many coaches keep that leg quiet.",
+     "default": "Draw the top leg doing the work; floor foot barely helps.",
+     "sources": [
+      "acestep"
+     ]
+    },
+    {
+     "topic": "Box height",
+     "positions": "A trained women study used 45.7 cm; a knee study set height by a 45 degree knee. No comparison of heights was found.",
+     "default": "Knee height or lower.",
+     "sources": [
+      "sim",
+      "chink"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "acestep",
+     "tier": 1,
+     "title": "Step-Up (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/28/x/",
+     "read": "full",
+     "sample": "coaching page, no sample"
+    },
+    {
+     "id": "sim",
+     "tier": 1,
+     "title": "Electromyographical analysis of lower extremity muscle activation during variations of the loaded step-up exercise",
+     "author": "Simenz CJ et al.",
+     "year": "2012",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/22237139/",
+     "read": "abstract",
+     "sample": "15 trained women, 45.7 cm box"
+    },
+    {
+     "id": "kipp",
+     "tier": 1,
+     "title": "Muscle Forces During the Squat, Split Squat, and Step-Up Across a Range of External Loads in College-Aged Men",
+     "author": "Kipp K, Kim H, Wolf WI",
+     "year": "2022",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32569122/",
+     "read": "abstract",
+     "sample": "9 men, modelled muscle forces"
+    },
+    {
+     "id": "chink",
+     "tier": 1,
+     "title": "Patellofemoral joint forces and stress during forward step-up, lateral step-up, and forward step-down exercises",
+     "author": "Chinkulprasert C et al.",
+     "year": "2011",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/21289449/",
+     "read": "abstract",
+     "sample": "20 adults"
+    }
+   ]
+  },
+  {
+   "name": "Lying Leg Curl",
+   "setup": "Lie face down, knees level with the machine pivot, pad on the lower calves just above the heels. Hold the handles.",
+   "phases": [
+    {
+     "name": "Start",
+     "do": "Legs almost straight, hips down, brace lightly.",
+     "feel": "Stretch behind your knees.",
+     "breath": "in",
+     "muscles": {
+      "hamstrings": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "calves": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE setup. Levels reasoned.",
+     "sources": [
+      "acelie"
+     ]
+    },
+    {
+     "name": "Curl",
+     "do": "Pull your heels toward your buttocks.",
+     "feel": "Back of the thighs working.",
+     "breath": "out",
+     "muscles": {
+      "hamstrings": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "calves": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Training and ACE coaching. Calf helps bend the knee (reasoned).",
+     "sources": [
+      "maeo",
+      "acelie",
+      "marc"
+     ]
+    },
+    {
+     "name": "Squeeze",
+     "do": "Pause, hips still on the pad.",
+     "feel": "Tight hamstrings.",
+     "breath": "hold",
+     "muscles": {
+      "hamstrings": {
+       "level": 3,
+       "action": "holding"
+      },
+      "calves": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE coaching. Levels reasoned.",
+     "sources": [
+      "acelie"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Return slowly until legs are nearly straight.",
+     "feel": "Hamstrings lengthening under control.",
+     "breath": "in",
+     "muscles": {
+      "hamstrings": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "calves": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE coaching. Levels reasoned.",
+     "sources": [
+      "acelie"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Arching your lower back",
+     "fix": "Brace, keep hips down, lighten the load.",
+     "why": "ACE: poor technique recruits the back muscles.",
+     "sources": [
+      "acelie"
+     ]
+    },
+    {
+     "wrong": "Knees out of line with the pivot",
+     "fix": "Slide until your knee joint sits at the axis.",
+     "why": "ACE aligns the middle of the knee with the lever axis.",
+     "sources": [
+      "acelie"
+     ]
+    },
+    {
+     "wrong": "Pad on the heels",
+     "fix": "Move the pad up to the lower calf.",
+     "why": "ACE: avoid contact at or just above the heel.",
+     "sources": [
+      "acelie"
+     ]
+    },
+    {
+     "wrong": "Dropping the weight",
+     "fix": "Take the way down slowly.",
+     "why": "ACE lowers the pads under control.",
+     "sources": [
+      "acelie"
+     ]
+    }
+   ],
+   "safety": "If you are pregnant or recently had a baby, avoid lying face down; use a seated curl and ask your doctor. Stop for a sharp pull behind the thigh or knee.",
+   "build": [
+    {
+     "text": "Line your knees with the pivot first, then set the ankle pad. Height changes pad settings, not form.",
+     "basis": "ACE machine setup",
+     "sources": [
+      "acelie"
+     ]
+    },
+    {
+     "text": "Ankle angle is a matter of comfort; it did not change hamstring growth in one study.",
+     "basis": "Summary by Stronger by Science",
+     "sources": [
+      "sbsham"
+     ]
+    }
+   ],
+   "motion": [
+    "Start: prone, hips slightly flexed about 30 deg on angled pad (Maeo), knees 0 to 10 deg, just off the bench end at the pivot; hands hold handles; head neutral.",
+    "Curl: only shins move; knees to about 90 to 120 deg, pads travel up toward buttocks; hips and torso stay on bench.",
+    "Squeeze: hold at top; shins near vertical or slightly past.",
+    "Lower: knees extend back to start over about 2 s; no change in torso."
+   ],
+   "views": {
+    "best": "side",
+    "second": "back: both legs level, hips square on the pad."
+   },
+   "checks": {
+    "men": "Prone curl data include 15 trained men (isometric). No different technique found.",
+    "women": "The seated against prone training study used adults of both sexes is not stated; women-only EMG (15) included a leg curl. No technique difference found.",
+    "height": "No study of height on leg curl form; none found in 2 searches. Set the machine so pivot and knee line up."
+   },
+   "disagreements": [
+    {
+     "topic": "Lying against seated",
+     "positions": "Maeo: seated grew hamstrings more (14 against 9 percent). Stronger by Science: lying grew the sartorius more.",
+     "default": "Lying is a fine second curl.",
+     "sources": [
+      "maeo",
+      "sbsham"
+     ]
+    },
+    {
+     "topic": "Ankle position",
+     "positions": "Marchetti: more prone force with the ankle pulled up; hamstring EMG unchanged.",
+     "default": "Ankle relaxed or pulled up, either is fine.",
+     "sources": [
+      "marc"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "acelie",
+     "tier": 1,
+     "title": "Lying Hamstrings Curl (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/153/lying-hamstrings-curl/",
+     "read": "full",
+     "sample": "coaching page, no sample"
+    },
+    {
+     "id": "maeo",
+     "tier": 1,
+     "title": "Greater Hamstrings Muscle Hypertrophy but Similar Damage Protection after Training at Long versus Short Muscle Lengths",
+     "author": "Maeo S et al.",
+     "year": "2021",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7969179/",
+     "read": "full",
+     "sample": "20 adults, one leg seated and one prone, 12 weeks"
+    },
+    {
+     "id": "marc",
+     "tier": 1,
+     "title": "Different Knee and Ankle Positions Affect Force and Muscle Activation During Prone Leg Curl in Trained Subjects",
+     "author": "Marchetti PH et al.",
+     "year": "2021",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/31469769/",
+     "read": "abstract",
+     "sample": "15 trained men, isometric"
+    },
+    {
+     "id": "sbsham",
+     "tier": 2,
+     "title": "Exercise selection for the hamstrings: a guide",
+     "author": "Milo Wolf, Stronger by Science",
+     "year": "2025",
+     "url": "https://www.strongerbyscience.com/exercise-selection-hamstrings/",
+     "read": "full",
+     "sample": "review article, no sample"
+    }
+   ]
+  },
+  {
+   "name": "Seated Leg Curl",
+   "setup": "Sit back, knees at the machine pivot, ankle pad behind lower calves, thigh pad snug above the knees.",
+   "phases": [
+    {
+     "name": "Start",
+     "do": "Legs nearly straight, hips and back on seat.",
+     "feel": "Stretch in your hamstrings.",
+     "breath": "in",
+     "muscles": {
+      "hamstrings": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "calves": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Study setup (hips at 90 degrees, pelvis strapped). Levels reasoned.",
+     "sources": [
+      "maeo"
+     ]
+    },
+    {
+     "name": "Curl",
+     "do": "Pull your heels down and under the seat.",
+     "feel": "Back of thighs working.",
+     "breath": "out",
+     "muscles": {
+      "hamstrings": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "calves": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "12 weeks of training grew hamstrings (20 adults). Calf role reasoned.",
+     "sources": [
+      "maeo",
+      "sbsham"
+     ]
+    },
+    {
+     "name": "Squeeze",
+     "do": "Pause with knees bent.",
+     "feel": "Hamstrings tight.",
+     "breath": "hold",
+     "muscles": {
+      "hamstrings": {
+       "level": 3,
+       "action": "holding"
+      },
+      "calves": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned.",
+     "sources": [
+      "maeo"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": "Let your legs rise slowly to nearly straight.",
+     "feel": "Long stretch under control.",
+     "breath": "in",
+     "muscles": {
+      "hamstrings": {
+       "level": 3,
+       "action": "lengthening"
+      },
+      "calves": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Long muscle length is where the seated curl differs; levels are estimates.",
+     "sources": [
+      "maeo",
+      "sbsham"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Knees not at the pivot",
+     "fix": "Move the backrest until knee and axis match.",
+     "why": "Same rule ACE gives for the lying curl.",
+     "sources": [
+      "acelie"
+     ]
+    },
+    {
+     "wrong": "Hips lifting or sliding",
+     "fix": "Tighten the thigh pad or belt.",
+     "why": "The study strapped the pelvis to stop extra movement.",
+     "sources": [
+      "maeo"
+     ]
+    },
+    {
+     "wrong": "Short half reps",
+     "fix": "Use the range from nearly straight to about 90 degrees or more.",
+     "why": "The study grew muscle through 0 to 90 degrees.",
+     "sources": [
+      "maeo"
+     ]
+    },
+    {
+     "wrong": "Letting the weight yank you back",
+     "fix": "Return slowly.",
+     "why": "Control keeps tension and protects the knees.",
+     "sources": [],
+     "basis": "coaching judgement"
+    }
+   ],
+   "safety": "Start light, keep the thigh pad snug, and stop for sharp pain behind the knee or thigh. Do not let the weight snap your knees straight.",
+   "build": [
+    {
+     "text": "Short legs: move the backrest forward so knees still reach the pivot.",
+     "basis": "geometry"
+    },
+    {
+     "text": "Want more stretch? Sit tall or lean forward slightly from the hips.",
+     "basis": "Forward lean used in a later study, summarised by Stronger by Science",
+     "sources": [
+      "sbsham"
+     ]
+    }
+   ],
+   "motion": [
+    "Start: seated, hips about 90 deg (Maeo), back on pad, knees about 10 deg flexion (nearly straight), ankle pad behind lower calf, thigh pad on lower thigh.",
+    "Curl: shins swing down and back; knees to about 90 to 110 deg; thighs and torso still.",
+    "Squeeze: hold at the bottom.",
+    "Return: knees extend slowly to start."
+   ],
+   "views": {
+    "best": "side",
+    "second": "front: legs even, thigh pad across both thighs."
+   },
+   "checks": {
+    "men": "The 12 week study used healthy adults, sex mix not stated in the abstract. No sex difference in technique found.",
+    "women": "No women-only seated leg curl training study was found in 1 search. Use the same setup.",
+    "height": "No study of height on seated leg curl form; none found in 1 search. Adjust backrest and pads."
+   },
+   "disagreements": [
+    {
+     "topic": "Which curl is best",
+     "positions": "Maeo and Stronger by Science: seated likely best for overall hamstring growth. Nordic and lying help other parts.",
+     "default": "Offer seated as the first curl.",
+     "sources": [
+      "maeo",
+      "sbsham"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "maeo",
+     "tier": 1,
+     "title": "Greater Hamstrings Muscle Hypertrophy but Similar Damage Protection after Training at Long versus Short Muscle Lengths",
+     "author": "Maeo S et al.",
+     "year": "2021",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7969179/",
+     "read": "full",
+     "sample": "20 adults, one leg seated and one prone, 12 weeks"
+    },
+    {
+     "id": "sbsham",
+     "tier": 2,
+     "title": "Exercise selection for the hamstrings: a guide",
+     "author": "Milo Wolf, Stronger by Science",
+     "year": "2025",
+     "url": "https://www.strongerbyscience.com/exercise-selection-hamstrings/",
+     "read": "full",
+     "sample": "review article, no sample"
+    },
+    {
+     "id": "acelie",
+     "tier": 1,
+     "title": "Lying Hamstrings Curl (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/153/lying-hamstrings-curl/",
+     "read": "full",
+     "sample": "coaching page, no sample"
+    }
+   ]
+  },
+  {
+   "name": "Nordic Curl",
+   "setup": "Kneel on a padded mat, ankles held firmly by a strap or partner. Body straight, hands ready in front.",
+   "phases": [
+    {
+     "name": "Tall kneel",
+     "do": "Knees, hips, shoulders in line. Brace.",
+     "feel": "Glutes and belly firm.",
+     "breath": "in",
+     "muscles": {
+      "hamstrings": {
+       "level": 1,
+       "action": "holding"
+      },
+      "glutes": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      },
+      "calves": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Study setup. Levels reasoned.",
+     "sources": [
+      "aug"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Fall forward slowly, hips straight.",
+     "feel": "Hamstrings straining to brake you.",
+     "breath": "in",
+     "muscles": {
+      "hamstrings": {
+       "level": 3,
+       "action": "lengthening"
+      },
+      "calves": {
+       "level": 1,
+       "action": "holding"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Eccentric use measured in studies; levels are estimates.",
+     "sources": [
+      "aug",
+      "sar",
+      "mess"
+     ]
+    },
+    {
+     "name": "Catch",
+     "do": "When you cannot hold, catch with your hands.",
+     "feel": "Controlled landing on your hands.",
+     "breath": "out",
+     "muscles": {
+      "hamstrings": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "chest": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "triceps": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Study procedure: hands out to catch. Arm levels reasoned.",
+     "sources": [
+      "aug"
+     ]
+    },
+    {
+     "name": "Push back",
+     "do": "Push off the floor and pull back up.",
+     "feel": "Hamstrings and arms together.",
+     "breath": "out",
+     "muscles": {
+      "hamstrings": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "chest": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "triceps": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "shortening"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "A push from the hands to help you up is a common regression (judgement).",
+     "sources": [
+      "aug"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Folding at the hips",
+     "fix": "Keep hips forward so you stay straight from knee to head.",
+     "why": "The standard version keeps hips neutral; bending changes the exercise.",
+     "sources": [
+      "sar"
+     ]
+    },
+    {
+     "wrong": "Dropping instead of braking",
+     "fix": "Lower only as far as you can control.",
+     "why": "The point is the slow lean until you cannot hold it.",
+     "sources": [
+      "aug"
+     ]
+    },
+    {
+     "wrong": "No way to stop",
+     "fix": "Keep hands ready, or use a band for help.",
+     "why": "Studies catch with the hands; band help gave similar gains with less soreness.",
+     "sources": [
+      "aug",
+      "ish"
+     ]
+    },
+    {
+     "wrong": "Going all out on day one",
+     "fix": "Start with few reps and band help.",
+     "why": "Soreness was higher without assistance in youth players.",
+     "sources": [
+      "ish"
+     ]
+    }
+   ],
+   "safety": "Catch yourself with your hands, onto a mat. Never do it without anchored ankles. Stop for a sharp hamstring or knee pain. If pregnant or recently postpartum, skip it (face down) and ask your doctor.",
+   "build": [
+    {
+     "text": "Too hard? Loop a band round your chest to a high point. Use less help as you get stronger.",
+     "basis": "Assisted Nordic trials",
+     "sources": [
+      "ish",
+      "alt"
+     ]
+    },
+    {
+     "text": "Longer, taller bodies usually find it harder: more weight further from the knees.",
+     "basis": "geometry, not tested"
+    },
+    {
+     "text": "A raised slope under your shins lets you go further under control.",
+     "basis": "Slope study, 18 adults",
+     "sources": [
+      "sar"
+     ]
+    }
+   ],
+   "motion": [
+    "Tall kneel: knees 90 deg on pad, hips 0 deg, torso 0 deg, ankles fixed, toes pulled toward shins, hands by sides with elbows bent ready.",
+    "Lower: knee angle opens; body from knees up stays a straight line, tilting to about 45 to 60 deg from vertical where most people lose control (Sarabon: peak torque after about 56 deg of travel; estimate).",
+    "Catch: fall the rest to horizontal-ish, palms hit floor first, elbows bend like a push up, chest near floor; knees near straight.",
+    "Push back: push with arms, hamstrings pull knees back to 90 deg; torso returns upright."
+   ],
+   "views": {
+    "best": "side",
+    "second": "front: knees hip width, hips square."
+   },
+   "checks": {
+    "men": "Most data are in men (29 untrained-to-trained men, 16 sprinters, 12 hockey players). Six weeks let men control the fall further.",
+    "women": "Tested in 6 women (MRI) and 15 trained women (EMG), with semitendinosus and biceps femoris activity. No different technique.",
+    "height": "No study of height or limb length on the Nordic curl; none found in 1 search. Longer bodies likely need more help."
+   },
+   "disagreements": [
+    {
+     "topic": "Ankle position",
+     "positions": "Toes pulled toward shins gave a later break point and more heel force than pointed toes (12 men).",
+     "default": "Pull the toes toward the shins.",
+     "sources": [
+      "vic"
+     ]
+    },
+    {
+     "topic": "Hip bend",
+     "positions": "Bending the hips raised torque but lowered EMG, and people could not hold it (18 adults).",
+     "default": "Keep hips straight.",
+     "sources": [
+      "sar"
+     ]
+    },
+    {
+     "topic": "Against other curls",
+     "positions": "Stronger by Science: the Nordic grew the short head and sartorius more; seated curl grew long head more.",
+     "default": "Keep as a strong second curl.",
+     "sources": [
+      "sbsham"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "aug",
+     "tier": 1,
+     "title": "Differences in Peak Knee Flexor Force between Eccentric-Only and Combined Eccentric-Concentric Nordic Hamstring Exercise",
+     "author": "Augustsson J, Andersson H",
+     "year": "2023",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9961423/",
+     "read": "full",
+     "sample": "15 elite junior and senior athletes (3 women, 12 men)"
+    },
+    {
+     "id": "sar",
+     "tier": 1,
+     "title": "Kinematic and electromyographic analysis of variations in Nordic hamstring exercise",
+     "author": "Šarabon N et al.",
+     "year": "2019",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6808554/",
+     "read": "full",
+     "sample": "18 adults (5 women, 13 men)"
+    },
+    {
+     "id": "mess",
+     "tier": 1,
+     "title": "Hamstring Muscle Use in Women During Hip Extension and the Nordic Hamstring Exercise: A Functional Magnetic Resonance Imaging Study",
+     "author": "Messer DJ et al.",
+     "year": "2018",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/29685059/",
+     "read": "abstract",
+     "sample": "6 women"
+    },
+    {
+     "id": "ish",
+     "tier": 1,
+     "title": "Less pain, same gain? A randomized controlled trial comparing assisted- versus non-assisted Nordic Hamstring exercise training",
+     "author": "Ishøi L et al.",
+     "year": "2025",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40056728/",
+     "read": "abstract",
+     "sample": "31 youth football players (under 14 and 15)"
+    },
+    {
+     "id": "alt",
+     "tier": 1,
+     "title": "Assisted or unassisted Nordic Hamstring Exercise? Resistance exercise determinants at a glance",
+     "author": "Alt T et al.",
+     "year": "2024",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33726613/",
+     "read": "abstract",
+     "sample": "16 male sprinters"
+    },
+    {
+     "id": "vic",
+     "tier": 1,
+     "title": "Effects of ankle position during the Nordic Hamstring exercise on range of motion, heel contact force and hamstring muscle activation",
+     "author": "Vicente-Mampel J et al.",
+     "year": "2024",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35045792/",
+     "read": "abstract",
+     "sample": "12 male hockey players"
+    },
+    {
+     "id": "sbsham",
+     "tier": 2,
+     "title": "Exercise selection for the hamstrings: a guide",
+     "author": "Milo Wolf, Stronger by Science",
+     "year": "2025",
+     "url": "https://www.strongerbyscience.com/exercise-selection-hamstrings/",
+     "read": "full",
+     "sample": "review article, no sample"
+    }
+   ]
+  },
+  {
+   "name": "Glute-Ham Raise",
+   "setup": "Kneel on the bench, feet locked against the plate, thighs on the pad. Body tall, hands crossed or ready.",
+   "phases": [
+    {
+     "name": "Tall",
+     "do": "Stand tall on your knees, hips straight.",
+     "feel": "Glutes and hamstrings ready.",
+     "breath": "in",
+     "muscles": {
+      "hamstrings": {
+       "level": 1,
+       "action": "holding"
+      },
+      "glutes": {
+       "level": 1,
+       "action": "holding"
+      },
+      "calves": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Protocol start (kneeling, knees 90). Levels reasoned.",
+     "sources": [
+      "myer"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Straighten knees slowly until flat.",
+     "feel": "Hamstrings lengthening.",
+     "breath": "in",
+     "muscles": {
+      "hamstrings": {
+       "level": 3,
+       "action": "lengthening"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "holding"
+      },
+      "calves": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Protocol description and EMG (12 men). Levels are estimates.",
+     "sources": [
+      "myer",
+      "mcal"
+     ]
+    },
+    {
+     "name": "Flat",
+     "do": "Hold level, hips straight, back flat.",
+     "feel": "Body like a plank.",
+     "breath": "hold",
+     "muscles": {
+      "hamstrings": {
+       "level": 3,
+       "action": "holding"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "calves": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Protocol: end lying flat. Levels reasoned.",
+     "sources": [
+      "myer"
+     ]
+    },
+    {
+     "name": "Curl up",
+     "do": "Bend your knees to pull back up.",
+     "feel": "Back of thighs does the lift.",
+     "breath": "out",
+     "muscles": {
+      "hamstrings": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "calves": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "High hamstring EMG (12 men). Calves measured trained by this lift.",
+     "sources": [
+      "myer",
+      "mcal",
+      "chiu"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Folding at the hips",
+     "fix": "Keep hips straight from knee to head.",
+     "why": "Folding turns it into a back extension.",
+     "sources": [
+      "myer"
+     ]
+    },
+    {
+     "wrong": "Arching the lower back",
+     "fix": "Ribs down, squeeze your glutes.",
+     "why": "A flat back keeps the load on hips and hamstrings.",
+     "sources": [],
+     "basis": "coaching judgement"
+    },
+    {
+     "wrong": "Pad in the wrong place",
+     "fix": "Set it so knees can bend freely, pad just above them.",
+     "why": "Pad position changes how hard and comfortable the rep is.",
+     "sources": [],
+     "basis": "coaching judgement"
+    },
+    {
+     "wrong": "Dropping to the bottom",
+     "fix": "Lower in control; use help if needed.",
+     "why": "A coached progression starts with assistance.",
+     "sources": [
+      "myer"
+     ]
+    }
+   ],
+   "safety": "Check the footplate and pads before you load them. Get help or a band for first reps, and lower only as far as you control. Face down: skip if pregnant or recently postpartum and ask your doctor.",
+   "build": [
+    {
+     "text": "Set footplate distance so the pad sits just above your knees. Height changes the setting, not the movement.",
+     "basis": "coaching judgement"
+    },
+    {
+     "text": "Too hard? Use a band or partner help, or push lightly off a box in front.",
+     "basis": "Progression from a coaching protocol; box variation is judgement",
+     "sources": [
+      "myer"
+     ]
+    }
+   ],
+   "motion": [
+    "Tall: thighs and torso vertical, knees 90 deg, shins horizontal, feet against plate, pad on lower thighs.",
+    "Lower: knees extend from 90 toward 180 deg; torso and thighs stay one line, rotating about the pad to horizontal.",
+    "Flat: whole body parallel to floor, hips 0 deg, spine neutral, head in line.",
+    "Curl up: knees flex back to 90 deg, pad rolls slightly over thighs, finish upright; no hip bend."
+   ],
+   "views": {
+    "best": "side",
+    "second": "front: feet and knees even on the pads."
+   },
+   "checks": {
+    "men": "EMG measured in 12 trained men. No different technique for men found.",
+    "women": "The coaching progression was written for female athletes, and an 8 week study added it for female youth volleyball players. Same cues.",
+    "height": "No study of height or limb length on this lift; none found in 1 search. Adjust footplate and pad."
+   },
+   "disagreements": [
+    {
+     "topic": "What it trains",
+     "positions": "Chiu used a glute-ham-gastroc raise to train the calf; McAllister showed high hamstring activity, semitendinosus above biceps femoris.",
+     "default": "Hamstrings first, calves helping.",
+     "sources": [
+      "chiu",
+      "mcal"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "myer",
+     "tier": 1,
+     "title": "An Integrated Approach to Change the Outcome Part II: Targeted Neuromuscular Training Techniques to Reduce Identified ACL Injury Risk Factors",
+     "author": "Myer GD et al.",
+     "year": "2012",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4159730/",
+     "read": "full",
+     "sample": "coaching progression for female athletes, no sample"
+    },
+    {
+     "id": "mcal",
+     "tier": 1,
+     "title": "Muscle activation during various hamstring exercises",
+     "author": "McAllister MJ et al.",
+     "year": "2014",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24149748/",
+     "read": "abstract",
+     "sample": "12 trained men"
+    },
+    {
+     "id": "chiu",
+     "tier": 1,
+     "title": "Addition of Glute-Ham-Gastroc Raise to a Resistance Training Program: Effect on Jump Propulsion and Landing",
+     "author": "Chiu LZF et al.",
+     "year": "2017",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/28658084/",
+     "read": "abstract",
+     "sample": "female youth volleyball players"
+    }
+   ]
+  },
+  {
+   "name": "Standing Calf Raise",
+   "setup": "Balls of feet on a step or plate, hip width, toes forward. Shoulders under the pads, knees straight but soft.",
+   "phases": [
+    {
+     "name": "Stretch",
+     "do": "Let your heels sink below the step.",
+     "feel": "Stretch in the calves.",
+     "breath": "in",
+     "muscles": {
+      "calves": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Start at the bottom. Long length training grew calves most (42 women, leg press).",
+     "sources": [
+      "kass",
+      "kino"
+     ]
+    },
+    {
+     "name": "Raise",
+     "do": "Push through the big toe side. Rise high.",
+     "feel": "Calves squeezing.",
+     "breath": "out",
+     "muscles": {
+      "calves": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE cue (knees straight, feet unrotated).",
+     "sources": [
+      "acecalf",
+      "kino"
+     ]
+    },
+    {
+     "name": "Top",
+     "do": "Pause at the top.",
+     "feel": "Hard calf squeeze.",
+     "breath": "hold",
+     "muscles": {
+      "calves": {
+       "level": 3,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE cue.",
+     "sources": [
+      "acecalf",
+      "acebar"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Lower slowly, all the way down.",
+     "feel": "Calves lengthening.",
+     "breath": "in",
+     "muscles": {
+      "calves": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Study tempo 2 seconds each way; ACE cue.",
+     "sources": [
+      "kino",
+      "acebar"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Bouncing at the bottom",
+     "fix": "Pause low, then rise smoothly.",
+     "why": "ACE pauses at the bottom as well as the top.",
+     "sources": [
+      "acebar"
+     ]
+    },
+    {
+     "wrong": "Short range near the top",
+     "fix": "Sink the heels low every rep.",
+     "why": "Work in the stretched half grew calves more than the top half.",
+     "sources": [
+      "kass",
+      "sbsstr"
+     ]
+    },
+    {
+     "wrong": "Bending the knees to heave",
+     "fix": "Keep the knees at the same soft angle.",
+     "why": "Straight knees keep the gastrocnemius long and working.",
+     "sources": [
+      "kino"
+     ]
+    },
+    {
+     "wrong": "Rolling onto the outer foot",
+     "fix": "Push through the whole forefoot, ankles straight.",
+     "why": "Keeps the ankle steady.",
+     "sources": [],
+     "basis": "coaching judgement"
+    }
+   ],
+   "safety": "Start light and hold on if unsteady. Keep the whole forefoot on the step so you do not slip. Stop for sharp pain in the heel or calf.",
+   "build": [
+    {
+     "text": "Foot angle: comfortable and straight is a fine default.",
+     "basis": "Neutral position used in the growth study",
+     "sources": [
+      "kino"
+     ]
+    },
+    {
+     "text": "Tall or short: set the pad height so you can lower fully without crouching.",
+     "basis": "geometry"
+    }
+   ],
+   "motion": [
+    "Stretch: ankles about 20 deg dorsiflexion (heels below step, Kinoshita model), knees about 0 to 5 deg, hips straight, torso 0 deg.",
+    "Raise: ankles plantarflex to about 30 deg; body moves straight up about 10 cm; shoulders stay under pads.",
+    "Top: hold on balls of feet.",
+    "Lower: reverse slowly; only ankles move."
+   ],
+   "views": {
+    "best": "side",
+    "second": "back: heels and ankles straight, even weight."
+   },
+   "checks": {
+    "men": "A leg press calf study used 22 young men; the standing study mixed 14 adults. No different technique found.",
+    "women": "A 42 woman study favoured the stretched half of the range. Same cues for both.",
+    "height": "No study of height or limb length on calf raise form; none found in 1 search. Set pad and step to you."
+   },
+   "disagreements": [
+    {
+     "topic": "Toe direction",
+     "positions": "Nunes (22 men): toes out grew the inner head more, toes in the outer. ACE wall page says inward favours the inner head; its barbell page says inward favours the outer.",
+     "default": "Toes forward unless you want a tweak.",
+     "sources": [
+      "nunes",
+      "acecalf",
+      "acebar"
+     ]
+    },
+    {
+     "topic": "Full or partial range",
+     "positions": "Kassiano: partial reps in the stretched half beat full range for one head.",
+     "default": "Full range with a strong stretch.",
+     "sources": [
+      "kass"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "kass",
+     "tier": 1,
+     "title": "Greater Gastrocnemius Muscle Hypertrophy After Partial Range of Motion Training Performed at Long Muscle Lengths",
+     "author": "Kassiano W et al.",
+     "year": "2023",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37015016/",
+     "read": "abstract",
+     "sample": "42 young women, leg press calf raise"
+    },
+    {
+     "id": "kino",
+     "tier": 1,
+     "title": "Triceps surae muscle hypertrophy is greater after standing versus seated calf-raise training",
+     "author": "Kinoshita M et al.",
+     "year": "2023",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10753835/",
+     "read": "full",
+     "sample": "14 untrained adults, 12 weeks"
+    },
+    {
+     "id": "acecalf",
+     "tier": 1,
+     "title": "Standing Calf Raises, Wall (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/73/standing-calf-raises-wall/",
+     "read": "full",
+     "sample": "coaching page, no sample"
+    },
+    {
+     "id": "acebar",
+     "tier": 1,
+     "title": "Calf Raises (exercise library, barbell)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/51/calf-raises/",
+     "read": "full",
+     "sample": "coaching page, no sample"
+    },
+    {
+     "id": "sbsstr",
+     "tier": 2,
+     "title": "Stretch-mediated hypertrophy (article)",
+     "author": "Stronger by Science",
+     "year": "n.d.",
+     "url": "https://www.strongerbyscience.com/stretch-mediated-hypertrophy/",
+     "read": "full",
+     "sample": "article summarising studies"
+    },
+    {
+     "id": "nunes",
+     "tier": 1,
+     "title": "Different Foot Positioning During Calf Training to Induce Portion-Specific Gastrocnemius Muscle Hypertrophy",
+     "author": "Nunes JP et al.",
+     "year": "2020",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32735428/",
+     "read": "abstract",
+     "sample": "22 young men, leg press calf raise"
+    }
+   ]
+  },
+  {
+   "name": "Seated Calf Raise",
+   "setup": "Sit with knees bent 90 degrees, pad on lower thighs, balls of feet on the step, toes forward.",
+   "phases": [
+    {
+     "name": "Stretch",
+     "do": "Lower your heels below the step.",
+     "feel": "Deep lower calf stretch.",
+     "breath": "in",
+     "muscles": {
+      "calves": {
+       "level": 2,
+       "action": "lengthening"
+      }
+     },
+     "evidence": "Start at the bottom. Study ankle range.",
+     "sources": [
+      "kino"
+     ]
+    },
+    {
+     "name": "Raise",
+     "do": "Push up onto the balls of your feet.",
+     "feel": "Lower calf working.",
+     "breath": "out",
+     "muscles": {
+      "calves": {
+       "level": 3,
+       "action": "shortening"
+      }
+     },
+     "evidence": "Grew the soleus like standing did (14 adults).",
+     "sources": [
+      "kino"
+     ]
+    },
+    {
+     "name": "Top",
+     "do": "Pause high.",
+     "feel": "Calf squeeze.",
+     "breath": "hold",
+     "muscles": {
+      "calves": {
+       "level": 3,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned.",
+     "sources": [
+      "kino"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Lower slowly to a full stretch.",
+     "feel": "Calves lengthening.",
+     "breath": "in",
+     "muscles": {
+      "calves": {
+       "level": 2,
+       "action": "lengthening"
+      }
+     },
+     "evidence": "Study tempo 2 seconds each way.",
+     "sources": [
+      "kino"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Bouncing the weight",
+     "fix": "Move slowly, pause low.",
+     "why": "The study used a steady 2 seconds each way.",
+     "sources": [
+      "kino"
+     ]
+    },
+    {
+     "wrong": "Short range",
+     "fix": "Let heels drop, then rise high.",
+     "why": "The study worked from 20 degrees flexed to 30 degrees pointed.",
+     "sources": [
+      "kino"
+     ]
+    },
+    {
+     "wrong": "Pad on the kneecaps",
+     "fix": "Set it on the lower thighs, just behind the knees.",
+     "why": "More comfortable and stable.",
+     "sources": [],
+     "basis": "coaching judgement"
+    },
+    {
+     "wrong": "Expecting it to build the upper calf",
+     "fix": "Add a straight knee raise too.",
+     "why": "Seated barely grew the gastrocnemius; standing did.",
+     "sources": [
+      "kino"
+     ]
+    }
+   ],
+   "safety": "Hook the pad and release the safety catch with care; put the catch back before getting off. Stop for sharp pain in the heel or calf.",
+   "build": [
+    {
+     "text": "Short legs: put a plate under your feet or lower the pad so your knee stays about 90 degrees.",
+     "basis": "coaching judgement"
+    },
+    {
+     "text": "A bent knee puts the gastrocnemius short, so this is mainly the soleus.",
+     "basis": "Kinoshita and knee angle torque study",
+     "sources": [
+      "kino",
+      "kov"
+     ]
+    }
+   ],
+   "motion": [
+    "Stretch: hips and knees 90 deg, torso upright 0 to 5 deg, ankles about 20 deg dorsiflexed, hands on handles.",
+    "Raise: ankles plantarflex to about 30 deg; knees rise a few cm with the pad.",
+    "Top: hold.",
+    "Lower: ankles return to dorsiflexion; only ankles and knee height change."
+   ],
+   "views": {
+    "best": "side",
+    "second": "front: both feet hip width and level."
+   },
+   "checks": {
+    "men": "The growth study mixed 14 adults; a knee angle study used 9 men. No different technique found.",
+    "women": "Women were included in the 14 adult study. Same cues.",
+    "height": "No study of height on seated calf raise; none found in 1 search. Set pad height to your shin."
+   },
+   "disagreements": [
+    {
+     "topic": "Worth doing",
+     "positions": "Standing was far better for gastrocnemius growth; soleus was equal.",
+     "default": "Keep as a soleus option, not the only calf lift.",
+     "sources": [
+      "kino"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "kino",
+     "tier": 1,
+     "title": "Triceps surae muscle hypertrophy is greater after standing versus seated calf-raise training",
+     "author": "Kinoshita M et al.",
+     "year": "2023",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10753835/",
+     "read": "full",
+     "sample": "14 untrained adults, 12 weeks"
+    },
+    {
+     "id": "kov",
+     "tier": 1,
+     "title": "Effects of knee joint position on the triceps surae torque-size relationship during plantarflexion in healthy young adults",
+     "author": "Kovács B et al.",
+     "year": "2024",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39577118/",
+     "read": "abstract",
+     "sample": "9 men, isometric"
+    }
+   ]
+  },
+  {
+   "name": "Leg Press Calf Raise",
+   "setup": "Sit in the leg press, legs straight but soft, balls of feet on the bottom edge. Keep safety stops engaged.",
+   "phases": [
+    {
+     "name": "Stretch",
+     "do": "Let toes come back toward you.",
+     "feel": "Calf stretch.",
+     "breath": "in",
+     "muscles": {
+      "calves": {
+       "level": 2,
+       "action": "lengthening"
+      }
+     },
+     "evidence": "Start at the stretched end. Stretched range grew most (42 women).",
+     "sources": [
+      "kass",
+      "acepress"
+     ]
+    },
+    {
+     "name": "Press",
+     "do": "Push through the balls of your feet.",
+     "feel": "Calves squeezing.",
+     "breath": "out",
+     "muscles": {
+      "calves": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "quads": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE cue: legs straight, press as far as possible.",
+     "sources": [
+      "acepress"
+     ]
+    },
+    {
+     "name": "Top",
+     "do": "Pause with feet pointed.",
+     "feel": "Tight calves.",
+     "breath": "hold",
+     "muscles": {
+      "calves": {
+       "level": 3,
+       "action": "holding"
+      },
+      "quads": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Reasoned.",
+     "sources": [
+      "acepress"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": "Come back slowly to the stretch.",
+     "feel": "Slow lengthening.",
+     "breath": "in",
+     "muscles": {
+      "calves": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "quads": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "ACE cue.",
+     "sources": [
+      "acepress",
+      "sbsstr"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Knees bending and pressing the sled",
+     "fix": "Keep the knees at one soft angle.",
+     "why": "ACE keeps the legs straight so the ankles do the work.",
+     "sources": [
+      "acepress"
+     ]
+    },
+    {
+     "wrong": "Knees locked hard",
+     "fix": "Keep a tiny bend.",
+     "why": "A locked knee under a heavy sled is a risk.",
+     "sources": [],
+     "basis": "coaching judgement"
+    },
+    {
+     "wrong": "Feet too high on the platform",
+     "fix": "Put the balls of your feet on the lower edge, heels free.",
+     "why": "Lets the heels travel fully.",
+     "sources": [
+      "acepress"
+     ]
+    },
+    {
+     "wrong": "Short bounces",
+     "fix": "Sink fully and pause.",
+     "why": "Work in the stretched half grew the calves most.",
+     "sources": [
+      "kass",
+      "sbsstr"
+     ]
+    }
+   ],
+   "safety": "Keep the safety stops in place so the sled cannot fall on you; make sure your feet cannot slide off. Keep knees soft. If pregnant, do not lie flat on your back and ask your doctor.",
+   "build": [
+    {
+     "text": "Set the seat so knees are nearly straight with feet on the edge.",
+     "basis": "ACE machine setup",
+     "sources": [
+      "acepress"
+     ]
+    },
+    {
+     "text": "Foot angle: straight is a fine default; turning toes shifts which head grows a little.",
+     "basis": "Leg press calf raise study, 22 men",
+     "sources": [
+      "nunes"
+     ]
+    }
+   ],
+   "motion": [
+    "Stretch: seated or reclined, hips about 60 to 90 deg, knees about 5 to 10 deg, ankles about 25 deg dorsiflexed (Kassiano range), balls on platform edge, hands on handles.",
+    "Press: ankles plantarflex to about 25 deg; sled moves a few cm; knees and hips still.",
+    "Top: hold.",
+    "Return: ankles to dorsiflexion slowly."
+   ],
+   "views": {
+    "best": "side",
+    "second": "front: feet hip width and level on the platform."
+   },
+   "checks": {
+    "men": "22 young men: toe angle changed which head grew. No technique difference found.",
+    "women": "42 young women: stretched-range reps grew the inner head most. Same setup.",
+    "height": "No study of height on this lift; none found in 1 search. Set the seat."
+   },
+   "disagreements": [
+    {
+     "topic": "Range",
+     "positions": "Kassiano: stretched half beat full for one head, not significantly for the other.",
+     "default": "Full range with a long stretch.",
+     "sources": [
+      "kass"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "kass",
+     "tier": 1,
+     "title": "Greater Gastrocnemius Muscle Hypertrophy After Partial Range of Motion Training Performed at Long Muscle Lengths",
+     "author": "Kassiano W et al.",
+     "year": "2023",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37015016/",
+     "read": "abstract",
+     "sample": "42 young women, leg press calf raise"
+    },
+    {
+     "id": "acepress",
+     "tier": 1,
+     "title": "Calf Raise (exercise library, machine with legs straight out)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/294/calf-raise/",
+     "read": "full",
+     "sample": "coaching page, no sample"
+    },
+    {
+     "id": "sbsstr",
+     "tier": 2,
+     "title": "Stretch-mediated hypertrophy (article)",
+     "author": "Stronger by Science",
+     "year": "n.d.",
+     "url": "https://www.strongerbyscience.com/stretch-mediated-hypertrophy/",
+     "read": "full",
+     "sample": "article summarising studies"
+    },
+    {
+     "id": "nunes",
+     "tier": 1,
+     "title": "Different Foot Positioning During Calf Training to Induce Portion-Specific Gastrocnemius Muscle Hypertrophy",
+     "author": "Nunes JP et al.",
+     "year": "2020",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32735428/",
+     "read": "abstract",
+     "sample": "22 young men, leg press calf raise"
+    }
+   ]
+  },
+  {
+   "name": "Donkey Calf Raise",
+   "setup": "Balls of feet on a step, hinge at the hips with forearms on a support, knees straight but soft, weight over hips.",
+   "phases": [
+    {
+     "name": "Stretch",
+     "do": "Sink your heels below the step.",
+     "feel": "Calf stretch.",
+     "breath": "in",
+     "muscles": {
+      "calves": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Standing calf raise evidence used; no opened source describes the donkey version.",
+     "sources": [
+      "kino",
+      "kass"
+     ]
+    },
+    {
+     "name": "Raise",
+     "do": "Rise onto your toes as high as you can.",
+     "feel": "Calves squeezing.",
+     "breath": "out",
+     "muscles": {
+      "calves": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Neighbouring lift: straight knee calf raise (ACE).",
+     "sources": [
+      "acecalf"
+     ]
+    },
+    {
+     "name": "Top",
+     "do": "Pause at the top.",
+     "feel": "Hard squeeze.",
+     "breath": "hold",
+     "muscles": {
+      "calves": {
+       "level": 3,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Neighbouring lift (ACE).",
+     "sources": [
+      "acecalf"
+     ]
+    },
+    {
+     "name": "Lower",
+     "do": "Lower slowly to a full stretch.",
+     "feel": "Calves lengthening.",
+     "breath": "in",
+     "muscles": {
+      "calves": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Neighbouring lift.",
+     "sources": [
+      "acecalf",
+      "kino"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Bending the knees",
+     "fix": "Keep knees straight but soft.",
+     "why": "Straight knees keep the upper calf working, as in standing raises.",
+     "sources": [
+      "kino"
+     ]
+    },
+    {
+     "wrong": "Rounding your back",
+     "fix": "Keep a long back and rest your forearms.",
+     "why": "A still trunk lets the ankles do the work.",
+     "sources": [],
+     "basis": "coaching judgement"
+    },
+    {
+     "wrong": "Partner sitting on the lower back",
+     "fix": "Load sits over the hips, or use a belt.",
+     "why": "The hips carry it better than the spine.",
+     "sources": [],
+     "basis": "coaching judgement"
+    },
+    {
+     "wrong": "Bouncing low",
+     "fix": "Pause in the stretch.",
+     "why": "Stretched range calf reps grew more in a leg press study.",
+     "sources": [
+      "kass"
+     ]
+    }
+   ],
+   "safety": "Use a stable step and support. Put weight over the hips, never the mid back. Stop for heel or back pain. If pregnant, check with your doctor before loading your hips.",
+   "build": [
+    {
+     "text": "Long legs or arms: set the support near hip height so your back stays flat.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    "Stretch: hips flexed about 70 to 90 deg, torso near horizontal, forearms on support, knees about 5 deg, ankles about 20 deg dorsiflexed, pad or belt over the hips.",
+    "Raise: ankles plantarflex to about 30 deg; hips rise straight up a few cm; torso angle unchanged.",
+    "Top: hold.",
+    "Lower: ankles back to stretch."
+   ],
+   "views": {
+    "best": "side",
+    "second": "back: heels even and straight."
+   },
+   "checks": {
+    "men": "No donkey calf raise study was found in 3 searches. Use the standing calf cues.",
+    "women": "No donkey calf raise study was found in 3 searches. Use the standing calf cues.",
+    "height": "None found in 3 searches. Set support height to you."
+   },
+   "disagreements": [
+    {
+     "topic": "Against standing raise",
+     "positions": "No opened source compares them. Knee straight keeps the gastrocnemius long, as in standing raises.",
+     "default": "Treat it as a straight knee calf raise.",
+     "sources": [
+      "kino"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "kino",
+     "tier": 1,
+     "title": "Triceps surae muscle hypertrophy is greater after standing versus seated calf-raise training",
+     "author": "Kinoshita M et al.",
+     "year": "2023",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10753835/",
+     "read": "full",
+     "sample": "14 untrained adults, 12 weeks"
+    },
+    {
+     "id": "kass",
+     "tier": 1,
+     "title": "Greater Gastrocnemius Muscle Hypertrophy After Partial Range of Motion Training Performed at Long Muscle Lengths",
+     "author": "Kassiano W et al.",
+     "year": "2023",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37015016/",
+     "read": "abstract",
+     "sample": "42 young women, leg press calf raise"
+    },
+    {
+     "id": "acecalf",
+     "tier": 1,
+     "title": "Standing Calf Raises, Wall (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/73/standing-calf-raises-wall/",
+     "read": "full",
+     "sample": "coaching page, no sample"
+    }
+   ]
+  }
+ ]
+}

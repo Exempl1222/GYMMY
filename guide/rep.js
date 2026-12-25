@@ -3,7 +3,7 @@
    Zoom .5 shows half as much, twice as big: for small movements.
    w = picture width, 94 unless given. Views 'chest' and 'spine' look square on to the body.
    fade = phases that end standing tall, where the load on the hips and knees drops away.
-   thumb = [key pose, centre x, width, height, which angle (first if left out), how far up from the floor] for the small picture. */
+   thumb = [key pose (.5 = half way from the first to the second), centre x, width, height, which angle (first if left out), how far up from the floor] for the small picture. */
 const D=[0,1,2,3,4],U=[4,3,2,1,0],P4=[[900,0],[1900,0,8],[800,8],[1300,8,0]];   // P4: hold, down, pause, up, for clips of nine poses. U4: hold, up, squeeze, down
 const U4=[[900,0],[1300,0,8],[1000,8],[1900,8,0]],A4=[[900,0],[1200,0,1],[1000,1],[2000,1,0]];   // A4: as U4, for clips of two poses
 const REP={
@@ -86,23 +86,23 @@ const REP={
  'Cable Crossover':{fam:'Chest flies',h:104,w:112,t:U4,v:[['crossover','front','Front',0],['crossover','','Side',4]],thumb:[5,0,116,87,0,14]},
  'Low-to-High Cable Fly':{fam:'Chest flies',h:104,w:112,t:U4,v:[['flyLow','front','Front',0],['flyLow','','Side',8]],thumb:[2,0,116,87,0,10]},
  'Pec Deck Machine':{fam:'Chest flies',h:96,w:104,t:U4,v:[['pecdeck','front','Front',0],['pecdeck','','Side',8]],thumb:[4,0,104,78,0,16]},
- 'Triceps Pushdown (Rope)':{fam:'Triceps extensions',h:112,t:[[900,0],[1200,0,1],[1000,1],[2000,1,0]],v:[['pushdownRope','','Side',8],['pushdownRope','back','Back',0]],thumb:[1,10,100,75,0,36]},
+ 'Triceps Pushdown (Rope)':{fam:'Triceps extensions',h:112,t:[[900,0],[1200,0,1],[1000,1],[2000,1,0]],v:[['pushdownRope','','Side',8],['pushdownRope','front','Front',0]],thumb:[1,10,100,75,0,36]},
  'Triceps Pushdown (Bar)':{fam:'Triceps extensions',h:112,t:[[900,0],[1200,0,1],[1000,1],[2000,1,0]],v:[['pushdownBar','','Side',8],['pushdownBar','back','Back',0]],thumb:[0,10,100,75,0,36]},
  'Skull Crusher':{fam:'Triceps extensions',h:86,t:[[900,0],[1900,0,1],[800,1],[1300,1,0]],v:[['skull','','Side',-4],['map','back','Muscle map',0]],thumb:[1,-6,92,69]},
  'Overhead Dumbbell Extension':{fam:'Triceps extensions',h:118,w:104,t:[[900,1],[1900,1,0],[900,0],[1300,0,1]],v:[['ohExtDb','','Side',0],['ohExtDb','back','Back',0]],thumb:[0,0,84,63,0,46]},
  'Overhead Cable Extension':{fam:'Triceps extensions',h:118,w:104,t:[[900,0],[1300,0,1],[1000,1],[1900,1,0]],v:[['ohExtCable','','Side',-8],['ohExtCable','back','Back',0]],thumb:[1,-14,152,114]},
  'Triceps Kickback':{fam:'Triceps extensions',h:88,t:[[900,0],[1200,0,1],[1000,1],[1900,1,0]],v:[['kickback','','Side',0],['kickback','spine','Back, from above',0]],thumb:[1,0,102,76]},
  'Barbell Curl':{fam:'Curls and forearms',h:98,t:A4,v:[['curlBb','','Side',4],['curlBb','front','Front',0]],thumb:[1,4,74,56,0,44]},
- 'EZ-Bar Curl':{fam:'Curls and forearms',h:98,t:A4,v:[['curlEz','front','Front',0],['curlEz','','Side',4]],thumb:[1,0,74,56,0,44]},
- 'Dumbbell Curl':{fam:'Curls and forearms',h:98,t:A4,v:[['curlDb','front','Front',0],['curlDb','','Side',4]],thumb:[1,0,74,56,0,44]},
+ 'EZ-Bar Curl':{fam:'Curls and forearms',h:98,t:A4,v:[['curlEz','front','Front',0],['curlEz','','Side',4]],thumb:[.5,0,74,56,0,40]},
+ 'Dumbbell Curl':{fam:'Curls and forearms',h:98,t:A4,v:[['curlDb','front','Front',0],['curlDb','','Side',4]],thumb:[.6,0,74,56,0,42]},
  'Hammer Curl':{fam:'Curls and forearms',h:98,t:A4,v:[['curlHammer','','Side',4],['curlHammer','front','Front',0]],thumb:[1,4,74,56,0,44]},
  'Incline Dumbbell Curl':{fam:'Curls and forearms',h:86,t:A4,v:[['curlIncl','','Side',4],['curlIncl','front','Front',0]],thumb:[0,4,94,70]},
  'Preacher Curl':{fam:'Curls and forearms',h:90,t:A4,v:[['preacher','','Side',4],['preacher','front','Front',0]],thumb:[1,4,100,75]},
  'Concentration Curl':{fam:'Curls and forearms',h:80,t:A4,v:[['concentration','','Side',6],['concentration','front','Front',0]],thumb:[1,8,92,69]},
  'Cable Curl':{fam:'Curls and forearms',h:98,t:A4,v:[['curlCable','','Side',12],['curlCable','front','Front',0]],thumb:[1,10,126,95]},
- 'Spider Curl':{fam:'Curls and forearms',h:88,t:A4,v:[['spider','','Side',2],['spider','front','Front',0]],thumb:[1,2,110,83]},
+ 'Spider Curl':{fam:'Curls and forearms',h:88,t:A4,v:[['spider','','Side',2],['map','front','Muscle map',0]],thumb:[1,2,110,83]},
  'Bayesian Cable Curl':{fam:'Curls and forearms',h:98,t:A4,v:[['bayesian','','Side',-14],['bayesian','front','Front',0]],thumb:[0,-16,126,95]},
- 'Rope Hammer Curl':{fam:'Curls and forearms',h:98,t:A4,v:[['curlRope','front','Front',0],['curlRope','','Side',12]],thumb:[1,8,126,95,1]},
+ 'Rope Hammer Curl':{fam:'Curls and forearms',h:98,t:A4,v:[['curlRope','front','Front',0],['curlRope','','Side',12]],thumb:[1,0,126,95]},
  'Reverse Curl':{fam:'Curls and forearms',h:98,t:A4,v:[['curlRev','front','Front',0],['curlRev','','Side',4]],thumb:[0,0,74,56,0,40]},
  'Wrist Curl':{fam:'Curls and forearms',h:80,t:[[900,0],[1100,0,1],[1000,1],[1700,1,0]],v:[['wrist','','Side',8],['wrist','','Close up',22,.46,14]],thumb:[1,20,64,48,0,3]},
  'Reverse Wrist Curl':{fam:'Curls and forearms',h:80,t:[[900,0],[1100,0,1],[1000,1],[1700,1,0]],v:[['wristRev','','Side',8],['wristRev','','Close up',22,.46,14]],thumb:[0,20,64,48,0,3]},
