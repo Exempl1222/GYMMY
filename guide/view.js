@@ -32,7 +32,7 @@ function mount(root,n,o={}){
   const at=()=>{if(lock>=0)return[lock,Math.min(1,(t%(T[lock][0]+500))/T[lock][0])];let x=t%tot,i=0;while(i<T.length-1&&x>=T[i][0])x-=T[i++][0];return[i,x/T[i][0]]};
   const paint=()=>{
     const[i,k]=at(),lv=hot(e,r,from(i)*(lock<0)+k*T[i][0],lock);
-    r.v.forEach((v,j)=>figs[j].innerHTML=v[0]==='map'?M.framed('stand',M.C.stand.f[0],{lv,pump:pump(e,i,k)},v[1],[0,88,124],''):M.framed(v[0],pose(v[0],r,i,k,lock>=0),{lv},v[1]||undefined,[v[3],r.w||94,r.h+8],''));
+    r.v.forEach((v,j)=>figs[j].innerHTML=v[0]==='map'?M.framed('stand',M.C.stand.f[0],{lv,pump:pump(e,i,k)},v[1],[0,88,124],''):M.framed(v[0],pose(v[0],r,i,k,lock>=0),{lv},v[1]||undefined,[v[3],(r.w||94)*(v[4]||1),(r.h+8)*(v[4]||1),v[5]],''));
     ph.forEach((b,j)=>b.firstChild.style.width=j===i?k*100+'%':0);
     if(i!==last){last=i;ph.forEach((b,j)=>{b.classList.toggle('on',j===i);b.classList.toggle('lock',j===lock);b.setAttribute('aria-pressed',j===lock);j===i?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
       now.innerHTML=litSet(e).map(m=>`<span data-m="${m}"><i></i>${M.NAMES[m]}<small>${ACT[(e.phases[i].muscles[m]||{}).action]||'Low'}</small><u class="sr-only">, ${['resting','light','medium','hard'][(e.phases[i].muscles[m]||{level:0}).level]} effort</u></span>`).join('')}
