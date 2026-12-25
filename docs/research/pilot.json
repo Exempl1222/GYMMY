@@ -599,8 +599,9 @@
        "action": "holding"
       }
      },
-     "evidence": "Biomechanical reasoning and ACE coaching. Not measured here.",
+     "evidence": "Coaching: Stronger by Science says lower it the way you picked it up, under control with a firm back. Not measured here.",
      "sources": [
+      "s5",
       "s7"
      ]
     }
@@ -611,8 +612,9 @@
      "fix": "Start over mid-foot and pull it close.",
      "why": "Adds horizontal travel and makes the pull harder.",
      "sources": [
-      "s8",
-      "s4"
+      "s5",
+      "s6",
+      "s8"
      ]
     },
     {
@@ -637,6 +639,7 @@
      "fix": "Finish tall with hips under shoulders.",
      "why": "Lockout only needs hips and knees straight.",
      "sources": [
+      "s5",
       "s4"
      ]
     }
@@ -688,7 +691,7 @@
      "author": "Martín-Fuentes I et al.",
      "year": "2020",
      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7046193/",
-     "read": "search extract"
+     "read": "full"
     },
     {
      "id": "s2",
@@ -696,8 +699,9 @@
      "title": "An electromyographic analysis of sumo and conventional style deadlifts",
      "author": "Escamilla RF et al.",
      "year": "2002",
-     "url": "https://scholars.duke.edu/publication/670149",
-     "read": "search extract"
+     "url": "https://pubmed.ncbi.nlm.nih.gov/11932579/",
+     "read": "abstract",
+     "sample": "13 college football players"
     },
     {
      "id": "s3",
@@ -706,7 +710,7 @@
      "author": "Ramirez et al.",
      "year": "2022",
      "url": "https://pubmed.ncbi.nlm.nih.gov/34875981/",
-     "read": "search extract"
+     "read": "abstract"
     },
     {
      "id": "s4",
@@ -724,7 +728,7 @@
      "author": "Stronger by Science",
      "year": "n.d.",
      "url": "https://www.strongerbyscience.com/how-to-deadlift/",
-     "read": "search extract"
+     "read": "full"
     },
     {
      "id": "s6",
@@ -733,7 +737,7 @@
      "author": "Stronger by Science",
      "year": "n.d.",
      "url": "https://www.strongerbyscience.com/lats-in-the-deadlift/",
-     "read": "search extract"
+     "read": "full"
     },
     {
      "id": "s7",
@@ -760,7 +764,7 @@
      "author": "Kapicioglu M et al.",
      "year": "2021",
      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8237209/",
-     "read": "abstract",
+     "read": "full",
      "sample": "25 deadlift tears found on YouTube, all men; shows which arm, not how often it happens"
     },
     {
@@ -786,8 +790,11 @@
    ],
    "build": [
     {
-     "text": "Long torso or short arms: a sumo or trap bar deadlift may suit you better.",
-     "basis": "extract: new lifters with longer torsos may do slightly better with sumo; short arms and trap bar are coaching judgement"
+     "text": "Long thighs or short arms: expect to lean further forward at the start. Conventional or sumo? Try both, as body shape does not reliably tell you.",
+     "basis": "Stronger by Science deadlift guide: long femurs or short arms mean more lean; there is no easy way to know which stance suits you",
+     "sources": [
+      "s5"
+     ]
     },
     {
      "text": "Small plates put the bar lower. If you cannot reach it with a flat back, raise it on blocks or a rack, to about mid-shin or a little higher.",
@@ -799,10 +806,11 @@
     },
     {
      "grip": "mixed",
-     "text": "Mixed grip, for heavy sets if the bar slips: one palm faces back, one forward. Keep both arms straight and never curl the bar, as the biceps tendon on the palm-forward arm can tear. Swap hands between sets.",
-     "basis": "Kapicioglu 2021: all 24 mixed-grip tears were in the palm-forward arm; swapping hands is coaching judgement",
+     "text": "Mixed grip, for heavy sets if the bar slips: one palm faces back, one forward. The biceps tendon on the palm-forward arm can tear, even with a straight arm. Relax your arms and never pull with them. Straps, or both palms facing back, avoid that position. Swap hands between sets.",
+     "basis": "Kapicioglu 2021, full text: all 24 mixed-grip tears were in the palm-forward arm with the elbow already straight; only 6 showed the elbow angle change first; both palms back may lower the risk. Stronger by Science: tears are rare, do not pull with the arms, alternate hands each set",
      "sources": [
-      "kap"
+      "kap",
+      "s5"
      ]
     },
     {
@@ -1047,7 +1055,7 @@
      "author": "ACE",
      "year": "n.d.",
      "url": "https://www.acefitness.org/resources/everyone/exercise-library/158/seated-lat-pulldown/",
-     "read": "search extract"
+     "read": "full"
     },
     {
      "id": "s2",
@@ -1056,7 +1064,7 @@
      "author": "Andersen V et al.",
      "year": "2014",
      "url": "https://www.pubmed.gov/24662157/",
-     "read": "search extract"
+     "read": "abstract"
     },
     {
      "id": "s3",
@@ -1065,7 +1073,7 @@
      "author": "Lusk SJ et al.",
      "year": "2010",
      "url": "https://pubmed.ncbi.nlm.nih.gov/20543740/",
-     "read": "search extract"
+     "read": "abstract"
     },
     {
      "id": "s4",
@@ -1074,7 +1082,7 @@
      "author": "Buonsenso et al.",
      "year": "2025",
      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12452428/",
-     "read": "search extract"
+     "read": "full"
     },
     {
      "id": "s5",
@@ -1083,7 +1091,7 @@
      "author": "Snyder BJ, Leech JR",
      "year": "2009",
      "url": "https://pubmed.ncbi.nlm.nih.gov/19826307/",
-     "read": "search extract"
+     "read": "abstract"
     },
     {
      "id": "s6",
@@ -1092,7 +1100,7 @@
      "author": "Sperandei S et al.",
      "year": "2009",
      "url": "https://pubmed.ncbi.nlm.nih.gov/19855327/",
-     "read": "search extract"
+     "read": "abstract"
     },
     {
      "id": "s7",

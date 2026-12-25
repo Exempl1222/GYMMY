@@ -2,6 +2,8 @@
 
 Status: wave 1 (26 squat, hinge and vertical pull lifts) is live in the app. The other lifts show a simple drawing marked as not reviewed, and those in `HOLD` in `moves.js` show only their muscles. Waves 2 to 4 start when the owner says so.
 
+Wave 2 brief: `docs/WAVE-2.md`.
+
 **Reviewers: follow the `exercise-check` skill (`.claude/skills/exercise-check/SKILL.md`).** It holds every check in one place.
 
 ## Goal
@@ -109,5 +111,5 @@ Total: 128. Wave sizes: 1 = 26, 2 = 35, 3 = 37, 4 = 30.
 - A drawing listed under `HOLD` in `moves.js` is hidden in the app, and must be fixed or explained before it goes in the guide.
 - Hands that work between the legs need `thru:1` (the near leg covers the arm, both hands together). Arms that reach forward need `far:1` so a back view draws them behind the body.
 - Bar pulls from the floor use `pull()`, which rests the bar against the legs and works out the hips.
-- On the muscle map, colour is effort and the swell is how far a muscle has shortened. A muscle that only holds stays steady.
+- On the muscle map, colour is effort and the swell is how far a muscle has shortened. A muscle that only holds stays as it was.
 - Any lift where the hands hold the load needs a grip in `guide/grip.js`.

@@ -5,17 +5,17 @@
 const M=MOVES,esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const rec=n=>GUIDE.find(x=>x.name===n),has=n=>!!(rec(n)&&REP[n]);
 const pose=(c,r,i,k,alone)=>{const f=M.C[c].f,p=r.t[i].slice(1);return p.length<2?f[p[0]]:M.along(M.C[c],p,glide(r,i,k,alone))};
-const ACT={shortening:'Squeezing',lengthening:'Stretching',holding:'Holding'},BREATH={in:'In',out:'Out',hold:'Hold',steady:'Steady'};
+const ACT={shortening:'Squeezing',lengthening:'Stretching',holding:'Holding'},BREATH={in:'Breathe in',out:'Breathe out',hold:'Hold breath',steady:'Breathe steady'};
 /* list picture: the same muscles the animation lights up */
 const thumb=(n,cls='mvt')=>{const e=rec(n),r=REP[n],v=r.v[0],lv={};litSet(e).forEach(m=>lv[m]=Math.max(...e.phases.map(p=>p.muscles[m]?p.muscles[m].level:0)));
   const[q,...z]=r.thumb||[M.C[v[0]].f.length-1,-7,66,66];return M.framed(v[0],M.C[v[0]].f[q],{lv},undefined,z,cls)};
 const fold=(t,h)=>`<details><summary>${t}</summary>${h}</details>`,list=(a,f)=>`<ul>${a.map(f).join('')}</ul>`;
 function html(n,o,on){
   const e=rec(n),best={},gr=GRIP.for(n);e.phases.forEach(p=>Object.entries(p.muscles).forEach(([m,v])=>best[m]=Math.max(best[m]||0,v.level)));
-  return`<div class="gd"><div class="hd"><div><b>${esc(n)}</b><span>${M.EX[n].main.map(m=>M.NAMES[m]).join(', ')}</span></div><button class="ctl" data-gd="speed" aria-label="Speed">1×</button><button class="ctl" data-gd="play" aria-label="${on?'Pause':'Play'}">${on?'❚❚':'▶'}</button><button class="ctl" data-a="close" aria-label="Close">✕</button></div>
+  return`<div class="gd"><div class="hd"><div><b>${esc(n)}</b><span>${M.EX[n].main.map(m=>M.NAMES[m]).join(', ')}</span></div><button class="ctl" data-gd="speed" aria-label="Speed: normal">1×</button><button class="ctl" data-gd="play" aria-label="${on?'Pause':'Play'}">${on?'❚❚':'▶'}</button><button class="ctl" data-a="close" aria-label="Close">✕</button></div>
   <div class="figs">${REP[n].v.map(v=>`<div role="img" aria-label="${esc(n)}, ${esc(v[2])}"><span>${esc(v[2])}</span><p></p></div>`).join('')}</div><div class="now"></div>
   <p class="su"><b>Set up</b> ${esc(e.setup)}</p>${gr?`<p class="su gr">${GRIP.svg(gr[0])}<span><b>Grip</b> ${esc(gr[1])}</span></p>`:''}
-  <div class="ph">${e.phases.map((p,i)=>`<button data-gd="${i}" aria-pressed="false"><u></u><b>${esc(p.name)}</b><span>${esc(p.do)}<em>${esc(p.feel)}</em></span><s>↺ Back to full rep</s><i>${BREATH[p.breath]}</i></button>`).join('')}</div>
+  <div class="ph">${e.phases.map((p,i)=>`<button data-gd="${i}" aria-pressed="false"><u></u><b>${esc(p.name)}</b> <span>${esc(p.do)} <em>${esc(p.feel)}</em></span><s>↺ Back to full rep</s><i>${BREATH[p.breath]}</i></button>`).join('')}</div>
   <div style="height:10px"></div>
   ${fold('Your history'+(o.best?` <small>Best ${esc(o.best)}</small>`:''),o.history||'<p class="sm">Not logged yet.</p>')}
   ${fold('Adjust for your build'+(e.build.some(x=>x.grip)?' and grip':''),list(e.build,x=>`<li${x.grip?' class="gi"':''}>${x.grip?GRIP.svg(x.grip):''}<span>${esc(x.text)}</span></li>`))}
@@ -34,13 +34,13 @@ function mount(root,n,o={}){
     const[i,k]=at(),lv=hot(e,r,from(i)*(lock<0)+k*T[i][0],lock);
     r.v.forEach((v,j)=>figs[j].innerHTML=v[0]==='map'?M.framed('stand',M.C.stand.f[0],{lv,pump:pump(e,i,k)},v[1],[0,88,124],''):M.framed(v[0],pose(v[0],r,i,k,lock>=0),{lv},v[1]||undefined,[v[3],94,r.h+8],''));
     ph.forEach((b,j)=>b.firstChild.style.width=j===i?k*100+'%':0);
-    if(i!==last){last=i;ph.forEach((b,j)=>{b.classList.toggle('on',j===i);b.classList.toggle('lock',j===lock);b.setAttribute('aria-pressed',j===lock)});
+    if(i!==last){last=i;ph.forEach((b,j)=>{b.classList.toggle('on',j===i);b.classList.toggle('lock',j===lock);b.setAttribute('aria-pressed',j===lock);j===i?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
       now.innerHTML=litSet(e).map(m=>`<span data-m="${m}"><i></i>${M.NAMES[m]}<small>${ACT[(e.phases[i].muscles[m]||{}).action]||'Low'}</small><u class="sr-only">, ${['resting','light','medium','hard'][(e.phases[i].muscles[m]||{level:0}).level]} effort</u></span>`).join('')}
     now.childNodes.forEach(s=>{const v=lv[s.dataset.m];const q=Math.round(v)*33.4;s.firstChild.style.background=`linear-gradient(to top,${M.heat(Math.max(1,v))} ${q}%,#39435a ${q}%)`})};
   el.onclick=ev=>{const b=ev.target.closest('[data-gd]');if(!b)return;const d=b.dataset.gd;
     if(d==='play'){on=!on;b.textContent=on?'❚❚':'▶';b.setAttribute('aria-label',on?'Pause':'Play')}
-    else if(d==='speed'){slow=slow===1?.5:1;b.textContent=slow===1?'1×':'½×'}
-    else{const i=+d;lock=lock===i?-1:i;t=lock<0?from(i):0;last=-1;paint()}};
+    else if(d==='speed'){slow=slow===1?.5:1;b.textContent=slow===1?'1×':'½×';b.setAttribute('aria-label',slow===1?'Speed: normal':'Speed: half')}
+    else{const i=+d;lock=lock===i?-1:i;t=lock<0?from(i):on?0:T[i][0];last=-1;paint()}};
   const step=x=>{if(!el.isConnected||me!==live)return;if(on&&prev){t+=Math.min(60,x-prev)*slow;paint()}prev=x;requestAnimationFrame(step)};
   paint();requestAnimationFrame(step);
 }

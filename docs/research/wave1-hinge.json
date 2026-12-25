@@ -250,7 +250,7 @@
      "author": "ACE",
      "year": "2025",
      "url": "https://www.acefitness.org/continuing-education/certified/may-2025/8865/the-ace-do-it-better-series-the-romanian-deadlift/",
-     "read": "extract",
+     "read": "full",
      "sample": "coaching, no sample"
     },
     {
@@ -310,7 +310,7 @@
      "author": "Kapicioglu M et al.",
      "year": "2021",
      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8237209/",
-     "read": "abstract",
+     "read": "full",
      "sample": "25 deadlift tears found on YouTube, all men; shows which arm, not how often it happens"
     },
     {
@@ -643,7 +643,7 @@
      "author": "Kapicioglu M et al.",
      "year": "2021",
      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8237209/",
-     "read": "abstract",
+     "read": "full",
      "sample": "25 deadlift tears found on YouTube, all men; shows which arm, not how often it happens"
     },
     {
@@ -1222,7 +1222,7 @@
      "author": "Stronger by Science",
      "year": "n.d.",
      "url": "https://www.strongerbyscience.com/how-to-deadlift/",
-     "read": "extract",
+     "read": "full",
      "sample": "coaching, no sample"
     },
     {
@@ -1242,7 +1242,7 @@
      "author": "Kapicioglu M et al.",
      "year": "2021",
      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8237209/",
-     "read": "abstract",
+     "read": "full",
      "sample": "25 deadlift tears found on YouTube, all men; shows which arm, not how often it happens"
     },
     {
@@ -1277,10 +1277,11 @@
     },
     {
      "grip": "mixed",
-     "text": "Mixed grip, for heavy sets if the bar slips: one palm faces back, one forward. Keep both arms straight and never curl the bar, as the biceps tendon on the palm-forward arm can tear. Swap hands between sets.",
-     "basis": "Kapicioglu 2021: all 24 mixed-grip tears were in the palm-forward arm; swapping hands is coaching judgement",
+     "text": "Mixed grip, for heavy sets if the bar slips: one palm faces back, one forward. The biceps tendon on the palm-forward arm can tear, even with a straight arm. Relax your arms and never pull with them. Straps, or both palms facing back, avoid that position. Swap hands between sets.",
+     "basis": "Kapicioglu 2021, full text: all 24 mixed-grip tears were in the palm-forward arm with the elbow already straight; only 6 showed the elbow angle change first; both palms back may lower the risk. Stronger by Science: tears are rare, do not pull with the arms, alternate hands each set",
      "sources": [
-      "kap"
+      "kap",
+      "sbs"
      ]
     },
     {
@@ -1553,7 +1554,7 @@
      "author": "Stronger by Science",
      "year": "n.d.",
      "url": "https://www.strongerbyscience.com/how-to-deadlift/",
-     "read": "extract",
+     "read": "full",
      "sample": "coaching, no sample"
     },
     {
@@ -1613,7 +1614,7 @@
      "author": "Stronger by Science",
      "year": "n.d.",
      "url": "https://www.strongerbyscience.com/how-to-deadlift/",
-     "read": "extract",
+     "read": "full",
      "sample": "general deadlift advice for beginners, not sumo-specific"
     },
     {
@@ -1623,7 +1624,7 @@
      "author": "Kapicioglu M et al.",
      "year": "2021",
      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8237209/",
-     "read": "abstract",
+     "read": "full",
      "sample": "25 deadlift tears found on YouTube, all men; shows which arm, not how often it happens"
     },
     {
@@ -1658,10 +1659,11 @@
     },
     {
      "grip": "mixed",
-     "text": "Mixed grip, for heavy sets if the bar slips: one palm faces back, one forward. Keep both arms straight and never curl the bar, as the biceps tendon on the palm-forward arm can tear. Swap hands between sets.",
-     "basis": "Kapicioglu 2021: all 24 mixed-grip tears were in the palm-forward arm; swapping hands is coaching judgement",
+     "text": "Mixed grip, for heavy sets if the bar slips: one palm faces back, one forward. The biceps tendon on the palm-forward arm can tear, even with a straight arm. Relax your arms and never pull with them. Straps, or both palms facing back, avoid that position. Swap hands between sets.",
+     "basis": "Kapicioglu 2021, full text: all 24 mixed-grip tears were in the palm-forward arm with the elbow already straight; only 6 showed the elbow angle change first; both palms back may lower the risk. Stronger by Science: tears are rare, do not pull with the arms, alternate hands each set",
      "sources": [
-      "kap"
+      "kap",
+      "sbs"
      ]
     },
     {
@@ -1890,7 +1892,7 @@
      "author": "ACE",
      "year": "2025",
      "url": "https://www.acefitness.org/continuing-education/certified/may-2025/8865/the-ace-do-it-better-series-the-romanian-deadlift/",
-     "read": "extract",
+     "read": "full",
      "sample": "coaching, no sample"
     },
     {
@@ -1900,7 +1902,7 @@
      "author": "ACE",
      "year": "2025",
      "url": "https://www.acefitness.org/continuing-education/certified/january-2025/8788/the-ace-do-it-better-series-the-two-handed-kettlebell-swing/",
-     "read": "extract",
+     "read": "full",
      "sample": "coaching, no sample"
     },
     {
@@ -1910,7 +1912,7 @@
      "author": "Stronger by Science",
      "year": "n.d.",
      "url": "https://www.strongerbyscience.com/how-to-deadlift/",
-     "read": "extract",
+     "read": "full",
      "sample": "coaching, no sample"
     }
    ],
@@ -2142,6 +2144,14 @@
      "sources": [
       "acekb"
      ]
+    },
+    {
+     "topic": "Breathing",
+     "positions": "ACE says breathe in as the bell rises and out as it falls. Breathing out on the hip snap is the more usual cue for a hard effort.",
+     "default": "Out on the snap, in on the way down. Either is fine if you keep breathing.",
+     "sources": [
+      "acekb"
+     ]
     }
    ],
    "sources": [
@@ -2152,7 +2162,7 @@
      "author": "ACE",
      "year": "2025",
      "url": "https://www.acefitness.org/continuing-education/certified/january-2025/8788/the-ace-do-it-better-series-the-two-handed-kettlebell-swing/",
-     "read": "extract",
+     "read": "full",
      "sample": "coaching, no sample"
     },
     {
@@ -2342,7 +2352,7 @@
       },
       "hamstrings": {
        "level": 1,
-       "action": "holding"
+       "action": "lengthening"
       },
       "quads": {
        "level": 1,
@@ -2464,7 +2474,7 @@
      "author": "ACE",
      "year": "n.d.",
      "url": "https://www.acefitness.org/resources/pros/expert-articles/6355/8-butt-toning-moves/",
-     "read": "extract",
+     "read": "full",
      "sample": "coaching, no sample"
     },
     {
@@ -2691,7 +2701,7 @@
      "author": "ACE",
      "year": "n.d.",
      "url": "https://www.acefitness.org/resources/everyone/exercise-library/49/glute-bridge/",
-     "read": "extract",
+     "read": "full",
      "sample": "coaching, no sample"
     },
     {
@@ -2917,16 +2927,16 @@
      "fix": "Stop the leg where your pelvis stays still.",
      "why": "Extra height comes from your back, not glutes.",
      "sources": [
-      "acegl"
-     ]
+      "acebht"
+     ],
+     "basis": "ACE: lift the leg back without moving your upper body"
     },
     {
      "wrong": "Turning hips open",
      "fix": "Keep both hips facing the stack.",
      "why": "Keeps the work at the hip, not the trunk.",
-     "sources": [
-      "acegl"
-     ]
+     "sources": [],
+     "basis": "coaching judgement"
     },
     {
      "wrong": "Torso bobbing up and down",
@@ -2990,16 +3000,6 @@
      "sample": "11 women"
     },
     {
-     "id": "acegl",
-     "tier": 1,
-     "title": "Build Strong Glutes and a Pain-free Lower Back",
-     "author": "ACE",
-     "year": "2014",
-     "url": "https://www.acefitness.org/continuing-education/prosource/october-2014/5013/build-strong-glutes-and-a-pain-free-lower-back/",
-     "read": "extract",
-     "sample": "coaching, no sample"
-    },
-    {
      "id": "jeo",
      "tier": 1,
      "title": "Gluteus maximus and hamstring EMG in three prone hip extension exercises",
@@ -3008,6 +3008,16 @@
      "url": "https://pubmed.ncbi.nlm.nih.gov/27583647/",
      "read": "abstract",
      "sample": "16 men"
+    },
+    {
+     "id": "acebht",
+     "tier": 1,
+     "title": "8 Butt-toning Moves (bench hip thruster)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/pros/expert-articles/6355/8-butt-toning-moves/",
+     "read": "full",
+     "sample": "standing leg raise without a cable; guidance, no sample"
     }
    ],
    "build": [
@@ -3458,7 +3468,7 @@
      "author": "ACE",
      "year": "n.d.",
      "url": "https://www.acefitness.org/resources/pros/expert-articles/5419/6-creative-drills-for-building-strong-glutes/",
-     "read": "extract",
+     "read": "full",
      "sample": "coaching, no sample"
     },
     {

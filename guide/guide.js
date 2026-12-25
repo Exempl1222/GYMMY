@@ -280,8 +280,11 @@ const GUIDE=[
   "safety": "Start light, keep your back position steady and the bar close, and end the set when your form starts to slip. Hold your breath only briefly, and breathe again each rep. If you are pregnant, have recently given birth, or have high blood pressure or a heart condition, check with your doctor first. If you leak urine or feel heaviness low in your pelvis, lighten the load, end your sets earlier, and see a pelvic floor physio. If you wear a belt, try lighter sets without it.",
   "build": [
    {
-    "text": "Long torso or short arms: a sumo or trap bar deadlift may suit you better.",
-    "basis": "extract: new lifters with longer torsos may do slightly better with sumo; short arms and trap bar are coaching judgement"
+    "text": "Long thighs or short arms: expect to lean further forward at the start. Conventional or sumo? Try both, as body shape does not reliably tell you.",
+    "basis": "Stronger by Science deadlift guide: long femurs or short arms mean more lean; there is no easy way to know which stance suits you",
+    "sources": [
+     "s5"
+    ]
    },
    {
     "text": "Small plates put the bar lower. If you cannot reach it with a flat back, raise it on blocks or a rack, to about mid-shin or a little higher.",
@@ -293,10 +296,11 @@ const GUIDE=[
    },
    {
     "grip": "mixed",
-    "text": "Mixed grip, for heavy sets if the bar slips: one palm faces back, one forward. Keep both arms straight and never curl the bar, as the biceps tendon on the palm-forward arm can tear. Swap hands between sets.",
-    "basis": "Kapicioglu 2021: all 24 mixed-grip tears were in the palm-forward arm; swapping hands is coaching judgement",
+    "text": "Mixed grip, for heavy sets if the bar slips: one palm faces back, one forward. The biceps tendon on the palm-forward arm can tear, even with a straight arm. Relax your arms and never pull with them. Straps, or both palms facing back, avoid that position. Swap hands between sets.",
+    "basis": "Kapicioglu 2021, full text: all 24 mixed-grip tears were in the palm-forward arm with the elbow already straight; only 6 showed the elbow angle change first; both palms back may lower the risk. Stronger by Science: tears are rare, do not pull with the arms, alternate hands each set",
     "sources": [
-     "kap"
+     "kap",
+     "s5"
     ]
    },
    {
@@ -539,6 +543,7 @@ const GUIDE=[
      }
     },
     "sources": [
+     "s5",
      "s7"
     ]
    }
@@ -549,8 +554,9 @@ const GUIDE=[
     "fix": "Start over mid-foot and pull it close.",
     "why": "Adds horizontal travel and makes the pull harder.",
     "sources": [
-     "s8",
-     "s4"
+     "s5",
+     "s6",
+     "s8"
     ]
    },
    {
@@ -575,6 +581,7 @@ const GUIDE=[
     "fix": "Finish tall with hips under shoulders.",
     "why": "Lockout only needs hips and knees straight.",
     "sources": [
+     "s5",
      "s4"
     ]
    }
@@ -586,7 +593,7 @@ const GUIDE=[
     "author": "Martín-Fuentes I et al.",
     "year": "2020",
     "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7046193/",
-    "read": "search extract"
+    "read": "full"
    },
    {
     "id": "s4",
@@ -600,14 +607,14 @@ const GUIDE=[
     "title": "How to Deadlift: The Definitive Guide",
     "author": "Stronger by Science",
     "url": "https://www.strongerbyscience.com/how-to-deadlift/",
-    "read": "search extract"
+    "read": "full"
    },
    {
     "id": "s6",
     "title": "The Importance of the Lats in the Deadlift",
     "author": "Stronger by Science",
     "url": "https://www.strongerbyscience.com/lats-in-the-deadlift/",
-    "read": "search extract"
+    "read": "full"
    },
    {
     "id": "s7",
@@ -630,7 +637,7 @@ const GUIDE=[
     "author": "Kapicioglu M et al.",
     "year": "2021",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8237209/",
-    "read": "abstract"
+    "read": "full"
    },
    {
     "id": "juk",
@@ -847,7 +854,7 @@ const GUIDE=[
     "title": "Seated Lat Pulldown (exercise library)",
     "author": "ACE",
     "url": "https://www.acefitness.org/resources/everyone/exercise-library/158/seated-lat-pulldown/",
-    "read": "search extract"
+    "read": "full"
    },
    {
     "id": "s2",
@@ -855,7 +862,7 @@ const GUIDE=[
     "author": "Andersen V et al.",
     "year": "2014",
     "url": "https://www.pubmed.gov/24662157/",
-    "read": "search extract"
+    "read": "abstract"
    },
    {
     "id": "s4",
@@ -863,7 +870,7 @@ const GUIDE=[
     "author": "Buonsenso et al.",
     "year": "2025",
     "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12452428/",
-    "read": "search extract"
+    "read": "full"
    },
    {
     "id": "s5",
@@ -871,7 +878,7 @@ const GUIDE=[
     "author": "Snyder BJ, Leech JR",
     "year": "2009",
     "url": "https://pubmed.ncbi.nlm.nih.gov/19826307/",
-    "read": "search extract"
+    "read": "abstract"
    },
    {
     "id": "s7",
@@ -1140,7 +1147,7 @@ const GUIDE=[
     "author": "ACE",
     "year": "2025",
     "url": "https://www.acefitness.org/continuing-education/certified/may-2025/8865/the-ace-do-it-better-series-the-romanian-deadlift/",
-    "read": "extract"
+    "read": "full"
    },
    {
     "id": "cor",
@@ -1172,7 +1179,7 @@ const GUIDE=[
     "author": "Kapicioglu M et al.",
     "year": "2021",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8237209/",
-    "read": "abstract"
+    "read": "full"
    },
    {
     "id": "juk",
@@ -1450,7 +1457,7 @@ const GUIDE=[
     "author": "Kapicioglu M et al.",
     "year": "2021",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8237209/",
-    "read": "abstract"
+    "read": "full"
    },
    {
     "id": "juk",
@@ -1710,10 +1717,11 @@ const GUIDE=[
    },
    {
     "grip": "mixed",
-    "text": "Mixed grip, for heavy sets if the bar slips: one palm faces back, one forward. Keep both arms straight and never curl the bar, as the biceps tendon on the palm-forward arm can tear. Swap hands between sets.",
-    "basis": "Kapicioglu 2021: all 24 mixed-grip tears were in the palm-forward arm; swapping hands is coaching judgement",
+    "text": "Mixed grip, for heavy sets if the bar slips: one palm faces back, one forward. The biceps tendon on the palm-forward arm can tear, even with a straight arm. Relax your arms and never pull with them. Straps, or both palms facing back, avoid that position. Swap hands between sets.",
+    "basis": "Kapicioglu 2021, full text: all 24 mixed-grip tears were in the palm-forward arm with the elbow already straight; only 6 showed the elbow angle change first; both palms back may lower the risk. Stronger by Science: tears are rare, do not pull with the arms, alternate hands each set",
     "sources": [
-     "kap"
+     "kap",
+     "sbs"
     ]
    },
    {
@@ -1947,7 +1955,7 @@ const GUIDE=[
     "title": "How to Deadlift: The Definitive Guide",
     "author": "Stronger by Science",
     "url": "https://www.strongerbyscience.com/how-to-deadlift/",
-    "read": "extract"
+    "read": "full"
    },
    {
     "id": "gil",
@@ -1963,7 +1971,7 @@ const GUIDE=[
     "author": "Kapicioglu M et al.",
     "year": "2021",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8237209/",
-    "read": "abstract"
+    "read": "full"
    },
    {
     "id": "juk",
@@ -1998,10 +2006,11 @@ const GUIDE=[
    },
    {
     "grip": "mixed",
-    "text": "Mixed grip, for heavy sets if the bar slips: one palm faces back, one forward. Keep both arms straight and never curl the bar, as the biceps tendon on the palm-forward arm can tear. Swap hands between sets.",
-    "basis": "Kapicioglu 2021: all 24 mixed-grip tears were in the palm-forward arm; swapping hands is coaching judgement",
+    "text": "Mixed grip, for heavy sets if the bar slips: one palm faces back, one forward. The biceps tendon on the palm-forward arm can tear, even with a straight arm. Relax your arms and never pull with them. Straps, or both palms facing back, avoid that position. Swap hands between sets.",
+    "basis": "Kapicioglu 2021, full text: all 24 mixed-grip tears were in the palm-forward arm with the elbow already straight; only 6 showed the elbow angle change first; both palms back may lower the risk. Stronger by Science: tears are rare, do not pull with the arms, alternate hands each set",
     "sources": [
-     "kap"
+     "kap",
+     "sbs"
     ]
    },
    {
@@ -2227,7 +2236,7 @@ const GUIDE=[
     "title": "How to Deadlift: The Definitive Guide",
     "author": "Stronger by Science",
     "url": "https://www.strongerbyscience.com/how-to-deadlift/",
-    "read": "extract"
+    "read": "full"
    },
    {
     "id": "esc",
@@ -2258,7 +2267,7 @@ const GUIDE=[
     "title": "How to Deadlift: The Definitive Guide",
     "author": "Stronger by Science",
     "url": "https://www.strongerbyscience.com/how-to-deadlift/",
-    "read": "extract"
+    "read": "full"
    },
    {
     "id": "kap",
@@ -2266,7 +2275,7 @@ const GUIDE=[
     "author": "Kapicioglu M et al.",
     "year": "2021",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8237209/",
-    "read": "abstract"
+    "read": "full"
    },
    {
     "id": "juk",
@@ -2478,7 +2487,7 @@ const GUIDE=[
     "author": "ACE",
     "year": "2025",
     "url": "https://www.acefitness.org/continuing-education/certified/may-2025/8865/the-ace-do-it-better-series-the-romanian-deadlift/",
-    "read": "extract"
+    "read": "full"
    },
    {
     "id": "acekb",
@@ -2486,14 +2495,14 @@ const GUIDE=[
     "author": "ACE",
     "year": "2025",
     "url": "https://www.acefitness.org/continuing-education/certified/january-2025/8788/the-ace-do-it-better-series-the-two-handed-kettlebell-swing/",
-    "read": "extract"
+    "read": "full"
    },
    {
     "id": "sbs",
     "title": "How to Deadlift: The Definitive Guide",
     "author": "Stronger by Science",
     "url": "https://www.strongerbyscience.com/how-to-deadlift/",
-    "read": "extract"
+    "read": "full"
    }
   ]
  },
@@ -2703,7 +2712,7 @@ const GUIDE=[
     "author": "ACE",
     "year": "2025",
     "url": "https://www.acefitness.org/continuing-education/certified/january-2025/8788/the-ace-do-it-better-series-the-two-handed-kettlebell-swing/",
-    "read": "extract"
+    "read": "full"
    },
    {
     "id": "mcg",
@@ -2851,7 +2860,7 @@ const GUIDE=[
      },
      "hamstrings": {
       "level": 1,
-      "action": "holding"
+      "action": "lengthening"
      },
      "quads": {
       "level": 1,
@@ -2940,7 +2949,7 @@ const GUIDE=[
     "title": "8 Butt-toning Moves (bench hip thruster)",
     "author": "ACE",
     "url": "https://www.acefitness.org/resources/pros/expert-articles/6355/8-butt-toning-moves/",
-    "read": "extract"
+    "read": "full"
    },
    {
     "id": "bret",
@@ -3106,7 +3115,7 @@ const GUIDE=[
     "title": "How To Do a Glute Bridge (exercise library)",
     "author": "ACE",
     "url": "https://www.acefitness.org/resources/everyone/exercise-library/49/glute-bridge/",
-    "read": "extract"
+    "read": "full"
    },
    {
     "id": "kha",
@@ -3281,16 +3290,16 @@ const GUIDE=[
     "fix": "Stop the leg where your pelvis stays still.",
     "why": "Extra height comes from your back, not glutes.",
     "sources": [
-     "acegl"
-    ]
+     "acebht"
+    ],
+    "basis": "ACE: lift the leg back without moving your upper body"
    },
    {
     "wrong": "Turning hips open",
     "fix": "Keep both hips facing the stack.",
     "why": "Keeps the work at the hip, not the trunk.",
-    "sources": [
-     "acegl"
-    ]
+    "sources": [],
+    "basis": "coaching judgement"
    },
    {
     "wrong": "Torso bobbing up and down",
@@ -3334,12 +3343,11 @@ const GUIDE=[
     "read": "abstract"
    },
    {
-    "id": "acegl",
-    "title": "Build Strong Glutes and a Pain-free Lower Back",
+    "id": "acebht",
+    "title": "8 Butt-toning Moves (bench hip thruster)",
     "author": "ACE",
-    "year": "2014",
-    "url": "https://www.acefitness.org/continuing-education/prosource/october-2014/5013/build-strong-glutes-and-a-pain-free-lower-back/",
-    "read": "extract"
+    "url": "https://www.acefitness.org/resources/pros/expert-articles/6355/8-butt-toning-moves/",
+    "read": "full"
    }
   ]
  },
@@ -3683,7 +3691,7 @@ const GUIDE=[
     "title": "6 Creative Drills for Building Strong Glutes",
     "author": "ACE",
     "url": "https://www.acefitness.org/resources/pros/expert-articles/5419/6-creative-drills-for-building-strong-glutes/",
-    "read": "extract"
+    "read": "full"
    },
    {
     "id": "and",
@@ -3952,7 +3960,7 @@ const GUIDE=[
     "title": "Pull-ups (exercise library)",
     "author": "ACE",
     "url": "https://www.acefitness.org/resources/everyone/exercise-library/191/pull-ups/",
-    "read": "extract"
+    "read": "full"
    },
    {
     "id": "exrxpull",
@@ -4185,7 +4193,7 @@ const GUIDE=[
     "title": "Chin-ups (exercise library)",
     "author": "ACE",
     "url": "https://www.acefitness.org/resources/everyone/exercise-library/190/chin-ups/",
-    "read": "extract"
+    "read": "full"
    },
    {
     "id": "acedib",
@@ -4193,7 +4201,7 @@ const GUIDE=[
     "author": "ACE",
     "year": "2025",
     "url": "https://www.acefitness.org/continuing-education/certified/february-2025/8800/the-ace-do-it-better-series-chin-ups/",
-    "read": "extract"
+    "read": "full"
    },
    {
     "id": "exrxchin",
@@ -4395,7 +4403,7 @@ const GUIDE=[
     "title": "Seated Lat Pulldown (exercise library)",
     "author": "ACE",
     "url": "https://www.acefitness.org/resources/everyone/exercise-library/158/seated-lat-pulldown/",
-    "read": "extract"
+    "read": "full"
    },
    {
     "id": "lu",
@@ -4569,18 +4577,16 @@ const GUIDE=[
     "fix": "Brace, ribs down; stop the reach where your back stays put.",
     "why": "Extra reach from the spine is not shoulder movement.",
     "sources": [
-     "acesa",
-     "exrxsa"
-    ]
+     "acesa"
+    ],
+    "basis": "ACE says hips straight and back tall; the fault itself is coaching judgement"
    },
    {
     "wrong": "Rocking to move the weight",
     "fix": "Keep hips and trunk still; go lighter.",
     "why": "The arms should be the only thing moving.",
-    "sources": [
-     "acesa",
-     "exrxsa"
-    ]
+    "sources": [],
+    "basis": "coaching judgement"
    }
   ],
   "sources": [
@@ -4655,7 +4661,7 @@ const GUIDE=[
      }
     },
     "sources": [
-     "acehang",
+     "acedib",
      "conv"
     ]
    },
@@ -4718,9 +4724,9 @@ const GUIDE=[
     "fix": "Ease onto your hands from a box.",
     "why": "A sudden load is hard on shoulders.",
     "sources": [
-     "conv",
-     "acehang"
-    ]
+     "conv"
+    ],
+    "basis": "expert opinion"
    },
    {
     "wrong": "Going fully slack in the shoulders",
@@ -4734,11 +4740,11 @@ const GUIDE=[
    {
     "wrong": "Swinging or kicking",
     "fix": "Stay still with ribs down.",
-    "why": "Adds grip load you did not plan.",
+    "why": "Swinging makes the bar harder to hold.",
     "sources": [
-     "conv",
-     "acehang"
-    ]
+     "acedib"
+    ],
+    "basis": "ACE, about chin-ups"
    }
   ],
   "sources": [
@@ -4748,21 +4754,21 @@ const GUIDE=[
     "author": "ACE",
     "year": "2025",
     "url": "https://www.acefitness.org/continuing-education/certified/june-2025/8887/the-truth-behind-the-trends/",
-    "read": "extract"
+    "read": "full"
    },
    {
     "id": "acepull",
     "title": "Pull-ups (exercise library)",
     "author": "ACE",
     "url": "https://www.acefitness.org/resources/everyone/exercise-library/191/pull-ups/",
-    "read": "extract"
+    "read": "full"
    },
    {
     "id": "sbsgrip",
     "title": "The Evidence-Based Guide to Grip Strength Training and Forearm Muscle Development",
     "author": "Stronger by Science",
     "url": "https://www.strongerbyscience.com/grip/",
-    "read": "extract"
+    "read": "full"
    },
    {
     "id": "conv",
@@ -4771,6 +4777,14 @@ const GUIDE=[
     "year": "2023",
     "url": "https://theconversation.com/what-are-dead-hangs-what-are-the-shoulder-pain-risks-and-how-do-i-do-them-safely-202346",
     "read": "extract"
+   },
+   {
+    "id": "acedib",
+    "title": "The ACE Do It Better Series: Chin-ups",
+    "author": "ACE",
+    "year": "2025",
+    "url": "https://www.acefitness.org/continuing-education/certified/february-2025/8800/the-ace-do-it-better-series-chin-ups/",
+    "read": "full"
    }
   ]
  },
@@ -5024,7 +5038,7 @@ const GUIDE=[
     "title": "How to Squat: The Definitive Guide",
     "author": "Stronger by Science",
     "url": "https://www.strongerbyscience.com/how-to-squat/",
-    "read": "extract"
+    "read": "full"
    },
    {
     "id": "yavuz",
@@ -5056,7 +5070,7 @@ const GUIDE=[
     "author": "Bozkurt O et al.",
     "year": "2026",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12820588/",
-    "read": "extract"
+    "read": "full"
    }
   ]
  },
@@ -5302,7 +5316,7 @@ const GUIDE=[
     "title": "Goblet Squat (exercise library)",
     "author": "ACE",
     "url": "https://www.acefitness.org/resources/everyone/exercise-library/362/goblet-squat/",
-    "read": "extract"
+    "read": "full"
    },
    {
     "id": "exg",
@@ -5324,7 +5338,7 @@ const GUIDE=[
     "title": "Front Squat (exercise library, dumbbell version)",
     "author": "ACE",
     "url": "https://www.acefitness.org/resources/everyone/exercise-library/22/front-squat/",
-    "read": "extract"
+    "read": "full"
    }
   ]
  },
@@ -5532,7 +5546,7 @@ const GUIDE=[
     "title": "Seated Leg Press (exercise library)",
     "author": "ACE",
     "url": "https://www.acefitness.org/resources/everyone/exercise-library/154/seated-leg-press/",
-    "read": "extract"
+    "read": "full"
    },
    {
     "id": "wilk",
@@ -5771,7 +5785,7 @@ const GUIDE=[
     "title": "Seated Leg Press (exercise library)",
     "author": "ACE",
     "url": "https://www.acefitness.org/resources/everyone/exercise-library/154/seated-leg-press/",
-    "read": "extract"
+    "read": "full"
    }
   ]
  },

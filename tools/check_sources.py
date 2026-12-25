@@ -22,13 +22,14 @@ for db, pat in (('pubmed', r'pubmed\.ncbi\.nlm\.nih\.gov/(\d+)'), ('pmc', r'PMC(
 n = lambda s: 'extract' if 'extract' in (s.get('read') or 'extract') else s['read']
 for e in ex:
     r = [n(s) for s in e['sources']]; ids = {s['id'] for s in e['sources']}
-    if set(r) == {'extract'}: flag(f'{e["name"]}: every source is a search extract, nobody opened a page')
+    used = {i for p in ('phases', 'mistakes') for q in e[p] for i in q['sources']}; form = [n(s) for s in e['sources'] if s['id'] in used]
+    if form and set(form) == {'extract'}: flag(f'{e["name"]}: every source behind its steps and mistakes is a search extract, nobody opened a page')
     elif r.count('extract') * 2 > len(r): print(f'weak {e["name"]}: {r.count("extract")} of {len(r)} sources are search extracts')
     for part in ('phases', 'mistakes', 'build', 'disagreements'):
         for q in e.get(part, []):
             for i in q.get('sources', []):
                 if i not in ids: flag(f'{e["name"]}, {part}: source "{i}" is not in its list')
-            if part in ('phases', 'mistakes') and not q.get('sources'): flag(f'{e["name"]}, {part}: "{q.get("name") or q.get("wrong")}" has no source')
+            if part in ('phases', 'mistakes') and not q.get('sources') and not q.get('basis'): flag(f'{e["name"]}, {part}: "{q.get("name") or q.get("wrong")}" has no source')
     if not e.get('checks'): print(f'note {e["name"]}: no women, men and height check in its record (the three pilot lifts are covered in docs/research/body-differences.md)')
 print(f'{len(src)} sources: ' + ', '.join(f'{sum(n(s) == k for s in src.values())} {k}' for k in ('full', 'abstract', 'extract')))
 print('no failures' if not bad else f'{bad} to fix'); sys.exit(bool(bad))

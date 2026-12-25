@@ -45,7 +45,9 @@ How to test the words and the movement against what is known. Do this for every 
 | Leaking and heaviness | Common in women who lift heavy. Keep the pelvic floor line on heavy lifts | [PMC12976749](https://pmc.ncbi.nlm.nih.gov/articles/PMC12976749/) |
 | Pregnancy | Nothing face down, only short spells on the back from the second trimester | [PMC12798931](https://pmc.ncbi.nlm.nih.gov/articles/PMC12798931/) |
 | Height | Changes seat, pads and bar height, not form | `docs/research/body-differences.md` |
+| Mixed grip | All 24 mixed-grip tears on video were in the palm-forward arm, already straight. Rare | [PMC8237209](https://pmc.ncbi.nlm.nih.gov/articles/PMC8237209/) |
+| Sumo against conventional | Sumo starts with knees and hips more bent and a trunk 5 to 10 degrees more upright. Body shape does not tell you which suits you | [10912892](https://pubmed.ncbi.nlm.nih.gov/10912892/), [guide](https://www.strongerbyscience.com/how-to-deadlift/) |
 
 ## Known gap in realism
 
-Our deadlift and sumo start with 17 to 25 degrees more knee bend than [PMC12148905](https://pmc.ncbi.nlm.nih.gov/articles/PMC12148905/) measured in 30 men, and still have it as the bar passes the knees. An older study tracked up to 90 degrees ([11932579](https://pubmed.ncbi.nlm.nih.gov/11932579/)). Left as is until a trainer has looked.
+Our deadlift starts with 69 degrees of knee bend and sumo with 75, where [PMC12148905](https://pmc.ncbi.nlm.nih.gov/articles/PMC12148905/) measured 59 for both in 30 men. As the bar passes the knees ours is 36 and 42, measured 25 and 21. The range covered off the floor matches. The rest is the figure's fixed limb lengths, so it needs a trainer's eye, not more tuning.

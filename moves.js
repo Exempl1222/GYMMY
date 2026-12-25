@@ -47,7 +47,7 @@ const pull=(y,n,a,o={})=>{const k=o.lk||1,K=[SH*k*Math.sin(n*R),3+SH*k*Math.cos(
   for(let i=0;i<12;i++){x=y<K[1]-1?at([0,3],K,y)+3.6:Math.max(K[0]+(y<K[1]+2?3.8:0),at(K,h,Math.min(y,h[1]))+4.6);x=Math.max(4.4,x);
     const S=[x-31.5*Math.sin(a*R),y+31.5*Math.cos(a*R)];h=ik(K,S,TH*k,TO,1).j;o.S=S}
   const{S,...q}=o;return{h,t:Math.atan2(S[0]-h[0],S[1]-h[1])/R,F:[0,3],U:[a,a],gp:2.5,...q}};
-const SUMO=[[12,10,-7,-14],[17,8,-7,-12],[24,4,-6,-9],[31.5,5,-3,-6],[37,5,2,-3],[41.6,0,6,0]].map(([y,n,a,hd])=>pull(y,n,a,{lk:.93,hd}));
+const SUMO=[[12,8,-6,-14],[17,6,-6,-12],[24,1,-7,-9],[31.5,1,-3,-6],[37,1,1,-3],[41.6,0,6,0]].map(([y,n,a,hd])=>pull(y,n,a,{lk:.93,hd}));
 const push=(hx,o)=>{const a=line(-48,8,32),b=line(-48,8,12);return clip([{...a,ft:-75,hd:-12,H:[hx,3]},b],[],o)};
 /* vertical pulls: reach, blades, finish. Two poses are added on the way so the elbow bends steadily: near a straight arm a tiny
    body movement is a big change of elbow angle, and an even body speed makes the elbow snap. Used by both views, so they stay together. */
@@ -89,18 +89,18 @@ pushupDiamond:push(14,{note:'Hands close together under the chest, thumbs and fi
 dipsChest:clip([{s:[1,79],t:8,L:[10,-75],ft:-75,H:[0,50.5]},{s:[9,62],t:32}],[['bar0',0,48],['post',0,48]],{note:'Lean forward to bias the chest'}),
 dipsTri:clip([{s:[0,79],t:0,L:[8,-80],ft:-75,H:[0,50.5]},{s:[4,64.5],t:8}],[['bar0',0,48],['post',0,48]],{note:'Stay upright to bias the triceps'}),
 /* back */
-deadlift:clip([pull(12,17,-9,{hd:-20,z:[9,7,12,12]}),pull(17,12,-9,{hd:-18,z:[8.5,7,12,12]}),pull(24,5,-8,{hd:-15,z:[8,7,12,12]}),pull(33,7,-4,{hd:-10,z:[8,7,12,12]}),pull(39.5,6,2,{hd:-4,z:[8,7,12,12]}),pull(44.5,0,6,{hd:0,z:[8,7,12,12]})],[['bar',11]],{seq:1,tiles:[0,2,5],p2:[['fbar',38,'plates','front']]}),
-rackpull:clip([pull(44.5,0,6,{hd:0}),pull(39.5,6,2,{hd:-4}),pull(34,8,-4,{hd:-9}),pull(28,5,-8,{hd:-13}),pull(22.6,8,-9,{hd:-15})],[['rod',19,0,19,62],['rod',19,21,2,21],['bar']],{seq:1,tiles:[0,4],p2:[['fbar',38,'plates','front']]}),
+deadlift:clip([pull(12,8,-8,{hd:-20,z:[9,7,12,12]}),pull(17,5,-9,{hd:-18,z:[8.5,7,12,12]}),pull(24,-1,-11,{hd:-15,z:[8,7,12,12]}),pull(33,-1,-6,{hd:-10,z:[8,7,12,12]}),pull(39.5,0,1,{hd:-4,z:[8,7,12,12]}),pull(44.5,0,6,{hd:0,z:[8,7,12,12]})],[['bar',11]],{seq:1,tiles:[0,2,5],p2:[['fbar',38,'plates','front']]}),
+rackpull:clip([pull(44.5,0,6,{hd:0}),pull(39.5,0,1,{hd:-4}),pull(34,-1,-5,{hd:-9}),pull(28,-1,-9,{hd:-13}),pull(22.6,0,-10,{hd:-15})],[['rod',19,0,19,62],['rod',19,21,2,21],['bar']],{seq:1,tiles:[0,4],p2:[['fbar',38,'plates','front']]}),
 pullup:vpull(back([{h:[0,52.7],sr:3.5,sw:.6,E:[14.5,97.1],H:[20,110],K:[5,30],F:[4,9]},{h:[0,58.05],sr:-1.5,sw:-.6,K:[5,35],F:[4,14]},{h:[0,77.5],E:[21.3,95.6],K:[5,55],F:[4,34]}],[['fbar',30,'fix',0,110]],{seq:1,tiles:[0,2],at:[0,.2,1]})),
 pullupSide:vpull(clip([{s:[-.5,77.6],t:0,sh:[.5,3.5],c:-.4,L:[4,-30],ft:-55,H:[0,110]},{s:[-1,82.95],t:-2,sh:[-1,-1.5],c:.4},{s:[-8,104.5],t:-15,c:1.8}],hangP(110),{seq:1,tiles:[0,2],at:[0,.2,1]})),
 chinup:vpull(clip([{s:[-.5,77.6],t:0,sh:[.5,3.5],c:-.4,L:[4,-30],ft:-55,H:[0,110]},{s:[-1,82.95],t:-2,sh:[-1,-1.5],c:.4},{s:[-8.5,104.5],t:-15,c:1.8}],hangP(110),{seq:1,tiles:[0,2],at:[0,.2,1],note:'Palms facing you, hands about shoulder width'})),
 chinupFront:vpull(front([{h:[0,50.6],sr:3.5,E:[9.6,96],H:[10,110],K:[5,28],F:[4,8]},{h:[0,55.95],sr:-1.5,K:[5,33],F:[4,13]},{h:[0,77.5],E:[11.5,96],K:[5,55],F:[4,35]}],[['fbar',30,'fix',0,110]],{seq:1,tiles:[0,2],at:[0,.2,1]})),
 deadhang:front([{h:[0,55],sr:2.5,E:[10,99],H:[10,113],K:[7,33],F:[6,11]},{h:[0,54.8],sr:2,K:[5,32.5],F:[4,18]}],[['pad',-9,4,9,4],['fbar',30,'fix',0,113]]),
 deadhangSide:clip([{s:[-.5,82],t:0,sh:[.5,2.5],H:[0,113],F:[12,11],ft:-12},{s:[-.5,81.8],sh:[.5,2],F:[-16,17],ft:-60}],[['pad',7,4,20,4],...hangP(113)]),
-pulldown:vpull(back([{...FC,sr:3.5,sw:.6,E:[16,67.3],H:[21,79.7]},{sr:-1.5,sw:-.8,E:[16.5,61],H:[21,73.5]},{E:[19,36],H:[21,49]}],[...CHAIR,['fbar',28,0,'front'],['cable0',0,104]],{seq:1,tiles:[0,2],at:[0,.25,1]})),
-pulldownSide:vpull(clip([{h:[2,24],t:-20,c:-.6,sh:[.8,3.5],F:[20,3],H:[3,79.7]},{c:.4,sh:[-1.6,-1.5],H:[3.4,73.5]},{c:1.8,H:[6,49]}],[...seat(-8,9,17),['roll',17,34],['cable',6,106],['bar',3]],{seq:1,tiles:[0,2],at:[0,.25,1]})),
-pulldownClose:vpull(clip([{h:[2,24],t:-14,c:-.6,sh:[.8,3.5],F:[20,3],H:[5,81]},{c:.4,sh:[-1.6,-1.5],H:[5.2,75.1]},{c:1.6,H:[8,49]}],[...seat(-8,9,17),['roll',17,34],['cable',9,106],['handle']],{seq:1,tiles:[0,2],at:[0,.25,1]})),
-pulldownCloseBack:vpull(back([{...FC,sr:3.5,sw:.6,E:[10,67],H:[2.5,81]},{sr:-1.5,sw:-.8,E:[10,61.5],H:[2.5,75.1]},{E:[12.5,37],H:[2.5,49]}],[...CHAIR,['cable0',0,104]],{seq:1,tiles:[0,2],at:[0,.25,1],armsFar:1})),
+pulldown:vpull(back([{...FC,sr:3.5,sw:.6,E:[16,67.3],H:[21,79.7]},{sr:-1.5,sw:-.8,E:[16.5,61],H:[21,72.5]},{E:[19,36],H:[21,49]}],[...CHAIR,['fbar',28,0,'front'],['cable0',0,104]],{seq:1,tiles:[0,2],at:[0,.25,1]})),
+pulldownSide:vpull(clip([{h:[2,24],t:-20,c:-.6,sh:[.8,3.5],F:[20,3],H:[3,79.7]},{c:.4,sh:[-1.6,-1.5],H:[3.4,72.5]},{c:1.8,H:[6,49]}],[...seat(-8,9,17),['roll',17,34],['cable',6,106],['bar',3]],{seq:1,tiles:[0,2],at:[0,.25,1]})),
+pulldownClose:vpull(clip([{h:[2,24],t:-14,c:-.6,sh:[.8,3.5],F:[20,3],H:[5,81]},{c:.4,sh:[-1.6,-1.5],H:[5.2,73.6]},{c:1.6,H:[8,49]}],[...seat(-8,9,17),['roll',17,34],['cable',9,106],['handle']],{seq:1,tiles:[0,2],at:[0,.25,1]})),
+pulldownCloseBack:vpull(back([{...FC,sr:3.5,sw:.6,E:[10,67],H:[2.5,81]},{sr:-1.5,sw:-.8,E:[10,61.5],H:[2.5,73.6]},{E:[12.5,37],H:[2.5,49]}],[...CHAIR,['cable0',0,104]],{seq:1,tiles:[0,2],at:[0,.25,1],armsFar:1})),
 rowBb:clip([{h:[-11,42],t:56,F:[0,3],H:[10,29],hd:-15},{H:[2,43]}],[['bar']]),
 rowPend:clip([{gp:2.5,h:[-17,40],t:86,F:[0,3],H:[9.2,14.4],hd:-15},{H:[5,31]}],[['bar',11]],{note:'The bar returns to the floor every rep'}),
 rowDb:clip([{h:[-6,40],t:80,F:[-12,3],L2:[2,-90],ft2:175,H:[20,17],H2:[27,17],hd:-12},{H:[4,37]}],[['pad',-32,13,34,13],['post',-24,12],['post',28,12],['db',1]]),

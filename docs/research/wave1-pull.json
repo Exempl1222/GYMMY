@@ -313,7 +313,7 @@
      "author": "ACE",
      "year": "n.d.",
      "url": "https://www.acefitness.org/resources/everyone/exercise-library/191/pull-ups/",
-     "read": "extract",
+     "read": "full",
      "sample": "guidance, no sample"
     },
     {
@@ -323,7 +323,7 @@
      "author": "ACE",
      "year": "2025",
      "url": "https://www.acefitness.org/continuing-education/certified/february-2025/8800/the-ace-do-it-better-series-chin-ups/",
-     "read": "extract",
+     "read": "full",
      "sample": "guidance, no sample"
     },
     {
@@ -681,7 +681,7 @@
      "author": "ACE",
      "year": "n.d.",
      "url": "https://www.acefitness.org/resources/everyone/exercise-library/190/chin-ups/",
-     "read": "extract",
+     "read": "full",
      "sample": "guidance, no sample"
     },
     {
@@ -691,7 +691,7 @@
      "author": "ACE",
      "year": "2025",
      "url": "https://www.acefitness.org/continuing-education/certified/february-2025/8800/the-ace-do-it-better-series-chin-ups/",
-     "read": "extract",
+     "read": "full",
      "sample": "guidance, no sample"
     },
     {
@@ -951,7 +951,7 @@
      "author": "ACE",
      "year": "n.d.",
      "url": "https://www.acefitness.org/resources/everyone/exercise-library/158/seated-lat-pulldown/",
-     "read": "extract",
+     "read": "full",
      "sample": "guidance, no sample"
     },
     {
@@ -1190,18 +1190,16 @@
      "fix": "Brace, ribs down; stop the reach where your back stays put.",
      "why": "Extra reach from the spine is not shoulder movement.",
      "sources": [
-      "acesa",
-      "exrxsa"
-     ]
+      "acesa"
+     ],
+     "basis": "ACE says hips straight and back tall; the fault itself is coaching judgement"
     },
     {
      "wrong": "Rocking to move the weight",
      "fix": "Keep hips and trunk still; go lighter.",
      "why": "The arms should be the only thing moving.",
-     "sources": [
-      "acesa",
-      "exrxsa"
-     ]
+     "sources": [],
+     "basis": "coaching judgement"
     }
    ],
    "safety": "Use a light weight first. Only reach as high as your shoulders allow without pain or back arching.",
@@ -1232,6 +1230,16 @@
      "default": "Shoulder width.",
      "sources": [
       "muyor"
+     ]
+    },
+    {
+     "topic": "Upright or hinged",
+     "positions": "ACE and the measured study stand upright. ExRx names it a bent-over pullover.",
+     "default": "A slight forward hinge, which gives the arms room to travel. Upright is fine too.",
+     "sources": [
+      "acesa",
+      "muyor",
+      "exrxsa"
      ]
     }
    ],
@@ -1341,9 +1349,9 @@
        "action": "holding"
       }
      },
-     "evidence": "Reasoned from mechanics.",
+     "evidence": "ACE: step up on a box to reach the bar. The slow weight shift is coaching.",
      "sources": [
-      "acehang",
+      "acedib",
       "conv"
      ]
     },
@@ -1408,9 +1416,9 @@
      "fix": "Ease onto your hands from a box.",
      "why": "A sudden load is hard on shoulders.",
      "sources": [
-      "conv",
-      "acehang"
-     ]
+      "conv"
+     ],
+     "basis": "expert opinion"
     },
     {
      "wrong": "Going fully slack in the shoulders",
@@ -1424,11 +1432,11 @@
     {
      "wrong": "Swinging or kicking",
      "fix": "Stay still with ribs down.",
-     "why": "Adds grip load you did not plan.",
+     "why": "Swinging makes the bar harder to hold.",
      "sources": [
-      "conv",
-      "acehang"
-     ]
+      "acedib"
+     ],
+     "basis": "ACE, about chin-ups"
     }
    ],
    "safety": "Skip or ask a physio first if your shoulder has dislocated, feels unstable or is very loose. Stop for pain, numbness or tingling. Start with about 10 seconds.",
@@ -1461,7 +1469,7 @@
      "author": "ACE",
      "year": "2025",
      "url": "https://www.acefitness.org/continuing-education/certified/june-2025/8887/the-truth-behind-the-trends/",
-     "read": "extract",
+     "read": "full",
      "sample": "guidance, no sample"
     },
     {
@@ -1471,7 +1479,7 @@
      "author": "ACE",
      "year": "n.d.",
      "url": "https://www.acefitness.org/resources/everyone/exercise-library/191/pull-ups/",
-     "read": "extract",
+     "read": "full",
      "sample": "guidance, no sample"
     },
     {
@@ -1481,7 +1489,7 @@
      "author": "Stronger by Science",
      "year": "n.d.",
      "url": "https://www.strongerbyscience.com/grip/",
-     "read": "extract",
+     "read": "full",
      "sample": "guidance, no sample"
     },
     {
@@ -1503,6 +1511,16 @@
      "url": "https://pubmed.ncbi.nlm.nih.gov/36412757/",
      "read": "abstract",
      "sample": "27 women, 21 men"
+    },
+    {
+     "id": "acedib",
+     "tier": 1,
+     "title": "The ACE Do It Better Series: Chin-ups",
+     "author": "ACE",
+     "year": "2025",
+     "url": "https://www.acefitness.org/continuing-education/certified/february-2025/8800/the-ace-do-it-better-series-chin-ups/",
+     "read": "full",
+     "sample": "guidance, no sample"
     }
    ],
    "build": [

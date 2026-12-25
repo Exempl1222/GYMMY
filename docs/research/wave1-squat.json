@@ -294,7 +294,7 @@
      "author": "Stronger by Science",
      "year": "n.d.",
      "url": "https://www.strongerbyscience.com/how-to-squat/",
-     "read": "extract",
+     "read": "full",
      "sample": "coaching guidance, no sample"
     },
     {
@@ -334,7 +334,7 @@
      "author": "Bozkurt O et al.",
      "year": "2026",
      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12820588/",
-     "read": "extract",
+     "read": "full",
      "sample": "12 trained men"
     },
     {
@@ -354,8 +354,8 @@
      "author": "ACE",
      "year": "n.d.",
      "url": "https://www.acefitness.org/resources/everyone/exercise-library/22/front-squat/",
-     "read": "extract",
-     "sample": "coaching guidance, no sample"
+     "read": "full",
+     "sample": "dumbbell version; guidance, no sample"
     },
     {
      "id": "exsq",
@@ -384,7 +384,7 @@
      "author": "Enes A et al.",
      "year": "2024",
      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11235860/",
-     "read": "extract",
+     "read": "full",
      "sample": "24 women completed"
     }
    ]
@@ -664,7 +664,7 @@
      "author": "ACE",
      "year": "n.d.",
      "url": "https://www.acefitness.org/resources/everyone/exercise-library/362/goblet-squat/",
-     "read": "extract",
+     "read": "full",
      "sample": "coaching guidance, no sample"
     },
     {
@@ -694,7 +694,7 @@
      "author": "ACE",
      "year": "n.d.",
      "url": "https://www.acefitness.org/resources/everyone/exercise-library/22/front-squat/",
-     "read": "extract",
+     "read": "full",
      "sample": "coaching guidance, no sample"
     }
    ]
@@ -944,7 +944,7 @@
      "author": "ACE",
      "year": "n.d.",
      "url": "https://www.acefitness.org/resources/everyone/exercise-library/154/seated-leg-press/",
-     "read": "extract",
+     "read": "full",
      "sample": "coaching guidance, no sample"
     },
     {
@@ -1260,7 +1260,7 @@
      "author": "ACE",
      "year": "n.d.",
      "url": "https://www.acefitness.org/resources/everyone/exercise-library/154/seated-leg-press/",
-     "read": "extract",
+     "read": "full",
      "sample": "coaching guidance, no sample"
     }
    ]
@@ -1526,7 +1526,7 @@
      "author": "Stronger by Science",
      "year": "n.d.",
      "url": "https://www.strongerbyscience.com/leg-extension-muscle-growth/",
-     "read": "extract",
+     "read": "full",
      "sample": "coaching guidance, no sample"
     }
    ]
