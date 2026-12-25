@@ -421,10 +421,11 @@ const MUS={
  side:{chest:['to',[.6,5.3,.8],[.7,6.4,.6],[.8,6.4,.8],[.9,5,1.8]],abs:['to',[.1,4.5,2.4],[.3,4.2,2.2],[.54,5,2.8]],obliques:['to',[.16,1.5,-1.2],[.34,1.4,-1.4],[.5,1.9,-.6]],lats:['to',[.38,-1.8,-3.6],[.52,-.7,-4.3],[.66,-.1,-5],[.75,-1.4,-5.4]],
   lowback:['to',[.14,-2.6,-5],[.24,-2.2,-4.3],[.35,-2.3,-3.8]],upperback:['to',[.79,-2,-5.9],[.86,-1.6,-5.9],[.93,-2,-5.5]],traps:['to',[.97,-1.4,-4.9],[1.05,-1,-3.7],[1.16,-1.2,-2.5]],abductors:['to',[.03,1.4,-2],[.12,1.8,-2.6],[.19,.4,-1.8]],
   glutes:['to',[-.17,-1.2,-3.8],[-.07,-.4,-6.5],[.04,-.3,-6.9],[.15,-1.8,-5.4]],hipflexors:['th',[-.04,3.6,1],[.05,4.3,1.6],[.14,4.6,3]],
-  quads:['th',[.1,4.4,1.6],[.3,4.9,.7],[.6,4.1,.6],[.88,2.9,1.2]],hamstrings:['th',[.16,-.5,-4.5],[.4,-.3,-4.5],[.68,-.6,-3.5],[.92,-1.2,-2.6]],calves:['sh',[.06,-.8,-3.2],[.18,-.4,-4.1],[.34,-.4,-4.6],[.5,-.8,-3.5],[.62,-1.1,-2.5]],
-  frontdelts:['ua',[-.1,2.9,1.1],[.06,3.6,1.3],[.24,2.6,1.7]],sidedelts:['ua',[-.12,.8,-1],[.06,1,-1.2],[.26,.4,-.5]],reardelts:['ua',[-.1,-1.3,-2.9],[.06,-1.6,-3.4],[.22,-1.5,-2.7]],
+  quads:['th',[.1,4.5,2.3],[.3,5.1,1.9],[.6,4.3,1.4],[.88,2.9,1.1]],hamstrings:['th',[.16,-2,-4.8],[.4,-1.9,-4.8],[.68,-1.4,-3.8],[.92,-1.2,-2.6]],adductors:['th',[.06,1.4,-1.1],[.24,1.4,-1.5],[.46,1.1,-1.4],[.7,.6,-.8]],calves:['sh',[.06,-.8,-3.2],[.18,-.4,-4.1],[.34,-.4,-4.6],[.5,-.8,-3.5],[.62,-1.1,-2.5]],
+  frontdelts:['ua',[-.1,2.9,1.1],[.06,3.6,1.3],[.24,2.6,1.7]],sidedelts:['ua',[-.12,.8,-1],[.06,1,-1.2],[.26,.4,-.5]],reardelts:['ua',[-.12,-1.1,-3.1],[.07,-1.3,-3.7],[.3,-1,-3]],
   biceps:['ua',[.3,2.8,.5],[.5,3,.4],[.8,2,.4]],triceps:['ua',[.27,-.4,-2.8],[.5,-.3,-2.9],[.82,-.4,-2.1]],forearms:['fa',[.05,2,-1.9],[.2,2.6,-2.2],[.45,2,-1.7],[.66,1.3,-1.2]]},
  front:{chest:['tx',[.6,5.8,.5],[.7,8,.5],[.82,8,.5],[.91,6,.7]],abs:['tx',[.04,1.5,.4],[.2,2.9,.4],[.55,2.9,.4]],obliques:['tx',[.1,6.4,3.7],[.3,6.3,3.7],[.54,7.3,3.8]],hipflexors:['tx',[-.08,4,2],[.05,6,3]],traps:['tx',[.97,6.4,1.6],[1.04,4,1.8],[1.14,2.2,1.4]],
+  lats:['tx',[.44,7.8,6.9],[.58,8.8,7.5],[.7,9.8,8.4],[.78,10,9]],
   quads:['th',[.08,4.3,-.1],[.32,4.7,-.5],[.65,3.4,-1.5],[.9,2.3,-2]],adductors:['th',[.02,-.7,-3.9],[.25,-1.1,-4.4],[.56,-1.8,-3.9]],abductors:['tx',[-.1,8,6.6],[.04,8.2,6.8],[.14,7.2,6]],calves:['sh',[.08,3,1.7],[.24,3.8,2],[.48,2.8,1.8]],
   frontdelts:['ua',[-.1,.9,-2],[.08,1.3,-2.6],[.26,.4,-1.8]],sidedelts:['ua',[-.1,2.9,1.5],[.08,3.5,1.9],[.28,2.7,1.4]],biceps:['ua',[.3,2,-2.2],[.5,2.2,-2.5],[.8,1.5,-1.7]],forearms:['fa',[.05,2,-1.9],[.2,2.6,-2.2],[.45,2,-1.7],[.66,1.3,-1.2]]},
  back:{traps:['tx',[.9,2.2,.5],[.98,6.6,.5],[1.06,3.2,.5],[1.14,2.1,.5]],upperback:['tx',[.62,1.1,.5],[.74,3,.5],[.86,6,.5],[.92,5,1.6]],lats:['tx',[.3,5.2,4.1],[.42,6.4,3.8],[.58,7.7,3],[.72,8.6,4],[.8,8.2,6.6]],lowback:['tx',[.15,3.3,.6],[.27,3.7,.6],[.42,3.1,.6],[.58,1.7,.6]],
@@ -441,12 +442,14 @@ function part(k,rows,seg){
 /* info.lv = {muscle: 0..3} colours by how hard a muscle works right now; without it, main and also-working colours */
 const HEAT=[[57,67,90],[255,238,178],[255,168,38],[255,45,45]];
 const heat=l=>{const i=Math.min(2,Math.floor(l)),k=l-i;return`rgb(${HEAT[i].map((v,j)=>Math.round(lerp(v,HEAT[i+1][j],k))).join(' ')})`};
-function muscles(v,info,seg,only){   // resting muscles are a quiet shade of the body, working ones are filled and outlined
+/* thru: a second, faint pass over arms and weights, so a covered muscle still shows. Where nothing covers it the colour is unchanged. */
+const THRU=.55;
+function muscles(v,info,seg,only,thru){   // resting muscles are a quiet shade of the body, working ones are filled and outlined
   let rest='',work='';
   for(const m in MUS[v]){const[k,...rows]=MUS[v][m];if(!seg[k]||!only.includes(k))continue;
     const d=part(k,rows,seg),l=info&&info.lv?info.lv[m]||0:0,c=!info?0:info.lv?l>.05&&heat(Math.max(1,l)):info.main.includes(m)?COL.main:info.also.includes(m)?COL.also:0;
-    if(c)work+=`<path d="${d}" fill="${c}" stroke="${COL.ink}" stroke-width=".7"${info.lv&&l<1?` opacity="${n1(l)}"`:''}/>`;if(!c||(info.lv&&l<1))rest+=`<path d="${d}" fill="${COL.rest}"/>`}
-  return rest+work;
+    if(c)work+=`<path d="${d}" fill="${c}" stroke="${COL.ink}" stroke-width=".7"${thru||info.lv&&l<1?` opacity="${(info.lv?Math.min(1,l):1)*(thru?THRU:1)}"`:''}/>`;if(!c||(info.lv&&l<1))rest+=`<path d="${d}" fill="${COL.rest}"/>`}
+  return thru?work:rest+work;
 }
 const dumb=(g,a,k=1)=>{const d=dir(a),p=add(g,d,5*k),q=add(g,d,-5*k);return L(p,q,2,COL.steel)+[p,q].map(z=>{const n=[-d[1],d[0]];return L(add(z,n,3*k),add(z,n,-3*k),5.4,COL.ink)+L(add(z,n,3*k),add(z,n,-3*k),3.4,COL.steel)}).join('')};
 const plate=(p,r)=>ball(p,r,COL.steelD)+O(p,r*.62,'none',` stroke="${COL.steel}" stroke-width="1"`)+O(p,1.8,COL.steel);
@@ -528,7 +531,7 @@ function figure(c,pose,info,view){
     s+=leg(o.P,COL.lt)+muscles(v,info,seg,['th','sh']);
     /* the seat sits over the top of the thigh */
     const seatM=info&&(info.lv?(info.lv.glutes||0)>.05:info.main.concat(info.also).includes('glutes'));if(seatM){const g=MUS.side.glutes,l=info.lv?info.lv.glutes:0;s+=`<path d="${part('to',g.slice(1),seg)}" fill="${info.lv?heat(Math.max(1,l)):info.main.includes('glutes')?COL.main:COL.also}" stroke="${COL.ink}" stroke-width=".7"${info.lv&&l<1?` opacity="${n1(l)}"`:''}/>`}
-    s+=props(c,o,1)+arm(o.A,COL.lt)+muscles(v,info,seg,['ua','fa']);
+    s+=props(c,o,1)+arm(o.A,COL.lt)+muscles(v,info,seg,['ua','fa'])+(info?muscles(v,info,seg,['to','th'],1):'');
   }else{
     const bk=v==='back',tx=[o.h,o.s],up2=o.u,far=bk&&o.lean>25;let legs='';
     const fem=BODY==='f',head=(fem&&!bk?bun(add(o.hd,up2,8)):'')+limb([placed(o.hd,o.r,up2,HEADF)],fem&&bk?COL.dk:COL.lt)+(fem?bk?bun(add(o.hd,up2,4.6)):limb([placed(o.hd,o.r,up2,HAIRF)],COL.dk):'')+(bk?'':[-2.1,2.1].map(x=>O(add(add(o.hd,o.r,x),up2,.4),1,COL.ink)).join('')),neck=limb([part('sh',[[0,2.6,-2.6],[1,3.4,-3.4]],{sh:[o.hd,add(o.s,up2,-1)],nk:1})],COL.lt);
@@ -541,6 +544,7 @@ function figure(c,pose,info,view){
     for(const sg of[-1,1])s+=muscles(v,info,{tx,sg},['tx']);
     s+=(o.over?legs:'')+(far?'':head)+props(c,o,1);
     if(!c.armsFar)s+=arms();
+    if(info)for(const sg of[-1,1])s+=muscles(v,info,{tx,sg},['tx'],1);
   }
   return s;
 }
