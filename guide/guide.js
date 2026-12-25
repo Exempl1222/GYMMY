@@ -6919,11 +6919,9 @@ const GUIDE=[
    {
     "wrong": "Dropping elbows far below the chest",
     "fix": "Stop when the weights reach chest level.",
-    "why": "Deeper adds stretch at the front of the shoulder.",
-    "sources": [
-     "acedb"
-    ],
-    "basis": "coaching judgement for the depth limit"
+    "why": "Keeps your shoulders in a comfortable range.",
+    "sources": [],
+    "basis": "coaching judgement"
    },
    {
     "wrong": "Wrists bent back",
@@ -7118,10 +7116,8 @@ const GUIDE=[
     "wrong": "Swinging the weights up to start",
     "fix": "Kick them up with your thighs or ask for help.",
     "why": "Saves the shoulders at the start.",
-    "sources": [
-     "aceinc"
-    ],
-    "basis": "thigh kick is coaching judgement; ACE describes spotter help"
+    "sources": [],
+    "basis": "coaching judgement; ACE only mentions a spotter"
    }
   ],
   "sources": [
@@ -7285,11 +7281,11 @@ const GUIDE=[
    {
     "wrong": "Handles going far behind the chest",
     "fix": "Start with handles level with chest front.",
-    "why": "Limits stretch on the front of the shoulder.",
+    "why": "Keeps your shoulders in a comfortable range.",
     "sources": [
      "aceseat"
     ],
-    "basis": "reason is coaching judgement"
+    "basis": "ACE gives the depth rule; the reason is coaching judgement"
    },
    {
     "wrong": "Letting the stack crash",
@@ -7320,7 +7316,7 @@ const GUIDE=[
  {
   "name": "Smith Machine Bench Press",
   "setup": "Slide the bench so the bar meets your mid chest. Set the safety stops just below that.",
-  "safety": "Set the safety stops and re-hook before letting go. Thumbs round the bar, collars on. Pregnant: limit time on your back; ask your doctor, also after birth or with heart or pressure trouble. Leaking or heaviness: lighten.",
+  "safety": "Set the safety stops and re-hook before letting go. Thumbs round the bar, collars on. Hold breath only briefly. Pregnant: limit time on your back; ask your doctor, also after birth or with heart or pressure trouble. Leaking or heaviness: lighten.",
   "build": [
    {
     "text": "Long arms: set safety stops from your own touch point; grip about 1.5 shoulder widths.",
@@ -7334,7 +7330,7 @@ const GUIDE=[
   "phases": [
    {
     "name": "Unhook",
-    "do": "Turn the bar to unhook, brace over shoulders.",
+    "do": "Turn the bar to unhook, arms straight over your chest.",
     "feel": "Back tight on the bench.",
     "breath": "in",
     "muscles": {
@@ -7433,9 +7429,7 @@ const GUIDE=[
     "wrong": "Bench in the wrong place",
     "fix": "Position so the bar meets mid chest, forearms upright.",
     "why": "The rails fix the path, so you fit yourself to it.",
-    "sources": [
-     "sae11"
-    ],
+    "sources": [],
     "basis": "coaching judgement"
    },
    {
@@ -7445,7 +7439,7 @@ const GUIDE=[
     "sources": [
      "jumb"
     ],
-    "basis": "coaching judgement"
+    "basis": "the paper describes deaths under a bar when lifting alone; that stops catch the bar is coaching judgement"
    },
    {
     "wrong": "Elbows flared wide with a high touch",
@@ -7624,12 +7618,12 @@ const GUIDE=[
    {
     "wrong": "Hands almost touching",
     "fix": "Shoulder width, about.",
-    "why": "Very narrow strains wrists and adds little.",
+    "why": "Shoulder width keeps your wrists straight.",
     "sources": [
      "acecg",
      "sbs"
     ],
-    "basis": "wrist point is coaching judgement"
+    "basis": "ACE and Stronger by Science give the width; the reason is coaching judgement"
    },
    {
     "wrong": "Elbows flaring out",
@@ -8370,7 +8364,7 @@ const GUIDE=[
    {
     "name": "Lower",
     "do": "Bend elbows straight back, chest tall.",
-    "feel": "Triceps and shoulder fronts stretch.",
+    "feel": "Triceps working, shoulders comfortable.",
     "breath": "in",
     "muscles": {
      "triceps": {
@@ -8393,7 +8387,7 @@ const GUIDE=[
    },
    {
     "name": "Bottom",
-    "do": "Stop when upper arms are level with floor.",
+    "do": "Stop just before upper arms are level with floor.",
     "feel": "Triceps loaded, shoulders comfortable.",
     "breath": "hold",
     "muscles": {
@@ -8524,7 +8518,7 @@ const GUIDE=[
  {
   "name": "Bench Dips",
   "setup": "Sit on a sturdy bench edge, hands beside hips, fingers forward, knees bent, feet flat.",
-  "safety": "Keep depth shallow and the bench stable against a wall. Stop for front shoulder pain; skip with a shoulder history. Pregnant or recently had a baby: ask your doctor first.",
+  "safety": "One study advises against this lift in regular training because it pushes the shoulder so far back. Triceps pushdowns are a kinder choice. If you do it, stay shallow, brace the bench, stop for front shoulder pain. Pregnant or recent birth: ask your doctor.",
   "build": [
    {
     "text": "Harder: straighten your legs. Easier: bend knees more, feet closer.",
@@ -8566,7 +8560,7 @@ const GUIDE=[
    {
     "name": "Lower",
     "do": "Bend elbows back, hips close to the bench.",
-    "feel": "Stretch at front of shoulders.",
+    "feel": "Triceps working, shoulders comfortable.",
     "breath": "in",
     "muscles": {
      "triceps": {
@@ -8734,7 +8728,7 @@ const GUIDE=[
       "action": "holding"
      },
      "abs": {
-      "level": 2,
+      "level": 1,
       "action": "holding"
      },
      "glutes": {
@@ -8766,7 +8760,7 @@ const GUIDE=[
       "action": "shortening"
      },
      "triceps": {
-      "level": 2,
+      "level": 3,
       "action": "shortening"
      },
      "traps": {
@@ -8774,7 +8768,7 @@ const GUIDE=[
       "action": "shortening"
      },
      "abs": {
-      "level": 2,
+      "level": 1,
       "action": "holding"
      },
      "glutes": {
@@ -8807,7 +8801,7 @@ const GUIDE=[
       "action": "holding"
      },
      "triceps": {
-      "level": 3,
+      "level": 2,
       "action": "holding"
      },
      "traps": {
@@ -8815,7 +8809,7 @@ const GUIDE=[
       "action": "holding"
      },
      "abs": {
-      "level": 2,
+      "level": 1,
       "action": "holding"
      },
      "glutes": {
@@ -8855,7 +8849,7 @@ const GUIDE=[
       "action": "lengthening"
      },
      "abs": {
-      "level": 2,
+      "level": 1,
       "action": "holding"
      },
      "forearms": {
@@ -9032,7 +9026,7 @@ const GUIDE=[
       "action": "shortening"
      },
      "triceps": {
-      "level": 2,
+      "level": 3,
       "action": "shortening"
      },
      "traps": {
@@ -9068,7 +9062,7 @@ const GUIDE=[
       "action": "holding"
      },
      "triceps": {
-      "level": 3,
+      "level": 2,
       "action": "holding"
      },
      "traps": {
@@ -9258,7 +9252,7 @@ const GUIDE=[
       "action": "shortening"
      },
      "triceps": {
-      "level": 2,
+      "level": 3,
       "action": "shortening"
      },
      "traps": {
@@ -9294,7 +9288,7 @@ const GUIDE=[
       "action": "holding"
      },
      "triceps": {
-      "level": 3,
+      "level": 2,
       "action": "holding"
      },
      "traps": {
@@ -9496,7 +9490,7 @@ const GUIDE=[
       "action": "shortening"
      },
      "triceps": {
-      "level": 2,
+      "level": 3,
       "action": "shortening"
      },
      "traps": {
@@ -9532,7 +9526,7 @@ const GUIDE=[
       "action": "holding"
      },
      "triceps": {
-      "level": 3,
+      "level": 2,
       "action": "holding"
      },
      "traps": {
@@ -9767,7 +9761,7 @@ const GUIDE=[
       "action": "shortening"
      },
      "triceps": {
-      "level": 2,
+      "level": 3,
       "action": "shortening"
      },
      "traps": {
@@ -9804,7 +9798,7 @@ const GUIDE=[
       "action": "holding"
      },
      "triceps": {
-      "level": 3,
+      "level": 2,
       "action": "shortening"
      },
      "traps": {
@@ -9849,11 +9843,11 @@ const GUIDE=[
      },
      "quads": {
       "level": 1,
-      "action": "lengthening"
+      "action": "holding"
      },
      "glutes": {
       "level": 1,
-      "action": "lengthening"
+      "action": "holding"
      },
      "traps": {
       "level": 1,
@@ -10502,7 +10496,7 @@ const GUIDE=[
       "action": "holding"
      },
      "abs": {
-      "level": 2,
+      "level": 1,
       "action": "holding"
      }
     },
@@ -10538,7 +10532,7 @@ const GUIDE=[
       "action": "holding"
      },
      "abs": {
-      "level": 2,
+      "level": 1,
       "action": "holding"
      }
     },
@@ -10650,8 +10644,8 @@ const GUIDE=[
   "safety": "Keep the weight moderate. Stop at once for pinching at the top of the shoulder. If it keeps pinching, do lateral raises instead.",
   "build": [
    {
-    "text": "Hands wider than you think: many people need more than shoulder width to feel comfortable.",
-    "basis": "study of 16 men",
+    "text": "If a shoulder-width grip feels cramped, go wider. Wider grips also worked the shoulders and traps more.",
+    "basis": "comfort is coaching judgement; muscle activity from a study of 16 men",
     "sources": [
      "mcall"
     ]
@@ -10818,8 +10812,7 @@ const GUIDE=[
     "fix": "Grip at shoulder width or wider.",
     "why": "Wider grips gave more deltoid and trapezius and less biceps.",
     "sources": [
-     "mcall",
-     "exup"
+     "mcall"
     ]
    },
    {
@@ -11749,7 +11742,7 @@ const GUIDE=[
   "safety": "Keep the bench stable and your grip firm. Stop for back or shoulder pain. Pregnant or recently gave birth: check with your doctor first.",
   "build": [
    {
-    "text": "Long arms: use a higher bench or a flat torso so the weight clears the floor.",
+    "text": "Long arms: use a higher bench, or keep your chest slightly higher, so the weight clears the floor.",
     "basis": "geometry"
    },
    {
@@ -11968,7 +11961,7 @@ const GUIDE=[
    },
    {
     "name": "Pull",
-    "do": "Draw shoulder blades back, row handle to lower chest.",
+    "do": "Shoulder blades back first, then row the handle to your belly.",
     "feel": "Middle of your back squeezing.",
     "breath": "out",
     "muscles": {
@@ -12001,7 +11994,7 @@ const GUIDE=[
    },
    {
     "name": "Top",
-    "do": "Elbows past your sides. Hold your torso angle.",
+    "do": "Elbows at or past your sides. Hold your torso angle.",
     "feel": "Lats and mid back tight.",
     "breath": "hold",
     "muscles": {
@@ -12535,11 +12528,11 @@ const GUIDE=[
   "safety": "Set the seat and pad before lifting. Start the weight gently and lower it without slamming. Stop for shoulder or back pain.",
   "build": [
    {
-    "text": "Short arms: move the chest pad back so you can straighten your arms with the weight lifted.",
+    "text": "Short arms: move the chest pad towards the handles so you can reach them with straight arms.",
     "basis": "geometry"
    },
    {
-    "text": "Long arms: move the pad forward or use further grips so elbows can pass your sides.",
+    "text": "Long arms: move the pad away from the handles so your arms straighten before the weight touches down.",
     "basis": "geometry"
    }
   ],
