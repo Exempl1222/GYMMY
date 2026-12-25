@@ -72,7 +72,7 @@ const REP={
  'Bulgarian Split Squat':{fade:3,fam:'Single leg, leg curls and calves',h:98,t:[[900,0],[2000,0,4],[700,4],[1300,4,0]],v:[['bulgarian','','Side',-10],['bulgarian','front','Front',0]],thumb:[4,-12,106,80]},
  'Walking Lunge':{fade:3,fam:'Single leg, leg curls and calves',h:98,t:[[900,0],[1500,0,7],[1100,7,12],[2000,12,24]],v:[['lungeWalk','','Side',4],['lungeWalk','front','Front',0]],thumb:[7,6,122,92]},
  'Reverse Lunge':{fade:3,fam:'Single leg, leg curls and calves',h:98,t:[[900,0],[1100,0,4],[1100,4,8],[1500,8,0]],v:[['lungeRev','','Side',-14],['lungeRev','front','Front',0]],thumb:[8,-12,110,83]},
- 'Step-Up':{fade:1,fam:'Single leg, leg curls and calves',h:114,t:[[900,0],[1500,0,8],[1000,8],[2000,8,0]],v:[['stepup','','Side',12],['stepup','front','Front',0]],thumb:[2,12,128,96]},
+ 'Step-Up':{fade:1,fam:'Single leg, leg curls and calves',h:114,t:[[900,0],[1700,0,12],[1000,12],[2100,12,0]],v:[['stepup','','Side',12],['stepup','front','Front',0]],thumb:[3,12,128,96]},
  'Lying Leg Curl':{fam:'Single leg, leg curls and calves',h:74,w:110,t:[[900,0],[1200,0,1],[1000,1],[2000,1,0]],v:[['curlLying','','Side',-6],['map','back','Muscle map',0]],thumb:[1,8,90,68]},
  'Seated Leg Curl':{fam:'Single leg, leg curls and calves',h:88,t:[[900,0],[1200,0,1],[1000,1],[2000,1,0]],v:[['curlSeated','','Side',12],['map','back','Muscle map',0]],thumb:[1,8,104,78]},
  'Nordic Curl':{fam:'Single leg, leg curls and calves',h:88,w:112,t:[[900,0],[2600,0,6],[900,6,8],[2100,8,0]],v:[['nordic','','Side',18],['map','back','Muscle map',0]],thumb:[4,10,98,74]},

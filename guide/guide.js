@@ -18035,7 +18035,7 @@ const GUIDE=[
  },
  {
   "name": "Bulgarian Split Squat",
-  "setup": "Rear foot on a knee-height bench, front foot well forward, feet hip width apart. Dumbbell in each hand.",
+  "setup": "Rear foot on a knee-height bench, front foot well forward, feet hip width apart. Dumbbell in each hand. Finish one leg, then swap.",
   "safety": "Start with no weight while you learn the balance. Stand close to something you can hold. If a rep goes wrong, drop the dumbbells and step the back foot down.",
   "build": [
    {
@@ -18288,7 +18288,7 @@ const GUIDE=[
  },
  {
   "name": "Walking Lunge",
-  "setup": "Stand tall with feet hip width, a dumbbell in each hand, clear straight path ahead.",
+  "setup": "Stand tall with feet hip width, a dumbbell in each hand, clear straight path ahead. Legs take turns.",
   "safety": "Clear the floor first. Start without weight. If you lose balance, drop the dumbbells to your sides and bring your feet together.",
   "build": [
    {
@@ -18559,7 +18559,7 @@ const GUIDE=[
  },
  {
   "name": "Reverse Lunge",
-  "setup": "Stand tall, feet hip width, dumbbell in each hand. Room to step back.",
+  "setup": "Stand tall, feet hip width, dumbbell in each hand. Room to step back. Finish one leg, or take turns.",
   "safety": "Start without weight. Look ahead, keep the space behind you clear, and lower the back knee gently.",
   "build": [
    {
@@ -18774,7 +18774,7 @@ const GUIDE=[
  },
  {
   "name": "Step-Up",
-  "setup": "Face a knee-height or lower box, dumbbells at your sides. Put one whole foot on it.",
+  "setup": "Face a knee-height or lower box, dumbbells at your sides. Put one whole foot on it. Finish one leg, then swap.",
   "safety": "Use a stable box that will not slide. Start low and without weight. Set your whole foot on the box before pushing.",
   "build": [
    {
@@ -18961,10 +18961,9 @@ const GUIDE=[
    {
     "wrong": "Dropping back down",
     "fix": "Lower slowly and land softly.",
-    "why": "A forward step-down loaded the kneecap more than a step-up at the same height.",
-    "sources": [
-     "chink"
-    ]
+    "why": "A slow return keeps the top leg working and the landing soft.",
+    "sources": [],
+    "basis": "coaching judgement"
    }
   ],
   "sources": [
@@ -18990,20 +18989,12 @@ const GUIDE=[
     "year": "2022",
     "url": "https://pubmed.ncbi.nlm.nih.gov/32569122/",
     "read": "abstract"
-   },
-   {
-    "id": "chink",
-    "title": "Patellofemoral joint forces and stress during forward step-up, lateral step-up, and forward step-down exercises",
-    "author": "Chinkulprasert C et al.",
-    "year": "2011",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/21289449/",
-    "read": "abstract"
    }
   ]
  },
  {
   "name": "Lying Leg Curl",
-  "setup": "Lie face down, knees level with the machine pivot, pad on the lower calves just above the heels. Hold the handles.",
+  "setup": "Lie face down, knees level with the machine pivot, pad on the lower calves, clear of the heels. Hold the handles.",
   "safety": "If you are pregnant or recently had a baby, avoid lying face down; use a seated curl and ask your doctor. Stop for a sharp pull behind the thigh or knee.",
   "build": [
    {
@@ -19391,7 +19382,7 @@ const GUIDE=[
  },
  {
   "name": "Nordic Curl",
-  "setup": "Kneel on a padded mat, ankles held firmly by a strap or partner. Body straight, hands ready in front.",
+  "setup": "Kneel on a padded mat, toes tucked, ankles held firmly by a strap or partner. Body straight, hands ready in front.",
   "safety": "Catch yourself with your hands, onto a mat. Never do it without anchored ankles. Stop for a sharp hamstring or knee pain. If pregnant or recently postpartum, skip it (face down) and ask your doctor.",
   "build": [
    {
@@ -20302,8 +20293,8 @@ const GUIDE=[
   "safety": "Use a stable step and support. Put weight over the hips, never the mid back. Stop for heel or back pain. If pregnant, check with your doctor before loading your hips.",
   "build": [
    {
-    "text": "Long legs or arms: set the support near hip height so your back stays flat.",
-    "basis": "coaching judgement"
+    "text": "Set the support about an upper arm's length below your shoulders, back level. Longer arms: lower it. Longer legs: raise it.",
+    "basis": "geometry"
    }
   ],
   "phases": [
