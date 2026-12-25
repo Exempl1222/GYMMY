@@ -102,7 +102,7 @@ Checked against the same survey (4,082 men), and against its leanest quarter by 
 
 # Tall and short people
 
-**Answer: we found no study showing that technique should change with height. Machine settings and plate height do.**
+**Answer: we found no study showing that technique should change with height. Machine settings and plate height do need to change.**
 
 Shortest tenth against tallest tenth of each sex, as a share of height:
 

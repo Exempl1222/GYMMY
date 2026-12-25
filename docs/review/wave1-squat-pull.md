@@ -86,3 +86,25 @@ Torso lean from vertical, measured at each key pose:
 - ACE, The Conversation, Squat University and Stronger by Science pages, beyond what the records quote.
 - That a search "found nothing". I did not repeat those searches.
 - Fixes 3 and 4 in Must fix need new drawing work, so they are not tested.
+
+## Round 2
+
+Rechecked only what was flagged, from the new pictures, the notes and the joint angles in the pose solver.
+
+| Lift | Verdict | Note |
+|---|---|---|
+| Front Squat | PASS | The plate still hides part of the face, but the arms and feet show which way the lifter faces |
+| Goblet Squat | PASS | Lean now rises steadily: 0, 9, 18, 24, 26. Dumbbell shows in the front view |
+| Leg Press | PASS | Weight is taken before the safeties are released. Bottom: hip 122, knee 94 |
+| Hack Squat | PASS | Shoulder and back pads drawn, note says 25 to 45 degrees |
+| Leg Extension | PASS | Start is 96 degrees of knee bend |
+| Smith Machine Squat | PASS | 30 of 63 women now stated, lean range matches the picture |
+| Pull-Up | PASS | Arms straight in the hang |
+| Chin-Up | PASS | Palm direction in the setup text is enough. Conflicting biceps evidence added |
+| Close-Grip Lat Pulldown | PASS | Hands hidden behind the body, handle study worded correctly |
+| Straight-Arm Pulldown | **FIX** | See below |
+| Dead Hang | PASS | Feet clearly clear of the box |
+
+**Must fix: Straight-Arm Pulldown, Sweep and Squeeze, back view.** The new bar is drawn across the back of the hips, so it looks as if it is held behind the body. Draw it behind the figure, so only the ends and hands show: `p2:[['fbar',13,0]]` to `p2:[['fbar',13,0,'front']]`, the flag the deadlift already uses (tested). The start pose, with the bar above the head, is fine.
+
+**Hot spots fading near standing:** sensible for squats. The legs work less as they straighten, and the bottom stays at full effort.

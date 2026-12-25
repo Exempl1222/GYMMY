@@ -110,3 +110,30 @@ The male waist change is reasonable: 16.1% now, against 16.3% in the leanest qua
 - Coaching pages (NSCA, ACE, ExRx, Stronger by Science) are blocked. A search extract confirms the NSCA Romanian end point and fixed knee bend. ExRx's rack pull height and the new coaching sources added in the last update are unconfirmed.
 - Many studies were available only as abstracts. I did not confirm the "40 men" sample size for the pulldown grip study; a text search of the paper did not find it, so recheck it.
 - Points 1, 2 and 9 (rack arm) were rendered in a scratch copy. Point 10 was calculated only. No project file other than this report was changed.
+
+# Round 2
+
+Rechecked only the points above, against the new pictures, pose data and text. The first-round table at the top is superseded by this one.
+
+| Exercise | Verdict | What I saw |
+|---|---|---|
+| Romanian Deadlift | **PASS** | Knees settle at 22 degrees and hold. Red fades to orange near standing |
+| Stiff-Leg Deadlift | **PASS** | Knees stay at 11 to 13 degrees, torso level, bar lower than the Romanian, plate meets the block. Now clearly a different lift |
+| Good Morning | **PASS** | Knees hold at 22 degrees; women's check matches its source |
+| Rack Pull | **PASS** | Rack arm meets the bar, bar sits just below the knee joint, knee text matches (56 degrees) |
+| Sumo Deadlift | **PASS** | Travel figure, build note and rounding mistake fixed (see below) |
+| Cable Pull-Through | **PASS** | Knees 28 degrees |
+| Kettlebell Swing | **PASS** | Knee range matches the measured one |
+| Hip Thrust | **PASS** | Head tilts forward at the top |
+| Glute Bridge | **PASS** | Shoulders, hips and knees within 1 degree of a straight line; hands hold the bar |
+| Cable Kickback | **PASS** | Unchanged |
+| Hip Abduction Machine | **PASS** | Wording fixed |
+| Back Extension | **PASS** | Wording fixed |
+
+**Is the rounding source fair for sumo?** Yes, as coaching advice. The extract is addressed to people new to the deadlift and gives a general reason (a rigid spine passes force from legs and hips to the bar), which applies to either stance. It is not evidence measured in sumo. Two limits to record:
+- Mark the source's scope: "general deadlift advice for beginners, not sumo-specific". Its `sample` field is missing.
+- It is one tier 2 source, and our brief asks for two for a form rule. The same guide also accepts some rounding short of end range for strength athletes. The note as written makes no injury claim, so it does not overreach.
+
+I read this only as a search extract; the page itself was not opened.
+
+**body-differences.md: PASS.** Every flagged claim is corrected, and "40 men" is confirmed by the coordinator from the abstract. One wording slip: "Machine settings and plate height do." no longer has a verb to lean on. Change to "Machine settings and plate height do need to change."

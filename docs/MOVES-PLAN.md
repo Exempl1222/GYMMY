@@ -1,6 +1,6 @@
 # Exercise guide: plan and working rules
 
-Status: three pilot lifts reviewed, layout prototype ready for the owner (`prototype/`). The full run starts only after the owner approves the layout and the three pilot exercises.
+Status: wave 1 (26 squat, hinge and vertical pull lifts) is in the prototype and waiting for the owner's review. Nothing is live yet. Waves 2 to 4 start only after that.
 
 ## Goal
 
@@ -58,6 +58,9 @@ Order for each family: researcher, animator, automatic tests, reviewer, then at 
 - **Torso rule.** Each brief says which of hips, spine, shoulder blades and limbs move, and by how much, so nothing is stiff or swinging by accident.
 - **Balance is worked out, not drawn.** `squatB`, `hingeB` and `bal` in moves.js find the lean or arm angle that keeps the weight over mid-foot. Use them for every standing barbell lift.
 - **Lying lifts** use a standing muscle view as the second angle, because the front view hides the body.
+- **Fixed-knee hinges.** Romanian, stiff-leg and good morning hold their knee bend all the way down, and a test keeps the three apart.
+- **Draw everything in a test.** One test renders every exercise and view on both bodies. Pose tests alone missed a drawing that crashed.
+- **One writer per file.** A researcher still saving its file overwrote a lead edit. Edit a record only after its researcher has handed back.
 - **Height changes the settings, not the form.** Fit notes cover seat, pads and bar height. No tall or short figure.
 - **Two bodies, one movement.** Every form test runs on the male and female figure. Each brief also asks whether evidence supports a real difference; if not, the movement stays shared. Fit notes are written by build (long thighs, short arms), not by sex.
 - **Read the paper, not the snippet.** PubMed, PubMed Central, Europe PMC and ANSUR II body data are open in the GYMMY environment. Mark each source "full" or "abstract". Search for women-only studies on every lift, and say so when there are none.
