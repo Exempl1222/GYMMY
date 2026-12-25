@@ -1,0 +1,2413 @@
+{
+ "exercises": [
+  {
+   "name": "Treadmill Run",
+   "setup": "Clip the safety cord to your shirt. Start the belt slowly, stand tall, look ahead, stay mid-belt.",
+   "phases": [
+    {
+     "name": "Land",
+     "do": "Land softly, foot just ahead of your hips.",
+     "feel": "Front thigh and seat catch you.",
+     "breath": "steady",
+     "muscles": {
+      "glutes": {
+       "level": 3,
+       "action": "holding"
+      },
+      "quads": {
+       "level": 3,
+       "action": "lengthening"
+      },
+      "hamstrings": {
+       "level": 2,
+       "action": "holding"
+      },
+      "calves": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "hipflexors": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Near foot planted, far leg in the air. Knee bend at contact measured 13 to 20 degrees; quads and calves active early in stance. Levels are estimates.",
+     "sources": [
+      "hei",
+      "ado",
+      "gaz",
+      "lieb"
+     ]
+    },
+    {
+     "name": "Push off",
+     "do": "Roll over the foot and push the ground behind.",
+     "feel": "Calf and seat push.",
+     "breath": "steady",
+     "muscles": {
+      "glutes": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "quads": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "hamstrings": {
+       "level": 1,
+       "action": "shortening"
+      },
+      "calves": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "hipflexors": {
+       "level": 1,
+       "action": "lengthening"
+      }
+     },
+     "evidence": "Near foot planted then leaving. Stance is about a third of the stride. Calf plantar flexors support and propel up to 7 m/s (model).",
+     "sources": [
+      "gaz",
+      "dorn",
+      "hei"
+     ]
+    },
+    {
+     "name": "Fold up",
+     "do": "Let your heel come up behind, stay tall.",
+     "feel": "Front of hip starts the swing.",
+     "breath": "steady",
+     "muscles": {
+      "glutes": {
+       "level": 2,
+       "action": "holding"
+      },
+      "quads": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "hamstrings": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "calves": {
+       "level": 1,
+       "action": "holding"
+      },
+      "hipflexors": {
+       "level": 3,
+       "action": "shortening"
+      }
+     },
+     "evidence": "Near leg in the air, far foot lands and pushes. Hip flexors drive the swing more as speed rises (model). Levels reasoned.",
+     "sources": [
+      "dorn",
+      "gaz"
+     ]
+    },
+    {
+     "name": "Reach",
+     "do": "Bring the knee through, then reach down, not out.",
+     "feel": "Back of thigh brakes the shin.",
+     "breath": "steady",
+     "muscles": {
+      "glutes": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "quads": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "hamstrings": {
+       "level": 3,
+       "action": "lengthening"
+      },
+      "calves": {
+       "level": 1,
+       "action": "holding"
+      },
+      "hipflexors": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Near leg in the air; far foot leaves at about 85% of the cycle, then both feet airborne. Glute max helps slow the swinging leg. Hamstring braking is reasoned.",
+     "sources": [
+      "lieb",
+      "dorn",
+      "tar"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Landing far ahead of your hips",
+     "fix": "Take slightly quicker, shorter steps.",
+     "why": "Raising step rate shortened the reach, cut stance knee bend and lowered knee and hip loading work.",
+     "sources": [
+      "hei"
+     ]
+    },
+    {
+     "wrong": "Looking down at the belt",
+     "fix": "Look straight ahead and stay tall.",
+     "why": "It tips the body forward and worsens stride mechanics.",
+     "sources": [
+      "ace_cardio"
+     ]
+    },
+    {
+     "wrong": "Drifting to the front or back",
+     "fix": "Stay mid-belt; lower the speed if you cannot.",
+     "why": "Coaching judgement: you can clip the console or be carried off the back.",
+     "sources": [],
+     "basis": "coaching judgement"
+    }
+   ],
+   "safety": "Clip the safety cord to your clothes. Hold the rails to start and stop, not while running. Stop for chest pain, dizziness or joint pain. Pregnant, recently gave birth or have a heart condition: check with your doctor first.",
+   "build": [
+    {
+     "text": "Shorter legs: a quicker step rate is normal. Do not copy a taller runner's cadence.",
+     "basis": "study of young runners"
+    }
+   ],
+   "motion": [
+    "Land (0 to 18% of stride; 165 to 175 steps a minute): near hip flexed about 25 to 30, knee about 15 to 20 flexion (160 to 165), ankle neutral to slight dorsiflexion (estimate), trunk 5 to 10 degrees forward (estimate), spine still; arms opposite to legs, elbows about 90.",
+    "Push off (18 to 35%): near knee peaks about 45 flexion early then extends to about 20; hip extends to about 10 behind (estimate); ankle plantar flexes about 20 (estimate); near arm swings forward; no spine bend.",
+    "Fold up (35 to 70%): both feet airborne briefly, far foot lands near 50%; near knee folds to about 80 to 95 flexion, hip swings from behind to under the body; near arm forward then back; pelvis and ribs counter-rotate a little.",
+    "Reach (70 to 100%): near hip flexed about 30, knee opens from about 80 to about 15 before landing; near arm swings back; both feet airborne at the end."
+   ],
+   "views": {
+    "best": "side: foot strike position, knee fold, trunk lean and arm swing.",
+    "second": "front: pelvis level, knees not crossing, arms not crossing the middle."
+   },
+   "bestSecondView": "front: pelvis level, knees not crossing, arms not crossing the middle.",
+   "checks": {
+    "men": "A 34 person study compared men and women walking and running, flat and uphill. Sagittal technique cues are the same for both.",
+    "women": "The same study found more hip turning-in and inward movement, and more glute activity, in women. No separate cue shown to help; keep knees tracking forward.",
+    "height": "Young runners with shorter legs chose higher step rates (68 runners). No study of adult technique by height found in 2 searches."
+   },
+   "disagreements": [
+    {
+     "topic": "Heel or midfoot first",
+     "positions": "The studies used here report mostly rearfoot strikers and do not test which strike is better.",
+     "default": "Show a soft landing close under the body; do not prescribe a strike.",
+     "sources": [
+      "ado",
+      "hei"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "hei",
+     "tier": 1,
+     "title": "Effects of Step Rate Manipulation on Joint Mechanics during Running",
+     "author": "Heiderscheit et al.",
+     "year": "2011",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3022995/",
+     "read": "full",
+     "sample": "45 recreational runners, treadmill, 2.9 m/s"
+    },
+    {
+     "id": "ado",
+     "tier": 1,
+     "title": "Normative Running Kinematics in Healthy Adolescent Runners: A 2-Dimensional Video Analysis",
+     "author": "Matsuzaki et al.",
+     "year": "2024",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11299315/",
+     "read": "abstract",
+     "sample": "53 runners aged 14 to 18"
+    },
+    {
+     "id": "gaz",
+     "tier": 1,
+     "title": "Averaged EMG profiles in jogging and running at different speeds",
+     "author": "Gazendam and Hof",
+     "year": "2007",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/16887351/",
+     "read": "abstract",
+     "sample": "10 adults"
+    },
+    {
+     "id": "lieb",
+     "tier": 1,
+     "title": "The human gluteus maximus and its role in running",
+     "author": "Lieberman et al.",
+     "year": "2006",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/16709916/",
+     "read": "abstract",
+     "sample": "adults, number not in abstract"
+    },
+    {
+     "id": "dorn",
+     "tier": 1,
+     "title": "Muscular strategy shift in human running: dependence of running speed on hip and ankle muscle performance",
+     "author": "Dorn, Schache and Pandy",
+     "year": "2012",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/22573774/",
+     "read": "abstract",
+     "sample": "9 subjects, computer model"
+    },
+    {
+     "id": "tar",
+     "tier": 1,
+     "title": "Influences of treadmill speed and incline angle on the kinematics of the normal, osteoarthritic and prosthetic human knee",
+     "author": "Tarnita et al.",
+     "year": "2020",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7728106/",
+     "read": "full",
+     "sample": "14 healthy adults and 5 knee patients"
+    },
+    {
+     "id": "ace_cardio",
+     "tier": 1,
+     "title": "Branch Out With Cardio Equipment",
+     "author": "Vogel, ACE Certified News",
+     "year": "2018",
+     "url": "https://www.acefitness.org/continuing-education/certified/july-2018/7028/branch-out-with-cardio-equipment/",
+     "read": "full",
+     "sample": "coaching guidance, no sample"
+    },
+    {
+     "id": "chu",
+     "tier": 1,
+     "title": "Gender differences in walking and running on level and inclined surfaces",
+     "author": "Chumanov, Wall-Scheffler and Heiderscheit",
+     "year": "2008",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/18774631/",
+     "read": "abstract",
+     "sample": "34 adults, both sexes"
+    },
+    {
+     "id": "lue",
+     "tier": 1,
+     "title": "Factors Associated With Self-Selected Step Rate in High School Cross Country Runners",
+     "author": "Luedke et al.",
+     "year": "2021",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30335714/",
+     "read": "abstract",
+     "sample": "68 runners, 47 young women"
+    },
+    {
+     "id": "grav",
+     "tier": 1,
+     "title": "Emergency department-reported injuries associated with mechanical home exercise equipment in the USA",
+     "author": "Graves et al.",
+     "year": "2014",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24061163/",
+     "read": "abstract",
+     "sample": "US emergency department records"
+    }
+   ]
+  },
+  {
+   "name": "Incline Walk",
+   "setup": "Clip the safety cord. Set a slope you can walk without holding on. Stand tall, mid-belt.",
+   "phases": [
+    {
+     "name": "Heel down",
+     "do": "Step up onto your heel, hips over feet.",
+     "feel": "Seat and back of thigh load.",
+     "breath": "steady",
+     "muscles": {
+      "glutes": {
+       "level": 3,
+       "action": "holding"
+      },
+      "hamstrings": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "quads": {
+       "level": 3,
+       "action": "lengthening"
+      },
+      "calves": {
+       "level": 1,
+       "action": "holding"
+      },
+      "hipflexors": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Near foot planted at the front, far foot still planted behind (both down). Hip and knee more bent than on the flat; glute and hamstring work rose with grade.",
+     "sources": [
+      "sil",
+      "franz",
+      "ler"
+     ]
+    },
+    {
+     "name": "Drive up",
+     "do": "Press through the whole foot and stand up over it.",
+     "feel": "Seat and thigh lift you.",
+     "breath": "steady",
+     "muscles": {
+      "glutes": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "hamstrings": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "quads": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "calves": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "hipflexors": {
+       "level": 1,
+       "action": "lengthening"
+      }
+     },
+     "evidence": "Near foot planted, far leg swinging. Hip, knee and ankle extensor activity rose with grade, hip most.",
+     "sources": [
+      "franz",
+      "sil"
+     ]
+    },
+    {
+     "name": "Push off",
+     "do": "Push off the ball of your back foot.",
+     "feel": "Calf works.",
+     "breath": "steady",
+     "muscles": {
+      "glutes": {
+       "level": 1,
+       "action": "holding"
+      },
+      "hamstrings": {
+       "level": 1,
+       "action": "shortening"
+      },
+      "quads": {
+       "level": 1,
+       "action": "holding"
+      },
+      "calves": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "hipflexors": {
+       "level": 2,
+       "action": "lengthening"
+      }
+     },
+     "evidence": "Near foot behind, heel up, far heel lands (both down). Calf activity rose at every uphill grade.",
+     "sources": [
+      "franz",
+      "sil"
+     ]
+    },
+    {
+     "name": "Swing through",
+     "do": "Swing the knee forward and up to the next step.",
+     "feel": "Front of hip lifts.",
+     "breath": "steady",
+     "muscles": {
+      "glutes": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "hamstrings": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "quads": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "calves": {
+       "level": 1,
+       "action": "holding"
+      },
+      "hipflexors": {
+       "level": 3,
+       "action": "shortening"
+      }
+     },
+     "evidence": "Near leg in the air, far foot planted. Peak swing knee flexion changed little with grade. Hip flexor level reasoned.",
+     "sources": [
+      "sil",
+      "franz"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Hanging on the rails",
+     "fix": "Let go or touch lightly; lower the slope or speed.",
+     "why": "Coaching judgement: rails take your weight and change the walk.",
+     "sources": [],
+     "basis": "coaching judgement"
+    },
+    {
+     "wrong": "Leaning back from the console",
+     "fix": "Lean slightly into the slope from the ankles and hips.",
+     "why": "Trunk and pelvis normally tip forward more as the slope rises.",
+     "sources": [
+      "ler"
+     ]
+    },
+    {
+     "wrong": "Overstriding on tiptoe",
+     "fix": "Shorten the step and get the heel down first.",
+     "why": "Coaching judgement; the measured pattern starts with heel contact.",
+     "sources": [],
+     "basis": "coaching judgement"
+    }
+   ],
+   "safety": "Clip the safety cord to your clothes. Hold the rails to start, stop or catch your balance. Lower the slope if your calves or back hurt. Pregnant or recently gave birth, or heart condition: check with your doctor first.",
+   "build": [
+    {
+     "text": "Stiff ankles or long shins: a lower slope may let your heel stay down.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    "Heel down (0 to 12% of stride; about 110 steps a minute): near hip flexed about 40, knee about 30 (150), ankle about 10 dorsiflexion at 10% grade; trunk about 10 forward (estimate); spine still; opposite arm forward.",
+    "Drive up (12 to 50%): near hip extends from about 40 to 0, knee from about 34 peak toward 10; ankle moves to about 14 dorsiflexion; arms pass the body.",
+    "Push off (50 to 62%): near hip about 15 behind, knee bends to about 40, ankle plantar flexes about 15; far heel lands.",
+    "Swing through (62 to 100%): near knee peaks about 68 flexion (112), hip flexes to about 43, ankle back to neutral, knee opens to about 30 before heel down."
+   ],
+   "views": {
+    "best": "side: slope, forward lean, knee bend at heel strike and hands free of rails.",
+    "second": "front: feet hip width, pelvis level, no side sway."
+   },
+   "bestSecondView": "front: feet hip width, pelvis level, no side sway.",
+   "checks": {
+    "men": "One study had men only, 16 subjects in the main angle study were 10 men and 6 women. Same technique cues.",
+    "women": "Women showed more hip inward movement and glute activity walking uphill (34 adults); women also chose slower uphill speeds. Let the walker pick the speed.",
+    "height": "No study of incline technique by height found in 2 searches. One study tied hip inward movement to hip width compared with leg length."
+   },
+   "disagreements": [
+    {
+     "topic": "Hands on the rails",
+     "positions": "No incline study opened here measured rail holding. ACE has beginners hold on at first and let go when ready, on a curved treadmill.",
+     "default": "Rails for starting and balance only; say it is coaching judgement.",
+     "sources": [
+      "ace_cardio"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "sil",
+     "tier": 1,
+     "title": "Predicting the Metabolic Cost of Incline Walking from Muscle Activity and Walking Mechanics",
+     "author": "Silder, Besier and Delp",
+     "year": "2012",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4504736/",
+     "read": "full",
+     "sample": "16 adults, 10 men 6 women, 0, 5 and 10 percent"
+    },
+    {
+     "id": "franz",
+     "tier": 1,
+     "title": "The effects of grade and speed on leg muscle activations during walking",
+     "author": "Franz and Kram",
+     "year": "2012",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3262943/",
+     "read": "full",
+     "sample": "10 adults, 5 men 5 women"
+    },
+    {
+     "id": "ler",
+     "tier": 1,
+     "title": "Postural adaptation to walking on inclined surfaces: I. Normal strategies",
+     "author": "Leroux, Fung and Barbeau",
+     "year": "2002",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/11809582/",
+     "read": "abstract",
+     "sample": "8 adults, 0 to 10 percent"
+    },
+    {
+     "id": "ace_cardio",
+     "tier": 1,
+     "title": "Branch Out With Cardio Equipment",
+     "author": "Vogel, ACE Certified News",
+     "year": "2018",
+     "url": "https://www.acefitness.org/continuing-education/certified/july-2018/7028/branch-out-with-cardio-equipment/",
+     "read": "full",
+     "sample": "coaching guidance, no sample"
+    },
+    {
+     "id": "chu",
+     "tier": 1,
+     "title": "Gender differences in walking and running on level and inclined surfaces",
+     "author": "Chumanov, Wall-Scheffler and Heiderscheit",
+     "year": "2008",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/18774631/",
+     "read": "abstract",
+     "sample": "34 adults, both sexes"
+    },
+    {
+     "id": "grav",
+     "tier": 1,
+     "title": "Emergency department-reported injuries associated with mechanical home exercise equipment in the USA",
+     "author": "Graves et al.",
+     "year": "2014",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24061163/",
+     "read": "abstract",
+     "sample": "US emergency department records"
+    }
+   ]
+  },
+  {
+   "name": "Stationary Bike",
+   "setup": "Set the saddle so your knee stays slightly bent at the bottom. Ball of foot on pedal.",
+   "phases": [
+    {
+     "name": "Top",
+     "do": "Keep heels level and knees pointing forward.",
+     "feel": "Thighs about to push.",
+     "breath": "steady",
+     "muscles": {
+      "quads": {
+       "level": 2,
+       "action": "holding"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "holding"
+      },
+      "hamstrings": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "calves": {
+       "level": 1,
+       "action": "holding"
+      },
+      "hipflexors": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Near foot on pedal at the top; both feet stay on pedals all cycle. Knee bend is near its most here. Quad activity starts before the top.",
+     "sources": [
+      "enc",
+      "pou",
+      "hug"
+     ]
+    },
+    {
+     "name": "Push down",
+     "do": "Press down smoothly to the bottom.",
+     "feel": "Front thigh and seat push.",
+     "breath": "steady",
+     "muscles": {
+      "quads": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "glutes": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "hamstrings": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "calves": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "hipflexors": {
+       "level": 1,
+       "action": "lengthening"
+      }
+     },
+     "evidence": "Main power quarter. Glute and vastus activity are in this phase; timing widens with effort.",
+     "sources": [
+      "pou",
+      "hug"
+     ]
+    },
+    {
+     "name": "Bottom",
+     "do": "Sweep back with the knee still soft.",
+     "feel": "Back of thigh takes over.",
+     "breath": "steady",
+     "muscles": {
+      "quads": {
+       "level": 1,
+       "action": "holding"
+      },
+      "glutes": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "hamstrings": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "calves": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "hipflexors": {
+       "level": 2,
+       "action": "shortening"
+      }
+     },
+     "evidence": "Least knee bend, about 27 degrees, just before the bottom. Hips stay still on the saddle. Hamstring and calf levels reasoned from the review.",
+     "sources": [
+      "enc",
+      "hug",
+      "bini"
+     ]
+    },
+    {
+     "name": "Pull round",
+     "do": "Lift the knee back up without yanking.",
+     "feel": "Front of hip lifts.",
+     "breath": "steady",
+     "muscles": {
+      "quads": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "glutes": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "hamstrings": {
+       "level": 1,
+       "action": "holding"
+      },
+      "calves": {
+       "level": 1,
+       "action": "shortening"
+      },
+      "hipflexors": {
+       "level": 3,
+       "action": "shortening"
+      }
+     },
+     "evidence": "Far leg is pushing down. Hip flexor level reasoned.",
+     "sources": [
+      "hug",
+      "pou"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Saddle too low or too high",
+     "fix": "Aim for about 25 to 35 degrees knee bend at the bottom.",
+     "why": "Saddle height changes knee bend and knee force; review suggests 25 to 30 degrees.",
+     "sources": [
+      "bini",
+      "enc"
+     ]
+    },
+    {
+     "wrong": "Hips rocking side to side",
+     "fix": "Lower the saddle a little and relax your shoulders.",
+     "why": "Coaching judgement: rocking usually means reaching for the pedals.",
+     "sources": [],
+     "basis": "coaching judgement"
+    },
+    {
+     "wrong": "Back slumped over low handlebars",
+     "fix": "Raise the bars and hinge from the hips.",
+     "why": "Lower bars meant more lower back flexion; back pain cyclists flexed more.",
+     "sources": [
+      "str"
+     ]
+    }
+   ],
+   "safety": "Check the saddle and pedal straps are locked. Stop the flywheel with resistance or the brake before dismounting. Keep shoes tied. Pregnant, recently gave birth or heart condition: check with your doctor first.",
+   "build": [
+    {
+     "text": "Saddle height first: it goes with leg length. Then slide it so knees sit over the pedals.",
+     "basis": "study-based and coaching judgement"
+    },
+    {
+     "text": "Long torso or tight hamstrings: raise the handlebars for a taller back.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    "Top (crank 0; 25% of turn; about 80 to 90 turns a minute): near hip flexed about 70 (110 from straight), knee about 95 (85), ankle near neutral; trunk about 30 to 45 forward from vertical (estimate), spine still; hands on bars, elbows soft.",
+    "Push down (crank 45 to 135): hip extends from 70 toward 35, knee from 90 toward 40, ankle a few degrees of dorsiflexion (measured about 4).",
+    "Bottom (crank 165 to 195): knee at least bend about 27 (153), hip about 23 flexed, ankle pointed about 19; far foot at the top.",
+    "Pull round (crank 225 to 315): knee and hip fold back up to 95 and 70, ankle returns toward neutral. Trunk and pelvis do not move."
+   ],
+   "views": {
+    "best": "side: knee bend at bottom, ankle, back shape and saddle height.",
+    "second": "front: knees track straight, hips level on the saddle."
+   },
+   "bestSecondView": "front: knees track straight, hips level on the saddle.",
+   "checks": {
+    "men": "20 men in the angle study; knee angles were close to the women's. No separate form.",
+    "women": "14 women in the angle study. With saddle formulas, only 20 to 33% of 15 women landed in the recommended knee range, against 47 to 60% of men; set by knee angle.",
+    "height": "Saddle height depends on inseam, height and foot length (30 riders). Set each rider individually."
+   },
+   "disagreements": [
+    {
+     "topic": "How bent at the bottom",
+     "positions": "A review suggests 25 to 30 degrees; a 2025 study used 30 to 40 as a selection range for comfortable saddle setback; riders there averaged 24 to 29.",
+     "default": "Say about 25 to 35, knee never locked.",
+     "sources": [
+      "bini",
+      "enc"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "enc",
+     "tier": 1,
+     "title": "Changes in saddle setback and intensity affect comfort and lower limb kinematics in recreational cyclists",
+     "author": "Encarnación-Martínez et al.",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12238236/",
+     "read": "full",
+     "sample": "34 recreational cyclists, 20 men 14 women"
+    },
+    {
+     "id": "pou",
+     "tier": 1,
+     "title": "Impact of Power Output on Muscle Activation and 3D Kinematics During an Incremental Test to Exhaustion in Professional Cyclists",
+     "author": "Pouliquen et al.",
+     "year": "2021",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7988189/",
+     "read": "full",
+     "sample": "professional cyclists"
+    },
+    {
+     "id": "hug",
+     "tier": 1,
+     "title": "Electromyographic analysis of pedaling: a review",
+     "author": "Hug and Dorel",
+     "year": "2009",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/18093842/",
+     "read": "abstract",
+     "sample": "review"
+    },
+    {
+     "id": "bini",
+     "tier": 1,
+     "title": "Effects of bicycle saddle height on knee injury risk and cycling performance",
+     "author": "Bini, Hume and Croft",
+     "year": "2011",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/21615188/",
+     "read": "abstract",
+     "sample": "review of 62 references"
+    },
+    {
+     "id": "str",
+     "tier": 1,
+     "title": "Relationship Between Body Positioning, Muscle Activity, and Spinal Kinematics in Cyclists With and Without Low Back Pain: A Systematic Review",
+     "author": "Streisfeld et al.",
+     "year": "2017",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5315261/",
+     "read": "abstract",
+     "sample": "8 studies"
+    },
+    {
+     "id": "enc21",
+     "tier": 1,
+     "title": "Influence of Sex on Current Methods of Adjusting Saddle Height in Indoor Cycling",
+     "author": "Encarnación-Martínez et al.",
+     "year": "2021",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/29912071/",
+     "read": "abstract",
+     "sample": "30 indoor cyclists, 15 men 15 women"
+    }
+   ]
+  },
+  {
+   "name": "Rowing Machine",
+   "setup": "Strap feet with the strap across the widest part. Start low on the damper. Sit tall, arms long.",
+   "phases": [
+    {
+     "name": "Catch",
+     "do": "Shins upright, arms straight, lean forward from hips.",
+     "feel": "Coiled, back long.",
+     "breath": "in",
+     "muscles": {
+      "quads": {
+       "level": 2,
+       "action": "holding"
+      },
+      "glutes": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 1,
+       "action": "holding"
+      },
+      "biceps": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Feet strapped and planted all stroke. Catch angles measured: knee 52, thigh to trunk 33, elbow 163 (180 straight).",
+     "sources": [
+      "buck",
+      "ace_row",
+      "legge"
+     ]
+    },
+    {
+     "name": "Drive",
+     "do": "Push with legs, then swing back, then pull.",
+     "feel": "Legs, seat, then back.",
+     "breath": "out",
+     "muscles": {
+      "quads": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "glutes": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "lowback": {
+       "level": 3,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 2,
+       "action": "holding"
+      },
+      "biceps": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Knee extension leads early, trunk extensors with hip extensors through the first 60%, then arms.",
+     "sources": [
+      "legge",
+      "ace_row",
+      "yam"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": "Lean back a little, handle to lower ribs.",
+     "feel": "Upper back squeezes.",
+     "breath": "out",
+     "muscles": {
+      "quads": {
+       "level": 1,
+       "action": "holding"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "biceps": {
+       "level": 3,
+       "action": "shortening"
+      }
+     },
+     "evidence": "Finish angles measured: knee 164, thigh to trunk 118 upright or 145 with big lean, elbow 68. Trunk flexors brake.",
+     "sources": [
+      "buck",
+      "legge"
+     ]
+    },
+    {
+     "name": "Recovery",
+     "do": "Arms out, hinge forward, then bend knees.",
+     "feel": "Relaxed and slow.",
+     "breath": "in",
+     "muscles": {
+      "quads": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "glutes": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "lowback": {
+       "level": 1,
+       "action": "holding"
+      },
+      "lats": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "biceps": {
+       "level": 1,
+       "action": "lengthening"
+      }
+     },
+     "evidence": "Reverse order; about twice as long as the drive.",
+     "sources": [
+      "ace_row",
+      "legge"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Pulling or leaning before the legs push",
+     "fix": "Legs first, then back, then arms.",
+     "why": "Pushing and leaning at once is inefficient and strains the lower back.",
+     "sources": [
+      "ace_row",
+      "legge"
+     ]
+    },
+    {
+     "wrong": "Rounding the lower back at the catch",
+     "fix": "Stop the slide earlier and hinge from the hips.",
+     "why": "Back pain rowers had more pelvic tuck; flexion grew with fatigue.",
+     "sources": [
+      "nug",
+      "cald"
+     ]
+    },
+    {
+     "wrong": "Knees rising before hands pass them",
+     "fix": "Send arms and trunk forward first.",
+     "why": "Coaching sequence: knees bend once hands clear them.",
+     "sources": [
+      "ace_row"
+     ]
+    }
+   ],
+   "safety": "Keep the lower back long, not rounded. Ease off or stop if it aches, especially when tired. Keep fingers and clothing clear of the rail. Pregnant, recently gave birth or heart condition: check with your doctor.",
+   "build": [
+    {
+     "text": "Long legs or tight ankles: let heels lift a little, or stop before shins pass upright.",
+     "basis": "coaching judgement"
+    },
+    {
+     "text": "Foot plate height: set the strap across the ball of the foot.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    "Catch (0 to 5% of stroke; 20 to 28 strokes a minute): knee 52, thigh to trunk 33, ankle 35 (study convention), elbow 163; trunk about 30 forward from vertical; shins about vertical; shoulder blades reach forward; handle at shin height.",
+    "Drive (5 to 35%): knee opens 52 to 164 first, then trunk swings from 30 forward through vertical, then elbows bend; handle travels level; lower back stays still while hips rotate; blades draw back.",
+    "Finish (35 to 40%): knee 164 (near straight), thigh to trunk about 118, trunk about 30 back, elbow 68, handle at lower ribs, ankle 112.",
+    "Recovery (40 to 100%): arms straighten, trunk tips forward about 60 degrees, then knees fold back to 52 as seat slides in."
+   ],
+   "views": {
+    "best": "side: order of legs, trunk and arms, shin angle and back shape.",
+    "second": "front: knees track together, handle level, shoulders even."
+   },
+   "bestSecondView": "front: knees track together, handle level, shoulders even.",
+   "checks": {
+    "men": "Olympic rower study (27 men) and others measured both sexes. Same order of movement.",
+    "women": "Among 58 Olympic rowers, women used more back and shoulder range with a more extended finish. In 20 teenagers, boys sat with more pelvic tuck. No separate cue.",
+    "height": "No study of technique by height found in 2 searches. Set strap and damper to the person."
+   },
+   "disagreements": [
+    {
+     "topic": "How far to lean back",
+     "positions": "ACE suggests about 11 o'clock (slight); one study found a bigger lean gave longer stroke and more power at higher effort.",
+     "default": "Show a slight lean back.",
+     "sources": [
+      "ace_row",
+      "buck"
+     ]
+    },
+    {
+     "topic": "Trunk angle words",
+     "positions": "Conventions differ: study hip angle is thigh to trunk, ACE uses a clock face.",
+     "default": "Animate from the clock face, check joints against study angles.",
+     "sources": [
+      "buck",
+      "ace_row"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "buck",
+     "tier": 1,
+     "title": "A Physiological and Kinematic Comparison of two Different Lean Back Positions During Stationary Rowing on a Concept II Machine",
+     "author": "Bell et al.",
+     "year": "2013",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3796848/",
+     "read": "full",
+     "sample": "14 rowers, 9 men 5 women"
+    },
+    {
+     "id": "ace_row",
+     "tier": 1,
+     "title": "Reap the Benefits of Rowing With 3 Fast and Efficient Workouts",
+     "author": "ACE blog",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/blog/5881/reap-the-benefits-of-rowing-with-3-fast-and-efficient-workouts/",
+     "read": "full",
+     "sample": "coaching guidance, no sample"
+    },
+    {
+     "id": "legge",
+     "tier": 1,
+     "title": "Movement competency in rowing: the key to an effective stroke",
+     "author": "Legge et al.",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12223773/",
+     "read": "full",
+     "sample": "narrative review"
+    },
+    {
+     "id": "yam",
+     "tier": 1,
+     "title": "Trunk Muscle Activities during Ergometer Rowing in Rowers with and without Low Back Pain",
+     "author": "Yamashita et al.",
+     "year": "2023",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37293422/",
+     "read": "abstract",
+     "sample": "22 rowers"
+    },
+    {
+     "id": "nug",
+     "tier": 1,
+     "title": "The relationship between rowing-related low back pain and rowing biomechanics: a systematic review",
+     "author": "Nugent et al.",
+     "year": "2021",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33397675/",
+     "read": "abstract",
+     "sample": "22 studies, 429 rowers"
+    },
+    {
+     "id": "cald",
+     "tier": 1,
+     "title": "The effects of repetitive motion on lumbar flexion and erector spinae muscle activity in rowers",
+     "author": "Caldwell, McNair and Williams",
+     "year": "2003",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/12957556/",
+     "read": "abstract",
+     "sample": "16 school rowers"
+    },
+    {
+     "id": "li",
+     "tier": 1,
+     "title": "Trunk and shoulder kinematics of rowing displayed by Olympic athletes",
+     "author": "Li et al.",
+     "year": "2023",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32677503/",
+     "read": "abstract",
+     "sample": "58 rowers, 31 women 27 men"
+    }
+   ]
+  },
+  {
+   "name": "Elliptical",
+   "setup": "Step on with a pedal low. Stand tall, feet flat, hold handles lightly.",
+   "phases": [
+    {
+     "name": "Front",
+     "do": "Keep feet flat and chest up.",
+     "feel": "Seat and thigh take weight.",
+     "breath": "steady",
+     "muscles": {
+      "glutes": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "quads": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "hamstrings": {
+       "level": 1,
+       "action": "holding"
+      },
+      "calves": {
+       "level": 1,
+       "action": "holding"
+      },
+      "hipflexors": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Near pedal at the front; both feet stay on the pedals throughout. More hip and knee bend than walking; glute and outer thigh activity up.",
+     "sources": [
+      "burn",
+      "lu"
+     ]
+    },
+    {
+     "name": "Push back",
+     "do": "Press the pedal down and back.",
+     "feel": "Thigh and seat push.",
+     "breath": "steady",
+     "muscles": {
+      "glutes": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "quads": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "hamstrings": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "calves": {
+       "level": 1,
+       "action": "shortening"
+      },
+      "hipflexors": {
+       "level": 1,
+       "action": "lengthening"
+      }
+     },
+     "evidence": "Far pedal travels forward above. Levels estimated from walking comparison.",
+     "sources": [
+      "burn",
+      "dam"
+     ]
+    },
+    {
+     "name": "Back",
+     "do": "Let the heel rise slightly, hips square.",
+     "feel": "Calf and back of thigh.",
+     "breath": "steady",
+     "muscles": {
+      "glutes": {
+       "level": 1,
+       "action": "holding"
+      },
+      "quads": {
+       "level": 1,
+       "action": "holding"
+      },
+      "hamstrings": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "calves": {
+       "level": 2,
+       "action": "holding"
+      },
+      "hipflexors": {
+       "level": 2,
+       "action": "shortening"
+      }
+     },
+     "evidence": "Calf and inner hamstring work is lower than in walking.",
+     "sources": [
+      "burn"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": "Draw the knee forward smoothly.",
+     "feel": "Front of hip lifts.",
+     "breath": "steady",
+     "muscles": {
+      "glutes": {
+       "level": 2,
+       "action": "holding"
+      },
+      "quads": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "hamstrings": {
+       "level": 1,
+       "action": "holding"
+      },
+      "calves": {
+       "level": 1,
+       "action": "holding"
+      },
+      "hipflexors": {
+       "level": 3,
+       "action": "shortening"
+      }
+     },
+     "evidence": "Near leg unloading but foot stays on the pedal. Hip flexor level reasoned from higher hip flexor moment.",
+     "sources": [
+      "lu",
+      "dam"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Leaning on the handles or console",
+     "fix": "Stand tall over your feet and grip lightly.",
+     "why": "You should be able to hold an upright posture while using the handles.",
+     "sources": [
+      "ace_mach",
+      "burn"
+     ]
+    },
+    {
+     "wrong": "Knees rolling in",
+     "fix": "Keep knees over toes; keep feet flat.",
+     "why": "Coaching judgement.",
+     "sources": [],
+     "basis": "coaching judgement"
+    },
+    {
+     "wrong": "Locking the knees at the bottom",
+     "fix": "Keep a soft bend through the loop.",
+     "why": "Coaching judgement; knees stay more bent than in walking.",
+     "sources": [
+      "burn",
+      "lu"
+     ]
+    }
+   ],
+   "safety": "Get on and off with the pedals stopped and hold the fixed handles. Do not step off while pedals move. Pregnant, recently gave birth or heart condition: check with your doctor first.",
+   "build": [
+    {
+     "text": "Very tall: you may not fully straighten hips and legs; try a longer-stride machine.",
+     "basis": "expert advice"
+    },
+    {
+     "text": "Short: check you can reach the handles without leaning.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    "Front (0% of loop; 50 to 70 loops a minute, about 100 to 140 steps): near hip flexed about 45 and knee about 45 (135) (estimates), ankle near neutral; trunk about 10 forward, spine still; near handle back (opposite arm forward).",
+    "Push back (25%): near knee opens toward 20 then hip toward neutral; far leg lifts; handles cross.",
+    "Back (50%): near hip about 0 to 10 behind, knee about 30 to 40, heel slightly up; near handle forward.",
+    "Return (75%): near knee bends to about 60 (estimate) as it swings forward and up; hip flexes to 45; trunk stays."
+   ],
+   "views": {
+    "best": "side: oval path, upright trunk, knee bend.",
+    "second": "front: knees and feet tracking, level hips."
+   },
+   "bestSecondView": "front: knees and feet tracking, level hips.",
+   "checks": {
+    "men": "Elliptical loading was measured in 15 men. No sex-specific technique found.",
+    "women": "No sex-specific elliptical form study found in 2 searches.",
+    "height": "One expert notes very tall users may not fully extend. No height technique study found in 1 search."
+   },
+   "disagreements": [
+    {
+     "topic": "Numbers for the joint angles",
+     "positions": "Studies say hip, knee and ankle bend more than walking, but their open text gives no usable degrees.",
+     "default": "Draw walking pattern with a bit more bend; flag angles as estimates.",
+     "sources": [
+      "lu",
+      "burn",
+      "dam"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "burn",
+     "tier": 1,
+     "title": "Similarity of joint kinematics and muscle demands between elliptical training and walking: implications for practice",
+     "author": "Burnfield et al.",
+     "year": "2010",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/20022994/",
+     "read": "abstract",
+     "sample": "20 adults, 4 machines"
+    },
+    {
+     "id": "lu",
+     "tier": 1,
+     "title": "Joint loading in the lower extremities during elliptical exercise",
+     "author": "Lu, Chien and Chen",
+     "year": "2007",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/17805099/",
+     "read": "abstract",
+     "sample": "15 men"
+    },
+    {
+     "id": "dam",
+     "tier": 1,
+     "title": "Comparison of elliptical training, stationary cycling, treadmill walking and overground walking",
+     "author": "Damiano et al.",
+     "year": "2011",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3130090/",
+     "read": "full",
+     "sample": "adults, sagittal values shown as figures only"
+    },
+    {
+     "id": "ace_mach",
+     "tier": 1,
+     "title": "Best Cardio Machines to Meet Your Fitness Goals",
+     "author": "ACE, reprint of Consumer Reports",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/about-ace/press-room/in-the-news/8156/best-cardio-machines-to-meet-your-fitness-goals-consumer-reports/",
+     "read": "full",
+     "sample": "expert advice, no sample"
+    }
+   ]
+  },
+  {
+   "name": "Stair Climber",
+   "setup": "Hold the rails to step on. Set a slow speed. Stand tall, hands light.",
+   "phases": [
+    {
+     "name": "Step on",
+     "do": "Place the whole foot on the step.",
+     "feel": "Weight moving onto the foot.",
+     "breath": "steady",
+     "muscles": {
+      "glutes": {
+       "level": 2,
+       "action": "holding"
+      },
+      "quads": {
+       "level": 2,
+       "action": "holding"
+      },
+      "calves": {
+       "level": 1,
+       "action": "holding"
+      },
+      "hamstrings": {
+       "level": 1,
+       "action": "holding"
+      },
+      "abductors": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Near foot planted on the higher step, far foot still loaded below. Knee about 60 to 70 degrees bent on real stairs; machine values reasoned from stairs.",
+     "sources": [
+      "sta",
+      "naka"
+     ]
+    },
+    {
+     "name": "Drive up",
+     "do": "Push through that foot and stand up.",
+     "feel": "Seat and thigh lift you.",
+     "breath": "out",
+     "muscles": {
+      "glutes": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "quads": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "calves": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "hamstrings": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "abductors": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Near foot planted and riding down with the step, far leg swinging. Quads and glutes lift; levels estimated.",
+     "sources": [
+      "sta",
+      "hal",
+      "atk"
+     ]
+    },
+    {
+     "name": "Tall",
+     "do": "Finish with hip and knee nearly straight.",
+     "feel": "Calf finishes the step.",
+     "breath": "steady",
+     "muscles": {
+      "glutes": {
+       "level": 2,
+       "action": "holding"
+      },
+      "quads": {
+       "level": 1,
+       "action": "holding"
+      },
+      "calves": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "hamstrings": {
+       "level": 1,
+       "action": "shortening"
+      },
+      "abductors": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Near leg straight and low, far foot lands above.",
+     "sources": [
+      "naka",
+      "sta"
+     ]
+    },
+    {
+     "name": "Lift through",
+     "do": "Lift the knee to the next step.",
+     "feel": "Front of hip lifts.",
+     "breath": "in",
+     "muscles": {
+      "glutes": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "quads": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "calves": {
+       "level": 1,
+       "action": "shortening"
+      },
+      "hamstrings": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "abductors": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Near leg in the air, far foot planted. Knee reaches about 90 degrees on stairs.",
+     "sources": [
+      "naka"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Leaning your arms on the rails",
+     "fix": "Touch lightly and slow down until you can.",
+     "why": "Coaching judgement: your arms take weight off the legs.",
+     "sources": [],
+     "basis": "coaching judgement"
+    },
+    {
+     "wrong": "Folding over at the waist",
+     "fix": "Keep a small lean from the hips with a long back.",
+     "why": "A bigger lean moved work to the hip extensors; it is a choice, not a slump.",
+     "sources": [
+      "atk"
+     ]
+    },
+    {
+     "wrong": "Tiny tiptoe steps",
+     "fix": "Put the whole foot on and take full steps.",
+     "why": "Coaching judgement: heel off the edge loads the calf and risks slipping.",
+     "sources": [],
+     "basis": "coaching judgement"
+    }
+   ],
+   "safety": "Use the rails to get on, off and if you lose balance. Stop the steps before stepping off. Never skip steps or turn sideways. Pregnant, recently gave birth, or balance problems: check with your doctor.",
+   "build": [
+    {
+     "text": "Short legs or sore knees: choose slower speed; step height on the machine is fixed.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    "Step on (0 to 10% of cycle; about 60 to 110 steps a minute): near hip flexed about 50, knee about 65 (115), ankle about 10 dorsiflexion; trunk about 10 to 15 forward, spine still.",
+    "Drive up (10 to 45%): near knee opens 65 to about 10 and hip 50 to about 0; far leg swings up; arms still or swing gently.",
+    "Tall (45 to 63%): near leg straightest (knee about 10, hip about 5 behind), ankle points about 15 as far foot lands.",
+    "Lift through (63 to 100%): near knee folds to about 90 (90), hip to about 50, ankle back to about 10 dorsiflexion; foot clears the step."
+   ],
+   "views": {
+    "best": "side: full step, knee and hip range, lean and rails.",
+    "second": "front: knees over toes, pelvis level."
+   },
+   "bestSecondView": "front: knees over toes, pelvis level.",
+   "checks": {
+    "men": "Stair angle study used 20 men. Same cues.",
+    "women": "20 women leaned further forward on request: more hip extensor work, less hip inward movement. No difference in cues shown by sex.",
+    "height": "No study by height found in 2 searches. A fixed step is relatively higher for short users."
+   },
+   "disagreements": [
+    {
+     "topic": "Upright or leaning",
+     "positions": "Coaching says stand tall; a study of 20 women found leaning more used the hip extensors more and reduced hip inward movement.",
+     "default": "Small lean from hips, no slumping.",
+     "sources": [
+      "atk"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "sta",
+     "tier": 1,
+     "title": "Biomechanical analysis of stair walking patterns and their implications for knee health in young males",
+     "author": "Sun et al.",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12822404/",
+     "read": "full",
+     "sample": "20 men, real stairs"
+    },
+    {
+     "id": "naka",
+     "tier": 1,
+     "title": "Measurement and Analysis of Gait Pattern during Stair Walk for Improvement of Robotic Locomotion Rehabilitation System",
+     "author": "Park et al.",
+     "year": "2019",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6817922/",
+     "read": "full",
+     "sample": "6 adults, real stairs, 17 cm risers"
+    },
+    {
+     "id": "hal",
+     "tier": 1,
+     "title": "Oxygen uptake and muscle activity limitations during stepping on a stair machine at three different climbing speeds",
+     "author": "Halder et al.",
+     "year": "2018",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/29785880/",
+     "read": "abstract",
+     "sample": "25 adults, stair machine"
+    },
+    {
+     "id": "atk",
+     "tier": 1,
+     "title": "The effects of increased forward trunk lean during stair ascent on hip adduction and internal rotation in asymptomatic females",
+     "author": "Atkins, Reid and Zink",
+     "year": "2022",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35961131/",
+     "read": "abstract",
+     "sample": "20 women, real stairs"
+    }
+   ]
+  },
+  {
+   "name": "Jump Rope",
+   "setup": "Handles reach your armpits with the rope under your feet. Elbows in, clear space overhead.",
+   "phases": [
+    {
+     "name": "Land",
+     "do": "Land softly on the balls of your feet.",
+     "feel": "Calves catch you.",
+     "breath": "steady",
+     "muscles": {
+      "calves": {
+       "level": 3,
+       "action": "lengthening"
+      },
+      "quads": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "glutes": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Both feet planted. Measured knee bend about 49 and ankle about 35 degrees dorsiflexion in landing.",
+     "sources": [
+      "mul",
+      "lin",
+      "ace_jr"
+     ]
+    },
+    {
+     "name": "Push",
+     "do": "Spring from ankles, knees only slightly bent.",
+     "feel": "Calf pushes.",
+     "breath": "steady",
+     "muscles": {
+      "calves": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "quads": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Both feet planted then leaving; rope comes down in front.",
+     "sources": [
+      "mul",
+      "li23"
+     ]
+    },
+    {
+     "name": "Air",
+     "do": "Stay tall and jump just high enough.",
+     "feel": "Light and quick.",
+     "breath": "steady",
+     "muscles": {
+      "calves": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "quads": {
+       "level": 1,
+       "action": "holding"
+      },
+      "glutes": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Both feet off the floor; rope passes under. Flight about half the cycle.",
+     "sources": [
+      "mul",
+      "ace_jr"
+     ]
+    },
+    {
+     "name": "Turn",
+     "do": "Turn the rope with your wrists.",
+     "feel": "Wrists flick, shoulders relaxed.",
+     "breath": "steady",
+     "muscles": {
+      "calves": {
+       "level": 1,
+       "action": "holding"
+      },
+      "quads": {
+       "level": 1,
+       "action": "holding"
+      },
+      "glutes": {
+       "level": 1,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "abs": {
+       "level": 1,
+       "action": "holding"
+      }
+     },
+     "evidence": "Both feet still in the air, coming down as the rope goes up overhead. Wrist turning is coaching guidance.",
+     "sources": [
+      "ace_jr",
+      "mul"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Swinging the rope with whole arms",
+     "fix": "Keep elbows near your sides and turn the wrists.",
+     "why": "Keeps the rope arc smooth.",
+     "sources": [
+      "ace_jr"
+     ]
+    },
+    {
+     "wrong": "Jumping high or landing flat-footed",
+     "fix": "Hop low and land softly on your forefeet.",
+     "why": "Low soft jumps reduce impact on knees and ankles.",
+     "sources": [
+      "ace_jr",
+      "mul"
+     ]
+    },
+    {
+     "wrong": "Rope too long or short",
+     "fix": "Set handles to armpit height when standing on the middle.",
+     "why": "A long rope tangles and turns slowly.",
+     "sources": [
+      "ace_jr"
+     ]
+    }
+   ],
+   "safety": "Clear a space and check the floor is flat and not slippery. Build up slowly; stop for shin, Achilles or foot pain. Jumping may be poorly tolerated later in pregnancy or after birth: ask your doctor.",
+   "build": [
+    {
+     "text": "Rope length: armpit height when standing on the middle; taller people need longer ropes.",
+     "basis": "ACE coaching"
+    }
+   ],
+   "motion": [
+    "Land (0 to 20% of jump; about 105 to 140 jumps a minute): both knees about 35 to 50 (130 to 145), hips about 30, ankles from pointed to dorsiflexed, rope passing overhead; trunk upright, spine still; elbows bent about 90 by the sides, hands a little out.",
+    "Push (20 to 45%): knees to about 15 (165), hips to about 13, ankles point about 13 at take-off; rope coming down in front toward the feet.",
+    "Air (45 to 75%): feet clear a few cm; knees bend slightly; rope passes under; wrists keep circling.",
+    "Turn (75 to 100%): ankles point, ready to land; rope travels up behind and overhead."
+   ],
+   "views": {
+    "best": "side: low hop, ankle and knee spring, rope path, elbows by sides.",
+    "second": "front: hands level and symmetric, knees not caving in."
+   },
+   "bestSecondView": "front: hands level and symmetric, knees not caving in.",
+   "checks": {
+    "men": "Men and women were compared in 20 athletes; no technique change for men.",
+    "women": "22 women measured walking and skipping. In 10 women and 10 men, women showed more inward knee angle and knee load; keep knees over toes.",
+    "height": "No study by height found in 2 searches; only rope length needs to change."
+   },
+   "disagreements": [
+    {
+     "topic": "Two feet or alternating",
+     "positions": "Bounce jumps had lower ground force and less one-sided load than alternate-foot jumps in teenage males.",
+     "default": "Draw the two-foot bounce as the standard.",
+     "sources": [
+      "lin"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "mul",
+     "tier": 1,
+     "title": "Lower extremity joint loading during Bounce rope skip in comparison to run and walk",
+     "author": "Mullerpatan et al.",
+     "year": "2021",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9760008/",
+     "read": "full",
+     "sample": "22 women"
+    },
+    {
+     "id": "lin",
+     "tier": 1,
+     "title": "The Influence of Different Rope Jumping Methods on Adolescents' Lower Limb Biomechanics during the Ground-Contact Phase",
+     "author": "Lin et al.",
+     "year": "2022",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9139829/",
+     "read": "full",
+     "sample": "16 adolescent males"
+    },
+    {
+     "id": "ace_jr",
+     "tier": 1,
+     "title": "Calorie-Burning Jump Rope Workout",
+     "author": "ACE blog",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/blog/5408/calorie-burning-jump-rope-workout/",
+     "read": "full",
+     "sample": "coaching guidance, no sample"
+    },
+    {
+     "id": "li23",
+     "tier": 1,
+     "title": "Effects of Barefoot and Shod Conditions on the Kinematics and Kinetics of the Lower Extremities in Alternating Jump Rope Skipping",
+     "author": "Li et al.",
+     "year": "2023",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10604668/",
+     "read": "full",
+     "sample": "experienced male skippers"
+    },
+    {
+     "id": "tan",
+     "tier": 1,
+     "title": "Female recreational athletes demonstrate different knee biomechanics from male counterparts during jumping rope and turning activities",
+     "author": "Tanikawa et al.",
+     "year": "2014",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24132794/",
+     "read": "abstract",
+     "sample": "20 athletes, 10 men 10 women"
+    },
+    {
+     "id": "preg",
+     "tier": 1,
+     "title": "Rethinking Prenatal and Postpartum Exercise",
+     "author": "Olsen",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12798931/",
+     "read": "full",
+     "sample": "review"
+    }
+   ]
+  },
+  {
+   "name": "Swimming",
+   "setup": "Front crawl. Float flat, face down, eyes down. Swim where someone can see you.",
+   "phases": [
+    {
+     "name": "Entry",
+     "do": "Slide the hand in ahead and reach long.",
+     "feel": "Stretching long, body rolled.",
+     "breath": "out",
+     "muscles": {
+      "lats": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "chest": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "triceps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "sidedelts": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "obliques": {
+       "level": 2,
+       "action": "shortening"
+      }
+     },
+     "evidence": "Near (right) arm entering and reaching, far arm pushing. Kick continues all cycle, feet never planted. Deltoids place the hand.",
+     "sources": [
+      "pink",
+      "gon"
+     ]
+    },
+    {
+     "name": "Catch",
+     "do": "Bend the elbow high and hold the water.",
+     "feel": "Lats and chest start pulling.",
+     "breath": "out",
+     "muscles": {
+      "lats": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "chest": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "triceps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "sidedelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "obliques": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Near arm pulls while far arm starts recovering. Pectorals and lats propel. Elbow 90 to 120 degrees underwater in cited reference.",
+     "sources": [
+      "pink",
+      "kac"
+     ]
+    },
+    {
+     "name": "Push",
+     "do": "Press back past your hip.",
+     "feel": "Back of arm finishes.",
+     "breath": "out",
+     "muscles": {
+      "lats": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "chest": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "triceps": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "sidedelts": {
+       "level": 1,
+       "action": "holding"
+      },
+      "obliques": {
+       "level": 2,
+       "action": "shortening"
+      }
+     },
+     "evidence": "Near arm finishing, far arm entering. Triceps level reasoned from elbow extension.",
+     "sources": [
+      "pink",
+      "bar"
+     ]
+    },
+    {
+     "name": "Recovery",
+     "do": "Lift the elbow out and swing forward, breathe.",
+     "feel": "Arm relaxed, body rolls.",
+     "breath": "in",
+     "muscles": {
+      "lats": {
+       "level": 1,
+       "action": "holding"
+      },
+      "chest": {
+       "level": 1,
+       "action": "lengthening"
+      },
+      "triceps": {
+       "level": 1,
+       "action": "holding"
+      },
+      "sidedelts": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "obliques": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Near arm in the air, far arm pulling. Breathe by rolling the head with the body, as the arm exits.",
+     "sources": [
+      "pink",
+      "bar",
+      "yan"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Lifting the head to breathe",
+     "fix": "Roll to the side and keep one eye in the water.",
+     "why": "Raising the head added shoulder lift in young novices; dropping hips is coaching judgement.",
+     "sources": [
+      "kac"
+     ]
+    },
+    {
+     "wrong": "Arm stays turned inward through pull and recovery",
+     "fix": "Turn the arm outward early in the recovery and roll with it.",
+     "why": "A long inward-turned pull and late outward turn went with shoulder pinching.",
+     "sources": [
+      "yan"
+     ]
+    },
+    {
+     "wrong": "Kicking from bent knees",
+     "fix": "Kick from the hips with loose knees and ankles.",
+     "why": "Skilled kicks move as one wave from hip to ankle.",
+     "sources": [
+      "flut",
+      "san"
+     ]
+    }
+   ],
+   "safety": "Learn with a teacher; never swim alone or out of your depth. Stop for shoulder pain. Pregnant: swimming is often advised, but guidance also says avoid lying face down from mid pregnancy, so ask your doctor.",
+   "build": [
+    {
+     "text": "Short arms or tight shoulders: roll more so the arm clears the water without strain.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    "Entry (near arm, 0 to 25% of cycle; about 34 to 44 cycles a minute, 6 kicks a cycle): near arm straight ahead, far elbow finishing; trunk horizontal, shoulders rolled toward near side about 40 to 50, hips about 30; head still; legs flutter, small knee bend.",
+    "Catch (25 to 50%): near elbow bends to about 90 to 120 and stays above the hand; shoulders roll back to level; far arm in the air.",
+    "Push (50 to 65%): near hand sweeps past the hip, elbow opening toward 160; body rolls toward far side.",
+    "Recovery (65 to 100%): near arm exits, elbow high above the hand, swings over; roll toward near side peaks, breath taken on this side once per cycle; spine long, rotating as one."
+   ],
+   "views": {
+    "best": "side: flat body, arm path, elbow height and kick.",
+    "second": "front (head on): body roll, hand entry in line with shoulder, no crossing over."
+   },
+   "bestSecondView": "front (head on): body roll, hand entry in line with shoulder, no crossing over.",
+   "checks": {
+    "men": "Body roll studies include men and women; same stroke.",
+    "women": "A 50 swimmer study (20 women) found similar muscle roles. Elite women switched arm timing later than men (24 swimmers). No separate cue.",
+    "height": "Taller height and longer arm span change stroke length (review of 43 studies). Same technique; do not copy a longer swimmer's stroke rate."
+   },
+   "disagreements": [
+    {
+     "topic": "How much body roll",
+     "positions": "Hip roll to the breathing side peaked 54 degrees and 45 to the other; shoulder roll is larger than hip roll and falls with speed.",
+     "default": "Draw about 45 shoulders, 30 hips each way.",
+     "sources": [
+      "bar",
+      "para",
+      "gon"
+     ]
+    },
+    {
+     "topic": "Swimming in pregnancy",
+     "positions": "One review calls swimming a helpful non-weight-bearing option, and in its lifting section says avoid prone exercise from the second trimester.",
+     "default": "Say both, ask a doctor.",
+     "sources": [
+      "preg"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "pink",
+     "tier": 1,
+     "title": "The normal shoulder during freestyle swimming. An electromyographic and cinematographic analysis of twelve muscles",
+     "author": "Pink et al.",
+     "year": "1991",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/1781492/",
+     "read": "abstract",
+     "sample": "competitive swimmers without shoulder pain"
+    },
+    {
+     "id": "gon",
+     "tier": 1,
+     "title": "Body roll amplitude and timing in backstroke swimming and their differences from front crawl at the same swimming intensities",
+     "author": "Gonjo et al.",
+     "year": "2021",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7804020/",
+     "read": "full",
+     "sample": "competitive swimmers, no breathing"
+    },
+    {
+     "id": "kac",
+     "tier": 1,
+     "title": "Changes in Selected Parameters of Swimming Technique in the Back Crawl and the Front Crawl in Young Novice Swimmers",
+     "author": "Jerszyński et al.",
+     "year": "2013",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3796834/",
+     "read": "full",
+     "sample": "11 children aged 8 to 13; elbow range quoted from earlier work"
+    },
+    {
+     "id": "bar",
+     "tier": 1,
+     "title": "The Effect of Breathing Laterality on Hip Roll Kinematics in Submaximal Front Crawl Swimming",
+     "author": "Barden et al.",
+     "year": "2022",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8950838/",
+     "read": "full",
+     "sample": "18 elite swimmers, 11 men 7 women"
+    },
+    {
+     "id": "yan",
+     "tier": 1,
+     "title": "Shoulder impingement in front-crawl swimming: II. Analysis of stroking technique",
+     "author": "Yanai and Hay",
+     "year": "2000",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/10647526/",
+     "read": "abstract",
+     "sample": "swimmers, number not in abstract"
+    },
+    {
+     "id": "flut",
+     "tier": 1,
+     "title": "Kinematics, coordination, variability, and biological noise in the prone flutter kick at different levels of a \"learn-to-swim\" programme",
+     "author": "Sanders",
+     "year": "2007",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/17127596/",
+     "read": "abstract",
+     "sample": "9 children and 10 skilled swimmers"
+    },
+    {
+     "id": "san",
+     "tier": 1,
+     "title": "Rolling rhythms in front crawl swimming with six-beat kick",
+     "author": "Sanders and Psycharakis",
+     "year": "2009",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/19117572/",
+     "read": "abstract",
+     "sample": "7 elite swimmers"
+    },
+    {
+     "id": "para",
+     "tier": 1,
+     "title": "Effect of Central Motor and Neuromuscular Impairments on Front Crawl Body Roll Characteristics of Para Swimmers",
+     "author": "Lee et al.",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12316653/",
+     "read": "full",
+     "sample": "27 para and 13 non-disabled swimmers"
+    },
+    {
+     "id": "preg",
+     "tier": 1,
+     "title": "Rethinking Prenatal and Postpartum Exercise",
+     "author": "Olsen",
+     "year": "2025",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12798931/",
+     "read": "full",
+     "sample": "review"
+    },
+    {
+     "id": "rou",
+     "tier": 1,
+     "title": "Influences of sex and level of performance on freestyle stroke: an electromyography and kinematic study",
+     "author": "Rouard and Billat",
+     "year": "1990",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/2338377/",
+     "read": "abstract",
+     "sample": "50 swimmers, 30 men 20 women"
+    }
+   ]
+  },
+  {
+   "name": "Battle Ropes",
+   "setup": "Rope round a solid anchor. Feet shoulder width, knees soft, hinge a little, palms facing in.",
+   "phases": [
+    {
+     "name": "Right up",
+     "do": "Raise the right hand as the left drops.",
+     "feel": "Front of shoulder lifts.",
+     "breath": "steady",
+     "muscles": {
+      "frontdelts": {
+       "level": 3,
+       "action": "shortening"
+      },
+      "obliques": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "quads": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Both feet planted for the whole cycle. Anterior deltoid, obliques and lower back measured moderate to high.",
+     "sources": [
+      "ace_wave",
+      "cal",
+      "mar"
+     ]
+    },
+    {
+     "name": "Switch down",
+     "do": "Snap the right down and start the left up.",
+     "feel": "Middle braces against the twist.",
+     "breath": "steady",
+     "muscles": {
+      "frontdelts": {
+       "level": 2,
+       "action": "holding"
+      },
+      "obliques": {
+       "level": 3,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "quads": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Alternating waves gave more oblique activity than two-arm waves.",
+     "sources": [
+      "cal",
+      "ace_wave"
+     ]
+    },
+    {
+     "name": "Left up",
+     "do": "Raise the left hand as the right drops.",
+     "feel": "Front of shoulder lifts.",
+     "breath": "steady",
+     "muscles": {
+      "frontdelts": {
+       "level": 3,
+       "action": "lengthening"
+      },
+      "obliques": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "quads": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Mirror of the first phase.",
+     "sources": [
+      "ace_wave",
+      "cal"
+     ]
+    },
+    {
+     "name": "Switch back",
+     "do": "Snap the left down and keep the rhythm.",
+     "feel": "Middle stays still.",
+     "breath": "steady",
+     "muscles": {
+      "frontdelts": {
+       "level": 2,
+       "action": "shortening"
+      },
+      "obliques": {
+       "level": 3,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 2,
+       "action": "holding"
+      },
+      "forearms": {
+       "level": 2,
+       "action": "holding"
+      },
+      "quads": {
+       "level": 2,
+       "action": "holding"
+      }
+     },
+     "evidence": "Mirror of the second phase. Levels for forearms and quads are reasoned.",
+     "sources": [
+      "cal",
+      "ace_wave"
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Standing straight with locked knees",
+     "fix": "Soften knees and hinge forward a little.",
+     "why": "Start position used in studies and coaching.",
+     "sources": [
+      "mar",
+      "ace_wave"
+     ]
+    },
+    {
+     "wrong": "Twisting and rocking with each wave",
+     "fix": "Keep hips square and brace; let the arms move.",
+     "why": "Obliques work to resist the one-sided pull (reasoned).",
+     "sources": [
+      "cal"
+     ]
+    },
+    {
+     "wrong": "Yanking the rope toward you",
+     "fix": "Stay the same distance from the anchor.",
+     "why": "Coaching judgement: move the hands up and down, not back.",
+     "sources": [],
+     "basis": "coaching judgement"
+    }
+   ],
+   "safety": "Check the anchor holds and the space is clear of people. Keep your back long and stop if it or your shoulders hurt. Pregnant, recently gave birth or heart condition: check with your doctor first.",
+   "build": [
+    {
+     "text": "Longer or thicker rope is heavier: start with a lighter one or stand closer for slack.",
+     "basis": "coaching judgement"
+    }
+   ],
+   "motion": [
+    "Right up (0 to 25% of cycle; about 2 to 3 full cycles a second, estimate): knees about 30 bend (150), hips about 45, trunk about 45 forward, ankles about 15; spine still; right hand rises to about chest height, elbow about 70 bent, left hand near thigh.",
+    "Switch down (25 to 50%): right hand drops as left rises, hands pass at waist height; legs and trunk unchanged; very slight rotation resisted.",
+    "Left up (50 to 75%): mirror of Right up.",
+    "Switch back (75 to 100%): mirror of Switch down, returning to the start. Shoulder blades stay set; only shoulders and elbows move."
+   ],
+   "views": {
+    "best": "front: alternating hands and square hips.",
+    "second": "side: knee bend, hinge and flat back."
+   },
+   "bestSecondView": "side: knee bend, hinge and flat back.",
+   "checks": {
+    "men": "No sex difference in technique found; one study measured 13 men and 10 women for blood vessel response only.",
+    "women": "No study of women's rope form found in 2 searches.",
+    "height": "No study by height or arm length found in 2 searches."
+   },
+   "disagreements": [
+    {
+     "topic": "Elbows and posture",
+     "positions": "ACE library says elbows close to the body; study set-up used knees 30 degrees and trunk 45 degrees forward.",
+     "default": "Soft elbows near the body, moderate hinge.",
+     "sources": [
+      "ace_wave",
+      "mar"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "ace_wave",
+     "tier": 1,
+     "title": "Asynchronous Waves (exercise library)",
+     "author": "ACE",
+     "year": "n.d.",
+     "url": "https://www.acefitness.org/resources/everyone/exercise-library/376/asynchronous-waves/",
+     "read": "full",
+     "sample": "coaching guidance, no sample"
+    },
+    {
+     "id": "cal",
+     "tier": 1,
+     "title": "Muscle Activity During Unilateral vs. Bilateral Battle Rope Exercises",
+     "author": "Calatayud et al.",
+     "year": "2015",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/25853917/",
+     "read": "abstract",
+     "sample": "21 adults"
+    },
+    {
+     "id": "mar",
+     "tier": 1,
+     "title": "The addition of synchronous whole-body vibration to battling rope exercise increases skeletal muscle activity",
+     "author": "Marín et al.",
+     "year": "2015",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5601236/",
+     "read": "full",
+     "sample": "28 students"
+    },
+    {
+     "id": "mars",
+     "tier": 1,
+     "title": "Vascular Responses to High-Intensity Battling Rope Exercise between the Sexes",
+     "author": "Marshall et al.",
+     "year": "2021",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34211328/",
+     "read": "abstract",
+     "sample": "23 adults, 13 men 10 women"
+    }
+   ]
+  }
+ ]
+}

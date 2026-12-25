@@ -63,5 +63,19 @@ set('sides','Neutral. Palms face each other.','Chest-Supported Row','Rear Delt F
 set('over','Overhand, about shoulder width.','Machine Row');
 set('over','Overhand, a little wider than shoulders.','Inverted Row');
 set('ropeover','Overhand. One rope end in each hand, palms down.','Face Pull');
+/* wave 4 */
+set('over','Overhand, just outside your legs. Hook grip: thumb under your fingers.','Power Clean');
+set('over','Overhand and very wide. Hook grip: thumb under your fingers.','Snatch');
+set('over','Just outside your shoulders, fingertips under the bar.','Thruster');
+set('one','One hand. Handle deep in your palm, wrist straight.','Turkish Get-Up');
+set('sides','One hand on each pole, thumbs up.','Sled Push');
+set('sides','Neutral. Palms face your thighs, handles held in the middle.',"Farmer's Carry");
+set('floor','Hands flat, shoulder width, fingers forward.','Burpees');
+set('over','Light grip, elbows soft, wrists straight.','Stationary Bike');
+set('over','Overhand, about shoulder width, fingers hooked, wrists flat.','Rowing Machine');
+set('sides','One hand on each handle, light grip.','Elliptical');
+set('sides','Fingertips on the rails, no leaning.','Stair Climber');
+set('sides','One handle in each hand, by your hips. Turn from the wrists.','Jump Rope');
+set('sides','One rope end in each hand, palms facing in.','Battle Ropes');
 globalThis.GRIP={for:n=>G[n],svg:k=>`<svg viewBox="0 0 80 38" aria-hidden="true">${D[k]}</svg>`,kinds:Object.keys(D),names:Object.keys(G)};
 })();

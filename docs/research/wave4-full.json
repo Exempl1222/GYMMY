@@ -177,7 +177,7 @@
     },
     {
      "name": "Stand",
-     "do": "Stand fully tall, elbows high, then lower safely.",
+     "do": "Stand fully tall, elbows high.",
      "feel": "Legs driving up, trunk firm.",
      "breath": "out",
      "muscles": {
@@ -207,6 +207,36 @@
       "nsca",
       "mool"
      ]
+    },
+    {
+     "name": "Lower",
+     "do": "Ease the bar to your thighs, then hinge it down.",
+     "feel": "Back tight, bar close.",
+     "breath": "in",
+     "evidence": "Coaching judgement: the way down is a deadlift in reverse. Many lifters drop the bar on bumper plates instead.",
+     "sources": [],
+     "muscles": {
+      "quads": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "hamstrings": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "traps": {
+       "level": 2,
+       "action": "holding"
+      },
+      "lowback": {
+       "level": 3,
+       "action": "holding"
+      }
+     }
     }
    ],
    "mistakes": [
@@ -228,8 +258,8 @@
      ]
     },
     {
-     "wrong": "Stomping into the second pull too low",
-     "fix": "Reach the thigh position before you drive.",
+     "wrong": "Starting the jump too early",
+     "fix": "Wait until the bar reaches your upper thighs, then drive.",
      "why": "Successful maximal power cleans had a higher bar at the power position.",
      "sources": [
       "bar"
@@ -728,7 +758,7 @@
     },
     {
      "name": "Stand",
-     "do": "Stand up with bar overhead, then lower safely.",
+     "do": "Stand up with the bar locked overhead.",
      "feel": "Legs drive up, shoulders active.",
      "breath": "out",
      "muscles": {
@@ -758,6 +788,36 @@
       "acesn",
       "liu"
      ]
+    },
+    {
+     "name": "Lower",
+     "do": "Bend elbows, bring it to your thighs, then hinge down.",
+     "feel": "Bar close, back held firm.",
+     "breath": "in",
+     "evidence": "Coaching judgement: the way down is a deadlift in reverse. Many lifters drop the bar on bumper plates instead.",
+     "sources": [],
+     "muscles": {
+      "quads": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "hamstrings": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "traps": {
+       "level": 2,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 1,
+       "action": "lengthening"
+      }
+     }
     }
    ],
    "mistakes": [
@@ -1089,7 +1149,7 @@
    "phases": [
     {
      "name": "Rack",
-     "do": "Stand tall, elbows up, brace your middle.",
+     "do": "Stand tall, bar on shoulders, elbows up, brace.",
      "feel": "Bar resting on shoulders, trunk tight.",
      "breath": "in",
      "muscles": {
@@ -1222,6 +1282,38 @@
       "acepp",
       "fran"
      ]
+    },
+    {
+     "name": "Lower",
+     "do": "Bring the bar back to your shoulders, under control.",
+     "feel": "Shoulders and arms brake the bar.",
+     "breath": "in",
+     "evidence": "Coaching judgement: shown as a step of its own so each part can be read. In a set it runs straight into the next squat.",
+     "sources": [
+      "acefs"
+     ],
+     "muscles": {
+      "quads": {
+       "level": 1,
+       "action": "holding"
+      },
+      "glutes": {
+       "level": 1,
+       "action": "holding"
+      },
+      "frontdelts": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "triceps": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "abs": {
+       "level": 2,
+       "action": "holding"
+      }
+     }
     }
    ],
    "mistakes": [
@@ -1651,6 +1743,39 @@
       "acetg",
       "acet"
      ]
+    },
+    {
+     "name": "Reverse",
+     "do": "Go back down through the same steps, slowly.",
+     "feel": "Every step under control.",
+     "breath": "steady",
+     "evidence": "ACE teaches the way down as the same steps in reverse. Levels reasoned.",
+     "sources": [
+      "acetg",
+      "acet"
+     ],
+     "muscles": {
+      "frontdelts": {
+       "level": 3,
+       "action": "holding"
+      },
+      "abs": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "obliques": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "glutes": {
+       "level": 2,
+       "action": "lengthening"
+      },
+      "quads": {
+       "level": 2,
+       "action": "lengthening"
+      }
+     }
     }
    ],
    "mistakes": [
@@ -2417,7 +2542,7 @@
     },
     {
      "name": "Kick back",
-     "do": "Jump feet back, lower chest, push up.",
+     "do": "Jump feet back to a plank, then lower your chest.",
      "feel": "Chest and arms work, middle tight.",
      "breath": "hold",
      "muscles": {
@@ -2451,7 +2576,7 @@
     },
     {
      "name": "Feet in",
-     "do": "Push up, then jump feet toward hands.",
+     "do": "Push up, then jump your feet toward your hands.",
      "feel": "Middle pulls your knees in.",
      "breath": "out",
      "muscles": {
