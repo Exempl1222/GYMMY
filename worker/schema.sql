@@ -15,7 +15,7 @@ CREATE TABLE IF NOT EXISTS users (
   created  INTEGER NOT NULL
 );
 
--- Unused single-use invites. Only a hash of the code is kept. The row is deleted when someone signs up with it.
+-- Invite links. Only a hash of the code is kept. Each works for any number of people until it expires.
 CREATE TABLE IF NOT EXISTS invites (
   code_hash TEXT    PRIMARY KEY,
   expires   INTEGER NOT NULL   -- ms since 1970

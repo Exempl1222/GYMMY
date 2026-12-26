@@ -120,7 +120,7 @@ test('signup stops at the user cap', async () => {
   assert.equal((await reg(e, { name: 'jess', key: NEWKEY, invite: INVITE })).status, 403);
 });
 
-// Single-use invites lean on the SQL itself, so these run on real SQLite with D1's interface and the real schema.
+// These run on real SQLite with D1's interface and the real schema.
 function sqlDB() {
   const db = new DatabaseSync(':memory:');
   db.exec(readFileSync(new URL('../schema.sql', import.meta.url), 'utf8'));
@@ -139,32 +139,25 @@ const envS = () => ({ DB: sqlDB(), GYMMY_KEYS: KEYS }); // no shared code
 const makeInvite = async (e) => (await (await call(e, 'POST', '/invite', 'aaaaaaaaaaaaaaaa1')).json()).code;
 const KEY2 = 'dddddddddddddddddddddddddddddddd';
 
-test('single-use invite: lets one person in, once, without a shared code', async () => {
-  const e = envS(), code = await makeInvite(e);
-  assert.match(code, /^[0-9a-f]{32}$/);
-  assert.notEqual(e.DB.db.prepare('SELECT code_hash FROM invites').get().code_hash, code); // only a hash is stored
-  assert.equal((await reg(e, { name: 'jess', key: NEWKEY, invite: code })).status, 200);
-  const r = await reg(e, { name: 'max', key: KEY2, invite: code });
-  assert.equal(r.status, 403);
-  assert.equal((await r.json()).error, 'bad_invite');
-  assert.equal((await reg(e, { name: 'jess', key: NEWKEY, invite: code })).status, 200); // a retry after a lost reply
-  assert.equal((await (await call(e, 'GET', '/me', NEWKEY)).json()).name, 'jess');
-});
-test('single-use invite: two people racing on one link, only one gets in', async () => {
+test('invite link: lets several people in, without a shared code', async () => {
   const e = envS(), invite = await makeInvite(e);
-  const rs = await Promise.all([reg(e, { name: 'jess', key: NEWKEY, invite }), reg(e, { name: 'max', key: KEY2, invite })]);
-  assert.deepEqual(rs.map((r) => r.status).sort(), [200, 403]);
-  assert.equal(e.DB.db.prepare('SELECT COUNT(*) AS n FROM users').get().n, 1);
-});
-test('single-use invite: a taken name does not spend it', async () => {
-  const e = envS();
-  await reg(e, { name: 'jess', key: NEWKEY, invite: await makeInvite(e) });
-  const invite = await makeInvite(e);
-  assert.equal((await reg(e, { name: 'jess', key: KEY2, invite })).status, 409);
+  assert.match(invite, /^[0-9a-f]{32}$/);
+  assert.notEqual(e.DB.db.prepare('SELECT code_hash FROM invites').get().code_hash, invite); // only a hash is stored
+  assert.equal((await reg(e, { name: 'jess', key: NEWKEY, invite })).status, 200);
+  assert.equal((await reg(e, { name: 'jess', key: KEY2, invite })).status, 409); // name taken by someone else
   assert.equal((await reg(e, { name: 'eric', key: KEY2, invite })).status, 409);
   assert.equal((await reg(e, { name: 'max', key: KEY2, invite })).status, 200);
+  assert.equal((await reg(e, { name: 'jess', key: NEWKEY, invite })).status, 200); // a retry after a lost reply
+  assert.equal(e.DB.db.prepare('SELECT COUNT(*) AS n FROM users').get().n, 2);
+  assert.equal((await (await call(e, 'GET', '/me', KEY2)).json()).name, 'max');
+  assert.equal((await reg(e, { name: 'zoe', key: 'e'.repeat(32), invite: 'f'.repeat(32) })).status, 403); // made-up code
 });
-test('single-use invite: expires after 7 days', async () => {
+test('invite link: stops at the user cap', async () => {
+  const e = envS(), invite = await makeInvite(e);
+  for (let i = 0; i < 20; i++) e.DB.db.prepare('INSERT INTO users VALUES (?, ?, 1)').run('u' + i, 'h' + i);
+  assert.equal((await (await reg(e, { name: 'jess', key: NEWKEY, invite })).json()).error, 'full');
+});
+test('invite link: expires after 7 days', async () => {
   const e = envS(), invite = await makeInvite(e), week = 7 * 86400000;
   const at = (t) => handle(new Request('https://x.test/register', { method: 'POST', body: JSON.stringify({ name: 'jess', key: NEWKEY, invite }) }), e, t);
   assert.equal((await at(1000 + week)).status, 403);

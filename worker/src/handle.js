@@ -1,7 +1,7 @@
 // GYMMY sync API. Pure request -> response, so it runs in node tests and in a Cloudflare Worker.
 // Who you are comes from your sync key. Two ways to get one:
 //   1) GYMMY_KEYS, "name:key,name2:key2" (each key 16+ characters), set by the owner
-//   2) self-signup: POST /register with a single-use invite (an owner makes one with POST /invite) or the shared GYMMY_INVITE code.
+//   2) self-signup: POST /register with an invite (an owner makes one with POST /invite; it works for many people until it expires) or the shared GYMMY_INVITE code.
 //      The app makes the key; only its SHA-256 hash is stored.
 // Owners are the people in GYMMY_KEYS.
 // Nobody without a valid key can read or write anything. Each name only ever sees its own rows.
@@ -66,32 +66,23 @@ async function register(request, env, now) {
   const name = String(b.name || '').trim().toLowerCase(), key = String(b.key || '');
   if (!/^[a-z0-9_-]{2,32}$/.test(name)) return json({ error: 'bad_name' }, 400);
   if (!/^[A-Za-z0-9_-]{16,128}$/.test(key)) return json({ error: 'bad_key' }, 400);
-  const keyHash = await sha256(key), code = String(b.invite || ''), codeHash = await sha256(code);
-  // the app retried after losing the reply: the profile is already theirs, and the invite already spent
+  const keyHash = await sha256(key), code = String(b.invite || ''), shared = String(env.GYMMY_INVITE || '');
+  // the app retried after losing the reply: the profile is already theirs
   const mine = await env.DB.prepare('SELECT name FROM users WHERE key_hash = ?').bind(keyHash).first();
   if (mine && mine.name === name) return json({ ok: true, name });
 
-  const shared = String(env.GYMMY_INVITE || ''), isShared = shared.length >= 10 && same(code, shared);
-  if (!isShared && !(await env.DB.prepare('SELECT 1 AS ok FROM invites WHERE code_hash = ? AND expires > ?').bind(codeHash, now).first()))
+  if (!(shared.length >= 10 && same(code, shared)) && !(await env.DB.prepare('SELECT 1 AS ok FROM invites WHERE code_hash = ? AND expires > ?').bind(await sha256(code), now).first()))
     return json({ error: 'bad_invite' }, 403);
   if (isOwner(env, name)) return json({ error: 'name_taken' }, 409);
   const c = await env.DB.prepare('SELECT COUNT(*) AS n FROM users').first();
   if (c && c.n >= MAX_USERS) return json({ error: 'full' }, 403);
   try {
-    if (isShared) await env.DB.prepare('INSERT INTO users (name, key_hash, created) VALUES (?, ?, ?)').bind(name, keyHash, now).run();
-    else {
-      // One transaction: two people racing on one link cannot both get in, and a taken name does not spend the invite.
-      const [added] = await env.DB.batch([
-        env.DB.prepare('INSERT INTO users (name, key_hash, created) SELECT ?, ?, ? WHERE EXISTS (SELECT 1 FROM invites WHERE code_hash = ? AND expires > ?)').bind(name, keyHash, now, codeHash, now),
-        env.DB.prepare('DELETE FROM invites WHERE code_hash = ?').bind(codeHash),
-      ]);
-      if (!added.meta.changes) return json({ error: 'bad_invite' }, 403);
-    }
+    await env.DB.prepare('INSERT INTO users (name, key_hash, created) VALUES (?, ?, ?)').bind(name, keyHash, now).run();
   } catch { return json({ error: 'name_taken' }, 409); }
   return json({ ok: true, name });
 }
 
-// A new single-use invite. Owners only, so people who were invited cannot invite others.
+// A new invite. Owners only, so people who were invited cannot invite others.
 async function invite(env, user, now) {
   if (!isOwner(env, user)) return json({ error: 'owners_only' }, 403);
   const code = hex(crypto.getRandomValues(new Uint8Array(16))), expires = now + INVITE_LIFE;

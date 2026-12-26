@@ -856,7 +856,7 @@ function exDetail(id){
   const d=$('#exdel');if(d)d.onclick=()=>ask(`Delete "${x.name}"? Past workouts keep their records.`,'Delete',()=>{S.custom=S.custom.filter(e=>e.id!==id);S.templates.forEach(t=>t.items=t.items.filter(i=>i.ex!==id));save();render()});
 }
 const genKey=()=>{const a=new Uint8Array(16);crypto.getRandomValues(a);return[...a].map(x=>x.toString(16).padStart(2,'0')).join('')};
-const JOIN_ERR={bad_invite:'That invite is wrong, already used or expired. Ask for a new one.',name_taken:'That name is taken. Try another.',bad_name:'Use 2 to 32 letters, digits, - or _.',full:'This server has no room for more profiles.'};
+const JOIN_ERR={bad_invite:'That invite is wrong or has expired. Ask for a new one.',name_taken:'That name is taken. Try another.',bad_name:'Use 2 to 32 letters, digits, - or _.',full:'This server has no room for more profiles.'};
 function openJoin(url,code){
   const key=genKey();   // one key per form, so a retry after a lost reply is recognised by the server
   openModal(`<h3>Create your profile</h3><small>Your workouts are saved under your own profile and key. Nobody else can see them.</small>
@@ -885,7 +885,7 @@ function openJoin(url,code){
 }
 async function openInvite(u){
   let v;try{v=await cloud.p.invite()}catch(e){toast('Could not make an invite. Check your connection and try again.');return}
-  openModal(`<h3>Invite a new person</h3><small>Send this link to one person. It works once, until ${new Date(v.expires).toLocaleDateString()}. Anyone who has it can use it, so send it privately. You cannot see it again after closing this.</small>
+  openModal(`<h3>Invite people</h3><small>Send this link to everyone you want to invite. It works until ${new Date(v.expires).toLocaleDateString()}. Anyone who has it can join, so only share it with people you trust. You cannot see it again after closing this.</small>
   <input id="il" readonly aria-label="Invite link" value="${esc(location.origin+location.pathname+'#join='+btoa(JSON.stringify({u,i:v.code})))}" style="margin-top:10px;font-family:monospace">
   <div class="row2"><button class="btn" data-a="close">Done</button><button class="btn primary" id="ic">Copy link</button></div>`);
   $('#ic').onclick=()=>{$('#il').select();try{navigator.clipboard.writeText($('#il').value).then(()=>toast('Invite link copied'),()=>toast('Select the link and copy it'))}catch(e){toast('Select the link and copy it')}};
@@ -902,7 +902,7 @@ function openSettings(){
   <small>${navigator.vibrate?'':'Vibration is not available: iPhone browsers do not allow it. '}The beep needs GYMMY open with the screen on.</small>
   <div id="push"></div>
   <div class="row2"><button class="btn" id="sx">Export backup</button><label class="btn" style="text-align:center">Import<input type="file" id="si" accept="application/json" hidden></label></div>
-  ${cloud&&cloud.p.claude?'':`<label class="f">Cloud sync (website version)</label><input id="syu" placeholder="Sync server URL (https://…workers.dev)" value="${esc(cfg?cfg.u:'')}"><input id="syk" type="password" autocomplete="off" placeholder="Your personal sync key" value="${esc(cfg?cfg.k:'')}" style="margin-top:6px"><div class="row2" style="margin-top:8px"><button class="btn" id="syc">${cfg?'Update':'Save & connect'}</button>${cfg?'<button class="btn" id="syl">Copy setup link</button><button class="btn" id="syd">Disconnect</button>':''}</div><label class="tgl"><input type="checkbox" id="sys"> Show key</label><div class="row2" style="margin-top:0">${cfg?(cloud&&cloud.owner?'<button class="btn" id="syi">Invite a new person</button>':''):'<button class="btn" id="syn">Create a new profile</button>'}</div>`}
+  ${cloud&&cloud.p.claude?'':`<label class="f">Cloud sync (website version)</label><input id="syu" placeholder="Sync server URL (https://…workers.dev)" value="${esc(cfg?cfg.u:'')}"><input id="syk" type="password" autocomplete="off" placeholder="Your personal sync key" value="${esc(cfg?cfg.k:'')}" style="margin-top:6px"><div class="row2" style="margin-top:8px"><button class="btn" id="syc">${cfg?'Update':'Save & connect'}</button>${cfg?'<button class="btn" id="syl">Copy setup link</button><button class="btn" id="syd">Disconnect</button>':''}</div><label class="tgl"><input type="checkbox" id="sys"> Show key</label><div class="row2" style="margin-top:0">${cfg?(cloud&&cloud.owner?'<button class="btn" id="syi">Invite people</button>':''):'<button class="btn" id="syn">Create a new profile</button>'}</div>`}
   <small style="margin-top:10px">${cloud&&cloud.ready?(cloud.p.claude?'Your data is saved to your Claude account and follows you across devices.':`Saving to the profile "${esc(cloud.who||'?')}" on your sync server. Only that profile's key can read it.`):persist?'Data is saved on this device (browser storage). Export a backup now and then.':'⚠ Storage is unavailable, so nothing will be kept after you close this page.'}</small>
   <div class="row2"><button class="btn" id="sreset" style="color:var(--bad)">Erase all data</button><button class="btn primary" data-a="close">Done</button></div>`);
   const syc=$('#syc');
