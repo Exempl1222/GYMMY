@@ -20,11 +20,13 @@ Add or remove a person later: edit the `GYMMY_KEYS` secret and re-run the workfl
 
 ## Letting new people create their own profile (self-signup)
 
-1. Add one more GitHub secret, `GYMMY_INVITE`: a code you choose, **10+ characters** (shorter is ignored and signup stays closed). Re-run "Deploy sync Worker".
-2. In the app, gear icon > Cloud sync > **Copy invite link for a new person**. Send them that link (it contains no key) and tell them the invite code.
-3. They open the link, type a name and the code, and the app makes their key. They save it in a password manager.
+1. In the app, gear icon > Cloud sync > **Invite a new person** > **Copy link**. Only owners (people in `GYMMY_KEYS`) see this button.
+2. Send the link to one person. It works once and expires after 7 days. It contains no key, but anyone who has it can use it, so send it privately.
+3. They open the link and type a name, and the app makes their key. They save it in a password manager.
 
-Up to 20 self-signup profiles. To stop new signups, delete the `GYMMY_INVITE` secret and re-run the deploy (people already signed up keep working). To remove someone: Actions > "Deploy sync Worker" > Run workflow, type their name in `remove_user`. That deletes the profile and all its data. Only a hash of each self-signup key is stored, so a lost key cannot be recovered.
+Optional shared code: add a GitHub secret `GYMMY_INVITE` (**10+ characters**, shorter is ignored) and re-run "Deploy sync Worker". Anyone with that code can sign up, any number of times, from Settings > **Create a new profile**. To turn it off, delete the secret and re-run the deploy.
+
+Up to 20 self-signup profiles. To cancel every unused invite link, run `DELETE FROM invites;` in the D1 console. People already signed up keep working. To remove someone: Actions > "Deploy sync Worker" > Run workflow, type their name in `remove_user`. That deletes the profile and all its data. Only a hash of each self-signup key is stored, so a lost key cannot be recovered.
 
 ## Lock-screen rest alerts
 

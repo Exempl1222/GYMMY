@@ -1,5 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { DatabaseSync } from 'node:sqlite';
 import { handle } from '../src/handle.js';
 
 function fakeDB() {
@@ -116,6 +118,65 @@ test('signup stops at the user cap', async () => {
   const e = envI();
   for (let i = 0; i < 20; i++) e.DB.users.set('u' + i, 'h' + i);
   assert.equal((await reg(e, { name: 'jess', key: NEWKEY, invite: INVITE })).status, 403);
+});
+
+// Single-use invites lean on the SQL itself, so these run on real SQLite with D1's interface and the real schema.
+function sqlDB() {
+  const db = new DatabaseSync(':memory:');
+  db.exec(readFileSync(new URL('../schema.sql', import.meta.url), 'utf8'));
+  const stmt = (sql, a = []) => ({
+    bind: (...b) => stmt(sql, b),
+    exec: () => ({ meta: { changes: Number(db.prepare(sql).run(...a).changes) } }),
+    async first() { return db.prepare(sql).get(...a) || null; },
+    async run() { return this.exec(); },
+  });
+  return { db, prepare: (s) => stmt(s), async batch(l) {
+    db.exec('BEGIN');
+    try { const r = l.map((s) => s.exec()); db.exec('COMMIT'); return r; } catch (e) { db.exec('ROLLBACK'); throw e; }
+  } };
+}
+const envS = () => ({ DB: sqlDB(), GYMMY_KEYS: KEYS }); // no shared code
+const makeInvite = async (e) => (await (await call(e, 'POST', '/invite', 'aaaaaaaaaaaaaaaa1')).json()).code;
+const KEY2 = 'dddddddddddddddddddddddddddddddd';
+
+test('single-use invite: lets one person in, once, without a shared code', async () => {
+  const e = envS(), code = await makeInvite(e);
+  assert.match(code, /^[0-9a-f]{32}$/);
+  assert.notEqual(e.DB.db.prepare('SELECT code_hash FROM invites').get().code_hash, code); // only a hash is stored
+  assert.equal((await reg(e, { name: 'jess', key: NEWKEY, invite: code })).status, 200);
+  const r = await reg(e, { name: 'max', key: KEY2, invite: code });
+  assert.equal(r.status, 403);
+  assert.equal((await r.json()).error, 'bad_invite');
+  assert.equal((await reg(e, { name: 'jess', key: NEWKEY, invite: code })).status, 200); // a retry after a lost reply
+  assert.equal((await (await call(e, 'GET', '/me', NEWKEY)).json()).name, 'jess');
+});
+test('single-use invite: two people racing on one link, only one gets in', async () => {
+  const e = envS(), invite = await makeInvite(e);
+  const rs = await Promise.all([reg(e, { name: 'jess', key: NEWKEY, invite }), reg(e, { name: 'max', key: KEY2, invite })]);
+  assert.deepEqual(rs.map((r) => r.status).sort(), [200, 403]);
+  assert.equal(e.DB.db.prepare('SELECT COUNT(*) AS n FROM users').get().n, 1);
+});
+test('single-use invite: a taken name does not spend it', async () => {
+  const e = envS();
+  await reg(e, { name: 'jess', key: NEWKEY, invite: await makeInvite(e) });
+  const invite = await makeInvite(e);
+  assert.equal((await reg(e, { name: 'jess', key: KEY2, invite })).status, 409);
+  assert.equal((await reg(e, { name: 'eric', key: KEY2, invite })).status, 409);
+  assert.equal((await reg(e, { name: 'max', key: KEY2, invite })).status, 200);
+});
+test('single-use invite: expires after 7 days', async () => {
+  const e = envS(), invite = await makeInvite(e), week = 7 * 86400000;
+  const at = (t) => handle(new Request('https://x.test/register', { method: 'POST', body: JSON.stringify({ name: 'jess', key: NEWKEY, invite }) }), e, t);
+  assert.equal((await at(1000 + week)).status, 403);
+  assert.equal((await at(999 + week)).status, 200);
+});
+test('only owners can make invites', async () => {
+  const e = envS();
+  assert.equal((await call(e, 'POST', '/invite')).status, 401);
+  await reg(e, { name: 'jess', key: NEWKEY, invite: await makeInvite(e) });
+  assert.equal((await call(e, 'POST', '/invite', NEWKEY)).status, 403);
+  assert.equal((await (await call(e, 'GET', '/me', NEWKEY)).json()).owner, false);
+  assert.equal((await (await call(e, 'GET', '/me', 'aaaaaaaaaaaaaaaa1')).json()).owner, true);
 });
 
 test('suggestions: stored once under the sender, refused without a key, when bad, or past the cap', async () => {

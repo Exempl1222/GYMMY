@@ -15,6 +15,12 @@ CREATE TABLE IF NOT EXISTS users (
   created  INTEGER NOT NULL
 );
 
+-- Unused single-use invites. Only a hash of the code is kept. The row is deleted when someone signs up with it.
+CREATE TABLE IF NOT EXISTS invites (
+  code_hash TEXT    PRIMARY KEY,
+  expires   INTEGER NOT NULL   -- ms since 1970
+);
+
 -- Ideas sent from the app's suggestion bar, for the owners to review.
 CREATE TABLE IF NOT EXISTS suggestions (
   user    TEXT    NOT NULL,

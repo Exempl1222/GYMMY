@@ -1,13 +1,15 @@
 // GYMMY sync API. Pure request -> response, so it runs in node tests and in a Cloudflare Worker.
 // Who you are comes from your sync key. Two ways to get one:
 //   1) GYMMY_KEYS, "name:key,name2:key2" (each key 16+ characters), set by the owner
-//   2) self-signup: POST /register with the owner's GYMMY_INVITE code. The app makes the key; only its SHA-256 hash is stored.
+//   2) self-signup: POST /register with a single-use invite (an owner makes one with POST /invite) or the shared GYMMY_INVITE code.
+//      The app makes the key; only its SHA-256 hash is stored.
+// Owners are the people in GYMMY_KEYS.
 // Nobody without a valid key can read or write anything. Each name only ever sees its own rows.
 
 import { validSub, vapidKey } from './push.js';
 
 const ID = /^(settings|active|[thc]_[A-Za-z0-9_-]{1,64})$/;
-const MAX_BODY = 900_000, MAX_DOC = 60_000, MAX_OPS = 100, MAX_USERS = 20, MAX_SUGGESTIONS = 200, MAX_REST = 3_600_000;
+const MAX_BODY = 900_000, MAX_DOC = 60_000, MAX_OPS = 100, MAX_USERS = 20, MAX_SUGGESTIONS = 200, MAX_REST = 3_600_000, INVITE_LIFE = 7 * 86_400_000;
 
 const cors = (h = {}) => ({
   'Access-Control-Allow-Origin': '*', // safe: auth is a bearer key, never a cookie
@@ -38,10 +40,9 @@ function same(a, b) { // constant time, so response timing does not leak a key
   return d === 0;
 }
 
-async function sha256(s) {
-  const b = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(s));
-  return [...new Uint8Array(b)].map((x) => x.toString(16).padStart(2, '0')).join('');
-}
+const hex = (b) => [...new Uint8Array(b)].map((x) => x.toString(16).padStart(2, '0')).join('');
+const sha256 = async (s) => hex(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(s)));
+const isOwner = (env, name) => parseKeys(env.GYMMY_KEYS).some((u) => u.name === name);
 
 async function who(request, env) {
   const m = /^Bearer (.+)$/.exec(request.headers.get('Authorization') || '');
@@ -57,23 +58,48 @@ async function who(request, env) {
 }
 
 async function register(request, env, now) {
-  const invite = String(env.GYMMY_INVITE || '');
-  if (invite.length < 10) return json({ error: 'signup_closed' }, 403);
   const text = await request.text();
   if (text.length > 2000) return json({ error: 'too_big' }, 413);
   let b;
   try { b = JSON.parse(text); } catch { return json({ error: 'bad_json' }, 400); }
-  if (!b || !same(String(b.invite || ''), invite)) return json({ error: 'bad_invite' }, 403);
+  if (!b) return json({ error: 'bad_json' }, 400);
   const name = String(b.name || '').trim().toLowerCase(), key = String(b.key || '');
   if (!/^[a-z0-9_-]{2,32}$/.test(name)) return json({ error: 'bad_name' }, 400);
   if (!/^[A-Za-z0-9_-]{16,128}$/.test(key)) return json({ error: 'bad_key' }, 400);
-  if (parseKeys(env.GYMMY_KEYS).some((u) => u.name === name)) return json({ error: 'name_taken' }, 409);
+  const keyHash = await sha256(key), code = String(b.invite || ''), codeHash = await sha256(code);
+  // the app retried after losing the reply: the profile is already theirs, and the invite already spent
+  const mine = await env.DB.prepare('SELECT name FROM users WHERE key_hash = ?').bind(keyHash).first();
+  if (mine && mine.name === name) return json({ ok: true, name });
+
+  const shared = String(env.GYMMY_INVITE || ''), isShared = shared.length >= 10 && same(code, shared);
+  if (!isShared && !(await env.DB.prepare('SELECT 1 AS ok FROM invites WHERE code_hash = ? AND expires > ?').bind(codeHash, now).first()))
+    return json({ error: 'bad_invite' }, 403);
+  if (isOwner(env, name)) return json({ error: 'name_taken' }, 409);
   const c = await env.DB.prepare('SELECT COUNT(*) AS n FROM users').first();
   if (c && c.n >= MAX_USERS) return json({ error: 'full' }, 403);
   try {
-    await env.DB.prepare('INSERT INTO users (name, key_hash, created) VALUES (?, ?, ?)').bind(name, await sha256(key), now).run();
+    if (isShared) await env.DB.prepare('INSERT INTO users (name, key_hash, created) VALUES (?, ?, ?)').bind(name, keyHash, now).run();
+    else {
+      // One transaction: two people racing on one link cannot both get in, and a taken name does not spend the invite.
+      const [added] = await env.DB.batch([
+        env.DB.prepare('INSERT INTO users (name, key_hash, created) SELECT ?, ?, ? WHERE EXISTS (SELECT 1 FROM invites WHERE code_hash = ? AND expires > ?)').bind(name, keyHash, now, codeHash, now),
+        env.DB.prepare('DELETE FROM invites WHERE code_hash = ?').bind(codeHash),
+      ]);
+      if (!added.meta.changes) return json({ error: 'bad_invite' }, 403);
+    }
   } catch { return json({ error: 'name_taken' }, 409); }
   return json({ ok: true, name });
+}
+
+// A new single-use invite. Owners only, so people who were invited cannot invite others.
+async function invite(env, user, now) {
+  if (!isOwner(env, user)) return json({ error: 'owners_only' }, 403);
+  const code = hex(crypto.getRandomValues(new Uint8Array(16))), expires = now + INVITE_LIFE;
+  await env.DB.batch([
+    env.DB.prepare('DELETE FROM invites WHERE expires <= ?').bind(now),
+    env.DB.prepare('INSERT INTO invites (code_hash, expires) VALUES (?, ?)').bind(await sha256(code), expires),
+  ]);
+  return json({ code, expires });
 }
 
 // Suggestions from the app's suggestion bar. Write only: they are reviewed in the database (see worker/README.md).
@@ -116,7 +142,8 @@ export async function handle(request, env, now = Date.now()) {
   const user = await who(request, env);
   if (!user) return json({ error: 'bad_key' }, 401);
 
-  if (path === '/me' && request.method === 'GET') return json({ name: user });
+  if (path === '/me' && request.method === 'GET') return json({ name: user, owner: isOwner(env, user) });
+  if (path === '/invite' && request.method === 'POST') return invite(env, user, now);
 
   if (path === '/pushkey' && request.method === 'GET') return json({ key: (await vapidKey(env.DB)).pub });
   if (path === '/rest' && request.method === 'POST') return rest(request, env, user);
